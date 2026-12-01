@@ -2,7 +2,6 @@ const fs = require('node:fs');
 const path = require('node:path');
 const assert = require('node:assert/strict');
 const cheerio = require('cheerio');
-const placeNativeBanner = require('./lib/native-guide-banner.cjs');
 const writeFile = require('./lib/write-file.cjs');
 const root = path.resolve(__dirname, '..');
 const origin = 'https://gamenote.cc';
@@ -63,7 +62,6 @@ function publish({file, route, $}) {
   const target = routes.get(route) || route;
   const redirect = $('meta[http-equiv=refresh]').length > 0;
   renderChrome($, route);
-  placeNativeBanner($, route);
   $('body').attr('data-static-page', '');
   if (!redirect) {
     for (const selector of ['[data-games]','[data-notes]','[data-updates]','[data-game-page]']) {
@@ -97,7 +95,6 @@ function publish({file, route, $}) {
   // Keep the old pages usable for existing bookmarks, with the new URL as canonical.
   const legacy = cheerio.load(fs.readFileSync(file, 'utf8'));
   renderChrome(legacy, route);
-  placeNativeBanner(legacy, route);
   if (!legacy('link[rel=canonical]').length) legacy('head').append('<link rel="canonical">');
   legacy('link[rel=canonical]').attr('href', origin + target);
   writeFile(file, legacy.html() + '\n');
