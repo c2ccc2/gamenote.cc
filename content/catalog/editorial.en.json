@@ -388,5 +388,16 @@
     "replay": "Take late-game weapons into a second run and try new combos and builds against early bosses. The story is available on the first run, and Liang says the Platinum trophy can be earned in one playthrough on any difficulty. The optional 66 Days mode adds a limited number of retries.",
     "hoursNote": "Creative director Soulframe Liang’s first-clear estimate for experienced players. Repeated boss attempts, side quests and full collection can add time.",
     "replaySource": "https://www.dualshockers.com/phantom-blade-zero-interview/"
+  },
+  "salt-and-sanctuary": {
+    "summary": "A 2D action RPG about exploring a connected island, spending salt and developing sanctuaries.",
+    "review": "A shortcut to a familiar sanctuary can be more valuable than pressing on with low supplies. Plan early skill-tree investment around a weapon you can use comfortably.",
+    "fit": "Players who enjoy interconnected areas, deliberate boss fights and character builds.",
+    "caution": "Falls and traps can cost resources. Spend a large reserve of salt before taking an unfamiliar route.",
+    "hours": "Varies by route",
+    "hoursNote": "Boss retries, hidden areas and build experimentation affect playtime.",
+    "replayStatus": "New Game Plus",
+    "replay": "After clearing the game, replay the island in increasingly difficult cycles.",
+    "replaySource": "https://ska-studios.com/games/salt-and-sanctuary/"
   }
 }

@@ -1,0 +1,48 @@
+{
+  "zh": {
+    "title": "盐与避难所 交互地图",
+    "searchPlaceholder": "搜索地点、道具或首领…",
+    "searchEmpty": "没有找到匹配项",
+    "searchResults": "找到 {count} 条与「{query}」相关的结果",
+    "showAll": "全部显示",
+    "hideAll": "全部隐藏",
+    "locations": "主要地点",
+    "layers": "图层",
+    "loading": "正在加载地图…",
+    "attribution": "交互地图由 Kaszub09 制作，底图来自 u/magicofgames。",
+    "openOriginal": "打开原版地图",
+    "resetView": "重置视野",
+    "copyLink": "复制此标记链接",
+    "copyLinkDone": "链接已复制",
+    "hint": "点击左侧图层可显示或隐藏标记；使用搜索框可按名称查找。",
+    "bossStats": {
+      "health": "生命值",
+      "attackTypes": "攻击类型",
+      "weakVs": "弱于",
+      "strongVs": "克制"
+    }
+  },
+  "en": {
+    "title": "Salt and Sanctuary Interactive Map",
+    "searchPlaceholder": "Search a location, item or boss…",
+    "searchEmpty": "No matching results",
+    "searchResults": "Found {count} results for \"{query}\"",
+    "showAll": "Show All",
+    "hideAll": "Hide All",
+    "locations": "Locations",
+    "layers": "Layers",
+    "loading": "Loading map…",
+    "attribution": "Interactive map by Kaszub09, based on the screenshot map by u/magicofgames.",
+    "openOriginal": "Open original map",
+    "resetView": "Reset view",
+    "copyLink": "Copy link to marker",
+    "copyLinkDone": "Link copied",
+    "hint": "Use the layers to show or hide markers, and the search box to find a name.",
+    "bossStats": {
+      "health": "Health",
+      "attackTypes": "Attack Types",
+      "weakVs": "Weak vs",
+      "strongVs": "Strong vs"
+    }
+  }
+}

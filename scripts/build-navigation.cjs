@@ -9,6 +9,10 @@ const names={catalog:'游戏图鉴',news:'动态',games:'Games',notes:'Notes',up
 const enNames={catalog:'Game Catalog',news:'News','the-first-berserker-khazan':'The First Berserker: Khazan',walkthrough:'Walkthrough','side-quests':'Side missions',maps:'Maps',bosses:'Bosses',abilities:'Abilities',collectibles:'Collectibles',quests:'Quests',challenges:'Challenges',achievements:'Achievements',systems:'Systems',secrets:'Secrets'};
 Object.assign(names,{'phantom-blade-zero':'影之刃零','astlibra-revision':'神之天平',equipment:'装备与道具',skills:'嘉隆技能',postgame:'新章与结局'});
 Object.assign(enNames,{'phantom-blade-zero':'Phantom Blade Zero','astlibra-revision':'ASTLIBRA Revision',equipment:'Equipment',skills:'KARON skills',postgame:'Postscript'});
+const saltBreadcrumbs = {
+ zh: {games:'攻略', 'salt-and-sanctuary':'盐与避难所', bosses:'首领'},
+ en: {games:'Games', 'salt-and-sanctuary':'Salt and Sanctuary', bosses:'Bosses'},
+};
 function files(dir){return fs.readdirSync(dir,{withFileTypes:true}).flatMap(entry=>entry.isDirectory()?files(path.join(dir,entry.name)):entry.name==='index.html'?[path.join(dir,entry.name)]:[])}
 const pages=[path.join(root,'index.html'),...['catalog','news','games','notes','updates','about','search','en'].flatMap(dir=>files(path.join(root,dir)))];
 function noteCard(note,en,shared){const game=shared.games.find(g=>g.id===note.game),url=(en?'/en':'')+note.url;return `<article class="note-card" data-note-category="${escape(note.category)}"><p class="eyebrow coral">${escape(note.categoryLabel)}</p><h3><a href="${url}" target="_blank" rel="noopener noreferrer">${escape(note.title)}</a></h3><p>${escape(note.description)}</p><div class="note-meta"><time datetime="${note.date}">${note.date.replaceAll('-','/')}</time>${game?`<a href="${game.guideUrl}" target="_blank" rel="noopener noreferrer">${escape(en?game.title:game.titleZh)}</a>`:''}</div><a class="text-link" href="${url}" target="_blank" rel="noopener noreferrer">${en?'Read note':'阅读手记'} <b>→</b></a></article>`}
@@ -35,7 +39,8 @@ for(const file of pages){
  const title=$('h1').first().text().trim()||$('title').text(),segments=current.split('/').filter(Boolean);
  if(segments.length){
   const items=[{label:'GAME NOTE',href:prefix}];let accumulated=prefix;
-  segments.forEach((segment,index)=>{accumulated+=segment+'/';const last=index===segments.length-1;items.push({label:last?title:khazanClassic&&segment==='bosses'?(en?'Boss index':'BOSS图鉴'):khazanClassic&&segment==='characters'?(en?'Characters and NPCs':'人物与 NPC'):segment==='an-jing-wei-guang'?(en?'Well Dweller':'黯井微光'):en?(enNames[segment]||names[segment]):names[segment]||segment,href:accumulated,current:last})});
+  const saltLabels=segments[1]==='salt-and-sanctuary'?saltBreadcrumbs[en?'en':'zh']:null;
+  segments.forEach((segment,index)=>{accumulated+=segment+'/';const last=index===segments.length-1;items.push({label:last?title:saltLabels?.[segment]??(khazanClassic&&segment==='bosses'?(en?'Boss index':'BOSS图鉴'):khazanClassic&&segment==='characters'?(en?'Characters and NPCs':'人物与 NPC'):segment==='an-jing-wei-guang'?(en?'Well Dweller':'黯井微光'):en?(enNames[segment]||names[segment]):names[segment]||segment),href:accumulated,current:last})});
   const target=classic||khazanClassic?$('.classic-main'):$('.article').length?$('.article'):$('main').first();
   target.prepend(routes.breadcrumb(items,classic||khazanClassic?'classic':'modern'));$('head').append(`<script type="application/ld+json" data-breadcrumb-schema>${routes.schema(items)}</script>`);
  }

@@ -1021,5 +1021,31 @@
       "nameNoteZh": "Steam 官方中文名：影之刃零",
       "nameNoteEn": "Official Steam title: Phantom Blade Zero"
     }
+  },
+  {
+    "slug": "salt-and-sanctuary",
+    "name": "盐与避难所",
+    "nameEn": "Salt and Sanctuary",
+    "aliases": [
+      "盐与庇护所"
+    ],
+    "category": "soulslike",
+    "difficulty": "challenging",
+    "year": "2016",
+    "platform": "PC / PlayStation / Xbox / Nintendo Switch",
+    "creator": "Ska Studios",
+    "cover": "/assets/catalog/salt-and-sanctuary.jpg",
+    "guide": "/games/salt-and-sanctuary/",
+    "guideEn": "/en/games/salt-and-sanctuary/",
+    "summary": "在相互连通的岛屿上探索捷径、对抗首领，用盐升级，并在避难所建立补给与武器强化据点。",
+    "features": [
+      "横版类魂",
+      "信仰与避难所",
+      "技能树",
+      "本地合作"
+    ],
+    "source": "https://ska-studios.com/games/salt-and-sanctuary/",
+    "store": "https://store.steampowered.com/app/283640/",
+    "status": "released"
   }
 ]

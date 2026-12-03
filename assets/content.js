@@ -49,6 +49,7 @@ window.GAMENOTE_CONTENT = {
       lastUpdated: '2026-10-20', featured: true, order: 5
     }
     ,{id:'phantom-blade-zero',slug:'phantom-blade-zero',title:'Phantom Blade Zero',titleZh:'影之刃零',cover:'/assets/catalog/phantom-blade-zero.jpg',status:'Complete',type:'directory',guideUrl:'/games/phantom-blade-zero/',description:'图文攻略涵盖主线流程、支线任务、首领打法、兵器、重点收集和真结局路线。',sections:['Walkthrough','Bosses','Equipment','Collectibles','Systems'],lastUpdated:'2026-11-15',featured:true,order:6}
+    ,{"id":"salt-and-sanctuary","slug":"salt-and-sanctuary","title":"Salt and Sanctuary","titleZh":"盐与避难所","cover":"/assets/catalog/salt-and-sanctuary.jpg","status":"in-progress","guideUrl":"/games/salt-and-sanctuary/","description":"从开荒路线、首领打法和避难所系统开始整理。","sections":["Walkthrough","Bosses","Systems"],"featured":true,"order":7}
   ],
   notes: [
     {"slug": "adding-astlibra-revision-guide", "title": "把《神之天平》的漫长旅程，整理成随手可查的攻略", "description": "新增《神之天平》攻略专题：让主线推进、回访收集与系统查询，各自有清楚的入口。", "date": "2026-10-21", "updatedAt": "2026-10-21", "category": "behind-the-guide", "categoryLabel": "Behind the Guide / Site Note", "game": "astlibra-revision", "featured": true},
