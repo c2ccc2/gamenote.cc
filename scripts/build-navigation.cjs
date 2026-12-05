@@ -10,8 +10,8 @@ const enNames={catalog:'Game Catalog',news:'News','the-first-berserker-khazan':'
 Object.assign(names,{'phantom-blade-zero':'影之刃零','astlibra-revision':'神之天平',equipment:'装备与道具',skills:'嘉隆技能',postgame:'新章与结局'});
 Object.assign(enNames,{'phantom-blade-zero':'Phantom Blade Zero','astlibra-revision':'ASTLIBRA Revision',equipment:'Equipment',skills:'KARON skills',postgame:'Postscript'});
 const saltBreadcrumbs = {
- zh: {games:'攻略', 'salt-and-sanctuary':'盐与避难所', bosses:'首领'},
- en: {games:'Games', 'salt-and-sanctuary':'Salt and Sanctuary', bosses:'Bosses'},
+ zh: {games:'攻略', 'salt-and-sanctuary':'盐与避难所', bosses:'首领', creeds:'教派', 'side-quests':'支线'},
+ en: {games:'Games', 'salt-and-sanctuary':'Salt and Sanctuary', bosses:'Bosses', creeds:'Creeds', 'side-quests':'Side quests'},
 };
 function files(dir){return fs.readdirSync(dir,{withFileTypes:true}).flatMap(entry=>entry.isDirectory()?files(path.join(dir,entry.name)):entry.name==='index.html'?[path.join(dir,entry.name)]:[])}
 const pages=[path.join(root,'index.html'),...['catalog','news','games','notes','updates','about','search','en'].flatMap(dir=>files(path.join(root,dir)))];

@@ -33,7 +33,7 @@ const rewrite = (value, route) => {
   const url = new URL(value, origin + route);
   if (url.origin !== origin) return value;
   const key = url.pathname.replace(/\/index\.html$/, '/');
-  const first = routes.get(key);
+  const first = routes.get(key) || (key.endsWith('.html') ? routes.get(key.slice(0, -5) + '/') : undefined);
   const target = routes.get(first) || first;
   if (!target) return value;
   return (/^https?:/i.test(value) ? origin : '') + target + url.search + url.hash;

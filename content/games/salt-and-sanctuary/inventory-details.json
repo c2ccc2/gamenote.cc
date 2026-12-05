@@ -1,0 +1,3254 @@
+{
+  "Bloodflower Charm": {
+    "zh": "血花护符",
+    "description": {
+      "zh": "涂成红色的金属护符。",
+      "en": "A metal charm painted red."
+    },
+    "effect": {
+      "zh": "物理攻击伤害 +10%。",
+      "en": "Physical attack damage +10%."
+    }
+  },
+  "Pale Charm": {
+    "zh": "破界护符",
+    "description": {
+      "zh": "看似朴素的木制护符。",
+      "en": "A deceptively plain wooden charm."
+    },
+    "effect": {
+      "zh": "武器攻击距离增加 10 个游戏内单位。",
+      "en": "Weapon attack reach +10 in-game units."
+    }
+  },
+  "Mossy Charm": {
+    "zh": "苔癣护符",
+    "description": {
+      "zh": "巧妙制成的“活”护符。",
+      "en": "A cleverly crafted \"living\" charm: its wood core is infused with an earthen paste on which living moss grows."
+    },
+    "effect": {
+      "zh": "攻击速度 +10%。",
+      "en": "Attack speed +10%."
+    }
+  },
+  "Voracious Charm": {
+    "zh": "贪饕护符",
+    "description": {
+      "zh": "木头与金属制的护符，螺旋型齿状刀刃似乎在急切地颤栗，但只在没被注意到的时候。",
+      "en": "A charm of wood and metal, the spiral of teeth-like blades seem to shudder eagerly, but only when not directly observed."
+    },
+    "effect": {
+      "zh": "经典战斗：每次命中回复 0.5 点生命。强化战斗：回复最大生命值的 1%、2% 或 3%，取决于武器。",
+      "en": "Classic Combat: restores 0.5 HP per hit. Enhanced Combat: restores 1%, 2%, or 3% of maximum HP per hit, depending on the weapon."
+    }
+  },
+  "Vile Charm": {
+    "zh": "邪毒护符",
+    "description": {
+      "zh": "染成绿色并用根茎包裹着，带有刺激性气味的木制护符。",
+      "en": "A pungent wooden charm, dyed green and wrapped in roots."
+    },
+    "effect": {
+      "zh": "经典战斗：附加 10% 毒伤害。",
+      "en": "Classic Combat: adds 10% poison damage."
+    }
+  },
+  "Impen's Charm": {
+    "zh": "阴焚护符",
+    "description": {
+      "zh": "以阴焚（神秘的火焰克拉肯）饰章装饰的燃烧木制护符，温度比看起来冰冷。",
+      "en": "Burnt wooden charm adorned with the Crest of Impen, the mythical Kraekan of flame."
+    },
+    "effect": {
+      "zh": "经典战斗：附加 10% 火焰伤害。",
+      "en": "Classic Combat: adds 10% fire damage."
+    }
+  },
+  "Redhair Charm": {
+    "zh": "赤毛护符",
+    "description": {
+      "zh": "用束缚幼兽的红毛制成的简单护符。",
+      "en": "A simple charm of soft red fur taken from a baby arrox."
+    },
+    "effect": {
+      "zh": "当前生命值为最大生命值的 25% 或更低时，伤害提高 50%。经典战斗与强化战斗均适用。",
+      "en": "Damage increases by 50% at or below 25% of maximum HP, in both Classic Combat and Enhanced Combat."
+    }
+  },
+  "Goldenstone Charm": {
+    "zh": "金石护符",
+    "description": {
+      "zh": "金石（或称黄玉）与松木材质的护符。",
+      "en": "A charm of pine and Goldenstone, the mineral also called topaz."
+    },
+    "effect": {
+      "zh": "经典战斗：附加 10% 雷电伤害。",
+      "en": "Classic Combat: adds 10% lightning damage."
+    }
+  },
+  "Mireheart Charm": {
+    "zh": "毒沼护符",
+    "description": {
+      "zh": "用干燥的根和苔癣（卡尔希的蛛之吻毒药就是由此取得）制成的护符。",
+      "en": "A charm made of dried roots and the moss from which Kar'hi'i Spidersting is derived."
+    },
+    "effect": {
+      "zh": "给攻击附加毒伤害。每次出招也会给自己增加 1 点中毒积累，并累加相当于最大生命值 5% 的潜在毒伤。毒伤在中毒触发后逐步结算。",
+      "en": "Adds poison damage to attacks. Each attack also adds 1 point of poison buildup to the wearer and stores potential poison damage equal to 5% of maximum HP. That damage is dealt over time once poisoned."
+    }
+  },
+  "Silversalt Charm": {
+    "zh": "银盐护符",
+    "description": {
+      "zh": "用生长于众神墓穴的树根雕制的木头护符。",
+      "en": "A charm of wood carved from the roots that dwell in a crypt of dead gods."
+    },
+    "effect": {
+      "zh": "经典战斗：物理攻击伤害 +25%，攻击消耗盐。强化战斗：大型武器消耗全额盐，其他武器消耗较少。",
+      "en": "Classic Combat: +25% physical attack damage at a salt cost. Enhanced Combat: great weapons pay the full salt cost, while other weapons pay less."
+    }
+  },
+  "Stone Charm": {
+    "zh": "坚石护符",
+    "description": {
+      "zh": "用坚硬石块刻成的简单护符。",
+      "en": "A simple charm carved from solid stone."
+    },
+    "effect": {
+      "zh": "经典战斗：硬直伤害提高 10%，另加 5 点。强化战斗：硬直伤害 +10 点。",
+      "en": "Classic Combat: +10% stagger damage and +5 stagger. Enhanced Combat: +10 stagger damage."
+    }
+  },
+  "Templar's Charm": {
+    "zh": "圣堂护符",
+    "description": {
+      "zh": "表面为虹彩蜡涂层的木制护符。",
+      "en": "A wooden charm coated in iridescent wax."
+    },
+    "effect": {
+      "zh": "经典战斗：附加 10% 神圣伤害。",
+      "en": "Classic Combat: adds 10% holy damage."
+    }
+  },
+  "Shroud Charm": {
+    "zh": "裹覆护符",
+    "description": {
+      "zh": "用皮革书页包裹的环状骨头。",
+      "en": "A ring of bones, wrapped in a leather page."
+    },
+    "effect": {
+      "zh": "经典战斗：附加 10% 奥术伤害。",
+      "en": "Classic Combat: adds 10% arcane damage."
+    }
+  },
+  "Whistlebone Charm": {
+    "zh": "骨哨护符",
+    "description": {
+      "zh": "用中空骨头雕刻而成的精致蚀刻护符。",
+      "en": "An intricately etched charm crafted from hollow bone."
+    },
+    "effect": {
+      "zh": "近战攻击消耗的耐力减少 20%，即按原消耗的 80% 计算。",
+      "en": "Melee attacks cost 20% less stamina, or 80% of their original cost."
+    }
+  },
+  "Saper Charm": {
+    "zh": "吸噬护符",
+    "description": {
+      "zh": "金属与粉色雪花石膏制成的护符，象征寓言中的食思兽，一种恶梦与童话中的生物。",
+      "en": "A charm of metal and pink alabaster, it resembles the fabled Eaters of Thought, creatures of nightmares and fairytales."
+    },
+    "effect": {
+      "zh": "经典战斗：每次命中回复 0.5 点专注。强化战斗：回复 0.5 或 1 点专注，取决于武器。",
+      "en": "Classic Combat: restores 0.5 Focus per hit. Enhanced Combat: restores 0.5 or 1 Focus per hit, depending on the weapon."
+    }
+  },
+  "Lightning Bolt": {
+    "zh": "闪电箭",
+    "description": {
+      "zh": "召唤一道闪电。闪电会经过多个目标。",
+      "en": "Summon a bolt of lightning. The lightning may pass through multiple targets."
+    }
+  },
+  "Lightning Barrage": {
+    "zh": "闪电弹幕",
+    "description": {
+      "zh": "施展高速连发的闪电攻击。\r\n\r\n导引天空时维持稳定的专注，即可使灼热的闪电弧形成实体的密集电球攻击。",
+      "en": "Summon a rapid-fire stream of lightning. Maintaining a steady level of concentration while channeling Sky can shape arcs of searing lightning into well-defined barrages of orbs."
+    }
+  },
+  "Fireball": {
+    "zh": "火球",
+    "description": {
+      "zh": "召唤一颗毁灭性火球。\r\n\r\n火球之类的法术与生俱来的危险会导致破坏、报复以及暴乱等种种事件，不过学城创立以后，这类法术便能安心发展，不必担心附带损害。",
+      "en": "Summon a devastating ball of fire. The dangers inherent to spells like Fireball led to myriad incidents of destruction, retaliation, and violence, but once the school of Citadel was established, spells like these were able to be developed without fear of collateral damage."
+    }
+  },
+  "Flamestar": {
+    "zh": "火焰五芒星",
+    "description": {
+      "zh": "召唤闪火之星。\r\n\r\n五芒星形状是一种在火天虚空织物中自然产生的现象。",
+      "en": "Summon a star of flashfire. The five-pointed shape is a phenomenon that occurs naturally within the ethereal fabric of Fire and Sky."
+    }
+  },
+  "Lightning Ball": {
+    "zh": "闪电球",
+    "description": {
+      "zh": "召唤一颗能量集中的闪电球。闪电球会慢慢从它的召唤处移开，然后在天空闪烁爆炸。",
+      "en": "Summon a concentrated ball of lightning. The lightning ball will slowly drift away from its point of summoning, then explode in a flash of Sky."
+    }
+  },
+  "Lightning Arc": {
+    "zh": "闪电弧",
+    "description": {
+      "zh": "召唤一道强大的闪电弧。 \r\n \r\n火天虚空织物构成了已知的宇宙。",
+      "en": "Summon a powerful arc of lightning. The ethereal fabric of Fire and Sky make up the known universe."
+    }
+  },
+  "Flame Barrage": {
+    "zh": "烈焰弹幕",
+    "description": {
+      "zh": "施展高速连发的闪火攻击。\r\n\r\n这个型态的火焰是具有强大毁灭性，足以摧枯拉朽的力量，无论接触到什么都会立刻将其燃烧吞噬。",
+      "en": "Summons a rapid-fire stream of flashfire. Fire shaped in this way becomes a withering force of great devastation, immolating and consuming everything it touches."
+    }
+  },
+  "Wildfire": {
+    "zh": "野火",
+    "description": {
+      "zh": "召唤一道炽热风暴。\r\n\r\n野火不管方向，召唤它的元素师必须小心，保护自己免受其毁灭力量摧残。",
+      "en": "Summon a fiery storm. Wildfire needs not know a direction, but the elementalist summoning it must be careful to protect himself from its devastating power."
+    }
+  },
+  "Divine Blessed Weapon": {
+    "zh": "神圣祝福武器",
+    "description": {
+      "zh": "以永恒智能暂时祝福非元素型武器，使攻击附带强大的神圣伤害。\r\n\r\n人类用自身力量所能达到的事情有限，但通过专注力、冥想和祷告，一把简单的武器也能成为神圣复仇的工具。",
+      "en": "Temporarily bless a nonelemental weapon with divine wisdom, adding powerful Holy damage to your attacks. There is a limit to what one can do with one's own strength, but through focus, meditation, and prayer, a simple weapon can become an instrument of divine retribution."
+    }
+  },
+  "Fortress Key": {
+    "zh": "要塞钥匙",
+    "description": {
+      "zh": "浸湿骑士掉落的钥匙。",
+      "en": "A key dropped by the Sodden Knight."
+    }
+  },
+  "Light": {
+    "zh": "圣光",
+    "description": {
+      "zh": "将神圣纯洁注入肉体，使邻近区域浸浴在圣光中。\r\n\r\n在黑暗处散发圣光的人肯定会成为暗影生物的目标，因此圣光持有者通常都由穿戴最厚重装甲的圣骑士担任。",
+      "en": "Fills your physical presence with divine purity, bathing the immediate area in holy light. Any man emanating divine light in a dark place is a certain target for whatever dwells in shadows, so the role of Lightbearer typically falls to the heaviest armored of paladins."
+    }
+  },
+  "Mend": {
+    "zh": "愈合",
+    "description": {
+      "zh": "恢复一些生命值，减少一些损伤。\r\n\r\n断裂的骨头、劈砍的血肉，和撕裂的动脉这类创伤，无法用敷药或草药合剂治疗。",
+      "en": "Restore some HP and reduce some wounding. Broken bones, hewn flesh, and torn arteries are things that no poultice or herb mixture can remedy."
+    }
+  },
+  "Blessed Weapon": {
+    "zh": "祝福武器",
+    "description": {
+      "zh": "以永恒智能暂时祝福非元素型武器，使攻击附带神圣伤害。\r\n\r\n不同教派的圣骑士都会携带祝福武器上战场。",
+      "en": "Temporarily bless a nonelemental weapon with timeless wisdom, adding Holy damage to your attacks. Paladins from all creeds have carried blessed weapons into battle."
+    }
+  },
+  "Divine Will": {
+    "zh": "神圣意志",
+    "description": {
+      "zh": "恢复生命力的祈祷文。谦卑之人承认某些壮举只有通过神圣力量才能达成。",
+      "en": "A prayer for revitalization. A humble heart recognizes that some feats are possible only through divine strength."
+    }
+  },
+  "Spirited Mend": {
+    "zh": "灵力愈合",
+    "description": {
+      "zh": "恢复生命值，减少损伤。\r\n\r\n坚定地相信超越世俗的力量，无论旧神、新神，或者纯粹的人类意志都会有所回应。",
+      "en": "Restore HP and reduce wounding. Whether by the old gods, the new, or the pure will of man, great faith in a power beyond the mortal realm is always answered."
+    }
+  },
+  "Ray of Searing": {
+    "zh": "灼烧光束",
+    "description": {
+      "zh": "召唤一道神圣的复仇光束，灼烧附近的敌人。\r\n\r\n虽然僧侣通常都是爱好和平之人，但他们也受到凶猛的神灵保佑。",
+      "en": "Summon a ray of divine retribution, searing nearby enemies. While clerics are typically men of peace, they are protected by fierce gods and spirits."
+    }
+  },
+  "Sprites": {
+    "zh": "精灵",
+    "description": {
+      "zh": "召唤神圣精灵环绕施法者，并对追踪的敌人造成神圣伤害。\r\n\r\n这种精灵复仇心强但同样也喜欢嘻闹，这正好印证了在信仰的阴暗面存在着愉悦之心。",
+      "en": "Summon divine spirits to orbit the caster, then seek out foes to deal holy damage to. Sprites are as playful as they are vengeful, evidence of the joy that exists between the most somber aspects of worship."
+    }
+  },
+  "Venomous Blade": {
+    "zh": "毒刃术",
+    "description": {
+      "zh": "呼唤沼之天，将剧毒注入你的武器。\r\n\r\n《梅尔菲恩特抄本》纪载了许多肮脏的冈瓦疯癫的言论。",
+      "en": "Call forth the Sky of Bog to infuse your weapon with vile poison. Ganwar the Filthy's mad rantings fill the pages of The Codex Malifinent."
+    }
+  },
+  "Flame Orbiters": {
+    "zh": "烈焰卫星",
+    "description": {
+      "zh": "召唤火球围绕在施法者身边，并对任何挡住去路的愚蠢敌人造成火焰伤害。不过别妄想这些火球能够保护施法者不被远程攻击所伤。",
+      "en": "Summon orbs of flame to orbit the caster, dealing fire damage to anyone foolish enough to step in their path. Strike out any illusion of these protecting the caster from ranged attacks, though."
+    }
+  },
+  "Lightning Storm": {
+    "zh": "闪电风暴",
+    "description": {
+      "zh": "召唤一道闪电风暴。\r\n\r\n自然界中，虚无的天空织物在风中摇曳、流动，有时陷入纠结而骚乱狂暴，导致灼热的雷霆闪电。",
+      "en": "Summon a storm of lightning. In nature, the ethereal fabric of Sky sways and flows in the wind, sometimes becoming entangled and violent, resulting in searing bolts of lightning."
+    }
+  },
+  "Flame Guardian": {
+    "zh": "烈焰守卫",
+    "description": {
+      "zh": "召唤一只有知觉的守卫使用火焰弹攻击你的敌人。\r\n\r\n众所周知早在人们研究火和天空之前，火就会随其意志行动，且会扩散，找寻目标吞噬。",
+      "en": "Conjure a sentient guardian to attack your foes with bolts of skyfire. Since the time before the study of Fire and Sky, it was well known that fire could act of its own will, spreading and seeking things to devour."
+    }
+  },
+  "Lightning Pod": {
+    "zh": "闪电荚",
+    "description": {
+      "zh": "跟随施法者的友方天虚空魂，会定时对敌人施放闪电箭。\r\n\r\n这些天虚空魂是存在于虚空织物的超脱世俗之存在，也是死去已久、但渴望协助善良魔法师的法师，仍存在争议。",
+      "en": "A friendly Spirit of Sky that follows its caster, periodically casting Lightning Bolts at its casters foes. Whether these Spirits of Sky are otherworldly entities that have always existed in the ethereal fabric, or mages long passed, eager to aid a good sorcerer, is debated."
+    }
+  },
+  "Static Geist": {
+    "zh": "静电幽魂",
+    "description": {
+      "zh": "这些强大的天虚空魂会追踪施法者的敌人，并造成毁灭性的闪电爆炸。\r\n\r\n天空织物除了能被实体化和被操控之外，还能服从主人的命令，这印证了大陆最杰出的元素师的卓越才华。",
+      "en": "A powerful spirit of Sky. It seeks out enemies of its caster, exploding in devastating lightning."
+    }
+  },
+  "Sanctuary Key": {
+    "zh": "圣所钥匙",
+    "description": {
+      "zh": "这把简单的钥匙绑在皮链上，上面以阿斯卡利亚通用语刻着“找到圣所”四个字。",
+      "en": "A simple key, it's attached to a leather fob with \"Find Sanctuary\" inscribed in the common tongue of Askaria."
+    }
+  },
+  "Mossy Key": {
+    "zh": "苔藓钥匙",
+    "description": {
+      "zh": "生锈的金属钥匙。脱漆的钥身被毛茸茸的苔藓覆盖。",
+      "en": "A rusted metal key, its chipped paint is coated in a layer of fuzzy moss."
+    }
+  },
+  "Green Key": {
+    "zh": "墨绿钥匙",
+    "description": {
+      "zh": "华丽的墨绿钥匙。",
+      "en": "An ornate green key."
+    }
+  },
+  "Bronze Key": {
+    "zh": "锈铜钥匙",
+    "description": {
+      "zh": "简单的青铜钥匙，外观显露经常使用的痕迹。",
+      "en": "A simple bronze key, it shows signs of frequent use."
+    }
+  },
+  "Vertigo Brand": {
+    "zh": "晕眩烙印",
+    "description": {
+      "zh": "一种烙印所带有的语言之力。担负这个烙印即可拥有掌控重力的力量。",
+      "en": "A word of power carried in a brand. Bearing the brand grants its owner power over gravitas."
+    }
+  },
+  "Shadowflip Brand": {
+    "zh": "影跃烙印",
+    "description": {
+      "zh": "一种烙印所带有的语言之力。担负这个烙印即可拥有掌握阴影的力量。",
+      "en": "A word of power carried in a brand. Bearing the brand grants its owner mastery of shadows."
+    }
+  },
+  "Jagged Key": {
+    "zh": "锯齿钥匙",
+    "description": {
+      "zh": "尖锐的金属钥匙，保证不会带来和平。",
+      "en": "A sharp metal key, it contains no promise of peace."
+    }
+  },
+  "Cellar Key": {
+    "zh": "地窖钥匙",
+    "description": {
+      "zh": "三凸块的铁制钥匙。可以用来开启曾是地窖的大门。",
+      "en": "A tri-pronged iron key. Used to open what used to be a cellar."
+    }
+  },
+  "Spiked Key": {
+    "zh": "尖刺钥匙",
+    "description": {
+      "zh": "青铜制钥匙，除了带刺圆环外还算朴实。与船舵轮的外观相似，只是较危险。",
+      "en": "A bronze key, simple save for a ring adorned in spikes. It resembles a ship's wheel, just a bit more dangerous."
+    }
+  },
+  "Redshift Brand": {
+    "zh": "红移烙印",
+    "description": {
+      "zh": "一种烙印所带有的语言之力。担负这个烙印即可拥有掌握物质的力量。",
+      "en": "A word of power carried in a brand. Bearing the brand grants its owner power over matter."
+    }
+  },
+  "Hardlight Brand": {
+    "zh": "光实烙印",
+    "description": {
+      "zh": "一种烙印所带有的语言之力。担负这个烙印即可拥有掌握物质的力量。",
+      "en": "A word of power carried in a brand. Bearing the brand grants its owner power over matter."
+    }
+  },
+  "Dart Brand": {
+    "zh": "疾跃烙印",
+    "description": {
+      "zh": "一种烙印所带有的语言之力。担负这个烙印即可拥有掌控冲力的力量。",
+      "en": "A word of power carried in a brand. Bearing the brand grants its owner power over impetus."
+    }
+  },
+  "Bag of Earth": {
+    "zh": "一袋土",
+    "description": {
+      "zh": "装满黑色泥土的粗麻布包。布袋的扣子看起来是以贵金属和矿物打造而成，但里头为何装着如此平凡的内容物？",
+      "en": "A burlap bag of black earth. Its clasp looks to be made of precious metals and minerals, so why are its contents so common?"
+    }
+  },
+  "Bone Key": {
+    "zh": "骸骨钥匙",
+    "description": {
+      "zh": "用石铸骨头打造的钥匙，材料主要为人骨。这是把破旧又丑陋的钥匙，但是其创造者一定技艺精湛。",
+      "en": "A key constructed of stone-cast bones: mostly human digits. It is a crude and ugly thing, but its creator must have been quite skilled."
+    }
+  },
+  "Bandaged Ring": {
+    "zh": "绷带指环",
+    "description": {
+      "zh": "具强力治疗效果的指环。",
+      "en": "A ring of powerful healing."
+    },
+    "effect": {
+      "zh": "受伤造成的生命上限损耗减少 50%。",
+      "en": "Reduces maximum HP lost to wounds by 50%."
+    }
+  },
+  "Sparkling Ring": {
+    "zh": "闪烁指环",
+    "description": {
+      "zh": "提升治疗能力。",
+      "en": "Increase healing power."
+    },
+    "effect": {
+      "zh": "回复效果 +25%。",
+      "en": "Healing effectiveness +25%."
+    }
+  },
+  "Storm Ring": {
+    "zh": "风暴指环",
+    "description": {
+      "zh": "偏爱火或者偏爱天，这种元素失衡会带来危险的副作用。",
+      "en": "Elemental imbalance is a dangerous side effect of favoring fire over sky, or sky over fire."
+    },
+    "effect": {
+      "zh": "元素法术伤害 +50%，同时加重元素失衡。与火天之链同戴时，增伤失效。",
+      "en": "Elemental spell damage +50%, with worse elemental imbalance. The damage bonus is disabled by Link of Fire and Sky."
+    }
+  },
+  "Fused Metal Ring": {
+    "zh": "合金指环",
+    "description": {
+      "zh": "有棱纹的金属指环。",
+      "en": "A ridged metal ring."
+    },
+    "effect": {
+      "zh": "精力 +3 点。",
+      "en": "Endurance +3 points."
+    }
+  },
+  "Faithful Ring": {
+    "zh": "忠诚指环",
+    "description": {
+      "zh": "黯淡的金属指环。",
+      "en": "A pale metal ring."
+    },
+    "effect": {
+      "zh": "奥术防御 +50 点。",
+      "en": "Arcane defense +50 points."
+    }
+  },
+  "Brightcoral Ring": {
+    "zh": "光明珊瑚戒",
+    "description": {
+      "zh": "以一种特殊的反光珊瑚刻成的奇异指环。",
+      "en": "An exotic ring carved of a particularly reflective type of coral."
+    },
+    "effect": {
+      "zh": "意志力 +3 点。",
+      "en": "Willpower +3 points."
+    }
+  },
+  "Crystalmoat Ring": {
+    "zh": "水晶壕沟指环",
+    "description": {
+      "zh": "心灵和身体是紧密相连的，但明智的内观操练者可以建构出虚空的精神壕沟，有效划分脑力与体力劳动各自的影响。",
+      "en": "Mind and body are inherently linked, but wise practitioners of mindfulness are able to form ethereal moats of spirit, effectively compartmentalizing the effects of mental and physical tasks."
+    },
+    "effect": {
+      "zh": "消耗专注造成的疲劳减少 50%。",
+      "en": "Reduces fatigue from spending Focus by 50%."
+    }
+  },
+  "Impen Crest Ring": {
+    "zh": "阴焚饰章指环",
+    "description": {
+      "zh": "以阴焚（神秘的火焰克拉肯）饰章装饰的厚壁金属指环。",
+      "en": "Thick metal ring adorned with the Crest of Impen, the mythical Kraekan of flame."
+    },
+    "effect": {
+      "zh": "火焰防御 +50 点。",
+      "en": "Fire defense +50 points."
+    }
+  },
+  "Grasping Ring": {
+    "zh": "贪婪之戒",
+    "description": {
+      "zh": "涂成白色的指环，描绘着两只紧握的手。",
+      "en": "A painted white ring depicting two grasping hands."
+    },
+    "effect": {
+      "zh": "击杀敌人获得的盐 +10%。",
+      "en": "Salt gained from kills +10%."
+    }
+  },
+  "Relentless Ring": {
+    "zh": "不懈指环",
+    "description": {
+      "zh": "用细小的金属炼制而成的时髦金属指环。",
+      "en": "A smart metal ring shaped from a tiny metal chain."
+    },
+    "effect": {
+      "zh": "因消耗耐力而累积的耐力上限损耗减少 60%，只累积原来的 40%。",
+      "en": "Reduces maximum-stamina loss from spending stamina by 60%, to 40% of the normal amount."
+    }
+  },
+  "Ring of Brilliance": {
+    "zh": "光辉指环",
+    "description": {
+      "zh": "沉重的黄金戒指，上面镶有发光的魔法宝石。",
+      "en": "A heavy golden ring set with a brightly glowing magical gem."
+    },
+    "effect": {
+      "zh": "照亮四周。",
+      "en": "Illuminate surroundings."
+    }
+  },
+  "Vile Vines Ring": {
+    "zh": "毒藤之戒",
+    "description": {
+      "zh": "以软藤包裹的绿色帆布戒指。",
+      "en": "A green canvas band wrapped in soft vines."
+    },
+    "effect": {
+      "zh": "毒防御 +50 点。",
+      "en": "Poison defense +50 points."
+    }
+  },
+  "Mossy Ring": {
+    "zh": "苔藓指环",
+    "description": {
+      "zh": "用朴素苔癣装饰的光亮木指环。",
+      "en": "A polished wooden ring adorned in plain moss."
+    },
+    "effect": {
+      "zh": "开始恢复耐力后，每秒额外回复 40 点耐力。",
+      "en": "Adds 40 stamina per second while stamina is regenerating."
+    }
+  },
+  "Defender's Ring": {
+    "zh": "防御者之戒",
+    "description": {
+      "zh": "沉重的铁指环。",
+      "en": "A heavy iron ring."
+    },
+    "effect": {
+      "zh": "钝击防御 +50 点。",
+      "en": "Strike defense +50 points."
+    }
+  },
+  "Charged Ring": {
+    "zh": "充能指环",
+    "description": {
+      "zh": "镶有宝蓝色水晶的金属指环。",
+      "en": "A metal ring set with a rich blue crystal."
+    },
+    "effect": {
+      "zh": "魔法 +3 点。",
+      "en": "Magic +3 points."
+    }
+  },
+  "Goldenstone Ring": {
+    "zh": "金石指环",
+    "description": {
+      "zh": "黄玉指环。",
+      "en": "A topaz ring."
+    },
+    "effect": {
+      "zh": "雷电防御 +50 点。",
+      "en": "Lightning defense +50 points."
+    }
+  },
+  "Burning Sky Ring": {
+    "zh": "焚天指环",
+    "description": {
+      "zh": "轻得不可思议的金属戒指。",
+      "en": "An impossibly light metal ring."
+    },
+    "effect": {
+      "zh": "施放法术的专注消耗减少 10%。",
+      "en": "Reduces spell Focus costs by 10%."
+    }
+  },
+  "Bloodluster's Ring": {
+    "zh": "嗜血指环",
+    "description": {
+      "zh": "可怕的指环，上面的眼睛与觅盐者之戒类似。",
+      "en": "A grisly ring bearing an eye similar to that of the Salt Seeker's Ring."
+    },
+    "effect": {
+      "zh": "满足碎尸条件的攻击造成击杀时，可跳过通常要求的过量伤害门槛。效果取决于击杀招式与敌人的死亡状态。",
+      "en": "Qualifying killing blows can bypass the usual overkill threshold for gibbing. Eligibility depends on the killing attack and the enemy’s death state."
+    }
+  },
+  "Bloodflower Ring": {
+    "zh": "血花指环",
+    "description": {
+      "zh": "涂红锯齿花金属指环。",
+      "en": "A jagged metal ring painted red."
+    },
+    "effect": {
+      "zh": "物理攻击伤害 +10%。",
+      "en": "Physical attack damage +10%."
+    }
+  },
+  "Shroud Ring": {
+    "zh": "笼罩指环",
+    "description": {
+      "zh": "用肮脏书页包裹的朴素金属指环。",
+      "en": "A plain metal ring wrapped in a stained page."
+    },
+    "effect": {
+      "zh": "神圣防御 +50 点。",
+      "en": "Holy defense +50 points."
+    }
+  },
+  "Ring of Meditation": {
+    "zh": "冥想指环",
+    "description": {
+      "zh": "光滑的木制戒指。",
+      "en": "A polished wood ring."
+    },
+    "effect": {
+      "zh": "施放祈祷的专注消耗减少 10%。",
+      "en": "Reduces prayer Focus costs by 10%."
+    }
+  },
+  "Dancing Ring": {
+    "zh": "舞动之戒",
+    "description": {
+      "zh": "用贵金属和矿物材质制成的闪亮指环。",
+      "en": "A glimmering ring of precious metals and minerals."
+    },
+    "effect": {
+      "zh": "斩击防御 +50 点。",
+      "en": "Slash defense +50 points."
+    }
+  },
+  "Conduit of Mind": {
+    "zh": "心灵导引",
+    "description": {
+      "zh": "具有超高专注力的指环。",
+      "en": "Bond of extreme focus."
+    },
+    "effect": {
+      "zh": "将耐力下限锁定在耐力的三分之一。",
+      "en": "Locks minimum stamina to one third of stamina."
+    }
+  },
+  "Link of Fire and Sky": {
+    "zh": "火天之链",
+    "description": {
+      "zh": "火与天是都强大的元素；只施行其中一种元素魔法可能对施法者造成危险的元素失衡。",
+      "en": "Fire and Sky are powerful elements; casting one over the other may affect the caster with dangerous elemental imbalance."
+    },
+    "effect": {
+      "zh": "抵消元素失衡。",
+      "en": "Nullifies elemental imbalance."
+    }
+  },
+  "Mending Band": {
+    "zh": "修复指环",
+    "description": {
+      "zh": "镶有一颗闪亮红宝石，戒身染红的金属指环。",
+      "en": "A metal band, dyed red, set with a glimmering red gem."
+    },
+    "effect": {
+      "zh": "经典战斗：每秒回复 0.25 点生命。强化战斗：每秒回复最大生命值的 1%。",
+      "en": "Classic Combat: restores 0.25 HP per second. Enhanced Combat: restores 1% of maximum HP per second."
+    }
+  },
+  "Plated Band": {
+    "zh": "装甲指环",
+    "description": {
+      "zh": "饰有沉重铁片的厚实皮革指环。",
+      "en": "A thick leather ring bearing scales of heavy iron plate."
+    },
+    "effect": {
+      "zh": "力量 +3 点。",
+      "en": "Strength +3 points."
+    }
+  },
+  "Wrapped Link": {
+    "zh": "裹布指环",
+    "description": {
+      "zh": "用布帛包裹的细指环。",
+      "en": "A thin metal ring wrapped in cloth."
+    },
+    "effect": {
+      "zh": "每次翻滚的耐力消耗从 40 降至 35。翻滚的非无敌阶段以每秒 40 个动画帧播放，通常为每秒 30 帧。",
+      "en": "Reduces stamina cost per roll from 40 to 35. Outside invulnerability, the roll animation plays at 40 animation frames per second, normally 30."
+    }
+  },
+  "Symbol of Affluence": {
+    "zh": "富裕象征",
+    "description": {
+      "zh": "饰有三片黄金薄片的金属指环。",
+      "en": "A metal ring set with three gold plates."
+    },
+    "effect": {
+      "zh": "金币寻获率 +10%。",
+      "en": "Gold Find +10%."
+    }
+  },
+  "Trickster's Band": {
+    "zh": "骗子指环",
+    "description": {
+      "zh": "优雅的金属指环。",
+      "en": "An elegant metal ring."
+    },
+    "effect": {
+      "zh": "敏捷 +3 点。",
+      "en": "Dexterity +3 points."
+    }
+  },
+  "Buckler": {
+    "zh": "小圆盾",
+    "description": {
+      "zh": "招架用的小钢盾。",
+      "en": "A small steel shield designed for parrying."
+    },
+    "stats": {
+      "weight": 5,
+      "poise": 51,
+      "defense": [
+        92,
+        85,
+        52,
+        45,
+        50,
+        43,
+        42
+      ]
+    }
+  },
+  "Askarian Scutum": {
+    "zh": "阿斯卡利亚长盾",
+    "description": {
+      "zh": "阿斯卡利亚军团携带的简单大木盾。",
+      "en": "A large wooden shield of simple design carried by legionaries of the Askarian army."
+    },
+    "stats": {
+      "weight": 12,
+      "poise": 71,
+      "defense": [
+        100,
+        71,
+        44,
+        75,
+        74,
+        52,
+        48
+      ]
+    }
+  },
+  "Silver Shield": {
+    "zh": "银盾",
+    "description": {
+      "zh": "主要以银（普遍被视为可以避开邪恶的贵重金属）锻造的浮雕尖底盾。\r\n\r\n祝福银提供充分的保护，能免于超自然攻击，但它异常高的导电性却使持用者极容易受到电击。",
+      "en": "An embossed heater shield forged primarily from silver, a precious metal widely believed to ward away evil. The blessed silver provides substantial protection from supernatural attacks, but its exceptionally high conductivity leaves the wielder desperately vulnerable to electricity."
+    },
+    "weight": 10,
+    "stats": {
+      "weight": 10,
+      "poise": 52,
+      "defense": [
+        90,
+        95,
+        46,
+        -38,
+        47,
+        100,
+        100
+      ]
+    }
+  },
+  "Type 46 Tower Shield": {
+    "zh": "４６型塔盾",
+    "description": {
+      "zh": "精炼钢制的沉重大盾。",
+      "en": "A large and heavy shield of highly-refined steel."
+    },
+    "stats": {
+      "weight": 28,
+      "poise": 95,
+      "defense": [
+        99,
+        94,
+        93,
+        70,
+        73,
+        78,
+        82
+      ]
+    }
+  },
+  "Pendragon Targe": {
+    "zh": "雕龙圆盾",
+    "description": {
+      "zh": "以卡塔尔尼亚沼铁矿打造的沉重铁制圆盾，上有龙的浮雕装饰。",
+      "en": "A heavy iron targe crafted from Kadanian bog iron and embossed with a relief of a dragon."
+    },
+    "stats": {
+      "weight": 15,
+      "poise": 65,
+      "defense": [
+        98,
+        78,
+        88,
+        62,
+        100,
+        50,
+        51
+      ]
+    }
+  },
+  "Teuthis Shield": {
+    "zh": "乌贼盾",
+    "description": {
+      "zh": "完全以钢锻造而成的大型尖底盾。",
+      "en": "A large heater shield forged entirely of steel."
+    },
+    "stats": {
+      "weight": 10,
+      "poise": 72,
+      "defense": [
+        100,
+        100,
+        39,
+        45,
+        25,
+        41,
+        30
+      ]
+    }
+  },
+  "Palatine Kite Shield": {
+    "zh": "圣战士鸢盾",
+    "description": {
+      "zh": "大而重的鸢形盾牌，通过将厚钢板铆接于厚实的硬木基底打造而成，盾面上自豪地展示着黛瓦拉教团的饰章。",
+      "en": "A large and heavy kite shield crafted from a thick sheet of steel riveted to a base of dense hardwood, with the crest of the Order of Devara proudly displayed upon its face."
+    },
+    "stats": {
+      "weight": 8,
+      "poise": 50,
+      "defense": [
+        100,
+        85,
+        53,
+        40,
+        45,
+        50,
+        90
+      ]
+    }
+  },
+  "Cleric's Kite Shield": {
+    "zh": "僧侣鸢盾",
+    "description": {
+      "zh": "全以硬木制成的小型鸢盾，绘有黛瓦拉教会的标志。",
+      "en": "A small kite shield made entirely of hardwood and painted with the seal of the Church of Devara."
+    },
+    "stats": {
+      "weight": 8,
+      "poise": 54,
+      "defense": [
+        82,
+        92,
+        20,
+        48,
+        51,
+        82,
+        83
+      ]
+    }
+  },
+  "Escutcheon": {
+    "zh": "纹饰盾",
+    "description": {
+      "zh": "中央有凸起的盾心，以偏斜刀刃的大型微凸尖底盾。",
+      "en": "A large, slightly convex heater shield with a central boss for deflecting blades."
+    },
+    "stats": {
+      "weight": 10,
+      "poise": 65,
+      "defense": [
+        86,
+        100,
+        50,
+        53,
+        40,
+        45,
+        53
+      ]
+    }
+  },
+  "Ashen Effigy": {
+    "zh": "灰白死神像",
+    "description": {
+      "zh": "一名奸商从禁运金德伦群岛走私而来的雕花花岗岩大盾。",
+      "en": "An immense shield of carved granite smuggled from the forbidden Jinderen Archipelago by an unscrupulous merchant."
+    },
+    "stats": {
+      "weight": 32,
+      "poise": 87,
+      "defense": [
+        96,
+        95,
+        87,
+        80,
+        79,
+        100,
+        100
+      ]
+    }
+  },
+  "Carapace Pavise": {
+    "zh": "甲壳大盾",
+    "description": {
+      "zh": "以某种巨大海洋等足目生物的甲壳所打造的独特盾牌。",
+      "en": "A distinctive shield crafted from the carapace of a giant marine isopod."
+    },
+    "stats": {
+      "weight": 16,
+      "poise": 87,
+      "defense": [
+        86,
+        85,
+        31,
+        79,
+        80,
+        50,
+        59
+      ]
+    }
+  },
+  "Pruina Scutum": {
+    "zh": "霜雪长盾",
+    "description": {
+      "zh": "用层叠的胡桃木制成的轻型盾，外包皮革与帆布，常被阿斯卡利亚军队使用。",
+      "en": "A lightweight shield crafted from layered sheets of hickory wrapped in leather and canvas, commonly used by Askarian legionaries."
+    },
+    "stats": {
+      "weight": 20,
+      "poise": 79,
+      "defense": [
+        97,
+        94,
+        46,
+        68,
+        40,
+        95,
+        97
+      ]
+    }
+  },
+  "Tainted Greatshield": {
+    "zh": "污染巨盾",
+    "description": {
+      "zh": "完全用某种无法辨认的轻型银金属所制的凶恶尖角盾。",
+      "en": "A menacing horned shield composed entirely of an unidentifiable light-silver metal."
+    },
+    "stats": {
+      "weight": 30,
+      "poise": 93,
+      "defense": [
+        100,
+        100,
+        84,
+        80,
+        50,
+        95,
+        75
+      ]
+    }
+  },
+  "Onyx Armor Set": {
+    "parts": [
+      {
+        "en": "Onyx Burgeonet",
+        "zh": "缟玛瑙角盔",
+        "weight": 9.2,
+        "poise": 10,
+        "defense": [
+          14.8,
+          32,
+          16.8,
+          12.4,
+          6.4,
+          4.4,
+          4.8
+        ]
+      },
+      {
+        "en": "Onyx Cuirass",
+        "zh": "缟玛瑙胸甲",
+        "weight": 23,
+        "poise": 25,
+        "defense": [
+          37,
+          80,
+          42,
+          31,
+          16,
+          11,
+          12
+        ]
+      },
+      {
+        "en": "Onyx Sabatons",
+        "zh": "缟玛瑙铠靴",
+        "weight": 13.8,
+        "poise": 15,
+        "defense": [
+          22.2,
+          48,
+          25.2,
+          18.6,
+          9.6,
+          6.6,
+          7.2
+        ]
+      },
+      {
+        "en": "Onyx Manifers",
+        "zh": "缟玛瑙臂铠",
+        "weight": 6.9,
+        "poise": 7.5,
+        "defense": [
+          11.1,
+          24,
+          12.6,
+          9.3,
+          4.8,
+          3.3,
+          3.6
+        ]
+      }
+    ]
+  },
+  "Ghastly Gourd": {
+    "zh": "南瓜套帽",
+    "description": {
+      "zh": "一个雕刻的南瓜。",
+      "en": "A carved gourd."
+    },
+    "stats": {
+      "weight": 6,
+      "poise": 0,
+      "defense": [
+        7,
+        9,
+        31,
+        32,
+        31,
+        29,
+        29
+      ]
+    }
+  },
+  "Crimson Armor Set": {
+    "parts": [
+      {
+        "en": "Crimson Hood",
+        "zh": "绯红兜帽",
+        "weight": 2.6,
+        "poise": 0,
+        "defense": [
+          8.8,
+          4.8,
+          20.4,
+          18,
+          10,
+          10.8,
+          12.4
+        ]
+      },
+      {
+        "en": "Crimson Tabard",
+        "zh": "绯红罩袍",
+        "weight": 6.5,
+        "poise": 0,
+        "defense": [
+          22,
+          12,
+          51,
+          45,
+          25,
+          27,
+          31
+        ]
+      },
+      {
+        "en": "Crimson Gloves",
+        "zh": "绯红手套",
+        "weight": 1.95,
+        "poise": 0,
+        "defense": [
+          6.6,
+          3,
+          15.3,
+          13.5,
+          7.5,
+          8.1,
+          9.3
+        ]
+      },
+      {
+        "en": "Crimson Culottes",
+        "zh": "绯红裙裤",
+        "weight": 3.9,
+        "poise": 0,
+        "defense": [
+          13.2,
+          7.2,
+          30.6,
+          27,
+          15,
+          16.2,
+          18.6
+        ]
+      }
+    ]
+  },
+  "Leather Armor Set": {
+    "parts": [
+      {
+        "en": "Leather Sallet",
+        "zh": "皮革轻盔",
+        "weight": 4.4,
+        "poise": 6.4,
+        "defense": [
+          9.2,
+          9.6,
+          11.6,
+          8.8,
+          6.4,
+          7.2,
+          6.8
+        ]
+      },
+      {
+        "en": "Leather Cuirass",
+        "zh": "皮革胸甲",
+        "weight": 11,
+        "poise": 16,
+        "defense": [
+          23,
+          24,
+          29,
+          22,
+          16,
+          18,
+          17
+        ]
+      },
+      {
+        "en": "Leather Cuisses",
+        "zh": "皮革腿甲",
+        "weight": 6.6,
+        "poise": 9.6,
+        "defense": [
+          13.8,
+          14.4,
+          17.4,
+          13.2,
+          9.6,
+          10.8,
+          10.2
+        ]
+      },
+      {
+        "en": "Leather Gauntlets",
+        "zh": "皮革护手",
+        "weight": 3.3,
+        "poise": 4.8,
+        "defense": [
+          6.9,
+          7.2,
+          8.7,
+          6.6,
+          4.8,
+          5.4,
+          5.1
+        ]
+      }
+    ]
+  },
+  "Amethyst Armor Set": {
+    "parts": [
+      {
+        "en": "Amethyst Bodice",
+        "zh": "紫晶胸衣",
+        "weight": 5,
+        "poise": 0,
+        "defense": [
+          47,
+          0,
+          0,
+          0,
+          0,
+          28,
+          34
+        ]
+      },
+      {
+        "en": "Amethyst Skirt",
+        "zh": "紫晶长裙",
+        "weight": 3,
+        "poise": 0,
+        "defense": [
+          28.2,
+          0,
+          0,
+          0,
+          0,
+          16.8,
+          20.4
+        ]
+      },
+      {
+        "en": "Amethyst Hood",
+        "zh": "紫晶兜帽",
+        "weight": 2,
+        "poise": 0,
+        "defense": [
+          18.8,
+          0,
+          0,
+          0,
+          0,
+          11.2,
+          13.6
+        ]
+      }
+    ]
+  },
+  "Patched Armor Set": {
+    "parts": [
+      {
+        "en": "Patched Hood",
+        "zh": "补丁兜帽",
+        "weight": 1.6,
+        "poise": 0,
+        "defense": [
+          10.8,
+          4,
+          6,
+          4.4,
+          9.2,
+          4.4,
+          4.8
+        ]
+      },
+      {
+        "en": "Patched Rags",
+        "zh": "补丁破衣",
+        "weight": 4,
+        "poise": 0,
+        "defense": [
+          27,
+          10,
+          15,
+          11,
+          23,
+          11,
+          12
+        ]
+      },
+      {
+        "en": "Patched Gloves",
+        "zh": "补丁手套",
+        "weight": 1.2,
+        "poise": 0,
+        "defense": [
+          8.1,
+          3,
+          4.5,
+          3.3,
+          6.9,
+          3.3,
+          3.6
+        ]
+      },
+      {
+        "en": "Patched Skirt",
+        "zh": "补丁长裙",
+        "weight": 2.4,
+        "poise": 0,
+        "defense": [
+          16.2,
+          6,
+          9,
+          6.6,
+          13.8,
+          6.6,
+          7.2
+        ]
+      }
+    ]
+  },
+  "Bloodbrow Armor Set": {
+    "parts": [
+      {
+        "en": "Bloodbrow Cuirass",
+        "zh": "血脊胸甲",
+        "weight": 12,
+        "poise": 0,
+        "defense": [
+          38,
+          46,
+          37,
+          43,
+          34,
+          45,
+          45
+        ]
+      },
+      {
+        "en": "Bloodbrow Barbute",
+        "zh": "血脊头盔",
+        "weight": 4.8,
+        "poise": 0,
+        "defense": [
+          15.2,
+          18.4,
+          14.8,
+          17.2,
+          13.6,
+          18,
+          18
+        ]
+      },
+      {
+        "en": "Bloodbrow Greaves",
+        "zh": "血脊护胫",
+        "weight": 7.2,
+        "poise": 0,
+        "defense": [
+          22.8,
+          27.6,
+          22.2,
+          25.8,
+          20.4,
+          27,
+          27
+        ]
+      }
+    ]
+  },
+  "Russet Armor Set": {
+    "parts": [
+      {
+        "en": "Russet Mask",
+        "zh": "褐布面罩",
+        "weight": 12,
+        "poise": 4,
+        "defense": [
+          39,
+          41,
+          10,
+          12,
+          14,
+          12,
+          12
+        ]
+      },
+      {
+        "en": "Russet Doublet",
+        "zh": "褐布紧身衣",
+        "weight": 30,
+        "poise": 10,
+        "defense": [
+          99,
+          102,
+          28,
+          30,
+          37,
+          31,
+          30
+        ]
+      },
+      {
+        "en": "Russet Leggings",
+        "zh": "褐布紧身裤",
+        "weight": 18,
+        "poise": 6,
+        "defense": [
+          59.4,
+          61.2,
+          16.8,
+          18,
+          22.2,
+          18.6,
+          18
+        ]
+      },
+      {
+        "en": "Russet Sleeves",
+        "zh": "褐布袖套",
+        "weight": 9,
+        "poise": 3,
+        "defense": [
+          29.7,
+          30.6,
+          8.4,
+          9,
+          11.1,
+          9.3,
+          9
+        ]
+      }
+    ]
+  },
+  "Tainted Armor Set": {
+    "parts": [
+      {
+        "en": "Tainted Cuirass",
+        "zh": "污染胸甲",
+        "weight": 35,
+        "poise": 42,
+        "defense": [
+          60,
+          81,
+          51,
+          48,
+          35,
+          66,
+          66
+        ]
+      },
+      {
+        "en": "Tainted Armet",
+        "zh": "污染护面盔",
+        "weight": 14,
+        "poise": 16.8,
+        "defense": [
+          24,
+          32.4,
+          20.4,
+          19.2,
+          14,
+          26.4,
+          26.4
+        ]
+      },
+      {
+        "en": "Tainted Greaves",
+        "zh": "污染护胫",
+        "weight": 21,
+        "poise": 25.2,
+        "defense": [
+          36,
+          48.6,
+          30.6,
+          28.8,
+          21,
+          39.6,
+          39.6
+        ]
+      },
+      {
+        "en": "Tainted Gauntlets",
+        "zh": "污染护手",
+        "weight": 10.5,
+        "poise": 12.6,
+        "defense": [
+          18,
+          24.3,
+          15.3,
+          14.4,
+          10.5,
+          19.8,
+          19.8
+        ]
+      }
+    ]
+  },
+  "Black Pearl": {
+    "zh": "黑珍珠",
+    "description": {
+      "zh": "这颗没有重量的黑色石头具有无法衡量的价值。某些人相信黑珍珠是连接两个世界的管道。",
+      "en": "A weightless black stone of immeasurable value. Some believe these act as a conduit between two worlds."
+    }
+  },
+  "Gray Pearl": {
+    "zh": "灰珍珠",
+    "description": {
+      "zh": "一颗没有重量的灰色石头，价值却无法估量。没有生命的物体，却散发出强大的渴望，似乎只有夺取活人的回忆才有办法让它找到平静。",
+      "en": "A weightless gray stone of immeasurable value. An inanimate object, it still somehow exudes a powerful yearning, as if it will find peace only by robbing the memories of the living."
+    }
+  },
+  "Red Shard": {
+    "zh": "鲜红碎片",
+    "description": {
+      "zh": "装有灿烂鲜红药的瓶子，这种修复药的配方是被三权严密守护的秘密，只由小心谨慎的三权商人在黑市和小巷里贩卖。\r\n \r\n大口喝下可恢复一些生命值。",
+      "en": "A vial of incandescent Red, the mending medicine whose formula is a closely guarded secret to The Three. Sold in black markets and back alleys by scrupulous merchants of The Three."
+    }
+  },
+  "Pouch of Salt": {
+    "zh": "小包盐",
+    "description": {
+      "zh": "旅人的小袋子，装有盐。\r\n\r\n“人类的价值在于其额头上的盐，因那是他的生命本质。",
+      "en": "A traveler's pouch, it contains salt. \"The worth of mankind is the salt on his brow, for it is the essence of his life.\" Malthis 4:17."
+    }
+  },
+  "Bundle of Salt": {
+    "zh": "中包盐",
+    "description": {
+      "zh": "商人的包裹，装满盐。\r\n\r\n“这天可能会再度来临，当金子贱若石头，而盐的宝贵是万物之最。",
+      "en": "A merchant's bundle, full of salt. \"And the day may come again, when gold is like stones, but salt is most precious of all things.\" Carvan 19:2."
+    }
+  },
+  "Stone Merchant": {
+    "zh": "商人石像",
+    "description": {
+      "zh": "富裕市场商人造型的小石像。\r\n\r\n在祭坛上供奉商人石像将允许商人在圣所内做生意。",
+      "en": "A small stone figure in the form of a wealthy market merchant. Offer the Stone Merchant to an altar to allow merchants to do business in the sanctuary."
+    }
+  },
+  "Throwing Dagger": {
+    "zh": "飞刀",
+    "description": {
+      "zh": "一种平衡的金属刀刃，可以从远处伤害敌人。",
+      "en": "A balanced metal blade, useful for wounding enemies from afar."
+    }
+  },
+  "Torch": {
+    "zh": "火把",
+    "description": {
+      "zh": "一端裹上浸满松香的布料的硬木树枝。能在一定时间内为黑暗区域提供照明，但是必须空出一只手高举，因而无法使用盾牌，且仅能使用单手武器攻击，直到它燃烧殆尽或是被丢弃。",
+      "en": "A hardwood branch wrapped on one end with resin-soaked cloth. Provides illumination in dark areas for a limited time but requires a free hand to hold it aloft, preventing the use of shields and limiting weapons to one-handed attacks until it is put away or burns out on its own."
+    }
+  },
+  "Bell of Return": {
+    "zh": "归返铃铛",
+    "description": {
+      "zh": "信仰与奉献的神奇铃铛，象征神灵的召唤。敲响它可返回上次去过的圣所或圣坛。",
+      "en": "A magical bell of faith and devotion, it symbolizes the call of gods and spirits. Ring it to return to the sanctuary or shrine you most recently visited."
+    }
+  },
+  "Stone Cleric": {
+    "zh": "僧侣石像",
+    "description": {
+      "zh": "睿智僧侣造型的小石像。\r\n\r\n在祭坛上供奉僧侣石像将召唤一名僧侣到圣所内。",
+      "en": "A small stone figure in the form of a wise cleric. Offer the Stone Cleric to an altar to summon a cleric to the sanctuary."
+    }
+  },
+  "Arrow": {
+    "zh": "箭矢",
+    "description": {
+      "zh": "简单的木制箭矢，可从弓上射出。",
+      "en": "A simple wooden arrow. It can be fired from a bow."
+    }
+  },
+  "Grenado": {
+    "zh": "投掷弹",
+    "description": {
+      "zh": "内有弹芯并装填了闪光粉（马科多之雷显现）的沉重铁球。",
+      "en": "A heavy iron sphere fitted with a wick and filled with Flash Powder, the \"Manifestation of the Thunder of Markdor.\""
+    }
+  },
+  "Stone Blacksmith": {
+    "zh": "铁匠石像",
+    "description": {
+      "zh": "蓄胡铁匠造型的小石像。\r\n\r\n在祭坛上供奉铁匠石像将允许铁匠在圣所内执业。",
+      "en": "A small stone figure in the form of a bearded blacksmith. Offer the Stone Blacksmith to an altar to allow blacksmiths to practice craft in the sanctuary."
+    }
+  },
+  "Stone Sellsword": {
+    "zh": "佣兵石像",
+    "description": {
+      "zh": "粗旷佣兵造型的小石像。\r\n\r\n在祭坛上供奉佣兵石像将召唤一名佣兵到圣所内。",
+      "en": "A small stone figure in the form of a rugged sellsword. Offer the Stone Sellsword to an altar to summon a sellsword to the sanctuary."
+    }
+  },
+  "Bag of Salt": {
+    "zh": "大包盐",
+    "description": {
+      "zh": "粗麻袋，装满盐。\r\n\r\n“她从这村到那村，扛着一麻袋的盐，将财富散布给年迈体弱者。",
+      "en": "A burlap bag, full of salt. \"She traveled from village to village, a burlap bag of salt on her back, spreading wealth to the weak and infirm.\" Lukas 5:21."
+    }
+  },
+  "Stone Guide": {
+    "zh": "向导石像",
+    "description": {
+      "zh": "充满冒险精神的向导造型的小石像。\r\n\r\n在祭坛上供奉向导石像将召唤一名向导到圣所内。",
+      "en": "A small stone figure in the form of an adventurous guide. Offer the Stone Guide to an altar to summon a guide to the sanctuary."
+    }
+  },
+  "Calling Horn": {
+    "zh": "呼唤号角",
+    "description": {
+      "zh": "一种雕刻的战斗号角。 \r\n \r\n吹响号角，跟随其内的向导前往任何圣所。",
+      "en": "A carved war horn. Sound it to travel to any Sanctuary with a Guide in it."
+    }
+  },
+  "Stained Page": {
+    "zh": "浸染书页",
+    "description": {
+      "zh": "不洁书籍的一页，被不断移动的黑暗玷污。\r\n\r\n将其应用至武器可在攻击时附加奥术伤害。",
+      "en": "A page from an unholy tome, stained in shifting darkness. Apply it to your weapon to add Arcane damage to your attacks."
+    }
+  },
+  "Stone Mage": {
+    "zh": "法师石像",
+    "description": {
+      "zh": "睿智法师造型的小石像。\r\n\r\n在祭坛上供奉法师石像将允许法师在圣所内执业。",
+      "en": "A small stone figure in the form of a wise mage. Offer the Stone Mage to an altar to allow mages to practice craft in the sanctuary."
+    }
+  },
+  "Kismet Ring": {
+    "zh": "命运之石",
+    "description": {
+      "zh": "用一大块宝石雕刻而成的精美戒指。",
+      "en": "A delicate ring carved of a solid chunk of precious gem."
+    },
+    "effect": {
+      "zh": "寻获物品 +3 点。",
+      "en": "Item Find +3 points."
+    }
+  },
+  "Vinemish Peltarion": {
+    "zh": "藤网轻盾",
+    "description": {
+      "zh": "藤网交织而成的奇特仪式用盾。",
+      "en": "A peculiar ceremonial shield of interwoven vines."
+    },
+    "stats": {
+      "weight": 4.5,
+      "poise": 56,
+      "defense": [
+        89,
+        71,
+        21,
+        31,
+        95,
+        30,
+        35
+      ]
+    }
+  },
+  "Heather Shield": {
+    "zh": "尖底盾",
+    "description": {
+      "zh": "更轻巧、更灵活的旧式鸢形盾改版。",
+      "en": "A lighter and more maneuverable adaptation of the older kite shield."
+    },
+    "stats": {
+      "weight": 9,
+      "poise": 52,
+      "defense": [
+        90,
+        95,
+        53,
+        57,
+        65,
+        53,
+        60
+      ]
+    }
+  },
+  "Phoenix Roundache": {
+    "zh": "凤凰轻圆盾",
+    "description": {
+      "zh": "在学城打造的铁制圆盾，是企图赋予平凡物体元素能量的无数实验品之一。",
+      "en": "An iron targe crafted at the Citadel as one of countless experiments in imbuing mundane objects with elemental energy."
+    },
+    "stats": {
+      "weight": 10,
+      "poise": 63,
+      "defense": [
+        70,
+        71,
+        100,
+        71,
+        58,
+        64,
+        43
+      ]
+    }
+  },
+  "Boeatian Greatshield": {
+    "zh": "波奥蒂亚巨盾",
+    "description": {
+      "zh": "专门应付长柄武器，以木头和青铜为材质的大盾。",
+      "en": "A large shield of wood and bronze specialized to accommodate polearms."
+    },
+    "stats": {
+      "weight": 22,
+      "poise": 94,
+      "defense": [
+        68,
+        100,
+        82,
+        75,
+        50,
+        64,
+        77
+      ]
+    }
+  },
+  "Rogue's Armor Set": {
+    "parts": [
+      {
+        "en": "Rogue's Mask",
+        "zh": "盗贼头罩",
+        "weight": 1.6,
+        "poise": 0,
+        "defense": [
+          11.2,
+          2.8,
+          7.6,
+          4.4,
+          12.4,
+          3.6,
+          4
+        ]
+      },
+      {
+        "en": "Rogue's Jacket",
+        "zh": "盗贼外套",
+        "weight": 4,
+        "poise": 0,
+        "defense": [
+          28,
+          7,
+          19,
+          11,
+          31,
+          9,
+          10
+        ]
+      },
+      {
+        "en": "Rogue's Highboots",
+        "zh": "盗贼长靴",
+        "weight": 2.4,
+        "poise": 0,
+        "defense": [
+          16.8,
+          4.2,
+          11.4,
+          6.6,
+          18.6,
+          5.4,
+          6
+        ]
+      },
+      {
+        "en": "Rogue's Gloves",
+        "zh": "盗贼手套",
+        "weight": 1.2,
+        "poise": 0,
+        "defense": [
+          8.4,
+          2.1,
+          5.7,
+          3.3,
+          9.3,
+          2.7,
+          3
+        ]
+      }
+    ]
+  },
+  "Cavalier's Armor Set": {
+    "parts": [
+      {
+        "en": "Cavalier's Armet",
+        "zh": "武士护面盔",
+        "weight": 12.4,
+        "poise": 16.8,
+        "defense": [
+          22.4,
+          30,
+          10.4,
+          8.4,
+          11.6,
+          18,
+          18
+        ]
+      },
+      {
+        "en": "Cavalier's Cuirass",
+        "zh": "武士胸甲",
+        "weight": 31,
+        "poise": 42,
+        "defense": [
+          56,
+          75,
+          26,
+          21,
+          29,
+          45,
+          45
+        ]
+      },
+      {
+        "en": "Cavalier's Manifers",
+        "zh": "武士臂铠",
+        "weight": 9.3,
+        "poise": 12.6,
+        "defense": [
+          16.8,
+          22.5,
+          7.8,
+          6.3,
+          8.7,
+          13.5,
+          13.5
+        ]
+      },
+      {
+        "en": "Cavalier's Sabatons",
+        "zh": "武士铠靴",
+        "weight": 18.6,
+        "poise": 25.2,
+        "defense": [
+          33.6,
+          45,
+          15.6,
+          12.6,
+          17.4,
+          27,
+          27
+        ]
+      }
+    ]
+  },
+  "Chef's Armor Set": {
+    "parts": [
+      {
+        "en": "Chef's Apron",
+        "zh": "厨师围裙",
+        "weight": 4,
+        "poise": 0,
+        "defense": [
+          16,
+          4,
+          13,
+          14,
+          87,
+          14,
+          12
+        ]
+      },
+      {
+        "en": "Chef's Toque",
+        "zh": "厨师帽",
+        "weight": 1.6,
+        "poise": 0,
+        "defense": [
+          6.4,
+          1.6,
+          5.2,
+          5.6,
+          34.8,
+          5.6,
+          4.8
+        ]
+      },
+      {
+        "en": "Chef's Trousers",
+        "zh": "厨师长裤",
+        "weight": 2.4,
+        "poise": 0,
+        "defense": [
+          9.6,
+          2.4,
+          7.8,
+          8.4,
+          52.2,
+          8.4,
+          7.2
+        ]
+      }
+    ]
+  },
+  "Blacksmith Armor Set": {
+    "parts": [
+      {
+        "en": "Blacksmith's Apron",
+        "zh": "铁匠围裙",
+        "weight": 3.5,
+        "poise": 0,
+        "defense": [
+          15,
+          8,
+          101,
+          12,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "en": "Blacksmith's Gloves",
+        "zh": "铁匠手套",
+        "weight": 1.05,
+        "poise": 0,
+        "defense": [
+          4,
+          2.2,
+          30.3,
+          3.6,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "en": "Blacksmith's Boots",
+        "zh": "铁匠靴子",
+        "weight": 2.1,
+        "poise": 0,
+        "defense": [
+          9,
+          4.8,
+          60.6,
+          7.2,
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "Jester's Armor Set": {
+    "parts": [
+      {
+        "en": "Jester's Motley",
+        "zh": "弄臣服",
+        "weight": 4,
+        "poise": 0,
+        "defense": [
+          31,
+          6,
+          9,
+          11,
+          19,
+          24,
+          9
+        ]
+      },
+      {
+        "en": "Jester's Slippers",
+        "zh": "弄臣拖鞋",
+        "weight": 2.4,
+        "poise": 0,
+        "defense": [
+          18.6,
+          3.6,
+          5.4,
+          6.6,
+          11.4,
+          14.4,
+          5.4
+        ]
+      },
+      {
+        "en": "Jester's Crown",
+        "zh": "弄臣帽",
+        "weight": 1.6,
+        "poise": 0,
+        "defense": [
+          12.4,
+          2,
+          3,
+          4,
+          7,
+          9.6,
+          3.6
+        ]
+      }
+    ]
+  },
+  "Hunter's Armor Set": {
+    "parts": [
+      {
+        "en": "Hunter's Cloak",
+        "zh": "猎人大衣",
+        "weight": 10,
+        "poise": 13,
+        "defense": [
+          31,
+          12,
+          10,
+          22,
+          14,
+          16,
+          36
+        ]
+      },
+      {
+        "en": "Hunter's Boots",
+        "zh": "猎人靴子",
+        "weight": 6,
+        "poise": 7.8,
+        "defense": [
+          18.6,
+          7.2,
+          6,
+          13.2,
+          8.4,
+          9.6,
+          21.6
+        ]
+      },
+      {
+        "en": "Hunter's Gloves",
+        "zh": "猎人手套",
+        "weight": 3,
+        "poise": 3.9,
+        "defense": [
+          9.3,
+          3.6,
+          3,
+          6.6,
+          4.2,
+          4.8,
+          10.8
+        ]
+      },
+      {
+        "en": "Hunter's Tricorne",
+        "zh": "猎人三角帽",
+        "weight": 4,
+        "poise": 5.2,
+        "defense": [
+          12.4,
+          4.8,
+          4,
+          8.8,
+          5.6,
+          6.4,
+          14.4
+        ]
+      }
+    ]
+  },
+  "Assassin's Armor Set": {
+    "parts": [
+      {
+        "en": "Assassin's Cowl",
+        "zh": "刺客头罩",
+        "weight": 1.2,
+        "poise": 0,
+        "defense": [
+          7.2,
+          6,
+          9.2,
+          11.6,
+          10.4,
+          7.6,
+          8.4
+        ]
+      },
+      {
+        "en": "Assassin's Tunic",
+        "zh": "刺客长衫",
+        "weight": 3,
+        "poise": 0,
+        "defense": [
+          18,
+          15,
+          23,
+          29,
+          26,
+          19,
+          21
+        ]
+      },
+      {
+        "en": "Assassin's Leggings",
+        "zh": "刺客绑腿",
+        "weight": 1.8,
+        "poise": 0,
+        "defense": [
+          10.8,
+          9,
+          13.8,
+          17.4,
+          15.6,
+          11.4,
+          12.6
+        ]
+      },
+      {
+        "en": "Assassin's Gauntlets",
+        "zh": "刺客护手",
+        "weight": 0.9,
+        "poise": 0,
+        "defense": [
+          5.4,
+          4.5,
+          6.9,
+          8.7,
+          7.8,
+          5.7,
+          6.3
+        ]
+      }
+    ]
+  },
+  "Sohei Armor Set": {
+    "parts": [
+      {
+        "en": "Sohei Kesa",
+        "zh": "僧兵袈裟",
+        "weight": 5,
+        "poise": 0,
+        "defense": [
+          47,
+          0,
+          0,
+          0,
+          0,
+          28,
+          34
+        ]
+      },
+      {
+        "en": "Sohei Tabi",
+        "zh": "僧兵足袋",
+        "weight": 3,
+        "poise": 0,
+        "defense": [
+          28.2,
+          0,
+          0,
+          0,
+          0,
+          16.8,
+          20.4
+        ]
+      }
+    ]
+  },
+  "Palatine Armor Set": {
+    "parts": [
+      {
+        "en": "Palatine Chainmail",
+        "zh": "圣骑链甲",
+        "weight": 15,
+        "poise": 10,
+        "defense": [
+          34,
+          45,
+          17,
+          13,
+          21,
+          36,
+          67
+        ]
+      },
+      {
+        "en": "Palatine Chausses",
+        "zh": "圣骑腿铠",
+        "weight": 9,
+        "poise": 6,
+        "defense": [
+          20.4,
+          27,
+          10.2,
+          7.8,
+          12.6,
+          21.6,
+          40.2
+        ]
+      },
+      {
+        "en": "Palatine Coif",
+        "zh": "圣骑士头罩",
+        "weight": 1,
+        "poise": 0,
+        "defense": [
+          6,
+          0,
+          2,
+          4,
+          3,
+          0,
+          37
+        ]
+      },
+      {
+        "en": "Palatine Gauntlets",
+        "zh": "圣骑护手",
+        "weight": 4.5,
+        "poise": 3,
+        "defense": [
+          10.2,
+          13.5,
+          5.1,
+          3.9,
+          6.3,
+          10.8,
+          20.1
+        ]
+      }
+    ]
+  },
+  "Corsair's Armor Set": {
+    "parts": [
+      {
+        "en": "Corsair's Vest",
+        "zh": "海盗背心",
+        "weight": 5,
+        "poise": 0,
+        "defense": [
+          24,
+          12,
+          11,
+          31,
+          37,
+          12,
+          15
+        ]
+      },
+      {
+        "en": "Corsair's Bandana",
+        "zh": "海盗头巾",
+        "weight": 2,
+        "poise": 0,
+        "defense": [
+          9.6,
+          4.8,
+          4.4,
+          12.4,
+          14.8,
+          4.8,
+          6
+        ]
+      },
+      {
+        "en": "Corsair's Boots",
+        "zh": "海盗靴子",
+        "weight": 3,
+        "poise": 0,
+        "defense": [
+          14.4,
+          7.2,
+          6.6,
+          18.6,
+          22.2,
+          7.2,
+          9
+        ]
+      }
+    ]
+  },
+  "Alchemist's Armor Set": {
+    "parts": [
+      {
+        "en": "Alchemist's Mask",
+        "zh": "炼金师面具",
+        "weight": 3,
+        "poise": 0,
+        "defense": [
+          11,
+          7,
+          16,
+          12,
+          21,
+          11,
+          11
+        ]
+      },
+      {
+        "en": "Alchemist's Coverall",
+        "zh": "炼金师工作袍",
+        "weight": 7.5,
+        "poise": 0,
+        "defense": [
+          28,
+          18,
+          40,
+          30,
+          54,
+          29,
+          28
+        ]
+      },
+      {
+        "en": "Alchemist's Apron",
+        "zh": "炼金师围裙",
+        "weight": 4.5,
+        "poise": 0,
+        "defense": [
+          16.8,
+          10.8,
+          24,
+          18,
+          32.4,
+          17.4,
+          16.8
+        ]
+      }
+    ]
+  },
+  "Boatman's Armor Set": {
+    "parts": [
+      {
+        "en": "Boatman's Sugegasa",
+        "zh": "船夫斗笠",
+        "weight": 3.5,
+        "poise": 0,
+        "defense": [
+          21.2,
+          4.8,
+          8,
+          13.6,
+          17,
+          10,
+          8.4
+        ]
+      },
+      {
+        "en": "Boatman's Mino",
+        "zh": "船夫蓑衣",
+        "weight": 8.75,
+        "poise": 0,
+        "defense": [
+          53,
+          12,
+          20,
+          34,
+          42.5,
+          25,
+          21
+        ]
+      },
+      {
+        "en": "Boatman's Waraji",
+        "zh": "船夫草鞋",
+        "weight": 5.25,
+        "poise": 0,
+        "defense": [
+          31.8,
+          7.2,
+          12,
+          20.4,
+          25.5,
+          15,
+          12.6
+        ]
+      }
+    ]
+  },
+  "Aristocrat's Armor Set": {
+    "parts": [
+      {
+        "en": "Aristocrat's Corset",
+        "zh": "贵族紧身衣",
+        "weight": 3,
+        "poise": 0,
+        "defense": [
+          15,
+          10,
+          13,
+          14,
+          21,
+          19,
+          23
+        ]
+      },
+      {
+        "en": "Aristocrat's Crinolette",
+        "zh": "贵族衬裙",
+        "weight": 1.8,
+        "poise": 0,
+        "defense": [
+          9,
+          6,
+          7.8,
+          8.4,
+          12.6,
+          11.4,
+          13.8
+        ]
+      },
+      {
+        "en": "Aristocrat's Veil",
+        "zh": "贵族面罩",
+        "weight": 1.2,
+        "poise": 0,
+        "defense": [
+          6,
+          4,
+          5.2,
+          5.6,
+          8.4,
+          7.6,
+          9.2
+        ]
+      }
+    ]
+  },
+  "Scorpion Armor Set": {
+    "parts": [
+      {
+        "en": "Scorpion Krug",
+        "zh": "毒蝎铠甲",
+        "weight": 36,
+        "poise": 40,
+        "defense": [
+          43,
+          124,
+          51,
+          48,
+          26,
+          32,
+          35
+        ]
+      },
+      {
+        "en": "Scorpion Dizcek",
+        "zh": "毒蝎胫甲",
+        "weight": 21.6,
+        "poise": 24,
+        "defense": [
+          25.8,
+          74.4,
+          30.6,
+          28.8,
+          15.6,
+          19.2,
+          21
+        ]
+      },
+      {
+        "en": "Scorpion Migfer",
+        "zh": "毒蝎头盔",
+        "weight": 14.4,
+        "poise": 16,
+        "defense": [
+          17.2,
+          49.6,
+          20.4,
+          19.2,
+          10.4,
+          12.8,
+          14
+        ]
+      },
+      {
+        "en": "Scorpion Kolluk",
+        "zh": "毒蝎臂甲",
+        "weight": 10.8,
+        "poise": 12,
+        "defense": [
+          12.9,
+          37.2,
+          15.3,
+          14.4,
+          7.8,
+          9.6,
+          10.5
+        ]
+      }
+    ]
+  },
+  "Merchant's Armor Set": {
+    "parts": [
+      {
+        "en": "Merchant's Dolman",
+        "zh": "商人长袍",
+        "weight": 4.5,
+        "poise": 0,
+        "defense": [
+          24,
+          13,
+          4,
+          5,
+          0,
+          27,
+          51
+        ]
+      },
+      {
+        "en": "Merchant's Gloves",
+        "zh": "商人手套",
+        "weight": 1.35,
+        "poise": 0,
+        "defense": [
+          7.2,
+          3.9,
+          1.2,
+          1.5,
+          0,
+          8.1,
+          15.3
+        ]
+      },
+      {
+        "en": "Merchant's Fistan",
+        "zh": "商人褶裙",
+        "weight": 2.7,
+        "poise": 0,
+        "defense": [
+          14.4,
+          7.8,
+          2.4,
+          3,
+          0,
+          16.2,
+          30.6
+        ]
+      },
+      {
+        "en": "Merchant's Fez",
+        "zh": "商人毡帽",
+        "weight": 1.8,
+        "poise": 0,
+        "defense": [
+          9.1,
+          5,
+          1.6,
+          2,
+          0,
+          10,
+          20
+        ]
+      }
+    ]
+  },
+  "Plate Armor Set": {
+    "parts": [
+      {
+        "en": "Plate Mail",
+        "zh": "板甲",
+        "weight": 14,
+        "poise": 7,
+        "defense": [
+          36,
+          54,
+          17,
+          27,
+          23,
+          22,
+          21
+        ]
+      },
+      {
+        "en": "Plate Greaves",
+        "zh": "板护胫",
+        "weight": 8.4,
+        "poise": 4.2,
+        "defense": [
+          21.6,
+          32.4,
+          10.2,
+          16.2,
+          13.8,
+          13.2,
+          12.6
+        ]
+      },
+      {
+        "en": "Plate Gauntlets",
+        "zh": "板护手",
+        "weight": 4.2,
+        "poise": 2.1,
+        "defense": [
+          10.8,
+          16.2,
+          5.1,
+          8.1,
+          6.9,
+          6.6,
+          6.3
+        ]
+      }
+    ]
+  },
+  "Stella Armor Set": {
+    "parts": [
+      {
+        "en": "Stella Soprana",
+        "zh": "星辰华服",
+        "weight": 7.5,
+        "poise": 0,
+        "defense": [
+          30,
+          20,
+          35,
+          30,
+          47,
+          26,
+          27
+        ]
+      },
+      {
+        "en": "Stella Cincture",
+        "zh": "星辰圣索",
+        "weight": 4.5,
+        "poise": 0,
+        "defense": [
+          18,
+          12,
+          21,
+          18,
+          28.2,
+          15.6,
+          16.2
+        ]
+      },
+      {
+        "en": "Stella Triregno",
+        "zh": "星辰冠冕",
+        "weight": 3,
+        "poise": 0,
+        "defense": [
+          12,
+          8,
+          14,
+          12,
+          18.8,
+          10.4,
+          10.8
+        ]
+      },
+      {
+        "en": "Stella Guanti",
+        "zh": "星辰手套",
+        "weight": 2.25,
+        "poise": 0,
+        "defense": [
+          9,
+          6,
+          10.5,
+          9,
+          14.1,
+          7.8,
+          8.1
+        ]
+      }
+    ]
+  },
+  "Demon Armor Set": {
+    "parts": [
+      {
+        "en": "Demon Kabuto",
+        "zh": "恶魔武士盔",
+        "weight": 7.2,
+        "poise": 6.4,
+        "defense": [
+          16,
+          24.8,
+          7.6,
+          9.6,
+          6.4,
+          14.4,
+          14.8
+        ]
+      },
+      {
+        "en": "Demon Domaru",
+        "zh": "恶魔胴丸",
+        "weight": 18,
+        "poise": 16,
+        "defense": [
+          40,
+          62,
+          19,
+          24,
+          16,
+          36,
+          37
+        ]
+      },
+      {
+        "en": "Demon Haidate",
+        "zh": "恶魔佩楯",
+        "weight": 10.8,
+        "poise": 9.6,
+        "defense": [
+          24,
+          37.2,
+          11.4,
+          14.4,
+          9.6,
+          21.6,
+          22.2
+        ]
+      },
+      {
+        "en": "Demon Kote",
+        "zh": "恶魔笼手",
+        "weight": 5.4,
+        "poise": 4.8,
+        "defense": [
+          12,
+          18.6,
+          5.7,
+          7.2,
+          4.8,
+          10.8,
+          11.1
+        ]
+      }
+    ]
+  },
+  "Guide's Armor Set": {
+    "parts": [
+      {
+        "en": "Guide's Tunic",
+        "zh": "向导长衫",
+        "weight": 7,
+        "poise": 0,
+        "defense": [
+          28,
+          18,
+          19,
+          36,
+          45,
+          29,
+          37
+        ]
+      },
+      {
+        "en": "Guide's Cap",
+        "zh": "向导便帽",
+        "weight": 2.8,
+        "poise": 0,
+        "defense": [
+          11,
+          7,
+          7,
+          14,
+          18,
+          11,
+          14.8
+        ]
+      },
+      {
+        "en": "Guide's Trousers",
+        "zh": "向导长裤",
+        "weight": 4.2,
+        "poise": 0,
+        "defense": [
+          16.8,
+          10.8,
+          11.4,
+          21.6,
+          27,
+          17.4,
+          22.2
+        ]
+      },
+      {
+        "en": "Guide's Gloves",
+        "zh": "向导手套",
+        "weight": 2.1,
+        "poise": 0,
+        "defense": [
+          8.4,
+          5.4,
+          5.7,
+          10.8,
+          13.5,
+          8.7,
+          11.1
+        ]
+      }
+    ]
+  },
+  "Shunned Assassin's Armor Set": {
+    "zh": "刺客套装",
+    "parts": [
+      {
+        "en": "Assassin's Cowl",
+        "zh": "刺客头罩",
+        "weight": 1.2,
+        "poise": 0,
+        "defense": [
+          7.2,
+          6,
+          9.2,
+          11.6,
+          10.4,
+          7.6,
+          8.4
+        ]
+      },
+      {
+        "en": "Assassin's Tunic",
+        "zh": "刺客长衫",
+        "weight": 3,
+        "poise": 0,
+        "defense": [
+          18,
+          15,
+          23,
+          29,
+          26,
+          19,
+          21
+        ]
+      },
+      {
+        "en": "Assassin's Gauntlets",
+        "zh": "刺客护手",
+        "weight": 0.9,
+        "poise": 0,
+        "defense": [
+          5.4,
+          4.5,
+          6.9,
+          8.7,
+          7.8,
+          5.7,
+          6.3
+        ]
+      },
+      {
+        "en": "Assassin's Leggings",
+        "zh": "刺客绑腿",
+        "weight": 1.8,
+        "poise": 0,
+        "defense": [
+          10.8,
+          9,
+          13.8,
+          17.4,
+          15.6,
+          11.4,
+          12.6
+        ]
+      }
+    ]
+  },
+  "Lampre Armor Helmet/Greaves": {
+    "zh": "锐刺开面盔与护胫",
+    "parts": [
+      {
+        "en": "Lamprey Barbut",
+        "zh": "锐刺开面盔",
+        "weight": 8,
+        "poise": 6.4,
+        "defense": [
+          18,
+          25.2,
+          14.4,
+          12.8,
+          15.2,
+          17.6,
+          15.2
+        ]
+      },
+      {
+        "en": "Lamprey Greaves",
+        "zh": "锐刺护胫",
+        "weight": 12,
+        "poise": 9.6,
+        "defense": [
+          27,
+          37.8,
+          21.6,
+          19.2,
+          22.8,
+          26.4,
+          22.8
+        ]
+      }
+    ]
+  },
+  "Lampre Armor Chest/Gauntlets": {
+    "zh": "锐刺胸甲与护手",
+    "parts": [
+      {
+        "en": "Lamprey Cuirass",
+        "zh": "锐刺胸甲",
+        "weight": 20,
+        "poise": 16,
+        "defense": [
+          45,
+          63,
+          35,
+          31,
+          35,
+          40,
+          38
+        ]
+      },
+      {
+        "en": "Lamprey Gauntlets",
+        "zh": "锐刺护手",
+        "weight": 6,
+        "poise": 4.8,
+        "defense": [
+          13.5,
+          18,
+          11,
+          10,
+          11.4,
+          13.2,
+          11.4
+        ]
+      }
+    ]
+  },
+  "Split Swordsman's Armor Helmet": {
+    "zh": "分裂面具",
+    "parts": [
+      {
+        "en": "Split Mask",
+        "zh": "分裂面具",
+        "weight": 6.4,
+        "poise": 5.6,
+        "defense": [
+          12,
+          23.6,
+          19.2,
+          8.8,
+          7.6,
+          5.6,
+          13.2
+        ]
+      }
+    ]
+  },
+  "Black Sands Sorcerer's Armor Set": {
+    "zh": "黑沙术士套装",
+    "parts": [
+      {
+        "en": "Sorcerer's Kurta",
+        "zh": "魔法师长衫",
+        "weight": 5,
+        "poise": 0,
+        "defense": [
+          19,
+          7,
+          16,
+          15,
+          22,
+          45,
+          48
+        ]
+      },
+      {
+        "en": "Sorcerer's Lungi",
+        "zh": "魔法师腰布",
+        "weight": 3,
+        "poise": 0,
+        "defense": [
+          11.4,
+          4.2,
+          9.6,
+          9,
+          13.2,
+          27,
+          28.8
+        ]
+      }
+    ]
+  },
+  "Raider's Armor Gloves\\Greaves": {
+    "zh": "袭击者毛帽与裹足",
+    "parts": [
+      {
+        "en": "Raider's Ushanka",
+        "zh": "袭击者毛帽",
+        "weight": 4,
+        "poise": 4.8,
+        "defense": [
+          8.8,
+          10.4,
+          9.6,
+          8.4,
+          8.8,
+          8.4,
+          8
+        ]
+      },
+      {
+        "en": "Raider's Portyanki",
+        "zh": "袭击者裹足",
+        "weight": 6,
+        "poise": 7.2,
+        "defense": [
+          13.2,
+          15.6,
+          14.4,
+          12.6,
+          13.2,
+          12.6,
+          12
+        ]
+      }
+    ]
+  },
+  "Raider's Armor Chest": {
+    "zh": "袭击者甲冑",
+    "parts": [
+      {
+        "en": "Raider's Harness",
+        "zh": "袭击者甲冑",
+        "weight": 10,
+        "poise": 12,
+        "defense": [
+          22,
+          26,
+          24,
+          21,
+          22,
+          21,
+          20
+        ]
+      }
+    ]
+  },
+  "Pauper's Armor Set": {
+    "zh": "贫民装备",
+    "parts": [
+      {
+        "en": "Cotton Tunic",
+        "zh": "棉制长衫",
+        "weight": 5,
+        "poise": 0,
+        "defense": [
+          26,
+          19,
+          12,
+          12,
+          20,
+          13,
+          13
+        ]
+      },
+      {
+        "en": "Beggar's Gloves",
+        "zh": "乞丐手套",
+        "weight": 0.9,
+        "poise": 0,
+        "defense": [
+          8.1,
+          4.2,
+          0,
+          0,
+          7.8,
+          0,
+          0
+        ]
+      },
+      {
+        "en": "Cotton Trousers",
+        "zh": "棉裤",
+        "weight": 3,
+        "poise": 0,
+        "defense": [
+          15.6,
+          11.4,
+          7.2,
+          7.2,
+          12,
+          7.8,
+          7.8
+        ]
+      }
+    ]
+  },
+  "Silk Armor Set": {
+    "zh": "黑丝套装",
+    "parts": [
+      {
+        "en": "Top Hat",
+        "zh": "礼帽",
+        "weight": 2,
+        "poise": 0,
+        "defense": [
+          16,
+          3.2,
+          4.4,
+          1.6,
+          2,
+          22,
+          14
+        ]
+      },
+      {
+        "en": "Black Tailcoat",
+        "zh": "黑燕尾服",
+        "weight": 5,
+        "poise": 0,
+        "defense": [
+          42,
+          8,
+          11,
+          4,
+          5,
+          55,
+          35
+        ]
+      },
+      {
+        "en": "Black Silk Gloves",
+        "zh": "黑丝手套",
+        "weight": 2,
+        "poise": 0,
+        "defense": [
+          16.8,
+          3.2,
+          4.4,
+          1.6,
+          2,
+          22,
+          14
+        ]
+      },
+      {
+        "en": "Black Slacks",
+        "zh": "黑色便裤",
+        "weight": 2,
+        "poise": 0,
+        "defense": [
+          16.8,
+          3.2,
+          4.4,
+          1.6,
+          2,
+          22,
+          14
+        ]
+      }
+    ]
+  },
+  "Chain Armor Gauntlets": {
+    "zh": "锁链护手",
+    "parts": [
+      {
+        "en": "Chain Gauntlets",
+        "zh": "锁链护手",
+        "weight": 4.2,
+        "poise": 3.6,
+        "defense": [
+          9,
+          12,
+          6.3,
+          9.3,
+          8.1,
+          9.3,
+          9
+        ]
+      }
+    ]
+  },
+  "Chain Armor Greaves": {
+    "zh": "锁链腿铠",
+    "parts": [
+      {
+        "en": "Chain Chausses",
+        "zh": "锁链腿铠",
+        "weight": 8.4,
+        "poise": 7.2,
+        "defense": [
+          18,
+          24,
+          12.6,
+          18.6,
+          16.2,
+          18.6,
+          18
+        ]
+      }
+    ]
+  },
+  "Chain Armor Helmet": {
+    "zh": "锁链衬帽",
+    "parts": [
+      {
+        "en": "Chain Coif",
+        "zh": "锁链衬帽",
+        "weight": 5.6,
+        "poise": 4.8,
+        "defense": [
+          12,
+          16,
+          8.4,
+          12.4,
+          10.8,
+          12.4,
+          12
+        ]
+      }
+    ]
+  },
+  "Chain Armor Chest": {
+    "zh": "锁链锁子甲",
+    "parts": [
+      {
+        "en": "Chain Hauberk",
+        "zh": "锁链锁子甲",
+        "weight": 14,
+        "poise": 12,
+        "defense": [
+          30,
+          40,
+          21,
+          31,
+          27,
+          31,
+          30
+        ]
+      }
+    ]
+  },
+  "Rider's Targe": {
+    "zh": "袭击者圆盾",
+    "stats": {
+      "weight": 14,
+      "poise": 69,
+      "defense": [
+        99,
+        64,
+        76,
+        75,
+        57,
+        80,
+        73
+      ]
+    }
+  }
+}

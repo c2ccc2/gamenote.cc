@@ -1,0 +1,816 @@
+{
+  "Woodsman's Axe": {
+    "zh": "伐木斧",
+    "description": {
+      "zh": "将磨利的铁楔固定在硬木柄末端而成的简易型樵夫工具。",
+      "en": "A simple woodsman's tool crafted by affixing a sharpened iron wedge to the end of a hardwood shaft."
+    },
+    "classic": {
+      "weight": 6,
+      "damage": 6,
+      "rank": 0,
+      "damageTypes": [
+        "slash",
+        "strike"
+      ]
+    },
+    "enhanced": {
+      "weight": 5,
+      "damage": 6,
+      "rank": 0,
+      "damageTypes": [
+        "slash",
+        "strike"
+      ]
+    }
+  },
+  "Pitchfork": {
+    "zh": "草叉",
+    "description": {
+      "zh": "将铁三叉头固定于木柄端而成的农具。",
+      "en": "An agricultural tool consisting of a three-pronged iron head affixed to the end of a wooden shaft."
+    },
+    "classic": {
+      "weight": 6,
+      "damage": 6,
+      "rank": 0,
+      "damageTypes": [
+        "slash",
+        "strike"
+      ]
+    },
+    "enhanced": {
+      "weight": 4,
+      "damage": 6,
+      "rank": 0,
+      "damageTypes": [
+        "slash",
+        "strike"
+      ]
+    }
+  },
+  "Self Bow": {
+    "zh": "手做弓",
+    "description": {
+      "zh": "用砍下的弯曲硬木树枝并以筋作弦制成的简易弓。",
+      "en": "A simple bow cut from a single curved hardwood branch and strung with sinew."
+    },
+    "classic": {
+      "weight": 3,
+      "damage": 8,
+      "rank": 0,
+      "damageTypes": [
+        "ammo"
+      ]
+    },
+    "enhanced": {
+      "weight": 4,
+      "damage": 8,
+      "rank": 0,
+      "damageTypes": [
+        "ammo"
+      ]
+    }
+  },
+  "Flanged Mace": {
+    "zh": "凸缘钉头锤",
+    "description": {
+      "zh": "牢固的铁制钉头锤，其优雅的凸缘钉头设计是为了集中撞击的冲击力。",
+      "en": "A sturdy iron mace with an elegantly flanged head designed to concentrate the force of its impact."
+    },
+    "classic": {
+      "weight": 4,
+      "damage": 8,
+      "rank": 0,
+      "damageTypes": [
+        "strike"
+      ]
+    },
+    "enhanced": {
+      "weight": 4.5,
+      "damage": 7,
+      "rank": 0,
+      "damageTypes": [
+        "strike"
+      ]
+    }
+  },
+  "Soldier's Spear": {
+    "zh": "士兵长枪",
+    "description": {
+      "zh": "在各大陆广泛使用的常见长柄武器，常用来弥补锤和剑等较短武器。",
+      "en": "A common polearm in widespread use throughout the continents, typically as a complement to shorter weapons such as maces and swords."
+    },
+    "classic": {
+      "weight": 5,
+      "damage": 12,
+      "rank": 0,
+      "damageTypes": [
+        "slash"
+      ]
+    },
+    "enhanced": {
+      "weight": 5,
+      "damage": 12,
+      "rank": 0,
+      "damageTypes": [
+        "slash"
+      ]
+    }
+  },
+  "Outlaw Greataxe": {
+    "zh": "亡命者巨斧",
+    "description": {
+      "zh": "东方大陆的投机劫掠者所持的双手斧。",
+      "en": "A two-handed axe wielded by the opportunistic bands of pillagers native to the Eastern continent."
+    },
+    "classic": {
+      "weight": 16,
+      "damage": 32,
+      "rank": 1,
+      "damageTypes": [
+        "slash",
+        "strike"
+      ]
+    },
+    "enhanced": {
+      "weight": 16,
+      "damage": 31,
+      "rank": 1,
+      "damageTypes": [
+        "slash",
+        "strike"
+      ]
+    }
+  },
+  "Infantry Pollaxe": {
+    "zh": "步兵长柄斧",
+    "description": {
+      "zh": "此标准斧枪的变形款并非传统凸形斧口，而是新月形刀刃。",
+      "en": "This variation of the standard halberd sports a crescent blade rather than a traditional convex axehead."
+    },
+    "classic": {
+      "weight": 9,
+      "damage": 12,
+      "rank": 1,
+      "damageTypes": [
+        "slash"
+      ]
+    },
+    "enhanced": {
+      "weight": 8,
+      "damage": 14,
+      "rank": 1,
+      "damageTypes": [
+        "slash"
+      ]
+    }
+  },
+  "Platoon Crossbow": {
+    "zh": "排弩",
+    "description": {
+      "zh": "大量制造的基本款十字弩，常配给轻步兵兵团和站岗的士兵使用。",
+      "en": "A basic, mass-produced crossbow commonly issued to light infantry regiments and soldiers on guard duty."
+    },
+    "classic": {
+      "weight": 4,
+      "damage": 10,
+      "rank": 1,
+      "damageTypes": [
+        "ammo"
+      ]
+    },
+    "enhanced": {
+      "weight": 4,
+      "damage": 10,
+      "rank": 1,
+      "damageTypes": [
+        "ammo"
+      ]
+    }
+  },
+  "Haymaker": {
+    "zh": "割草镰",
+    "description": {
+      "zh": "用于割草和收割作物的工具，但常被穷人和恶徒匪类改造用于战斗。",
+      "en": "A tool intended for mowing grass and harvesting crops, but often modified for fighting by the destitute and the wicked alike."
+    },
+    "classic": {
+      "weight": 8,
+      "damage": 21,
+      "rank": 1,
+      "damageTypes": [
+        "slash"
+      ]
+    },
+    "enhanced": {
+      "weight": 8,
+      "damage": 18,
+      "rank": 1,
+      "damageTypes": [
+        "slash"
+      ]
+    }
+  },
+  "Iron Pot": {
+    "zh": "铁锅",
+    "description": {
+      "zh": "用于减少库存、煨煮炖肉，以及紧急时拿来敲碎头骨的铸铁锅。",
+      "en": "A cast-iron pot used for reducing stocks, simmering stews and, in a pinch, cracking skulls."
+    },
+    "classic": {
+      "weight": 4,
+      "damage": 6,
+      "rank": 0,
+      "damageTypes": [
+        "strike"
+      ]
+    },
+    "enhanced": {
+      "weight": 4,
+      "damage": 6,
+      "rank": 0,
+      "damageTypes": [
+        "strike"
+      ]
+    }
+  },
+  "Kureimoa": {
+    "zh": "大剑",
+    "description": {
+      "zh": "此双手剑最初为多尔岛的高地氏族所佩带，不过现在由于其多功能性与相对易用性，已在各大陆广受欢迎。",
+      "en": "A two-handed sword first carried by the highland clans of Dor Isle, but now widely popular throughout the continents owing to its versatility and relative ease of use."
+    },
+    "classic": {
+      "weight": 12,
+      "damage": 14,
+      "rank": 1,
+      "damageTypes": [
+        "slash",
+        "strike"
+      ]
+    },
+    "enhanced": {
+      "weight": 12,
+      "damage": 13,
+      "rank": 1,
+      "damageTypes": [
+        "slash",
+        "strike"
+      ]
+    }
+  },
+  "Rowan Crosier": {
+    "zh": "山梨令牌",
+    "description": {
+      "zh": "以经典风格呈现的山梨木（一种致密而坚韧的硬木，据说能抵御邪恶）巫师曲柄杖。",
+      "en": "An enchanter's crook fashioned in the classic style from rowan, a dense and resilient hardwood said to be capable of warding away evil."
+    },
+    "classic": {
+      "weight": 5,
+      "damage": 16,
+      "rank": 2,
+      "damageTypes": [
+        "spell"
+      ]
+    },
+    "enhanced": {
+      "weight": 4,
+      "damage": 14,
+      "rank": 2,
+      "damageTypes": [
+        "spell"
+      ]
+    }
+  },
+  "Battle Axe": {
+    "zh": "战斧",
+    "description": {
+      "zh": "这种宽边铁斧的斧面宽阔，再递缩为能刺穿装甲的弯曲尖喙。",
+      "en": "A broad-edged iron axe with a wide head tapered into a curved beak for piercing armor."
+    },
+    "classic": {
+      "weight": 8,
+      "damage": 16,
+      "rank": 1,
+      "damageTypes": [
+        "slash",
+        "strike"
+      ]
+    },
+    "enhanced": {
+      "weight": 6,
+      "damage": 14,
+      "rank": 1,
+      "damageTypes": [
+        "slash",
+        "strike"
+      ]
+    }
+  },
+  "Bullwhip": {
+    "zh": "牛鞭",
+    "description": {
+      "zh": "皮革编织而成的单尾鞭，在牧场与牲畜围栏中用以赶牛。",
+      "en": "A single-tailed whip of braided leather used on ranches and in stockyards for driving cattle."
+    },
+    "classic": {
+      "weight": 4,
+      "damage": 8,
+      "rank": 0,
+      "damageTypes": [
+        "slash"
+      ]
+    },
+    "enhanced": {
+      "weight": 4,
+      "damage": 8,
+      "rank": 0,
+      "damageTypes": [
+        "slash"
+      ]
+    }
+  },
+  "Tachi": {
+    "zh": "太刀",
+    "description": {
+      "zh": "此剑异常轻巧优雅，是以卡尔希钢折叠锻打精制而成。",
+      "en": "An unusually light and graceful sword crafted from folded Kar'hi'i steel."
+    },
+    "classic": {
+      "weight": 4,
+      "damage": 16,
+      "rank": 2,
+      "damageTypes": [
+        "slash"
+      ]
+    },
+    "enhanced": {
+      "weight": 4,
+      "damage": 16,
+      "rank": 2,
+      "damageTypes": [
+        "slash"
+      ]
+    }
+  },
+  "Scrimshaw Cane": {
+    "zh": "骨雕手杖",
+    "description": {
+      "zh": "用海洋巨兽的骨头雕刻而成的象牙色手杖。",
+      "en": "An ivory staff carved from the bone of some enormous oceangoing beast."
+    },
+    "classic": {
+      "weight": 4,
+      "damage": 14,
+      "rank": 1,
+      "damageTypes": [
+        "spell"
+      ]
+    },
+    "enhanced": {
+      "weight": 4,
+      "damage": 14,
+      "rank": 1,
+      "damageTypes": [
+        "spell"
+      ]
+    }
+  },
+  "Warhammer": {
+    "zh": "战争巨锤",
+    "description": {
+      "zh": "普通锤子的双手版本，这把有点笨重的工具专为战斗而非木工设计。",
+      "en": "A two-handed cousin of the humble hammer, this somewhat unwieldy instrument is designed for combat rather than carpentry."
+    },
+    "classic": {
+      "weight": 18,
+      "damage": 48,
+      "rank": 1,
+      "damageTypes": [
+        "strike"
+      ]
+    },
+    "enhanced": {
+      "weight": 20,
+      "damage": 38,
+      "rank": 1,
+      "damageTypes": [
+        "strike"
+      ]
+    }
+  },
+  "Stardust Spire": {
+    "zh": "星尘尖刺",
+    "description": {
+      "zh": "这支华丽长枪的抛光枪头，是一位马科多的工艺大师用电石凿出的。",
+      "en": "The finely-polished head of this ornate spear was cut from a large shockstone cluster by one of Markdor's master craftsmen."
+    },
+    "classic": {
+      "weight": 8,
+      "damage": 21,
+      "rank": 3,
+      "magicLicense": 2,
+      "damageTypes": [
+        "slash",
+        "lightning"
+      ]
+    },
+    "enhanced": {
+      "weight": 8,
+      "damage": 21,
+      "rank": 3,
+      "damageTypes": [
+        "slash",
+        "lightning"
+      ]
+    }
+  },
+  "Kaltic Razor": {
+    "zh": "迦迪克剃刀",
+    "description": {
+      "zh": "可藏匿的秘密小刀，从前由名为“迦迪克密会”的神秘刺客集团所使用。",
+      "en": "A concealable covert knife formerly used by a secret society of assassins known as the Kaltic Order."
+    },
+    "classic": {
+      "weight": 2.5,
+      "damage": 10,
+      "rank": 2,
+      "damageTypes": [
+        "slash"
+      ]
+    },
+    "enhanced": {
+      "weight": 2,
+      "damage": 10,
+      "rank": 2,
+      "damageTypes": [
+        "slash"
+      ]
+    }
+  },
+  "Virulent Scimitar": {
+    "zh": "剧毒弯刀",
+    "description": {
+      "zh": "覆着厚厚铁锈和污垢的粗糙铁制弯刀。",
+      "en": "A crude iron scimitar covered in a thick layer of rust and grime."
+    },
+    "classic": {
+      "weight": 6,
+      "damage": 24,
+      "rank": 3,
+      "damageTypes": [
+        "slash",
+        "strike",
+        "poison"
+      ]
+    },
+    "enhanced": {
+      "weight": 6,
+      "damage": 24,
+      "rank": 3,
+      "damageTypes": [
+        "slash",
+        "poison"
+      ]
+    }
+  },
+  "Flintlock Pistol": {
+    "zh": "燧发枪",
+    "description": {
+      "zh": "简易的杠杆原理手枪，利用燧发机制点燃黑火药，推动弹药发射。",
+      "en": "A simple lever-action pistol that utilizes a flintlock mechanism to ignite a charge of black powder, propelling forth a cluster of small projectiles."
+    },
+    "classic": {
+      "weight": 8,
+      "damage": 14,
+      "rank": 1,
+      "damageTypes": [
+        "slash",
+        "strike"
+      ]
+    },
+    "enhanced": {
+      "weight": 10,
+      "damage": 20,
+      "rank": 1,
+      "damageTypes": [
+        "slash",
+        "strike"
+      ]
+    }
+  },
+  "Bloodwood Crossbow": {
+    "zh": "血木十字弩",
+    "description": {
+      "zh": "由去除节瘤的血木手工制成的沉重十字弩。",
+      "en": "A heavy crossbow handcrafted from burled bloodwood."
+    },
+    "classic": {
+      "weight": 8,
+      "damage": 14,
+      "rank": 2,
+      "damageTypes": [
+        "ammo"
+      ]
+    },
+    "enhanced": {
+      "weight": 4,
+      "damage": 14,
+      "rank": 2,
+      "damageTypes": [
+        "ammo"
+      ]
+    }
+  },
+  "War Scythe": {
+    "zh": "战镰",
+    "description": {
+      "zh": "改为战斗之用的普通农用镰刀，改造者可能是这座遭遗弃小岛上无数的海难者之一。",
+      "en": "An ordinary farm scythe rejigged for use in battle, likely by one of this forsaken island's innumerable castaways."
+    },
+    "classic": {
+      "weight": 6,
+      "damage": 20,
+      "rank": 2,
+      "damageTypes": [
+        "slash"
+      ]
+    },
+    "enhanced": {
+      "weight": 6,
+      "damage": 19,
+      "rank": 2,
+      "damageTypes": [
+        "slash"
+      ]
+    }
+  },
+  "Guardsman's Halberd": {
+    "zh": "护卫斧枪",
+    "description": {
+      "zh": "此标准斧枪配有利于挥砍攻击的带钩斧头，以及专攻戳刺的尖端。",
+      "en": "A standard halberd with a bearded axehead for slashing attacks and a pointed tip for thrusts."
+    },
+    "classic": {
+      "weight": 11,
+      "damage": 22,
+      "rank": 2,
+      "damageTypes": [
+        "slash"
+      ]
+    },
+    "enhanced": {
+      "weight": 10,
+      "damage": 22,
+      "rank": 2,
+      "damageTypes": [
+        "slash"
+      ]
+    }
+  },
+  "Castaway's Greatadze": {
+    "zh": "落难者巨手斧",
+    "description": {
+      "zh": "以一艘小船的锚为材料制成的临时武器。",
+      "en": "A makeshift weapon fashioned from the anchor of a small skiff, which has been lashed to a broken spar with a length of halyard and its flukes sharpened into adze-like blades."
+    },
+    "classic": {
+      "weight": 16,
+      "damage": 30,
+      "rank": 5,
+      "damageTypes": [
+        "slash",
+        "strike"
+      ]
+    },
+    "enhanced": {
+      "weight": 16,
+      "damage": 24,
+      "rank": 5,
+      "damageTypes": [
+        "slash",
+        "strike"
+      ]
+    }
+  },
+  "Varangian Spatha": {
+    "zh": "瓦良格长剑",
+    "description": {
+      "zh": "未加装饰的精炼坩埚钢长剑。",
+      "en": "An unembellished longsword of highly-refined crucible steel."
+    },
+    "classic": {
+      "weight": 5,
+      "damage": 10,
+      "rank": 1,
+      "damageTypes": [
+        "slash"
+      ]
+    },
+    "enhanced": {
+      "weight": 5,
+      "damage": 10,
+      "rank": 1,
+      "damageTypes": [
+        "slash"
+      ]
+    }
+  },
+  "Martial Flail": {
+    "zh": "战斗连枷",
+    "description": {
+      "zh": "由沉重铁链临时凑合的应急连枷。",
+      "en": "A makeshift flail improvised from a heavy iron chain."
+    },
+    "classic": {
+      "weight": 6,
+      "damage": 12,
+      "rank": 1,
+      "damageTypes": [
+        "slash"
+      ]
+    },
+    "enhanced": {
+      "weight": 5,
+      "damage": 10,
+      "rank": 1,
+      "damageTypes": [
+        "slash",
+        "strike"
+      ]
+    }
+  },
+  "Aster Monolith": {
+    "zh": "星晶巨斧",
+    "description": {
+      "zh": "这把制作精美的战斧，头部切割自一大块星彩石英，并由马科多的一位武器匠师精心抛光。",
+      "en": "The head of this exquisitely-crafted battle axe was cut from a massive slab of star quartz and finely mirror-polished by one of Markdor's master weaponsmiths."
+    },
+    "classic": {
+      "weight": 8,
+      "damage": 22,
+      "rank": 3,
+      "magicLicense": 1,
+      "damageTypes": [
+        "slash",
+        "strike",
+        "lightning"
+      ]
+    },
+    "enhanced": {
+      "weight": 7,
+      "damage": 22,
+      "rank": 3,
+      "damageTypes": [
+        "slash",
+        "strike",
+        "lightning"
+      ]
+    }
+  },
+  "Tainted Ranseur": {
+    "zh": "污染三叉戟",
+    "description": {
+      "zh": "带有十字柄的沉重长枪，用于攫取对手武器，及将对手拖下马鞍。",
+      "en": "A heavy spear with a cross hilt for trapping weapons and dragging mounted opponents from their saddles."
+    },
+    "classic": {
+      "weight": 11,
+      "damage": 20,
+      "rank": 5,
+      "damageTypes": [
+        "slash"
+      ]
+    },
+    "enhanced": {
+      "weight": 12,
+      "damage": 20,
+      "rank": 5,
+      "damageTypes": [
+        "slash"
+      ]
+    }
+  },
+  "Shrouded Bulwark": {
+    "zh": "笼罩壁垒",
+    "description": {
+      "zh": "这把庞大的巨剑曾为坚毅者法兰西爵士所有，他是崔斯汀的殉国英雄，而后以受诅咒的不死之身“浸湿骑士”出现。",
+      "en": "This colossal greatsword once belonged to Sir Francis the Resolute, a martyred hero of Tristin who later arose in cursed undeath as the Sodden Knight."
+    },
+    "classic": {
+      "weight": 16,
+      "damage": 40,
+      "rank": 2,
+      "damageTypes": [
+        "slash",
+        "strike"
+      ]
+    },
+    "enhanced": {
+      "weight": 14,
+      "damage": 34,
+      "rank": 2,
+      "damageTypes": [
+        "slash",
+        "strike"
+      ]
+    }
+  },
+  "Jaws of Death": {
+    "zh": "死亡之颚",
+    "description": {
+      "zh": "一位阿斯卡利亚的发明者在军事废物回收这个新兴产业中做了开创性努力，此奇特的武器便是最佳代表。",
+      "en": "This peculiar weapon represents the culmination of an Askarian inventor's pioneering efforts in the emerging industry of military scrap recycling."
+    },
+    "classic": {
+      "weight": 16,
+      "damage": 28,
+      "rank": 2,
+      "damageTypes": [
+        "slash",
+        "strike"
+      ]
+    },
+    "enhanced": {
+      "weight": 12,
+      "damage": 26,
+      "rank": 2,
+      "damageTypes": [
+        "slash",
+        "strike"
+      ]
+    }
+  },
+  "Obsidian Pillar": {
+    "zh": "黑曜石之柱",
+    "description": {
+      "zh": "暴风城堡中护甲守卫所持用的墨黑巨型战锤。",
+      "en": "An enormous jet-black warhammer used by the Armor Guardians of the Castle of Storms."
+    },
+    "classic": {
+      "weight": 24,
+      "damage": 76,
+      "rank": 3,
+      "damageTypes": [
+        "strike"
+      ]
+    },
+    "enhanced": {
+      "weight": 22,
+      "damage": 70,
+      "rank": 3,
+      "damageTypes": [
+        "strike"
+      ]
+    }
+  },
+  "Steel Centipede": {
+    "zh": "铁蜈蚣",
+    "description": {
+      "zh": "从内部以松弛的钢链串起多段中空核心而成的精致仪式用剑。",
+      "en": "An elaborate ceremonial sword composed of multiple segments with hollow cores held together from within by a loose steel chain."
+    },
+    "classic": {
+      "weight": 6,
+      "damage": 10,
+      "rank": 2,
+      "damageTypes": [
+        "slash"
+      ]
+    },
+    "enhanced": {
+      "weight": 7,
+      "damage": 10,
+      "rank": 2,
+      "damageTypes": [
+        "slash"
+      ]
+    }
+  },
+  "Pessklaw": {
+    "zh": "佩斯爪",
+    "description": {
+      "zh": "卡塔尔尼亚沼泽林的猎头族所使用的奇特木刀。",
+      "en": "An unusual wooden knife wielded by the headhunters of Kadania's swamp forests."
+    },
+    "classic": {
+      "weight": 3,
+      "damage": 12,
+      "rank": 3,
+      "damageTypes": [
+        "slash",
+        "poison"
+      ]
+    },
+    "enhanced": {
+      "weight": 2.5,
+      "damage": 12,
+      "rank": 3,
+      "damageTypes": [
+        "slash",
+        "poison"
+      ]
+    }
+  }
+}
