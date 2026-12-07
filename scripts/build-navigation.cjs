@@ -2,7 +2,7 @@ const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),chee
 const writeFile = require('./lib/write-file.cjs');
 const routes=require('../assets/routes.js'),{loadClassicData,confirmed,canPublish}=require('./lib/classic-data.cjs');
 const root=path.resolve(__dirname,'..'),origin='https://gamenote.cc',base='/games/an-jing-wei-guang/';
-function content(en){const context={window:{GAMENOTE_ROUTES:routes}};for(const file of ['content.js',...(en?['content.en.js']:[])])vm.runInNewContext(fs.readFileSync(path.join(root,'assets',file),'utf8'),context);return context.window.GAMENOTE_CONTENT}
+function content(en){const context={window:{GAMENOTE_ROUTES:routes}};for(const file of ['content.js',...(en?['content.en.js']:[]),'guide-card-copy.js'])vm.runInNewContext(fs.readFileSync(path.join(root,'assets',file),'utf8'),context);return context.window.GAMENOTE_CONTENT}
 const zh=content(false),english=content(true),data=loadClassicData(root),escape=routes.escape;
 const records={walkthrough:[...data.areas,...data.walkthroughs],maps:data.areas,bosses:data.bosses,abilities:data.abilities,collectibles:data.collectibles,quests:data.quests,achievements:data.achievements,challenges:data.challenges};
 const names={catalog:'游戏图鉴',news:'动态',games:'Games',notes:'Notes',updates:'Updates',about:'About',search:'Search',walkthrough:'流程攻略','side-quests':'支线任务','the-first-berserker-khazan':'第一狂战士：卡赞',maps:'地图',bosses:'Boss',abilities:'能力',collectibles:'收集',quests:'任务',challenges:'挑战',achievements:'成就',systems:'系统',secrets:'隐藏内容', 'key-items':'Key Items','time-trials':'Time Trials'};
@@ -32,12 +32,17 @@ for(const file of pages){
  if(current==='/games/well-dweller/'){
   $('meta[http-equiv=refresh],meta[name=robots]').remove();$('head').append(`<meta http-equiv="refresh" content="0; url=${base}"><meta name="robots" content="noindex,follow">`);$('link[rel=canonical]').attr('href',origin+base);$('main').html(`<p><a href="${base}">前往《黯井微光》攻略专题 →</a></p>`);writeFile(file,$.html());continue;
  }
+ if(current==='/about/'){ $('main').addClass('about-shell'); $('.page-intro h1').text(en?'About GAME NOTE':'关于 GAME NOTE'); const principles=$('main > section').filter((_,el)=>$(el).find('.note-grid').length>0); if(principles.length)$('section[data-editorial]').insertBefore(principles); }
  $('link[href="/assets/navigation.css"]').remove();$('head').append('<link rel="stylesheet" href="/assets/navigation.css">');
  $('script[src="/assets/routes.js"]').remove();const source=$('script[src="/assets/content.js"]').first();if(source.length)source.before('<script src="/assets/routes.js"></script>');
- $('.site-breadcrumb,.classic-crumb,.note-navigation').remove();
- $('script[type="application/ld+json"]').each((_,node)=>{if($(node).text().includes('BreadcrumbList'))$(node).remove()});
+ const hasDqbBreadcrumb=current.startsWith('/games/dragon-quest-builders-2/')&&$('.classic-crumb').length>0;
+ $('.note-navigation').remove();
+ if(!hasDqbBreadcrumb){
+  $('.site-breadcrumb,.classic-crumb').remove();
+  $('script[type="application/ld+json"]').each((_,node)=>{if($(node).text().includes('BreadcrumbList'))$(node).remove()});
+ }
  const title=$('h1').first().text().trim()||$('title').text(),segments=current.split('/').filter(Boolean);
- if(segments.length){
+ if(segments.length&&!hasDqbBreadcrumb){
   const items=[{label:'GAME NOTE',href:prefix}];let accumulated=prefix;
   const saltLabels=segments[1]==='salt-and-sanctuary'?saltBreadcrumbs[en?'en':'zh']:null;
   segments.forEach((segment,index)=>{accumulated+=segment+'/';const last=index===segments.length-1;items.push({label:last?title:saltLabels?.[segment]??(khazanClassic&&segment==='bosses'?(en?'Boss index':'BOSS图鉴'):khazanClassic&&segment==='characters'?(en?'Characters and NPCs':'人物与 NPC'):segment==='an-jing-wei-guang'?(en?'Well Dweller':'黯井微光'):en?(enNames[segment]||names[segment]):names[segment]||segment),href:accumulated,current:last})});
@@ -47,7 +52,7 @@ for(const file of pages){
  // Render existing JS collections at build time, so links and search work without JS.
  $('[data-notes]').each((_,node)=>{const value=$(node).attr('data-notes'),limit=Number(value)||shared.notes.length;$(node).html([...shared.notes].filter(note=>note.listed!==false).sort((a,b)=>b.date.localeCompare(a.date)).slice(0,limit).map(note=>noteCard(note,en,shared)).join(''))});
  $('[data-updates]').each((_,node)=>{const limit=Number($(node).attr('data-updates'))||shared.updates.length;$(node).html(shared.updates.slice(0,limit).map(update=>{const game=shared.games.find(game=>game.id===update.game),url=(en?'/en':'')+update.url;return `<article class="update-item"><time datetime="${update.date}">${update.date.replaceAll('-','/')}</time><div><span class="update-project">${escape(game?(en?game.title:game.titleZh):'GAME NOTE')}</span><a href="${url}" target="_blank" rel="noopener noreferrer">${escape(update.title)}</a><p>${escape(update.description)}</p></div><span class="update-type">${escape(update.type)}</span></article>`}).join(''))});
- $('[data-games]').each((_,node)=>{const games=($(node).attr('data-games')==='featured'?shared.games.filter(game=>game.featured):shared.games).slice().sort((a,b)=>a.order-b.order);$(node).html(games.map(game=>{const title=en?game.title:game.titleZh,complete=game.status==='Complete';return `<article class="game-card"><a class="game-cover-link" href="${game.guideUrl}" target="_blank" rel="noopener noreferrer"><img src="${game.cover}" alt="${escape(title)}" loading="lazy"></a><div class="game-copy"><div class="card-topline"><span class="status ${complete?'status--complete':''}">${en?(complete?'Complete':'In Progress'):(complete?'已完成':'整理中')}</span></div><h3><a href="${game.guideUrl}" target="_blank" rel="noopener noreferrer">${escape(title)}</a></h3><p>${escape(game.description)}</p><div class="section-tags">${game.sections.map(section=>`<span>${escape(section)}</span>`).join('')}</div><a class="text-link" href="${game.guideUrl}" target="_blank" rel="noopener noreferrer">${en?'Open guide':'打开攻略档案'} <b>→</b></a></div></article>`}).join(''))});
+ $('[data-games]').each((_,node)=>{const games=($(node).attr('data-games')==='featured'?shared.games.filter(game=>game.featured):shared.games).slice().sort((a,b)=>a.order-b.order);$(node).html(games.map(game=>{const title=en?game.title:(game.cardTitleZh||game.titleZh),complete=game.status==='Complete';return `<article class="game-card"><a class="game-cover-link" href="${game.guideUrl}" target="_blank" rel="noopener noreferrer"><img src="${game.cover}" alt="${escape(title)}" loading="lazy"></a><div class="game-copy"><div class="card-topline"><span class="status ${complete?'status--complete':''}">${en?(complete?'Complete':'In Progress'):(complete?'已完成':'整理中')}</span></div><h3><a href="${game.guideUrl}" target="_blank" rel="noopener noreferrer">${escape(title)}</a></h3><p>${escape((en?game.cardSummaryEn:game.cardSummaryZh)||game.description)}</p><div class="section-tags">${game.sections.map(section=>`<span>${escape(en?section:({Walkthrough:'图文流程',Maps:'地图',Bosses:'首领攻略',Abilities:'能力',Collectibles:'收集',Systems:'系统',Spirits:'灵魂',Relics:'遗物',Equipment:'装备',KARON:'嘉隆技能',Building:'建造'})[section]||section)}</span>`).join('')}</div><a class="text-link" href="${game.guideUrl}" target="_blank" rel="noopener noreferrer">${en?'Open guide':'打开攻略档案'} <b>→</b></a></div></article>`}).join(''))});
  const note=shared.notes.find(note=>current==='/notes/'+note.slug+'/');
  if(note){
   $('.related-game').remove();const game=shared.games.find(game=>game.id===note.game);

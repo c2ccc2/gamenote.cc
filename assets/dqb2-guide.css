@@ -1,0 +1,29 @@
+.dqb2-guide .classic-nav .dqb2-nav-group > summary{display:block;position:relative;cursor:pointer;margin:22px 0 4px;padding:8px 40px 8px 9px;color:#873834;font-size:14px;font-weight:700;list-style:none}
+.dqb2-guide .classic-nav .dqb2-nav-group > summary::-webkit-details-marker{display:none}
+.dqb2-guide .classic-nav .dqb2-nav-group > summary::after{content:'−';position:absolute;right:0;top:3px;width:28px;height:28px;border:1px solid #9aafbb;border-radius:2px;text-align:center;line-height:25px;color:#254e79;font-size:18px}
+.dqb2-guide .classic-nav .dqb2-nav-group:not([open]) > summary::after{content:'+'}
+.dqb2-guide .classic-nav .dqb2-nav-group > a{padding-left:12px}
+.dqb2-guide{margin:0}
+.dqb2-guide .dqb2-equipment-jump{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 30px}
+.dqb2-guide .dqb2-equipment-jump a{display:inline-block;padding:5px 12px;border:1px solid #b9cbd3;background:#eef4f5;text-decoration:none;font-size:.9em;font-weight:600}
+.dqb2-guide .dqb2-equipment-jump a:hover{background:#d8e6ec}
+.dqb2-guide .dqb2-equipment-entry{margin:28px 0;scroll-margin-top:20px}
+.dqb2-guide .dqb2-equipment-head{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:6px 16px;margin-bottom:10px}
+.dqb2-guide .dqb2-equipment-head h3{margin:0;color:#233e49;font-size:1.22em}
+.dqb2-guide .dqb2-equipment-card{padding:14px 18px 16px;border:1px solid #d6e0e3;background:#fbfcfc}
+.dqb2-guide .dqb2-equipment-stat{display:inline-block;padding:2px 10px;background:#e4eef2;color:#214d68;font-size:.95em;white-space:nowrap}
+.dqb2-guide .dqb2-equipment-effect{margin:0 0 10px;color:#4d4038;font-weight:600}
+.dqb2-guide .dqb2-equipment-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 20px;margin:0 0 14px}
+.dqb2-guide .dqb2-equipment-facts div{display:flex;gap:10px;min-width:0}
+.dqb2-guide .dqb2-equipment-facts div:nth-child(2){grid-column:1/-1}
+.dqb2-guide .dqb2-equipment-facts dt{flex:none;color:#52656b;font-weight:700}
+.dqb2-guide .dqb2-equipment-facts dd{margin:0;min-width:0}
+.dqb2-guide .dqb2-equipment-recipe{margin:0}
+.dqb2-guide .dqb2-equipment-recipe table{margin:0;font-size:.9em}
+.dqb2-guide .dqb2-equipment-recipe :is(th,td){padding:6px 10px}
+.dqb2-guide .dqb2-equipment-recipe :is(th,td):nth-child(2){width:90px;white-space:nowrap;text-align:center}
+.dqb2-guide .dqb2-equipment-recipe :is(th,td):nth-child(3){width:145px}
+.dqb2-guide .dqb2-room-entry .dqb2-equipment-card{max-width:860px}
+.dqb2-guide .dqb2-room-note{margin:0 0 14px;color:#4d4038}
+.dqb2-guide .dqb2-room-entry .dqb2-equipment-recipe :is(th,td):nth-child(2){width:110px}
+@media(max-width:760px){.dqb2-guide .dqb2-equipment-card{padding:12px}.dqb2-guide .dqb2-equipment-facts{display:block}.dqb2-guide .dqb2-equipment-facts div{margin:4px 0}.dqb2-guide .dqb2-equipment-recipe :is(th,td):nth-child(3){width:auto}}

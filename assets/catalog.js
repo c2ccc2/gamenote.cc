@@ -57,4 +57,8 @@
     sortView(button.dataset.sort);
   }));
   query.addEventListener('input', update);
+  query.form.addEventListener('submit', event => {
+    event.preventDefault();
+    update();
+  });
 })();

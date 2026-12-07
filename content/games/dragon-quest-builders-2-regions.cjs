@@ -1,0 +1,47 @@
+module.exports = {
+  'isle-of-awakening': {
+    source: 'https://gl.ali213.net/html/2019-1/296969_2.html',
+    sections: [
+      ['开场船上怎么走', 'Getting through the ship tutorial',
+        '按骷髅船员的顺序交任务，依次练习打碎物件、制作和摆放。船上出现破损时，带着手头的方块到任务标记处堵住缺口。完成船上的剧情才会抵达空荡岛。',
+        'Work through the skeleton crew’s tasks in order to practice breaking objects, crafting and placing blocks. When the ship springs a leak, take spare blocks to the marker and plug the gaps. The ship sequence then leads to the Isle of Awakening.'],
+      ['登陆到第一次出海', 'From landfall to the first voyage',
+        '先沿海滩调查并跟着标记找到同伴。首次建房用附近现成的方块补起围墙，留一个能进出的门口。交掉岛上的引导任务后，回最初登陆的海滩找新出现的船，和船夫对话并选蒙佐拉岛。',
+        'Follow the beach markers to meet your companions. Use nearby blocks for the first shelter and leave an accessible doorway. After turning in the island tutorial quests, return to the landing beach, talk to the captain at the new boat and select Furrowfield.'],
+      ['回岛后看哪块石板', 'Which tablet to check after returning',
+        '蒙佐拉岛结束后先看绿色开拓地，跟任务做河流、草地和树林。矿岛回来查看红色开拓地的金字塔项目，监狱岛脱出后还会回来接着做。雪地城堡章节结束后再处理蓝色开拓地。先完成石板给出的剧情目标，再动手大范围平整地形会更方便。',
+        'After Furrowfield, use the Green Gardens tablet for the river, meadow and woodland objectives. After Khrumbul-Dun, check the pyramid project in Scarlet Sands and resume it after escaping Skelkatraz. Return from Moonbrooke to work on the Cerulean Steppe. Finish the tablet’s story objectives before reshaping large areas.'],
+    ],
+  },
+  furrowfield: {
+    source: 'https://www.neoseeker.com/dragon-quest-builders-2/walkthrough/chapter_2',
+    sections: [
+      ['先恢复农场', 'Restore the farm',
+        '沿任务标记到农场，把稻草人放进任务指定的田块。等居民翻地，再种包菜。按任务修好用水设施，收到感谢之心后回据点查看建造者之钟。钟声升级后再和有标记的居民交谈，接小麦和扩大农田等后续目标。',
+        'Follow the markers to the farm and place a scarecrow in the requested plot. Wait for the residents to till it before sowing cabbages. Build the requested irrigation station, collect gratitude, then check the Builder’s Bell. After upgrading the base, speak to the marked residents for the wheat and field expansion objectives.'],
+      ['五种作物怎么混种', 'How to grow all five crops',
+        '包菜、小麦和南瓜用普通翻耕田，甘蔗用有浅水的田，番茄种子要配种植支柱。番茄的种植方法可以在兽人的番茄农场学，找南瓜种子时沿破败教堂周围探索，用狗追踪埋在地下的种子。任务要的是五种作物合计 250 株。稀有种子只要各留一部分，缺数量时用更容易补种的包菜和小麦凑齐。',
+        'Cabbages, wheat and pumpkins grow in ordinary tilled soil. Sugar cane needs shallow water and tomatoes need planting poles. Learn how to grow tomatoes at the orc farm. Search around the ruined church for pumpkin seeds and let the dog lead you to buried ones. The goal is 250 planted crops across all five types. Keep some of each rarer crop and fill the remaining spaces with easier-to-replace cabbages and wheat.'],
+      ['农田卡住时先看什么', 'Troubleshooting farmland',
+        '作物没长时，先看土有没有翻耕、有没有浇水；再单独检查甘蔗的水深和番茄的支柱。进度停在 250 左右时，检查是不是漏种了第五种作物，或有种子还躺在背包里。开地前先标出田块，避免新田和居民通道挤在一起。',
+        'If crops are not growing, check tilling and watering first, then check sugar cane water depth and tomato poles. If the quest is stuck around 250, look for a missing crop type or seeds that are still in your inventory. Lay out new fields without blocking the residents’ paths.'],
+      ['重建大树并返航', 'Rebuild the Deitree and sail home',
+        '大树设计图分阶段铺设。每阶段先对图纸清单，再检查树干、枝叶和水流有没有放到正确位置。剧情要求清水时，从湿地地下水源装取。最后按任务制作风之露，在树顶使用，再回港口准备返航。',
+        'Build the Deitree in stages. Check each blueprint’s list, then verify the trunk, canopy and water flow against the plan. When the story asks for clean water, collect it from the underground source in the wetlands. Make the Windbringer’s Dew at the end, use it at the top of the tree and return to port.'],
+    ],
+  },
+  'khrumbul-dun': {
+    source: 'https://www.neoseeker.com/dragon-quest-builders-2/faqs/3075038-walkthrough.html',
+    sections: [
+      ['修通矿道，先冶炼铜锭', 'Open the mine and smelt copper',
+        '跟矿工任务打通前段坑道，找到铜矿和煤炭。解锁熔炉后先做一座，每次放入 3 份铜矿石和 1 份煤炭，得到 5 块铜锭。前段剧情酒吧用得上铜锭，制作铜剑前先留出设计图所需的量。',
+        'Follow the miners through the opening tunnels to find copper and coal. Once unlocked, build a forge and turn three copper ore and one coal into five copper ingots. Reserve the ingots needed for the bar blueprint before crafting a sword.'],
+      ['铁矿与工房', 'Iron and the Smithy',
+        '继续跟矿工到铁矿采掘点。第一次拿到铁矿石后可开始冶炼铁锭。接到铁匠工房委托时，核对墙体要求，以及熔炉、收纳箱、挂袋和壶是否都在房间内。',
+        'Follow the miners to the iron dig site. Once you have collected iron ore, start smelting it. For the Smithy quest, check the wall requirements and make sure the forge, chest, hanging bag and pot are all inside.'],
+      ['银矿、回音笛与金矿', 'Silver, the Echo Flute and gold',
+        '银矿跟随矿坑里的剧情任务推进。拿到回音笛后，找金矿时从任务指向的西南坑道吹笛，再沿声音提示找矿脉。升级居民据点和完成酒吧设计图也会推进剧情，矿脉找齐后记得回镇检查任务。',
+        'Follow the mining quests to reach silver. After unlocking the Echo Flute, play it in the southwest tunnel indicated by the gold quest and follow its signal to the deposits. Return to town after finding them to check for settlement upgrades and remaining bar objectives.'],
+    ],
+  },
+};

@@ -7,7 +7,7 @@
   const paired = zhPath === '/' || /^\/(catalog|games|notes|news|updates|about|search)\/$/.test(zhPath) || /^\/(catalog|notes|news|updates)\/[^/]+\/$/.test(zhPath);
   const alternate = document.querySelector(`link[rel="alternate"][hreflang="${en ? 'zh-CN' : 'en'}"]`);
   const languageUrl = (alternate ? new URL(alternate.href).pathname : (en ? zhPath : '/en' + (paired ? zhPath : '/'))) + location.search + location.hash;
-  const sectionNames = {Walkthrough:'图文流程',Maps:'地图',Bosses:'Boss 攻略',Abilities:'能力',Collectibles:'收集',Systems:'系统',Spirits:'灵魂',Relics:'遗物',Equipment:'装备'};
+  const sectionNames = {Walkthrough:'图文流程',Maps:'地图',Bosses:'首领攻略',Abilities:'能力',Collectibles:'收集',Systems:'系统',Spirits:'灵魂',Relics:'遗物',Equipment:'装备',KARON:'嘉隆技能',Building:'建造'};
   // GTM is injected once by build-analytics.cjs for both main-site and Classic pages.
   const gameById = id => content.games.find(game => game.id === id);
   const formatDate = value => {
@@ -21,16 +21,16 @@
     return `<details class="language-menu"><summary aria-label="${tr('选择语言','Choose language')}"><span aria-hidden="true">◎</span> ${en?'English':'简体中文'} <span class="language-chevron" aria-hidden="true"></span></summary><div class="language-menu-options" role="group" aria-label="${tr('语言','Language')}"><a href="${en?languageUrl:self}" lang="zh-CN" hreflang="zh-CN"${en?'':' aria-current="page"'}>简体中文</a><a href="${en?self:languageUrl}" lang="en" hreflang="en"${en?' aria-current="page"':''}>English</a></div></details>`;
   }
   function header() {
-    return `<header class="site-header"><nav class="wrap"><a class="brand" href="${root}" aria-label="${tr('GAME NOTE 首页','GAME NOTE home')}"><i>✦</i>GAME<span>NOTE</span>.CC</a><div class="nav" id="site-menu" aria-label="${tr('主导航','Main navigation')}"><a href="${root}news/">${tr('动态','News')}</a><a href="${root}catalog/">${tr('图鉴','Catalog')}</a><a href="${root}games/">${tr('攻略','Guides')}</a><a href="${root}about/">${tr('关于','About')}</a><a href="${root}search/">${tr('搜索','Search')}</a></div>${languageSwitch()}<button class="menu-toggle" aria-controls="site-menu" aria-expanded="false" type="button">${tr('菜单','Menu')}</button></nav></header>`;
+    return `<header class="site-header"><nav class="wrap"><a class="brand" href="${root}" aria-label="${tr('GAME NOTE 首页','GAME NOTE home')}"><i>✦</i>GAME<span>NOTE</span>.CC</a><div class="nav" id="site-menu" aria-label="${tr('主导航','Main navigation')}"><a href="${root}news/">${tr('动态','News')}</a><a href="${root}catalog/">${tr('图鉴','Catalog')}</a><a href="${root}games/">${tr('攻略','Guides')}</a><a href="${root}search/">${tr('搜索','Search')}</a></div>${languageSwitch()}<button class="menu-toggle" aria-controls="site-menu" aria-expanded="false" type="button">${tr('菜单','Menu')}</button></nav></header>`;
   }
   function footer() {
-    return `<footer><div class="wrap footer"><div><b>GAME NOTE</b><p>${tr('从实际游玩出发，认真整理游戏攻略。','Guides made from actually playing the game.')}</p></div><div class="footer-links"><a href="${root}news/">${tr('动态','News')}</a><a href="${root}catalog/">${tr('图鉴','Catalog')}</a><a href="${root}games/">${tr('攻略','Guides')}</a><a href="${root}about/">${tr('关于','About')}</a><a href="/privacy.html">${tr('隐私','Privacy (Chinese)')}</a></div></div></footer>`;
+    return `<footer><div class="wrap footer"><div><b>GAME NOTE</b><p>${tr('从实际游玩出发，认真整理游戏攻略。','Guides made from actually playing the game.')}</p></div><div class="footer-links"><a href="${root}news/">${tr('动态','News')}</a><a href="${root}catalog/">${tr('图鉴','Catalog')}</a><a href="${root}games/">${tr('攻略','Guides')}</a><a href="${root}about/">${tr('关于','About')}</a><a href="/privacy.html">${tr('隐私','Privacy (Chinese)')}</a><a href="/cookies.html">${tr('Cookie 与数据','Cookies & data (Chinese)')}</a><a href="/contact.html">${tr('联系','Contact (Chinese)')}</a></div></div></footer>`;
   }
   function gameCard(game) {
-    const title = en ? game.title : game.titleZh;
+    const title = en ? game.title : (game.cardTitleZh || game.titleZh);
     const status = game.completionLabel?.[en ? 'en' : 'zh'] || (game.status === 'Complete' ? tr('已完成','Complete') : tr('整理中','In Progress'));
     const cover = game.cover ? `<img src="${game.cover}" alt="${title} ${tr('游戏宣传图','game artwork')}" loading="lazy">` : `<div class="game-cover game-cover--type"><span>GAME NOTE${game.theme === 'classic' ? ' CLASSIC' : ''}</span><strong>${title}</strong><small>${tr('攻略整理中','GUIDE IN PROGRESS')}</small></div>`;
-    return `<article class="game-card"><a class="game-cover-link" href="${game.guideUrl}" target="_blank" rel="noopener noreferrer">${cover}</a><div class="game-copy"><div class="card-topline"><span class="status ${game.status === 'Complete' ? 'status--complete' : ''}">${status}</span></div><h3><a href="${game.guideUrl}" target="_blank" rel="noopener noreferrer">${title}</a></h3><p>${game.description}</p><div class="section-tags">${game.sections.map(s => `<span>${en?s:sectionNames[s]||s}</span>`).join('')}</div><a class="text-link" href="${game.guideUrl}" target="_blank" rel="noopener noreferrer">${tr('打开攻略档案','Open guide')} <b>→</b></a></div></article>`;
+    return `<article class="game-card"><a class="game-cover-link" href="${game.guideUrl}" target="_blank" rel="noopener noreferrer">${cover}</a><div class="game-copy"><div class="card-topline"><span class="status ${game.status === 'Complete' ? 'status--complete' : ''}">${status}</span></div><h3><a href="${game.guideUrl}" target="_blank" rel="noopener noreferrer">${title}</a></h3><p>${(en?game.cardSummaryEn:game.cardSummaryZh)||game.description}</p><div class="section-tags">${game.sections.map(s => `<span>${en?s:sectionNames[s]||s}</span>`).join('')}</div><a class="text-link" href="${game.guideUrl}" target="_blank" rel="noopener noreferrer">${tr('打开攻略档案','Open guide')} <b>→</b></a></div></article>`;
   }
   function noteCard(note) {
     const game = note.game && gameById(note.game);

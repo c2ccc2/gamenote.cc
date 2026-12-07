@@ -108,7 +108,7 @@
     "status": "released",
     "year": "2026",
     "releaseDate": "2026-10-15",
-    "platform": "PC / PlayStation 5 / Xbox Series X|S",
+    "platform": "PC / PlayStation 5 / Xbox Series X|S / Nintendo Switch",
     "creator": "Konami / Evil Empire / Motion Twin",
     "cover": "/assets/catalog/castlevania-belmonts-curse.jpg",
     "summary": "以罗丝·贝尔蒙特为主角的 2D 探索动作游戏，故事发生在《德古拉的诅咒》之后。",
@@ -116,7 +116,7 @@
       "2D 探索",
       "动作战斗"
     ],
-    "source": "https://www.konami.com/games/eu/en/topics/19188/",
+    "source": "https://www.konami.com/games/eu/en/topics/19359/",
     "store": "https://store.steampowered.com/app/4231820/Castlevania_Belmonts_Curse/"
   },
   {
@@ -569,7 +569,7 @@
     "news": "/news/metroidvania-2026-video-watchlist/",
     "status": "released",
     "steamRelease": {
-      "checked": "2026-10-21",
+      "checked": "2026-12-06",
       "zh": "已发售：2026-09-22",
       "en": "Released: September 22, 2026",
       "nameNoteZh": "Steam 官方中文名：黯井微光",
@@ -597,7 +597,7 @@
     "status": "released",
     "news": "/news/metroidvania-2026-video-watchlist/",
     "steamRelease": {
-      "checked": "2026-10-21",
+      "checked": "2026-12-06",
       "zh": "已发售：2026-10-08",
       "en": "Released: October 8, 2026",
       "nameNoteZh": "Steam 官方中文名：银松镇",
@@ -625,7 +625,7 @@
     "status": "released",
     "news": "/news/metroidvania-2026-video-watchlist/",
     "steamRelease": {
-      "checked": "2026-10-21",
+      "checked": "2026-12-06",
       "zh": "已发售：2026-10-20",
       "en": "Released: October 20, 2026",
       "nameNoteZh": "本站暂译“姐妹之旅”；Steam 官方名称仍为 A Sister’s Journey，暂未确认官方中文名。",
@@ -656,7 +656,7 @@
     "status": "upcoming",
     "news": "/news/metroidvania-2026-video-watchlist/",
     "steamRelease": {
-      "checked": "2026-10-21",
+      "checked": "2026-12-06",
       "zh": "未发售；Steam 标注“即将宣布”，日期待公布",
       "en": "Not released; date to be announced",
       "nameNoteZh": "Steam 简体中文商店仍使用英文名；暂未确认官方中文名。",
@@ -683,7 +683,7 @@
     "status": "released",
     "news": "/news/metroidvania-2026-video-watchlist/",
     "steamRelease": {
-      "checked": "2026-10-21",
+      "checked": "2026-12-06",
       "zh": "已发售：2026-06-19",
       "en": "Released: June 19, 2026",
       "nameNoteZh": "Steam 简体中文商店仍使用英文名；暂未确认官方中文名。",
@@ -711,9 +711,9 @@
     "status": "upcoming",
     "news": "/news/metroidvania-2026-video-watchlist/",
     "steamRelease": {
-      "checked": "2026-10-21",
-      "zh": "未发售；Steam 标注“即将推出”，日期待公布",
-      "en": "Not released; coming soon, no date announced",
+      "checked": "2026-12-06",
+      "zh": "未发售，日期待公布。Steam 提供试玩版。",
+      "en": "Not released. Release date pending. A Steam demo is available.",
       "nameNoteZh": "Steam 简体中文商店仍使用英文名；暂未确认官方中文名。",
       "nameNoteEn": "Steam’s Simplified Chinese store still uses the English title; no official Chinese title confirmed.",
       "source": "https://store.steampowered.com/app/1717730/?l=schinese"
@@ -738,9 +738,9 @@
     "status": "upcoming",
     "news": "/news/metroidvania-2026-video-watchlist/",
     "steamRelease": {
-      "checked": "2026-10-21",
-      "zh": "未发售；Steam 标注“即将推出”，日期待公布",
-      "en": "Not released; coming soon, no date announced",
+      "checked": "2026-12-06",
+      "zh": "未发售，日期待公布。Steam 提供试玩版。",
+      "en": "Not released. Release date pending. A Steam demo is available.",
       "nameNoteZh": "Steam 简体中文商店仍使用英文名；暂未确认官方中文名。",
       "nameNoteEn": "Steam’s Simplified Chinese store still uses the English title; no official Chinese title confirmed.",
       "source": "https://store.steampowered.com/app/3033190/?l=schinese"
@@ -765,9 +765,9 @@
     "status": "upcoming",
     "news": "/news/metroidvania-2026-video-watchlist/",
     "steamRelease": {
-      "checked": "2026-10-21",
-      "zh": "未发售；Steam 标注“即将宣布”，日期待公布",
-      "en": "Not released; date to be announced",
+      "checked": "2026-12-06",
+      "zh": "未发售，日期待公布。Steam 提供试玩版。",
+      "en": "Not released. Release date pending. A Steam demo is available.",
       "nameNoteZh": "Steam 官方中文名：米拉与灯灵传奇",
       "nameNoteEn": "Official Simplified Chinese title: 米拉与灯灵传奇",
       "source": "https://store.steampowered.com/app/1927360/?l=schinese"
@@ -792,9 +792,9 @@
     "status": "upcoming",
     "news": "/news/metroidvania-2026-video-watchlist/",
     "steamRelease": {
-      "checked": "2026-10-21",
-      "zh": "未发售；Steam 标注“即将推出”，日期待公布",
-      "en": "Not released; coming soon, no date announced",
+      "checked": "2026-12-06",
+      "zh": "未发售，日期待公布。Steam 提供试玩版。",
+      "en": "Not released. Release date pending. A Steam demo is available.",
       "nameNoteZh": "Steam 官方中文名：赛博战魂",
       "nameNoteEn": "Official Simplified Chinese title: 赛博战魂",
       "source": "https://store.steampowered.com/app/2190700/?l=schinese"
@@ -819,7 +819,7 @@
     "status": "released",
     "news": "/news/metroidvania-2026-video-watchlist/",
     "steamRelease": {
-      "checked": "2026-10-21",
+      "checked": "2026-12-06",
       "zh": "已发售：2026-08-27",
       "en": "Released: August 27, 2026",
       "nameNoteZh": "Steam 简体中文商店仍使用英文名；暂未确认官方中文名。",
@@ -934,7 +934,7 @@
     "creator": "KEIZO / WhisperGames",
     "cover": "/assets/catalog/astlibra-revision.jpg",
     "guide": "/games/astlibra-revision/",
-    "guideEn": "/games/astlibra-revision/",
+    "guideEn": "/en/games/astlibra-revision/",
     "summary": "与会说话的鸟伙伴 Karon 一同穿越时间与命运，以横版战斗推进章节，探索世界，通过装备熟练、成长与技能搭配强化角色。",
     "features": [
       "横版动作 RPG",
@@ -1015,7 +1015,7 @@
     "store": "https://store.steampowered.com/app/4115450/",
     "status": "released",
     "steamRelease": {
-      "checked": "2026-11-04",
+      "checked": "2026-12-06",
       "zh": "已发售：2026-10-29（北京时间）",
       "en": "Released October 29, 2026 (Beijing time)",
       "nameNoteZh": "Steam 官方中文名：影之刃零",
@@ -1047,5 +1047,56 @@
     "source": "https://ska-studios.com/games/salt-and-sanctuary/",
     "store": "https://store.steampowered.com/app/283640/",
     "status": "released"
+  },
+  {
+    "slug": "dragon-quest-builders",
+    "name": "勇者斗恶龙 创世小玩家 阿雷夫加尔德复兴记",
+    "nameEn": "Dragon Quest Builders",
+    "category": "building-combat",
+    "series": "dragon-quest-builders",
+    "difficulty": "medium",
+    "status": "released",
+    "year": "2016",
+    "platform": "PC / PS4 / PS3 / PS Vita / Nintendo Switch / iOS / Android",
+    "creator": "Square Enix",
+    "cover": "/assets/catalog/dragon-quest-builders.jpg",
+    "summary": "在阿雷夫加尔德采集材料、制作工具、重建城镇，并带着自己打造的装备迎战怪物。",
+    "features": [
+      "方块建造",
+      "城镇重建",
+      "单人剧情"
+    ],
+    "source": "https://store.steampowered.com/app/2436570/?l=schinese",
+    "store": "https://store.steampowered.com/app/2436570/",
+    "releaseDateZh": "Steam 版 2024-02-13",
+    "releaseDateEn": "Steam edition 2024-02-13",
+    "releaseChecked": "2026-12-06"
+  },
+  {
+    "slug": "dragon-quest-builders-2",
+    "guide": "/games/dragon-quest-builders-2/",
+    "guideEn": "/en/games/dragon-quest-builders-2/",
+    "name": "勇者斗恶龙 创世小玩家2 破坏神席德与空荡岛",
+    "nameEn": "Dragon Quest Builders 2",
+    "category": "building-combat",
+    "series": "dragon-quest-builders",
+    "difficulty": "accessible",
+    "status": "released",
+    "year": "2018",
+    "platform": "PC / PS4 / Nintendo Switch / Xbox One",
+    "creator": "Square Enix / KOEI TECMO GAMES",
+    "cover": "/assets/catalog/dragon-quest-builders-2.jpg",
+    "summary": "和席德前往不同岛屿，学习耕种、采矿和建造，再回到空荡岛发展自己的据点。",
+    "features": [
+      "方块建造",
+      "种田与采矿",
+      "单人剧情",
+      "在线合作"
+    ],
+    "source": "https://store.steampowered.com/app/1072420/?l=schinese",
+    "store": "https://store.steampowered.com/app/1072420/",
+    "releaseDateZh": "Steam 版 2019-12-10",
+    "releaseDateEn": "Steam edition 2019-12-10",
+    "releaseChecked": "2026-12-06"
   }
 ]

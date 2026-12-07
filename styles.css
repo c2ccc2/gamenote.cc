@@ -30,3 +30,30 @@ body:not([data-theme="classic"])>footer,.site-footer{margin-top:var(--section-ga
 @media(max-width:680px){:root{--page-gutter:18px;--section-gap:42px}.site-header nav,body:not([data-theme="classic"])>header nav{min-height:64px;gap:12px}.brand{font-size:14px}.menu-toggle{display:block}.site-header .nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fffaf0;border:1px solid var(--line);padding:12px;flex-direction:column;align-items:stretch;gap:0;white-space:normal}.site-header .nav.is-open{display:flex}.site-header .nav a{padding:9px 12px}.hero{padding:48px 0}.hero h1{font-size:36px}.lead{font-size:16px}.section-head{display:block}.section-head>p{margin-top:14px;font-size:14px}.section-head h2{font-size:28px}.archive-grid,.note-grid,.game-page-hero,.start-grid,.values{grid-template-columns:minmax(0,1fr)}.game-copy{padding:22px}.update-item{grid-template-columns:1fr auto;gap:5px 12px;padding:16px 0}.update-item>div{grid-column:1/-1;grid-row:2}.update-type{grid-column:2;grid-row:1}.note-card:first-child h3{font-size:25px}.note-card h3{font-size:22px}.footer{flex-direction:column;align-items:start;gap:18px}.search-box input{flex-basis:100%}}
 
 body[data-static-page] > [data-site-header],body[data-static-page] > [data-site-footer]{display:contents}
+
+/* Homepage section descriptions use the available desktop width. */
+@media(min-width:1200px){.home-section-head{flex-wrap:wrap}.home-section-head>p{max-width:none;white-space:nowrap}.home-section-head>div{flex-shrink:0}}
+
+/* Keep shared chrome stable when navigating between short and long pages. */
+html{scrollbar-gutter:stable}
+@supports not (scrollbar-gutter:stable){html{overflow-y:scroll}}
+[data-site-header]>.site-header>.wrap{width:calc(100% - var(--page-gutter)*2);max-width:var(--site-max-width);margin-inline:auto}
+[data-site-footer]>footer{margin-top:var(--section-gap);background:var(--night);color:#b9c4e2;padding:32px 0}
+
+.archive-grid .game-copy h3{font-size:clamp(17px,1.65vw,22px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.archive-grid .game-copy>p:not(.game-title-zh){min-height:3.5em;line-height:1.75;margin-bottom:8px}
+.archive-grid .section-tags{min-height:2.8em;align-content:flex-start;margin:8px 0 0;padding-top:10px}
+
+.archive-grid .game-copy{padding:20px 24px}
+.archive-grid .game-copy h3{margin-top:12px}
+.archive-grid .game-copy .text-link{padding-top:12px}
+@media(max-width:680px){.archive-grid .game-copy{padding:18px 20px}.archive-grid .game-copy>p:not(.game-title-zh),.archive-grid .section-tags{min-height:0}}
+
+/* Place guide status beside the section labels instead of above the title. */
+.archive-grid .game-copy{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:10px;align-content:start}
+.archive-grid .game-copy h3{grid-column:1/-1;grid-row:1;margin-top:0}
+.archive-grid .game-copy>p{grid-column:1/-1;grid-row:2}
+.archive-grid .game-copy .section-tags{grid-column:1;grid-row:3}
+.archive-grid .game-copy .card-topline{grid-column:2;grid-row:3;align-self:start;justify-self:end;margin-top:8px;padding-top:10px;border-top:1px solid var(--line)}
+.archive-grid .game-copy .card-topline .status{white-space:nowrap}
+.archive-grid .game-copy .text-link{grid-column:1/-1;grid-row:4;margin-top:0}

@@ -1,5 +1,6 @@
 const fs = require('node:fs');
 const path = require('node:path');
+const classicLanguage = require('./lib/classic-language.cjs');
 const {escape} = require('../assets/routes.js');
 const {markers: inventoryMarkers} = require('../content/games/salt-and-sanctuary/map-upstream-markers.json');
 const {locale: inventoryLocales} = require('../content/games/salt-and-sanctuary/map-markers.json');
@@ -30,8 +31,8 @@ const walkthroughChapters = [
 
 const pages = [
   ['','盐与避难所攻略','Salt and Sanctuary guide',
-    [['开荒顺序','从颤抖海岸建立第一个避难所，穿过腐烂盛宴，击败浸湿骑士后再进入微笑村庄一带。打首领前先找最近的避难所，见到能从另一侧打开的门或梯子就顺路解锁。遇到现阶段无法通过的平台，记下位置等取得对应能力再回来。'],['第一次玩先查什么','开荒路线包含浸湿骑士与微笑王后的实战建议。避难所与配装页说明如何选服务、花盐和规划技能树。']],
-    [['Early priorities','Start near the Village of Smiles and get comfortable with stamina, dodging and recovering salt before pushing toward the Watching Woods. Find the nearest sanctuary and open shortcuts before attempting bosses. Mark inaccessible platforms for later.']]],
+    [['开荒顺序','从颤抖海岸建立第一个避难所，穿过腐烂盛宴，击败浸湿骑士后再进入微笑村庄一带。打首领前先找最近的避难所，见到能从另一侧打开的门或梯子就顺路解锁。遇到现阶段无法通过的平台，记下位置等取得对应能力再回来。']],
+    [['Early priorities','Claim your first sanctuary at the Shivering Shore, cross the Festering Banquet, and defeat the Sodden Knight before heading toward the Village of Smiles. Find the nearest sanctuary and open shortcuts before attempting bosses. Mark inaccessible platforms for later.']]],
   ['walkthrough','主线流程','Main walkthrough',[],[]],
   ['systems','避难所与配装','Sanctuaries and builds',
     [['避难所服务','空避难所可以献上信仰圣物建立据点。想在新区域补给，优先考虑商人和铁匠；要方便回访，再布置向导。准备改变信仰前，先确认常用的补给据点属于哪个信仰。'],['技能树与主武器','先定主武器，检查武器类别和技能阶级要求，再用升级获得的黑珍珠朝对应路线点。还在试手感时，优先强化一把稳定使用的武器，避免把前期资源分给多个流派。'],['带盐探索','带大量盐时，先回避难所升级或开捷径。死亡后沿熟悉路线找回盐，取回前避免再死。']],
@@ -1204,13 +1205,13 @@ const consumableGroups = [
 const consumableNames = new Set(consumableGroups.flatMap(([, , items]) => items.map(([, name]) => name)));
 const consumableValues = {
   'Throwing Dagger': ['基础斩击 5，实伤受敌方斩击抗性影响。', '5 base slash damage before enemy mitigation.'],
-  Grenado: ['爆炸伤害数值待核实。', 'Explosion damage unverified.'],
-  'Birian Firepot': ['火焰伤害数值待核实。', 'Fire damage unverified.'],
-  Forestfang: ['伤害和毒累积量待核实。', 'Damage and poison buildup unverified.'],
-  Lightvessel: ['神圣伤害数值待核实。', 'Holy damage unverified.'],
+  Grenado: ['投出后延迟爆炸。命中敌人时也要等引信燃尽，可提前投向敌人的移动路线。', 'Explodes after a delay, even if it strikes an enemy. Aim ahead of moving targets.'],
+  'Birian Firepot': ['碰到敌人或障碍物即破裂，对落点附近造成火焰伤害。', 'Breaks on contact with an enemy or obstacle, dealing fire damage in a small area around the impact.'],
+  Forestfang: ['命中时累积毒素。可连续命中同一目标，直到触发中毒。', 'Builds up poison on hit. Land successive throws on the same target to trigger poisoning.'],
+  Lightvessel: ['碰到敌人或障碍物时破裂，在小范围内造成多段神圣伤害。', 'Breaks on contact with an enemy or obstacle and deals multiple hits of holy damage in a small area.'],
   'Red Shard': ['10 秒内回复最大生命值的 20%。', 'Restores 20% of maximum HP over 10 seconds.'],
   Antidote: ['一次解除当前中毒。', 'One dose clears current poisoning.'],
-  Torch: ['每支有独立燃烧时间，收起后保留剩余时间。具体时长待核实。', 'Each torch has a limited burn time, preserved when put away. Exact duration unverified.'],
+  Torch: ['点燃时消耗耐久，剩余量显示在屏幕左下角。收起会暂停消耗，下次点燃时继续使用同一支。', 'A lit torch consumes durability, shown in the lower-left HUD. Putting it away pauses consumption and preserves the remaining fuel.'],
   'Bell of Return': ['每次消耗 1 个，返回最近的圣所或圣坛。', 'Consumes one bell to return to the last sanctuary or shrine.'],
   'Calling Horn': ['每次消耗 1 个，传送到选定的圣所。', 'Consumes one horn to travel to the selected sanctuary.'],
   Warhorn: ['持续 30 秒。增强模式还提升 50% 韧性。', 'Lasts 30 seconds. Enhanced mode also grants +50% poise.'],
@@ -1614,9 +1615,23 @@ pages.push(
     ]],
 );
 
+pages.push([
+  'exit-black-box', '黑框问题解决', 'Black box after quitting',
+  [
+    ['为什么退出后会留下黑框', '如果关闭游戏后桌面仍有一块黑色矩形，先检查游戏进程是否已经退出。进程已经结束时，可以从全屏切回桌面时的显示异常、游戏内覆盖层和显卡驱动这几个方向排查。仅凭黑框无法确定具体原因。'],
+    ['清除已经出现的黑框', '<ol><li>按 <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Esc</kbd> 打开任务管理器，检查 <code>salt.exe</code> 是否还在。确认已保存进度且游戏卡在退出时，再结束该任务。</li><li>如果进程已退出而黑框仍在，按 <kbd>Win</kbd> + <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>B</kbd> 尝试重置图形驱动。屏幕可能短暂闪烁。</li></ol><p><a href="https://support.microsoft.com/en-us/windows/hardware/display-graphics/troubleshooting-blank-screens-in-windows">Microsoft 的 Windows 黑屏排查指南</a></p>'],
+    ['减少再次出现', '<ol><li>在游戏设置里切换到窗口模式，再正常退出一次。如果黑框只在全屏时出现，可继续用窗口模式，或右键 <code>salt.exe</code>，在「属性 → 兼容性」勾选「禁用全屏优化」后复测。</li><li>如果仍会出现，逐个关闭 Steam、Discord 或 NVIDIA 的游戏内覆盖层，每次改一项再测试。</li><li>如果问题始于显卡驱动更新，可回退到此前正常的版本。如果驱动较旧，可尝试更新并复测。</li></ol>'],
+  ],
+  [
+    ['Why a black box can remain', 'If a black rectangle stays on the desktop after quitting, first check whether the game process has exited. If it has, test whether the issue is related to the fullscreen transition, an in-game overlay, or the graphics driver. The symptom alone cannot identify the cause.'],
+    ['Clear a black box already on screen', '<ol><li>Press <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Esc</kbd> to open Task Manager and check for <code>salt.exe</code>. End the task if the game is stuck exiting and your progress is saved.</li><li>If the process has exited and the box remains, try <kbd>Win</kbd> + <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>B</kbd> to reset the graphics driver. The screen may briefly flicker.</li></ol><p><a href="https://support.microsoft.com/en-us/windows/hardware/display-graphics/troubleshooting-blank-screens-in-windows">Microsoft’s Windows blank screen troubleshooting guide</a></p>'],
+    ['Prevent it from recurring', '<ol><li>Switch to windowed mode in the game settings and quit normally to test. If the issue only occurs in fullscreen, keep using windowed mode or right-click <code>salt.exe</code>, open Properties → Compatibility, select Disable fullscreen optimizations, and test again.</li><li>If it still happens, disable Steam, Discord, or NVIDIA in-game overlays one at a time and retest.</li><li>If the issue started after a graphics driver update, try rolling back to the previous working version. If the driver is old, try updating it and retest.</li></ol>'],
+  ],
+]);
+
 const groups = [
   ['主线','Walkthrough',['walkthrough','map','interactive-map']],
-  ['介绍','Introduction',['classes','combat-intro','leveling','brands','magic-list','prayer-list']],
+  ['介绍','Introduction',['classes','combat-intro','leveling','brands','magic-list','prayer-list','exit-black-box']],
   ['支线','Side quests',['side-quests', ...questPages]],
   ['装备','Equipment',['equipment','weapon-list','equipment-list','shield-list','ring-list','charm-list','item-list','consumables','weapons','weapon-buffs']],
   ['教派','Creeds',['creeds', ...creedPages]],
@@ -1643,7 +1658,7 @@ for (const en of [false,true]) {
   const catalog = `${prefix}/catalog/${slug}/`;
   const directoryLabel = en ? 'Guide directory' : '攻略目录';
   const pageTitle = key => pages.find(([id])=>id===key)[en?2:1];
-  const styles = ['styles.css', ...['classic','classic-menu','khazan','astlibra','salt-guide'].map(file=>'assets/'+file+'.css')].map(file=>`<link rel="stylesheet" href="/${file}">`).join('');
+  const styles = ['styles.css', ...['classic','classic-menu','classic-language','khazan','astlibra','salt-guide'].map(file=>'assets/'+file+'.css')].map(file=>`<link rel="stylesheet" href="/${file}">`).join('');
   for (const [section, zhTitle, enTitle, zhBody, enBody] of pages) {
     const title = en ? enTitle : zhTitle;
     const route = base + (section ? section+'/' : '');
@@ -1679,16 +1694,43 @@ for (const en of [false,true]) {
           : `<section class="classic-nav-group"><div class="classic-nav-group-heading"><h2>${en?english:zh}</h2><button class="classic-group-toggle" type="button" aria-expanded="true" aria-controls="salt-menu-${keys[0].split('/')[0]}" aria-label="${en?'Collapse ':'收起'}${en?english:zh}">−</button></div><div class="classic-nav-group-items" id="salt-menu-${keys[0].split('/')[0]}">${keys.map(key=>`<a href="${base+key}/"${key==='interactive-map'?' target="_blank" rel="noopener noreferrer"':''}${section===key?' aria-current="page"':''}>${pageTitle(key)}</a>`).join('')}</div></section>`).join('')}
       </nav></details>
     </aside>`;
-    const hero = home ? `<section class="astlibra-hero salt-hero" aria-labelledby="salt-title">
-      <img class="astlibra-hero-scene" src="${cover}" alt="" width="460" height="215" fetchpriority="high">
-      <div class="astlibra-hero-copy">
-        <p class="astlibra-hero-edition">${en?'GAME NOTE CLASSIC':'Salt and Sanctuary'}</p>
+    const hero = home ? `<section class="salt-hero" aria-labelledby="salt-title">
+      <div class="salt-hero-copy">
         <h1 id="salt-title">${name}</h1>
-        <p class="astlibra-hero-tagline">${en?'Route, boss and sanctuary guide':'主线路线、首领与避难所攻略'}</p>
-        <div class="astlibra-hero-actions">${link('walkthrough',en?'Start the walkthrough →':'从海岸开始 →')}${link('brands',en?'Find brands →':'查烙印与能力 →')}</div>
+        <p>${en?'Follow the island route and look up boss weaknesses, equipment and NPC quests as you go.':'沿岛屿路线推进，随时查首领弱点、装备获取和 NPC 支线。'}</p>
+        <div class="salt-home-actions">${link('walkthrough',en?'Start the walkthrough':'开始主线攻略')}${link('interactive-map',en?'Interactive map ↗':'交互式地图 ↗')}</div>
       </div>
+      <img src="${cover}" alt="" width="460" height="215" fetchpriority="high">
     </section>` : '';
-    const directory = home ? `<section class="salt-guide-library"><h2>${directoryLabel}</h2><div class="salt-guide-nav">${groups.map(([zh,english,keys])=>`<section><h3>${en?english:zh}</h3><ul>${keys.map(key=>'<li>'+link(key,pageTitle(key))+'</li>').join('')}</ul></section>`).join('')}</div></section>` : '';
+    const homeTopics = [
+      ['介绍', 'Getting started', '职业选择、战斗方式、升级与探索能力。', 'Classes, combat styles, leveling and exploration abilities.', ['classes', 'combat-intro', 'leveling', 'brands', 'magic-list', 'prayer-list']],
+      ['装备', 'Equipment', '查武器伤害、装备抗性、获取方式和质变配方。', 'Compare weapon damage, armor defenses, item locations and transmutation recipes.', ['weapon-list', 'equipment-list', 'shield-list', 'weapons', 'weapon-buffs']],
+      ['教派', 'Creeds', '查入教地点、虔诚奖励和特色售卖。', 'Find joining locations, devotion rewards and exclusive stock.', ['creeds']],
+      ['支线', 'Side quests', '按 NPC 查看出现地点、对话条件和奖励。', 'Find each NPC’s stops, dialogue requirements and rewards.', ['side-quests']],
+      ['首领', 'Bosses', '按地图顺序查弱点、抗性与打法。', 'Look up weaknesses, defenses and strategies in map order.', ['bosses']],
+    ];
+    const directory = home ? `<section class="salt-home-game" aria-labelledby="salt-game-heading">
+      <h2 id="salt-game-heading">${en ? 'About the game' : '游戏介绍'}</h2>
+      <p>${en ? 'After a shipwreck, you wash up on a cursed island. Explore winding routes through ruined strongholds and caverns, find sanctuaries to rest at, and unlock brands that let you reach places you passed earlier. Combat rewards watching enemy patterns and managing stamina, while the skill tree supports melee, ranged weapons, magic and prayers.' : '海难后，你漂流到一座受诅咒的岛屿。从海岸一路探索城堡与洞穴，在避难所休整，取得烙印后再回头探索先前到不了的地方。战斗讲究观察敌人的出招和分配耐力，技能树支持近战、远程、魔法与祈祷等不同玩法。'}</p>
+      <dl class="salt-home-facts">
+        <div><dt>${en ? 'Developer' : '开发商'}</dt><dd>Ska Studios</dd></div>
+        <div><dt>${en ? 'Genre' : '类型'}</dt><dd>${en ? '2D action RPG' : '横版动作角色扮演'}</dd></div>
+        <div><dt>${en ? 'Steam release' : 'Steam 发售日期'}</dt><dd><time datetime="2016-05-17">${en ? 'May 17, 2016' : '2016 年 5 月 17 日'}</time></dd></div>
+        <div><dt>${en ? 'Play modes' : '游玩方式'}</dt><dd>${en ? 'Solo or local co-op' : '单人或本地合作'}</dd></div>
+      </dl>
+      <div class="salt-home-links">
+        <a href="https://store.steampowered.com/app/283640/Salt_and_Sanctuary/?l=${en ? 'english' : 'schinese'}" target="_blank" rel="noopener noreferrer">${en ? 'Steam store ↗' : 'Steam 商店 ↗'}</a>
+        <a href="${official}" target="_blank" rel="noopener noreferrer">${en ? 'Official game page ↗' : '游戏官网 ↗'}</a>
+        <a href="${catalog}">${en ? 'Game profile' : '本站游戏图鉴'}</a>
+      </div>
+    </section><section class="salt-guide-library"><h2>${directoryLabel}</h2>
+      <div class="salt-home-directory">
+        <section class="salt-home-map"><div><h3>${en?'Island map':'岛屿地图'}</h3>
+          <p>${en?'See how the island’s 23 regions connect, or search for a boss or item on the interactive map.':'总览全岛 23 个区域。找首领、道具或避难所时，可以在交互式地图里搜索。'}</p>
+          <div class="salt-home-links">${link('map',en?'View island overview':'查看全岛地图')}${link('interactive-map',en?'Open interactive map ↗':'打开交互式地图 ↗')}</div>
+        </div><img src="/assets/salt-island-overview.jpg" alt="" width="1920" height="960" loading="lazy"></section>
+        ${homeTopics.map(([zh, english, zhDescription, enDescription, keys]) => `<section><h3>${en ? english : zh}</h3><p>${en ? enDescription : zhDescription}</p><div class="salt-home-links">${keys.map(key => link(key, key === 'bosses' ? (en ? 'Boss index' : '首领索引') : pageTitle(key))).join('')}</div></section>`).join('')}
+      </div></section>` : '';
     const mapUrl = 'https://kaszub09.github.io/SSMap/';
     const mapPanel = section==='interactive-map' ? `<section aria-label="${en?'Interactive island map':'岛屿交互地图'}"><div class="ssmap-root" data-ssmap="${en?'en':'zh'}">
       <div class="ssmap-panel" data-ssmap-panel>
@@ -1718,7 +1760,7 @@ for (const en of [false,true]) {
     const html = `<!doctype html><html lang="${en?'en':'zh-CN'}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${title} | GAME NOTE</title><meta name="description" content="${(en?enBody:zhBody)[0]?.[1] ?? escape(en ? `Salt and Sanctuary ${title.toLowerCase()} with interactive map locations.` : `盐与避难所${title}，点击条目查看地图位置。`)}"><link rel="canonical" href="${alt(prefix)}"><link rel="alternate" hreflang="zh-CN" href="${alt('')}"><link rel="alternate" hreflang="en" href="${alt('/en')}">${styles}${mapAssets}<script src="/assets/classic.js" defer></script></head>
       <body data-theme="classic" class="khazan-classic salt-guide${home?' astlibra-home':''}${section==='map'?' salt-map-page':''}">
       <a class="classic-skip" href="#main">${en?'Skip to content':'跳到正文'}</a><div class="classic-shell khazan-classic-shell">${sidebar}
-      <main class="classic-main" id="main"><nav class="salt-guide-language" aria-label="${en?'Language':'语言'}"><a href="${suffix}" hreflang="zh-CN"${en?'':' aria-current="page"'}>简体中文</a> · <a href="/en${suffix}" hreflang="en"${en?' aria-current="page"':''}>English</a></nav>
+      <main class="classic-main" id="main">${classicLanguage(suffix, en)}
       ${home?'':`<header><h1>${title}</h1></header>`}
       <article class="khazan-classic-content" data-pagefind-body>${hero}${directory}${staticMap}${intro}${section==='weapon-buffs'?`<p>${link('creeds',en?'Creed rewards':'教派奖励')} · ${link('equipment',en?'Equipment and combat':'武器与战斗机制')} · <a href="https://sites.google.com/prod/view/saltandsanctuarywiki/items/consumable-items">${en?'Consumable reference':'消耗品资料'}</a></p>`:''}${renderBossDetail(section,en)}${section==='side-routes'?`<p>${link('walkthrough',pageTitle('walkthrough'))} · ${link('creeds',en?'Creeds':'教派加入条件')} · ${link('interactive-map',en?'Interactive map':'交互式地图')} · <a href="https://sites.google.com/view/saltandsanctuarywiki/guides/suggested-route">${en?'Suggested route reference':'支路资料'} </a></p>`:''}${section.startsWith('bosses/')?`<p><a href="https://sites.google.com/view/saltandsanctuarywiki/bestiary/bosses${additionalBosses.some(([id])=>'bosses/'+id===section && id!=='the-forgotten-king')?'':'/'+section.split('/')[1]}">${en?'Defense data reference':'防御数值参考'}</a></p>`:''}${section==='equipment'?`<p><a href="https://sites.google.com/view/saltandsanctuarywiki/character-info/player-mechanics">${en?'Equip load reference':'负重与翻滚参考'}</a></p>`:''}${section==='creeds'?`<p><a href="https://sites.google.com/prod/view/saltandsanctuarywiki/world-info/creeds">${en?'Devotion and rewards reference':'虔诚度与奖励参考'}</a></p>`:''}</article>
       <footer class="classic-footer">${link('',en?'Guide home':'攻略首页')} · <a href="${catalog}">${en?'Game profile':'游戏图鉴'}</a> · <a href="${official}">${en?'Developer overview':'开发商资料'}</a> · <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3741131352">${en?'Route reference':'路线参考'}</a></footer></main></div></body></html>`;
@@ -1756,7 +1798,7 @@ for (const en of [false,true]) {
   const bossHtml = `<!doctype html><html lang="${en?'en':'zh-CN'}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${boss.title} | GAME NOTE</title><meta name="description" content="${boss.lead}"><link rel="canonical" href="${bossAlt(prefix)}"><link rel="alternate" hreflang="zh-CN" href="${bossAlt('')}"><link rel="alternate" hreflang="en" href="${bossAlt('/en')}">${styles}<script src="/assets/classic.js" defer></script></head>
       <body data-theme="classic" class="khazan-classic salt-guide">
       <a class="classic-skip" href="#main">${en?'Skip to content':'跳到正文'}</a><div class="classic-shell khazan-classic-shell">${bossSidebar}
-      <main class="classic-main" id="main"><nav class="salt-guide-language" aria-label="${en?'Language':'语言'}"><a href="${bossSuffix}" hreflang="zh-CN"${en?'':' aria-current="page"'}>简体中文</a> · <a href="/en${bossSuffix}" hreflang="en"${en?' aria-current="page"':''}>English</a></nav>
+      <main class="classic-main" id="main">${classicLanguage(bossSuffix, en)}
       <header><h1>${boss.title}</h1></header>
       <article class="khazan-classic-content" data-pagefind-body><section><p>${boss.lead}</p><ul>${bossList}</ul></section>
       <nav aria-label="${en?'Boss pages':'首领页面'}">${boss.entries.map(([key,label])=>`<a href="${base}${key}/">${label}</a>`).join(' · ')}</nav></article>

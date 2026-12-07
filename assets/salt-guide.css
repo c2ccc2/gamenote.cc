@@ -1,7 +1,77 @@
-.salt-guide .salt-hero{min-height:340px}
-.salt-guide .salt-hero .astlibra-hero-scene{object-fit:contain;object-position:right center;opacity:.66}
-.salt-guide .salt-hero .astlibra-hero-actions{margin-top:24px}
-.salt-guide-language{text-align:right;font-size:.875rem;margin-block:.35rem}
+.salt-guide .salt-hero {
+  display:grid;
+  grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);
+  align-items:center;
+  gap:clamp(1rem,3vw,3rem);
+  padding:clamp(1.25rem,4vw,3.5rem);
+  border:1px solid #786b50;
+  background:#202522;
+  color:#e8e0ce;
+}
+.salt-guide .salt-hero h1 {
+  margin:0;
+  color:#fff3d7;
+  font-size:clamp(2rem,4vw,3.75rem);
+  line-height:1.12;
+}
+.salt-guide .salt-hero img,
+.salt-home-map img {
+  display:block;
+  width:100%;
+  height:auto;
+  border:1px solid #786b50;
+}
+.salt-home-actions,.salt-home-links {
+  display:flex;
+  flex-wrap:wrap;
+  gap:.5rem .9rem;
+}
+.salt-guide .salt-home-actions a {
+  padding:.45rem .8rem;
+  border:1px solid #b7a37f;
+  color:#fff3d7;
+}
+.salt-guide .salt-home-actions a:first-child {
+  background:#e8d4a5;
+  color:#272218;
+}
+.salt-home-directory {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));
+  gap:1rem;
+}
+.salt-home-directory>section {
+  min-width:0;
+  padding:1.2rem;
+  border:1px solid #d8cfb6;
+  border-top:3px solid #857350;
+  background:#f4f0e6;
+}
+.salt-home-directory h3 {margin-block:0 .4rem}
+.salt-home-directory p {margin-block:0 .85rem}
+.salt-home-game {
+  padding:clamp(1rem,3vw,2rem);
+  border:1px solid #d8cfb6;
+  border-top:3px solid #857350;
+  background:#f4f0e6;
+}
+.salt-home-game h2 {margin-block:0 .75rem}
+.salt-home-facts {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,10rem),1fr));
+  gap:.6rem;
+  margin-block:1rem;
+}
+.salt-home-facts>div {padding:.65rem .8rem;background:#eae3d4}
+.salt-home-facts dt {font-size:.85em;color:#514935}
+.salt-home-facts dd {margin:0;font-weight:600}
+.salt-home-map {
+  grid-column:1/-1;
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  align-items:center;
+  gap:1rem;
+}
 .salt-guide-library{margin-block:2rem}
 .salt-guide-nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:12px;margin:1rem 0}
 .salt-guide-nav a{display:block;border:1px solid #d8cfb6;padding:14px;color:#29443d;background:#f2eee3;text-decoration:none}
@@ -12,7 +82,9 @@
 [data-theme="classic"].salt-guide .classic-main>article{max-width:none}
 .salt-weapon-types{display:flex;flex-wrap:wrap;gap:.35rem .9rem}
 .salt-weapon-types a{max-width:100%;padding:.25rem .55rem;border:1px solid #d8cfb6;border-radius:.3rem;background:#f2eee3}
-@media(max-width:680px){.salt-guide .salt-hero{min-height:0}.salt-guide .salt-hero .astlibra-hero-copy{padding:26px}.salt-guide .salt-hero .astlibra-hero-scene{object-fit:cover;opacity:.34}}
+@media(max-width:680px){
+  .salt-guide .salt-hero,.salt-home-map{grid-template-columns:minmax(0,1fr)}
+}
 .salt-guide-nav>section{border:1px solid #d8cfb6;background:#f2eee3;padding:14px}.salt-guide-nav>section h3{margin:0 0 .5rem}.salt-guide-nav>section ul{margin:0;padding-left:1.25rem}.salt-guide-nav>section a{display:inline;padding:0;border:0;background:none;text-decoration:underline}
 .salt-map-frame{display:block;width:100%;height:clamp(380px,68vh,760px);border:1px solid #b8c6bd;background:#202827}
 /* The interactive map is self-hosted; keep the article column wide enough for the panel. */

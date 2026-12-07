@@ -8,7 +8,7 @@ window.GAMENOTE_CONTENT = {
       platforms: ['PC', 'Switch', 'PlayStation', 'Xbox'],
       genres: ['动作冒险', '类银河恶魔城'],
       sections: ['Walkthrough', 'Maps', 'Bosses', 'Abilities', 'Collectibles'],
-      lastUpdated: '2026-09-26', featured: true, order: 1
+      lastUpdated: '2026-09-26', featured: false, order: 1
     },
     {
       id: 'ender-lilies', slug: 'ender-lilies', title: 'ENDER LILIES', titleZh: '终焉之莉莉：骑士寂夜',
@@ -37,7 +37,7 @@ window.GAMENOTE_CONTENT = {
       platforms: ['PC', 'PlayStation 5', 'Xbox Series X|S'],
       genres: ['动作角色扮演', '类魂动作'],
       sections: ['Walkthrough', 'Bosses', 'Equipment', 'Collectibles', 'Systems'],
-      lastUpdated: '2026-10-22', featured: true, order: 4
+      lastUpdated: '2026-10-22', featured: false, order: 4
     },
     {
       id: 'astlibra-revision', slug: 'astlibra-revision', title: 'ASTLIBRA Revision', titleZh: '神之天平',
@@ -50,6 +50,7 @@ window.GAMENOTE_CONTENT = {
     }
     ,{id:'phantom-blade-zero',slug:'phantom-blade-zero',title:'Phantom Blade Zero',titleZh:'影之刃零',cover:'/assets/catalog/phantom-blade-zero.jpg',status:'Complete',type:'directory',guideUrl:'/games/phantom-blade-zero/',description:'图文攻略涵盖主线流程、支线任务、首领打法、兵器、重点收集和真结局路线。',sections:['Walkthrough','Bosses','Equipment','Collectibles','Systems'],lastUpdated:'2026-11-15',featured:true,order:6}
     ,{"id":"salt-and-sanctuary","slug":"salt-and-sanctuary","title":"Salt and Sanctuary","titleZh":"盐与避难所","cover":"/assets/catalog/salt-and-sanctuary.jpg","status":"in-progress","guideUrl":"/games/salt-and-sanctuary/","description":"从开荒路线、首领打法和避难所系统开始整理。","sections":["Walkthrough","Bosses","Systems"],"featured":true,"order":7}
+    ,{"id":"dragon-quest-builders-2","slug":"dragon-quest-builders-2","title":"Dragon Quest Builders 2","titleZh":"勇者斗恶龙 创世小玩家2 破坏神席德与空荡岛","cover":"/assets/catalog/dragon-quest-builders-2.jpg","status":"in-progress","guideUrl":"/games/dragon-quest-builders-2/","description":"按岛屿梳理主线流程，整理房间判定、设计图和居民工作的建造要点。","sections":["Walkthrough","Building"],"featured":true,"order":8}
   ],
   notes: [
     {"slug": "adding-astlibra-revision-guide", "title": "把《神之天平》的漫长旅程，整理成随手可查的攻略", "description": "新增《神之天平》攻略专题：让主线推进、回访收集与系统查询，各自有清楚的入口。", "date": "2026-10-21", "updatedAt": "2026-10-21", "category": "behind-the-guide", "categoryLabel": "Behind the Guide / Site Note", "game": "astlibra-revision", "featured": true},
@@ -75,6 +76,8 @@ window.GAMENOTE_CONTENT = {
     }
   ],
   updates: [
+{"slug":"guide-library-additions-retrospective-2026-12-06","date":"2026-12-06","game":null,"type":"Site","title":"攻略库收录补记：盐与避难所、影之刃零","relatedUrl":"/news/","description":"补记此前新增的《盐与避难所》《影之刃零》图鉴与攻略入口，动态栏目增加对应介绍，便于查找。","en":{"title":"Guide library additions: Salt and Sanctuary and Phantom Blade Zero","description":"Retrospective notes in News now introduce the catalog and guide entries for both games."}},
+    {"slug":"site-policies-contact-2026-12-06","date":"2026-12-06","game":null,"type":"Site","title":"站点说明更新：隐私、Cookie 与联系方式","relatedUrl":"/about.html","description":"新增 Cookie 与数据使用声明，补充隐私政策及公开联系邮箱，整理关于页面的项目介绍和站点说明入口。","details":[{"title":"隐私与数据说明","text":"新增独立 Cookie 与数据使用页面，说明统计标签、浏览器本地进度、广告相关数据和浏览器设置；同步补充隐私政策。","url":"/cookies.html"},{"title":"联系方式与关于本站","text":"联系页增加公开邮箱 zhangdc.hp@gmail.com，用于纠错、版权及隐私反馈；关于页简化项目介绍并增加相关说明入口。","url":"/contact.html"}],"en":{"title":"Site policies and contact information updated","description":"Added a Cookie and data-use statement, expanded the privacy policy, published a contact email and refined the About page.","details":[{"title":"Privacy and data use","text":"The new statement covers analytics tags, local collection progress, advertising-related data and browser settings.","url":"/cookies.html"},{"title":"Contact and About","text":"Published zhangdc.hp@gmail.com for corrections, copyright and privacy enquiries, and simplified the project introduction.","url":"/contact.html"}]}},
     {
       slug: 'well-dweller-walkthrough-follow-up-2026-11-17', date: '2026-11-17', game: 'an-jing-wei-guang', type: 'Site',
       title: '《黯井微光》攻略更新：后段路线图与收尾查漏',

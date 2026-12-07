@@ -399,5 +399,25 @@
     "replayStatus": "New Game Plus",
     "replay": "After clearing the game, replay the island in increasingly difficult cycles.",
     "replaySource": "https://ska-studios.com/games/salt-and-sanctuary/"
+  },
+  "dragon-quest-builders": {
+    "summary": "Gather materials, craft tools and rebuild towns across Alefgard, then use the gear you make to fight monsters.",
+    "review": "The story progresses in chapters. Residents request rooms and facilities, leaving the layout up to you once their requirements are met. Terra Incognita offers a separate space for free building.",
+    "fit": "Players who enjoy rebuilding towns through quests, gathering materials and fighting monsters.",
+    "caution": "The story moves between chapter maps. Finish any local building or collection goals you care about before moving on. Reference difficulty: moderate for the normal story. Building is approachable, but chapter bosses and settlement defense need preparation and attention to mechanics. This is an editorial estimate from walkthroughs and reviews, not a hands-on rating; optional challenges and version differences are excluded.",
+    "hours": "To be verified",
+    "hoursNote": "Time spent building outside the story depends on your goals.",
+    "replay": "Use the free-build mode to experiment with new layouts and structures.",
+    "replayStatus": "Free building"
+  },
+  "dragon-quest-builders-2": {
+    "summary": "Travel with Malroth to learn farming, mining and building, then return to the Isle of Awakening to grow your own settlement.",
+    "review": "Each story island gives you a different building project. Bring what you learn back to the Isle of Awakening to expand farms, rooms and facilities for residents.",
+    "fit": "Players who enjoy farming, planning settlements or building alongside friends.",
+    "caution": "Story progression is single-player. The Steam online sandbox supports up to four players. Reference difficulty: accessible for the normal story. Combat is comparatively simple and failure is forgiving; gathering, room requirements and finding the next objective are more likely to slow progress than precise combat inputs. This editorial estimate is based on published material, not hands-on testing, and does not rate complex free-build projects.",
+    "hours": "To be verified",
+    "hoursNote": "Time spent building outside the story depends on your goals.",
+    "replay": "After finishing the story you can continue expanding the Isle of Awakening with new layouts and building projects.",
+    "replayStatus": "Free building"
   }
 }

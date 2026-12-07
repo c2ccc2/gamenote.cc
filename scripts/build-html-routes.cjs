@@ -40,12 +40,13 @@ const rewrite = (value, route) => {
 };
 
 function renderChrome($, route) {
+ if($('script[src="/assets/content.js"]').length&&!$('script[src="/assets/guide-card-copy.js"]').length)$('script[src="/assets/site.js"]').before('<script src="/assets/guide-card-copy.js"></script>');
   if (!$('[data-site-header],[data-site-footer]').length) return;
   const en = $('html').attr('lang') === 'en';
   const prefix = en ? '/en' : '';
   const label = (zh, english) => en ? english : zh;
   const home = prefix + '/';
-  const nav = [['news','动态','News'],['catalog','图鉴','Catalog'],['games','攻略','Guides'],['about','关于','About'],['search','搜索','Search']]
+  const nav = [['news','动态','News'],['catalog','图鉴','Catalog'],['games','攻略','Guides'],['search','搜索','Search']]
     .map(([slug, zh, english]) => `<a href="${home}${slug}/">${label(zh, english)}</a>`);
   const other = $('link[hreflang="' + label('en', 'zh-CN') + '"]').attr('href') || label('/en/', '/');
   const language = $('<details class="language-menu"><summary><span aria-hidden="true">◎</span> <span class="language-label"></span> <span class="language-chevron" aria-hidden="true"></span></summary><div class="language-menu-options"><a lang="zh-CN" hreflang="zh-CN">简体中文</a><a lang="en" hreflang="en">English</a></div></details>');

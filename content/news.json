@@ -461,7 +461,8 @@
         }
       ],
       "experience": "体验平台：PC、移动端；两个版本均已通关。文中机制与数值为作者所玩版本的体验记录。",
-      "spoilers": "包含后期能力、Boss 与剧情结局讨论。"
+      "spoilers": "包含后期能力、Boss 与剧情结局讨论。",
+      "showContents": false
     },
     "en": {
       "title": "Prince of Persia: The Lost Crown review — impressive craft, constrained enjoyment",
@@ -556,8 +557,99 @@
         }
       ],
       "experience": "Played on PC and mobile; both versions completed. Mechanics and figures reflect the author’s experience with the versions played.",
-      "spoilers": "Discusses late-game abilities, bosses and the story ending."
+      "spoilers": "Discusses late-game abilities, bosses and the story ending.",
+      "showContents": false
     },
     "game": "prince-of-persia-the-lost-crown"
+  },
+  {
+    "slug": "salt-and-sanctuary-guide-library-note",
+    "type": "note",
+    "date": "2026-12-06",
+    "game": "salt-and-sanctuary",
+    "zh": {
+      "title": "图鉴与攻略库新增《盐与避难所》",
+      "summary": "《盐与避难所》已加入图鉴与攻略库，可按区域查流程、首领、装备与 NPC 支线。",
+      "body": [
+        "这是一篇补记，记录此前已加入本站的游戏与攻略入口；发布日期不是游戏发售日期，也不是全部内容的首次加入日期。",
+        "攻略首页设有全岛区域与地图入口，并按用途整理入门、装备、信仰、NPC 与首领资料。首次游玩可以从海岸路线开始；回访时按目标查找道具、避难所和能力门槛。"
+      ]
+    },
+    "en": {
+      "title": "Salt and Sanctuary: catalog and guide library additions",
+      "summary": "Salt and Sanctuary is in the catalog and guide library, with routes, bosses, equipment and NPC quests.",
+      "body": [
+        "This retrospective note records an existing addition to the site. Its publication date is not the game release date or the original date every guide entry was added.",
+        "The guide home links to area routes and maps, alongside introductory advice, equipment, creeds, NPCs and bosses. Start with the coast for a first playthrough, or look up items, sanctuaries and ability requirements on a return visit."
+      ]
+    }
+  },
+  {
+    "slug": "phantom-blade-zero-guide-library-note",
+    "type": "note",
+    "date": "2026-12-06",
+    "game": "phantom-blade-zero",
+    "zh": {
+      "title": "《影之刃零》攻略：从主线推进到支线回访",
+      "summary": "跟着区域流程往前走，卡关时查首领与兵器，回访时补支线和收集——《影之刃零》攻略已整理为六个查阅入口。",
+      "body": [
+        "《影之刃零》的攻略，既要说明下一步往哪里走，也要能在玩家停下来查一个首领、一把兵器时给出直接入口。这次整理将主线、支线、首领、兵器、收集和攻防分开归档，并保留它们与流程的联系。"
+      ],
+      "sections": [
+        {
+          "heading": "第一次游玩：从区域流程开始",
+          "paragraphs": [
+            "主线按悲泣溪谷、血色森林、陆家村、庞镇等区域展开，后续接到雪山、戏梦山庄与断魂山。流程中整理推进地标和沿途收集时机；如果只想知道接下来去哪里，可以先沿当前区域阅读，不必提前翻看后面的剧情。"
+          ]
+        },
+        {
+          "heading": "遇到卡关：分别查首领、兵器与攻防",
+          "paragraphs": [
+            "需要重新准备一场战斗时，可以从首领图鉴定位目标，再查看兵器与配装、攻防入门。这样不用为了找一场战斗的说明，在整段主线里反复翻页。"
+          ]
+        },
+        {
+          "heading": "准备回访：把支线与收集放在一起查",
+          "paragraphs": [
+            "支线按区域整理，并设置推进检查和跨区回访入口。补任务时先确认当前所处区域，再对照探索与收集栏目，减少来回跑图。涉及终局的内容建议留到推进至相应阶段后再阅读。"
+          ]
+        },
+        {
+          "heading": "从哪里进入",
+          "paragraphs": [
+            "下方「打开攻略」可直接进入专题首页，按当前需求选择栏目；关联游戏链接则进入图鉴，查看基本资料与相关资源。专题采用墨色与宣纸色的阅读界面，主要信息直接展开，方便边玩边查。"
+          ]
+        }
+      ],
+      "showContents": false
+    },
+    "en": {
+      "title": "Phantom Blade Zero guide: story routes and return visits",
+      "summary": "Follow area routes, look up bosses and weapons when stuck, and return for quests and collectibles through six guide sections.",
+      "body": [
+        "The guide separates story routes, side quests, bosses, weapons, collectibles and combat fundamentals, so a specific lookup does not require rereading the whole walkthrough."
+      ],
+      "sections": [
+        {
+          "heading": "Start with the area walkthrough",
+          "paragraphs": [
+            "The route moves through Weeping Creek Valley, Crimson Forest, Lu Village and Pangzhen, then onward to later regions including the Snow Mountains, Mirage Estate and Soulbreak Mountain. Read your current area first to avoid jumping ahead into story details."
+          ]
+        },
+        {
+          "heading": "Look up the problem you are facing",
+          "paragraphs": [
+            "Use the boss archive for a particular fight, then consult weapons and combat fundamentals for preparation. Side quests have area-based entries, progression checks and cross-region return visits; compare these with the collectibles section when retracing your steps."
+          ]
+        },
+        {
+          "heading": "Open the guide",
+          "paragraphs": [
+            "The Open guide link below takes you to the six-section hub. The related game link opens the catalog profile instead. The ink-and-paper interface keeps the main information visible for quick reference during play."
+          ]
+        }
+      ],
+      "showContents": false
+    }
   }
 ]

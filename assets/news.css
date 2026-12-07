@@ -1,4 +1,4 @@
-.news-shell{max-width:900px}
+.news-shell{max-width:var(--site-max-width)}
 .news-intro{padding:54px 0 28px}
 .news-intro h1{margin:9px 0;font-size:clamp(38px,5vw,60px);line-height:1.2}
 .news-intro .lead{max-width:720px;margin:0}
@@ -37,3 +37,17 @@
 @media(max-width:600px){.news-game-index ol{grid-template-columns:1fr}.news-game-section h2{font-size:23px}}
 
 .news-experience,.news-spoilers{font-size:.88rem;color:var(--soft,#666);line-height:1.7}.news-section-index{padding:1rem 1.4rem;margin:2rem 0;border-block:1px solid #e1ded6;background:#ffffff70}.news-section-index ol{margin:0;padding-left:1.3rem}.news-section-index li{margin:.45rem 0}.news-review-section{scroll-margin-top:100px;margin:2.5rem 0}.news-review-section h2{font-size:clamp(1.35rem,3vw,1.7rem);line-height:1.5;margin-bottom:1.2rem}.news-review-section p{line-height:1.95;margin:1rem 0}
+
+.news-list-title-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+
+/* Detail pages share a reading column from breadcrumb through related links. */
+.news-shell:has(> .news-article){max-width:var(--site-max-width);padding-bottom:48px}
+.news-shell > .news-article{max-width:none;margin:22px 0 0}
+.news-article h1{font-size:clamp(26px,3vw,36px);line-height:1.45;margin:14px 0 16px;overflow-wrap:anywhere}
+.news-article header .lead{max-width:none;font-size:17px;line-height:1.8;margin:0;color:var(--soft)}
+.news-prose{margin:26px 0;line-height:1.9}
+.news-related{align-items:center;border:1px solid var(--line);border-left:3px solid var(--coral);border-radius:6px;background:#ffffff80;padding:14px 18px}
+
+@media(max-width:680px){.news-shell > .news-article{margin-top:18px}.news-article header .lead{font-size:16px}}
+
+.news-shell > .site-breadcrumb{margin-bottom:8px}

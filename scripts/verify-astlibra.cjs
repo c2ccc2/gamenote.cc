@@ -12,7 +12,7 @@ for(const route of routes){
  assert.equal($('link[rel=canonical]').attr('href'),'https://gamenote.cc'+(fs.existsSync(path.join(root,route.slice(1,-1)+'.html'))?route.slice(0,-1)+'.html':route));
  assert.equal($('meta[name=robots][content*=noindex]').length,0,route);
  assert.equal($('[data-breadcrumb-schema]').length,1,route);
- assert.equal($('a[aria-current=page]').length,1,'Sidebar current page: '+route);
+ assert.equal($('.classic-sidebar a[aria-current=page]').length,1,'Sidebar current page: '+route);
  assert.ok(!/框架搭建中|内容待整理|框架已建立|C:\\Users\\|\.minimax|全游戏攻略索引|本攻略\)/.test($('article').text()),route);
  const ids=$('[id]').toArray().map(n=>$(n).attr('id'));assert.equal(ids.length,new Set(ids).size,'Duplicate anchor: '+route);
  assert.equal($('.astlibra-spoiler[open]').length,0,'Plot choices must start collapsed');

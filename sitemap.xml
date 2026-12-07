@@ -23,6 +23,8 @@
   <url><loc>https://gamenote.cc/catalog/castlevania-symphony-of-the-night.html</loc></url>
   <url><loc>https://gamenote.cc/catalog/crypt-custodian.html</loc></url>
   <url><loc>https://gamenote.cc/catalog/deaths-door.html</loc></url>
+  <url><loc>https://gamenote.cc/catalog/dragon-quest-builders.html</loc></url>
+  <url><loc>https://gamenote.cc/catalog/dragon-quest-builders-2.html</loc></url>
   <url><loc>https://gamenote.cc/catalog/demon-still-alive.html</loc></url>
   <url><loc>https://gamenote.cc/catalog/ender-lilies.html</loc></url>
   <url><loc>https://gamenote.cc/catalog/ender-magnolia.html</loc></url>
@@ -70,6 +72,8 @@
   <url><loc>https://gamenote.cc/en/catalog/castlevania-symphony-of-the-night.html</loc></url>
   <url><loc>https://gamenote.cc/en/catalog/crypt-custodian.html</loc></url>
   <url><loc>https://gamenote.cc/en/catalog/deaths-door.html</loc></url>
+  <url><loc>https://gamenote.cc/en/catalog/dragon-quest-builders.html</loc></url>
+  <url><loc>https://gamenote.cc/en/catalog/dragon-quest-builders-2.html</loc></url>
   <url><loc>https://gamenote.cc/en/catalog/demon-still-alive.html</loc></url>
   <url><loc>https://gamenote.cc/en/catalog/ender-lilies.html</loc></url>
   <url><loc>https://gamenote.cc/en/catalog/ender-magnolia.html</loc></url>
@@ -378,6 +382,24 @@
   <url><loc>https://gamenote.cc/en/games/phantom-blade-zero/walkthrough/orthodox-camp.html</loc></url>
   <url><loc>https://gamenote.cc/en/games/phantom-blade-zero/walkthrough/pang-town.html</loc></url>
   <url><loc>https://gamenote.cc/en/games/phantom-blade-zero/walkthrough/plum-lake.html</loc></url>
+  <url><loc>https://gamenote.cc/en/games/dragon-quest-builders-2.html</loc></url>
+  <url><loc>https://gamenote.cc/en/games/dragon-quest-builders-2/maps.html</loc></url>
+  <url><loc>https://gamenote.cc/en/games/dragon-quest-builders-2/maps/buildertopia.html</loc></url>
+  <url><loc>https://gamenote.cc/en/games/dragon-quest-builders-2/maps/explorers-shores.html</loc></url>
+  <url><loc>https://gamenote.cc/en/games/dragon-quest-builders-2/maps/furrowfield.html</loc></url>
+  <url><loc>https://gamenote.cc/en/games/dragon-quest-builders-2/maps/isle-of-awakening.html</loc></url>
+  <url><loc>https://gamenote.cc/en/games/dragon-quest-builders-2/maps/khrumbul-dun.html</loc></url>
+  <url><loc>https://gamenote.cc/en/games/dragon-quest-builders-2/maps/malhalla.html</loc></url>
+  <url><loc>https://gamenote.cc/en/games/dragon-quest-builders-2/maps/moonbrooke.html</loc></url>
+  <url><loc>https://gamenote.cc/en/games/dragon-quest-builders-2/maps/skelkatraz.html</loc></url>
+  <url><loc>https://gamenote.cc/en/games/dragon-quest-builders-2/walkthrough.html</loc></url>
+  <url><loc>https://gamenote.cc/en/games/dragon-quest-builders-2/building.html</loc></url>
+  <url><loc>https://gamenote.cc/en/games/dragon-quest-builders-2/rooms.html</loc></url>
+  <url><loc>https://gamenote.cc/en/games/dragon-quest-builders-2/recipes.html</loc></url>
+  <url><loc>https://gamenote.cc/en/games/dragon-quest-builders-2/recipes/equipment.html</loc></url>
+  <url><loc>https://gamenote.cc/en/games/dragon-quest-builders-2/recipes/furniture.html</loc></url>
+  <url><loc>https://gamenote.cc/en/games/dragon-quest-builders-2/recipes/cooking.html</loc></url>
+  <url><loc>https://gamenote.cc/en/games/dragon-quest-builders-2/materials.html</loc></url>
   <url><loc>https://gamenote.cc/en/games/salt-and-sanctuary.html</loc></url>
   <url><loc>https://gamenote.cc/en/games/salt-and-sanctuary/bosses.html</loc></url>
   <url><loc>https://gamenote.cc/en/games/salt-and-sanctuary/bosses/carsejaw-the-cruel.html</loc></url>
@@ -420,6 +442,7 @@
   <url><loc>https://gamenote.cc/en/games/salt-and-sanctuary/interactive-map.html</loc></url>
   <url><loc>https://gamenote.cc/en/games/salt-and-sanctuary/item-list.html</loc></url>
   <url><loc>https://gamenote.cc/en/games/salt-and-sanctuary/magic-list.html</loc></url>
+  <url><loc>https://gamenote.cc/en/games/salt-and-sanctuary/exit-black-box.html</loc></url>
   <url><loc>https://gamenote.cc/en/games/salt-and-sanctuary/classes.html</loc></url>
   <url><loc>https://gamenote.cc/en/games/salt-and-sanctuary/combat-intro.html</loc></url>
   <url><loc>https://gamenote.cc/en/games/salt-and-sanctuary/leveling.html</loc></url>
@@ -786,89 +809,6 @@
   <url><loc>https://gamenote.cc/games/an-jing-wei-guang/walkthrough/the-drains.html</loc></url>
   <url><loc>https://gamenote.cc/games/an-jing-wei-guang/walkthrough/the-well.html</loc></url>
   <url><loc>https://gamenote.cc/games/an-jing-wei-guang/walkthrough/webdrench-inn.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/achievements.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/bosses.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/bosses/adolphus.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/bosses/al-khamis.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/bosses/beatrice.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/bosses/geraldin.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/bosses/loretta.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/bosses/tactics.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/bosses/unknown-creature.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/collectibles.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/collectibles/chapter-1.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/collectibles/chapter-2.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/collectibles/chapter-3.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/collectibles/chapter-4.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/collectibles/chapter-5.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/collectibles/chapter-6.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/collectibles/chapter-7.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/collectibles/chapter-8.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/collectibles/final-chapter.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/collectibles/postscript.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/collectibles/reward-audit.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/equipment.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/equipment/accessories.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/equipment/armor.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/equipment/books-cards.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/equipment/builds.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/equipment/collection-items.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/equipment/crafting.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/equipment/database.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/equipment/food.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/equipment/ingredients.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/equipment/key-items.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/equipment/medicine.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/equipment/minerals.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/equipment/misc.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/equipment/monster-materials.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/equipment/shields.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/equipment/subweapons.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/equipment/weapons.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/postgame.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/postgame/awakening.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/postgame/castle.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/postgame/coast.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/postgame/future.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/postgame/gaia.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/postgame/gems.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/postgame/love.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/postgame/snow-ruins.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/postgame/volcano.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/postgame/wetland.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/side-quests.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/side-quests/ciro.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/side-quests/love.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/side-quests/progress-reminders.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/side-quests/time-branches.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/skills.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/skills/basic.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/skills/defense.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/skills/elements.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/skills/exploration.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/skills/possession.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/skills/special.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/skills/techniques.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/skills/weapon.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/systems.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/systems/arena.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/systems/beginners.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/systems/crafting.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/systems/equipment-upgrades.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/systems/libra.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/systems/medals.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/walkthrough.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/walkthrough/chapter-1.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/walkthrough/chapter-2.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/walkthrough/chapter-3.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/walkthrough/chapter-4.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/walkthrough/chapter-5.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/walkthrough/chapter-6.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/walkthrough/chapter-7.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/walkthrough/chapter-8.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/walkthrough/final-chapter.html</loc></url>
-  <url><loc>https://gamenote.cc/games/astlibra-revision/walkthrough/postscript.html</loc></url>
   <url><loc>https://gamenote.cc/games/phantom-blade-zero.html</loc></url>
   <url><loc>https://gamenote.cc/games/phantom-blade-zero/bosses.html</loc></url>
   <url><loc>https://gamenote.cc/games/phantom-blade-zero/bosses/danghui.html</loc></url>
@@ -1002,6 +942,24 @@
   <url><loc>https://gamenote.cc/games/phantom-blade-zero/walkthrough/orthodox-camp.html</loc></url>
   <url><loc>https://gamenote.cc/games/phantom-blade-zero/walkthrough/pang-town.html</loc></url>
   <url><loc>https://gamenote.cc/games/phantom-blade-zero/walkthrough/plum-lake.html</loc></url>
+  <url><loc>https://gamenote.cc/games/dragon-quest-builders-2.html</loc></url>
+  <url><loc>https://gamenote.cc/games/dragon-quest-builders-2/maps.html</loc></url>
+  <url><loc>https://gamenote.cc/games/dragon-quest-builders-2/maps/buildertopia.html</loc></url>
+  <url><loc>https://gamenote.cc/games/dragon-quest-builders-2/maps/explorers-shores.html</loc></url>
+  <url><loc>https://gamenote.cc/games/dragon-quest-builders-2/maps/furrowfield.html</loc></url>
+  <url><loc>https://gamenote.cc/games/dragon-quest-builders-2/maps/isle-of-awakening.html</loc></url>
+  <url><loc>https://gamenote.cc/games/dragon-quest-builders-2/maps/khrumbul-dun.html</loc></url>
+  <url><loc>https://gamenote.cc/games/dragon-quest-builders-2/maps/malhalla.html</loc></url>
+  <url><loc>https://gamenote.cc/games/dragon-quest-builders-2/maps/moonbrooke.html</loc></url>
+  <url><loc>https://gamenote.cc/games/dragon-quest-builders-2/maps/skelkatraz.html</loc></url>
+  <url><loc>https://gamenote.cc/games/dragon-quest-builders-2/walkthrough.html</loc></url>
+  <url><loc>https://gamenote.cc/games/dragon-quest-builders-2/building.html</loc></url>
+  <url><loc>https://gamenote.cc/games/dragon-quest-builders-2/rooms.html</loc></url>
+  <url><loc>https://gamenote.cc/games/dragon-quest-builders-2/recipes.html</loc></url>
+  <url><loc>https://gamenote.cc/games/dragon-quest-builders-2/recipes/equipment.html</loc></url>
+  <url><loc>https://gamenote.cc/games/dragon-quest-builders-2/recipes/furniture.html</loc></url>
+  <url><loc>https://gamenote.cc/games/dragon-quest-builders-2/recipes/cooking.html</loc></url>
+  <url><loc>https://gamenote.cc/games/dragon-quest-builders-2/materials.html</loc></url>
   <url><loc>https://gamenote.cc/games/salt-and-sanctuary.html</loc></url>
   <url><loc>https://gamenote.cc/games/salt-and-sanctuary/bosses.html</loc></url>
   <url><loc>https://gamenote.cc/games/salt-and-sanctuary/bosses/carsejaw-the-cruel.html</loc></url>
@@ -1044,6 +1002,7 @@
   <url><loc>https://gamenote.cc/games/salt-and-sanctuary/interactive-map.html</loc></url>
   <url><loc>https://gamenote.cc/games/salt-and-sanctuary/item-list.html</loc></url>
   <url><loc>https://gamenote.cc/games/salt-and-sanctuary/magic-list.html</loc></url>
+  <url><loc>https://gamenote.cc/games/salt-and-sanctuary/exit-black-box.html</loc></url>
   <url><loc>https://gamenote.cc/games/salt-and-sanctuary/classes.html</loc></url>
   <url><loc>https://gamenote.cc/games/salt-and-sanctuary/combat-intro.html</loc></url>
   <url><loc>https://gamenote.cc/games/salt-and-sanctuary/leveling.html</loc></url>
@@ -1259,4 +1218,150 @@
   <url><loc>https://gamenote.cc/updates/well-dweller-v1-database.html</loc></url>
   <url><loc>https://gamenote.cc/updates/well-dweller-walkthrough-follow-up-2026-11-17.html</loc></url>
   <url><loc>https://gamenote.cc/updates/why-organize-game-guides-site-note.html</loc></url>
+<url><loc>https://gamenote.cc/updates/site-policies-contact-2026-12-06.html</loc></url>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<url><loc>https://gamenote.cc/en/updates/site-policies-contact-2026-12-06.html</loc></url>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<url><loc>https://gamenote.cc/news/phantom-blade-zero-guide-library-note.html</loc></url>
+<url><loc>https://gamenote.cc/news/salt-and-sanctuary-guide-library-note.html</loc></url>
+
+
+
+
+<url><loc>https://gamenote.cc/en/news/phantom-blade-zero-guide-library-note.html</loc></url>
+<url><loc>https://gamenote.cc/en/news/salt-and-sanctuary-guide-library-note.html</loc></url>
+
+
+
+<url><loc>https://gamenote.cc/updates/guide-library-additions-retrospective-2026-12-06.html</loc></url>
+<url><loc>https://gamenote.cc/en/updates/guide-library-additions-retrospective-2026-12-06.html</loc></url>
+  <url><loc>https://gamenote.cc/en/games/astlibra-revision.html</loc></url>
+  <url><loc>https://gamenote.cc/en/games/astlibra-revision/systems/beginners.html</loc></url>
+  <url><loc>https://gamenote.cc/en/games/astlibra-revision/walkthrough.html</loc></url>
+  <url><loc>https://gamenote.cc/en/games/astlibra-revision/walkthrough/chapter-1.html</loc></url>
+  <url><loc>https://gamenote.cc/en/games/astlibra-revision/walkthrough/chapter-2.html</loc></url>
+  <url><loc>https://gamenote.cc/en/games/astlibra-revision/walkthrough/chapter-3.html</loc></url>
+  <url><loc>https://gamenote.cc/en/games/astlibra-revision/walkthrough/chapter-4.html</loc></url>
+  <url><loc>https://gamenote.cc/en/games/astlibra-revision/walkthrough/chapter-5.html</loc></url>
+  <url><loc>https://gamenote.cc/en/games/astlibra-revision/walkthrough/chapter-6.html</loc></url>
+  <url><loc>https://gamenote.cc/en/games/astlibra-revision/walkthrough/chapter-7.html</loc></url>
+  <url><loc>https://gamenote.cc/en/games/astlibra-revision/walkthrough/chapter-8.html</loc></url>
+  <url><loc>https://gamenote.cc/en/games/astlibra-revision/walkthrough/final-chapter.html</loc></url>
+  <url><loc>https://gamenote.cc/en/games/astlibra-revision/walkthrough/postscript.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/achievements.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/bosses.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/bosses/adolphus.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/bosses/al-khamis.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/bosses/beatrice.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/bosses/geraldin.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/bosses/loretta.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/bosses/tactics.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/bosses/unknown-creature.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/collectibles.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/collectibles/chapter-1.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/collectibles/chapter-2.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/collectibles/chapter-3.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/collectibles/chapter-4.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/collectibles/chapter-5.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/collectibles/chapter-6.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/collectibles/chapter-7.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/collectibles/chapter-8.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/collectibles/final-chapter.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/collectibles/postscript.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/collectibles/reward-audit.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/equipment.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/equipment/accessories.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/equipment/armor.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/equipment/books-cards.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/equipment/builds.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/equipment/collection-items.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/equipment/crafting.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/equipment/database.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/equipment/food.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/equipment/ingredients.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/equipment/key-items.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/equipment/medicine.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/equipment/minerals.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/equipment/misc.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/equipment/monster-materials.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/equipment/shields.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/equipment/subweapons.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/equipment/weapons.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/postgame.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/postgame/awakening.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/postgame/castle.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/postgame/coast.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/postgame/future.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/postgame/gaia.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/postgame/gems.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/postgame/love.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/postgame/snow-ruins.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/postgame/volcano.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/postgame/wetland.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/side-quests.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/side-quests/ciro.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/side-quests/love.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/side-quests/progress-reminders.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/side-quests/time-branches.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/skills.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/skills/basic.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/skills/defense.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/skills/elements.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/skills/exploration.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/skills/possession.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/skills/special.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/skills/techniques.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/skills/weapon.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/systems.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/systems/arena.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/systems/beginners.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/systems/crafting.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/systems/equipment-upgrades.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/systems/libra.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/systems/medals.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/walkthrough.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/walkthrough/chapter-1.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/walkthrough/chapter-2.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/walkthrough/chapter-3.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/walkthrough/chapter-4.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/walkthrough/chapter-5.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/walkthrough/chapter-6.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/walkthrough/chapter-7.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/walkthrough/chapter-8.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/walkthrough/final-chapter.html</loc></url>
+  <url><loc>https://gamenote.cc/games/astlibra-revision/walkthrough/postscript.html</loc></url>
 </urlset>
