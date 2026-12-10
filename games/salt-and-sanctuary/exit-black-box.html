@@ -1,5 +1,5 @@
-<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>黑框问题解决 | GAME NOTE</title><meta name="description" content="如果关闭游戏后桌面仍有一块黑色矩形，先检查游戏进程是否已经退出。进程已经结束时，可以从全屏切回桌面时的显示异常、游戏内覆盖层和显卡驱动这几个方向排查。仅凭黑框无法确定具体原因。"><link rel="canonical" href="https://gamenote.cc/games/salt-and-sanctuary/exit-black-box.html"><link rel="alternate" hreflang="zh-CN" href="https://gamenote.cc/games/salt-and-sanctuary/exit-black-box.html"><link rel="alternate" hreflang="en" href="https://gamenote.cc/en/games/salt-and-sanctuary/exit-black-box.html"><link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/assets/classic.css"><link rel="stylesheet" href="/assets/classic-menu.css"><link rel="stylesheet" href="/assets/classic-language.css"><link rel="stylesheet" href="/assets/khazan.css"><link rel="stylesheet" href="/assets/astlibra.css"><link rel="stylesheet" href="/assets/salt-guide.css"><script src="/assets/classic.js" defer=""></script><link rel="stylesheet" href="/assets/image-viewer.css"><link rel="stylesheet" href="/assets/navigation.css"><script type="application/ld+json" data-breadcrumb-schema="">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"GAME NOTE","item":"https://gamenote.cc/"},{"@type":"ListItem","position":2,"name":"攻略","item":"https://gamenote.cc/games.html"},{"@type":"ListItem","position":3,"name":"盐与避难所","item":"https://gamenote.cc/games/salt-and-sanctuary.html"},{"@type":"ListItem","position":4,"name":"黑框问题解决","item":"https://gamenote.cc/games/salt-and-sanctuary/exit-black-box.html"}]}</script><meta data-search-meta="" data-pagefind-meta="title[content]" content="黑框问题解决"><meta data-search-meta="" data-pagefind-meta="type[content]" content="Games"></head>
-      <body data-theme="classic" class="khazan-classic salt-guide" data-static-page="">
+<!DOCTYPE html><html lang="zh-CN"><head><script data-gamenote-gtm="GTM-W5W5PT67">(function(w,d,s,l,i){if(d.querySelector('script[src*="googletagmanager.com/gtm.js?id='+i+'"]'))return;w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-W5W5PT67');</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>黑框问题解决 | GAME NOTE</title><meta name="description" content="如果关闭游戏后桌面仍有一块黑色矩形，先检查游戏进程是否已经退出。进程已经结束时，可以从全屏切回桌面时的显示异常、游戏内覆盖层和显卡驱动这几个方向排查。仅凭黑框无法确定具体原因。"><link rel="canonical" href="https://gamenote.cc/games/salt-and-sanctuary/exit-black-box.html"><link rel="alternate" hreflang="zh-CN" href="https://gamenote.cc/games/salt-and-sanctuary/exit-black-box.html"><link rel="alternate" hreflang="en" href="https://gamenote.cc/en/games/salt-and-sanctuary/exit-black-box.html"><link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/assets/classic.css"><link rel="stylesheet" href="/assets/classic-menu.css"><link rel="stylesheet" href="/assets/classic-language.css"><link rel="stylesheet" href="/assets/khazan.css"><link rel="stylesheet" href="/assets/astlibra.css"><link rel="stylesheet" href="/assets/salt-guide.css"><script src="/assets/classic.js" defer=""></script><link rel="stylesheet" href="/assets/image-viewer.css"><link rel="stylesheet" href="/assets/navigation.css"><script type="application/ld+json" data-breadcrumb-schema="">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"GAME NOTE","item":"https://gamenote.cc/"},{"@type":"ListItem","position":2,"name":"攻略","item":"https://gamenote.cc/games.html"},{"@type":"ListItem","position":3,"name":"盐与避难所","item":"https://gamenote.cc/games/salt-and-sanctuary.html"},{"@type":"ListItem","position":4,"name":"黑框问题解决","item":"https://gamenote.cc/games/salt-and-sanctuary/exit-black-box.html"}]}</script><meta data-search-meta="" data-pagefind-meta="title[content]" content="黑框问题解决"><meta data-search-meta="" data-pagefind-meta="type[content]" content="Games"><link rel="stylesheet" href="/assets/editorial.css"></head>
+      <body data-theme="classic" class="khazan-classic salt-guide" data-static-page=""><noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W5W5PT67" height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Manager"></iframe></noscript>
       <a class="classic-skip" href="#main">跳到正文</a><div class="classic-shell khazan-classic-shell"><aside class="classic-sidebar" data-pagefind-ignore="all">
       <a class="classic-brand" href="/">GAME NOTE CLASSIC</a>
       <details open=""><summary>攻略目录</summary><nav class="classic-nav" aria-label="攻略目录">
@@ -19,59 +19,7 @@
       <header><h1>黑框问题解决</h1></header>
       <article class="khazan-classic-content" data-pagefind-body=""><section><h2>为什么退出后会留下黑框</h2><p>如果关闭游戏后桌面仍有一块黑色矩形，先检查游戏进程是否已经退出。进程已经结束时，可以从全屏切回桌面时的显示异常、游戏内覆盖层和显卡驱动这几个方向排查。仅凭黑框无法确定具体原因。</p></section><section><h2>清除已经出现的黑框</h2><p></p><ol><li>按 <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Esc</kbd> 打开任务管理器，检查 <code>salt.exe</code> 是否还在。确认已保存进度且游戏卡在退出时，再结束该任务。</li><li>如果进程已退出而黑框仍在，按 <kbd>Win</kbd> + <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>B</kbd> 尝试重置图形驱动。屏幕可能短暂闪烁。</li></ol><p><a href="https://support.microsoft.com/en-us/windows/hardware/display-graphics/troubleshooting-blank-screens-in-windows">Microsoft 的 Windows 黑屏排查指南</a></p><p></p></section><section><h2>减少再次出现</h2><p></p><ol><li>在游戏设置里切换到窗口模式，再正常退出一次。如果黑框只在全屏时出现，可继续用窗口模式，或右键 <code>salt.exe</code>，在「属性 → 兼容性」勾选「禁用全屏优化」后复测。</li><li>如果仍会出现，逐个关闭 Steam、Discord 或 NVIDIA 的游戏内覆盖层，每次改一项再测试。</li><li>如果问题始于显卡驱动更新，可回退到此前正常的版本。如果驱动较旧，可尝试更新并复测。</li></ol><p></p></section></article>
       <footer class="classic-footer"><a href="/games/salt-and-sanctuary.html">攻略首页</a> · <a href="/catalog/salt-and-sanctuary.html">游戏图鉴</a> · <a href="https://ska-studios.com/games/salt-and-sanctuary/">开发商资料</a> · <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3741131352">路线参考</a></footer></main></div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <script src="/assets/image-viewer.js" defer=""></script>
-
 
 
 </body></html>

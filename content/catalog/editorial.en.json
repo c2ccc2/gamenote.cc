@@ -419,5 +419,15 @@
     "hoursNote": "Time spent building outside the story depends on your goals.",
     "replay": "After finishing the story you can continue expanding the Isle of Awakening with new layouts and building projects.",
     "replayStatus": "Free building"
+  },
+  "lies-of-p": {
+    "summary": "A dark Pinocchio-inspired soulslike with weapon assembly and deliberate combat.",
+    "review": "The Chinese guide covers starting choices, weapon assembly, bosses and regional collectibles, with separate sections for humanity and endings.",
+    "fit": "Players who enjoy learning boss attacks and experimenting with weapons.",
+    "caution": "Ending and humanity guides contain story spoilers.",
+    "hours": "Varies by exploration",
+    "hoursNote": "Boss retries and optional collecting affect playtime.",
+    "replayStatus": "Multiple endings",
+    "replay": "See the Chinese ending guide for the choices involved."
   }
 }

@@ -309,6 +309,20 @@ dictionary.set('区域图文流程、中英文页面与栏目导航完成一轮�
 for(const item of require('./lib/classic-reader-copy.cjs').replacements)dictionary.set(item.zh,item.en);
 for(const [zh,en] of Object.entries({'移动 / 核心能力':'Movement / Core Abilities','推进 / 功能解锁':'Progression / Utility Unlocks','作用':'Effect','获取方式 / 地点':'Acquisition / Location','资料状态':'Reference Status','参考来源':'Sources','网页资料已核对':'Guide reference checked','作用已核对 · 位置待确认':'Effect checked · location unconfirmed','参考作用':'Effect','参考获取方式':'Acquisition'}))dictionary.set(zh,en);
 for(const item of require('../content/games/an-jing-wei-guang/ability-reference.json').entries){dictionary.set(item.effect,item.effectEn);dictionary.set(item.acquisition,item.acquisitionEn)}
+dictionary.set('攻略整理：GAME NOTE · 更新于','Guide editor: GAME NOTE · Updated');
+dictionary.set('参考链接','References');
+dictionary.set('Steam · 10 月 2 日补丁 / October 2 patch','Steam · October 2 patch');
+dictionary.set('好吃的香草雪球 · Bilibili 作者主页','Original video creator: 好吃的香草雪球 — Bilibili profile');
+dictionary.set('气流房间底部有尖刺，中间有窄平台。先辨认安全落脚点；取得乘风能力前，继续推进教学节点，不要直接硬跳高处。','Spikes cover the bottom of the airflow room, with narrow platforms between them. Identify safe landings first. Before obtaining the airflow ability, continue the tutorial rather than attempting the high platforms directly.');
+dictionary.set('月光房间的上层平台有尖刺，下层地面可以连续通行。先沿下层检查出口，再考虑高处路线。','The upper platforms in the moonlit room have spikes, while the lower floor is continuous. Check the lower exits before considering higher paths.');
+dictionary.set('经过巨型头骨地标时，沿左侧水道前进。用小地图判断房间连接，检查通道上下缘的出口。','At the giant skull landmark, follow the waterway to the left. Use the minimap to check connections and inspect exits along the upper and lower edges.');
+dictionary.set("能力解锁路线","Ability unlock route");
+dictionary.set("猎人小屋学弹弓。击败沼泽虫群后学攀爬，再沿战后通道进入夜之庭园东侧，攀右墙拿帐篷传送。","Learn Slingshot in the hunter’s cabin. After the swarm, learn Climb and follow the exit to the east of Night Garden; climb the right wall for Tent Travel.");
+dictionary.set("去排水道东南部学乘风。干涸城堡躲避女王后，继续沿下层路线找悬停能力蛋。","Learn Wind Ride in the southeast Drains. After evading the Queen in Desiccated Castle, follow the lower route to the Hover ability egg.");
+dictionary.set("救出码头船员并完成篝火对话后登船。到深海拿鱼雷，救出双胞胎后回码头找 Barge 学无限攀爬。","Rescue the docks crew and finish the campfire dialogue before boarding. Get Torpedo in the Deep, rescue the twins and return to Barge at the Docks for Endless Climb.");
+dictionary.set("救出玛格达后学墙壁弹射。击败女王并收齐 32 件饰物后，在寝室西门内学腾空。","Learn Wall Sling after rescuing Magda. After defeating the Queen and collecting 32 trinkets, learn Soar inside the west door of the chambers.");
+dictionary.set('水上载具','Water Vessel');
+dictionary.set('观看实录','Watch recording');
 for(const [zh,en] of Object.entries(require('../content/games/an-jing-wei-guang/details-en.json')))dictionary.set(zh,en);
 const p1=require('../content/games/an-jing-wei-guang/p1-en.json');
 for(const [id,texts] of Object.entries(p1)){const blocks=data.areas.find(a=>a.id===id).fields.guide.value;if(blocks.length!==texts.length)throw Error('P1 translation count mismatch');blocks.forEach((b,index)=>dictionary.set(b.text,texts[index]))}
@@ -321,6 +335,17 @@ for(let part=2;part<=7;part++){
  items.forEach((item,index)=>{dictionary.set(item.title,video[part][index][0]);dictionary.set(item.text,video[part][index][1])});
 }
 for(const area of data.areas){for(const field of ['guide','mapGuide'])for(const block of area.fields[field]?.value||[]){if(block.type==='heading'&&block.text.startsWith('★ ')){const label=block.text.replace(/^★ /,'').replace(/：区域图文记录$/,'');const enLabel=area.nameEn+(label.includes('回访')?' revisited':label.includes('补给')?' — preparations':'');dictionary.set(block.text,'★ '+enLabel+' — illustrated walkthrough')}}}
+for(const [zh,en] of Object.entries(require('../content/games/an-jing-wei-guang/reviewed-route-translations.json')))if(!dictionary.has(zh))dictionary.set(zh,en);
+dictionary.set("推进目标","Goal");
+dictionary.set("能力 / 使用限制","Ability / Limits");
+dictionary.set("回头探索","Return visits");
+dictionary.set("鸟灵位置","Bird spirit locations");
+dictionary.set("鸟灵","Bird spirit");
+dictionary.set("查看位置","See locations");
+dictionary.set("本区域要点","Area at a glance");
+dictionary.set("位置参考","Location reference");
+dictionary.set("NPC","NPC");
+for(const [zh,en] of [...dictionary])dictionary.set(zh.replace(/参考视频\s*\d{1,2}[:：]\d{2}。?/g,''),en.replace(/(?:Reference video|Video reference):?\s*\d{1,2}:\d{2}\.?/gi,''));
 function translate(text){
  const space=text.match(/^\s*/)[0],end=text.match(/\s*$/)[0],value=text.trim();if(!value)return text;
  if(dictionary.has(value))return space+dictionary.get(value)+end;

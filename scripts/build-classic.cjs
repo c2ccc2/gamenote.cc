@@ -23,7 +23,7 @@ const recordings=require('./lib/classic-recording-chapters.cjs');
 const recordingSource='https://steamcommunity.com/sharedfiles/filedetails/?id=3806257027';
 const recordingChapters=clips=>clips?.length?heading('实录对照','recording-chapters')+
  '<p>来源：GabeAndTheGoat。打开索引后，按分集和时间点查看原作者录像。</p><ul class="classic-links">'+
- clips.map(([episode,time,title,zh,separator=' - '])=>'<li><span>第 '+esc(episode)+' 集</span> · '+link(time,recordingSource+'#:~:text='+encodeURIComponent(time+separator+title))+' · <span>'+esc(zh||title)+'</span></li>').join('')+'</ul>':'';
+ clips.map(([episode,time,title,zh,separator=' - '])=>'<li><span>第 '+esc(episode)+' 集</span> · '+link('观看实录',recordingSource+'#:~:text='+encodeURIComponent(time+separator+title))+' · <span>'+esc(zh||title)+'</span></li>').join('')+'</ul>':'';
 const notice=t=>`<p class="classic-notice">${esc(t)}</p>`;
 const table=(t,h,rows)=>`<div class="classic-table-wrap" tabindex="0" role="region" aria-label="${esc(t)}"><table class="classic-table"><caption>${esc(t)}</caption><thead><tr>${h.map(v=>`<th scope="col">${esc(v)}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map(v=>`<td>${v&&typeof v==='object'&&v.html?v.html:esc(v)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 const list=items=>`<ul class="classic-links">${items.map(([t,u])=>`<li>→ ${link(t,u)}</li>`).join('')}</ul>`;

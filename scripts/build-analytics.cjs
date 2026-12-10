@@ -7,6 +7,7 @@ function publicHtml(dir){return fs.readdirSync(dir,{withFileTypes:true}).flatMap
 const bootstrap=`(function(w,d,s,l,i){if(d.querySelector('script[src*="googletagmanager.com/gtm.js?id='+i+'"]'))return;w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${container}');`;
 const files=publicHtml(root);
 for(const file of files){
+ if(process.argv.includes('--lies-of-p')&&!/\/games\/lies-of-p(?:\/|\.html$)/.test(file.replaceAll('\\','/')))continue;
  if(process.argv.includes('--astlibra')&&!file.replaceAll('\\','/').includes('/games/astlibra-revision/'))continue;
  if(process.argv.includes('--khazan')&&!file.replaceAll('\\','/').includes('/games/the-first-berserker-khazan/'))continue;
  const $=cheerio.load(fs.readFileSync(file,'utf8'));

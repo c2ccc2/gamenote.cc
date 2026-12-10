@@ -1098,5 +1098,26 @@
     "releaseDateZh": "Steam 版 2019-12-10",
     "releaseDateEn": "Steam edition 2019-12-10",
     "releaseChecked": "2026-12-06"
+  },
+  {
+    "slug": "lies-of-p",
+    "name": "匹诺曹的谎言",
+    "nameEn": "Lies of P",
+    "category": "soulslike",
+    "difficulty": "challenging",
+    "year": "2023",
+    "platform": "PC",
+    "creator": "NEOWIZ",
+    "cover": "/assets/lies-of-p-title.svg",
+    "summary": "在克拉特的暗黑童话中探索，以武器组装、军团臂和攻防练习应对人偶与首领。",
+    "features": [
+      "武器组装",
+      "完美防御",
+      "人性与结局"
+    ],
+    "source": "https://store.steampowered.com/app/1627720/Lies_of_P/",
+    "store": "https://store.steampowered.com/app/1627720/Lies_of_P/",
+    "guide": "/games/lies-of-p/",
+    "guideEn": "/games/lies-of-p/"
   }
 ]
