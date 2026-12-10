@@ -45,7 +45,7 @@ for(const file of pages){
  if(segments.length&&!hasDqbBreadcrumb){
   const items=[{label:'GAME NOTE',href:prefix}];let accumulated=prefix;
   const saltLabels=segments[1]==='salt-and-sanctuary'?saltBreadcrumbs[en?'en':'zh']:null;
-  segments.forEach((segment,index)=>{accumulated+=segment+'/';const last=index===segments.length-1;items.push({label:last?title:saltLabels?.[segment]??(khazanClassic&&segment==='bosses'?(en?'Boss index':'BOSS图鉴'):khazanClassic&&segment==='characters'?(en?'Characters and NPCs':'人物与 NPC'):segment==='an-jing-wei-guang'?(en?'Well Dweller':'黯井微光'):en?(enNames[segment]||names[segment]):names[segment]||segment),href:accumulated,current:last})});
+  segments.forEach((segment,index)=>{accumulated+=segment+'/';const last=index===segments.length-1;const ancestor=path.join(root,accumulated.slice(1));if(!last&&!fs.existsSync(path.join(ancestor,'index.html'))&&!fs.existsSync(ancestor.replace(/[\\/]$/,'')+'.html'))return;items.push({label:last?title:saltLabels?.[segment]??(khazanClassic&&segment==='bosses'?(en?'Boss index':'BOSS图鉴'):khazanClassic&&segment==='characters'?(en?'Characters and NPCs':'人物与 NPC'):segment==='an-jing-wei-guang'?(en?'Well Dweller':'黯井微光'):en?(enNames[segment]||names[segment]):names[segment]||segment),href:accumulated,current:last})});
   const target=classic||khazanClassic?$('.classic-main'):$('.article').length?$('.article'):$('main').first();
   target.prepend(routes.breadcrumb(items,classic||khazanClassic?'classic':'modern'));$('head').append(`<script type="application/ld+json" data-breadcrumb-schema>${routes.schema(items)}</script>`);
  }

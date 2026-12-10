@@ -150,6 +150,10 @@ const rooms = [
     '在围起的庭园里放长椅和五株植物。', 'Place a bench and five plants in an enclosed garden.'],
   ['flower-garden', '花园', 'Flower Garden', [[6, null, ['任意花朵', 'any flowers']], [4, null, ['任意植物', 'any plants']]],
     '花朵和植物分别计数；同一摆设不要同时算作两类。', 'Count flowers and plants separately; do not count a single decoration in both categories.'],
+  ['watering-hole', '饮水处', 'Watering Hole', [[10, null, ['清水格', 'pure water blocks']], [1, 'recipes', 'chest'], [1, null, ['脸盆', 'washtub']], [2, 'recipes', 'pot']],
+    '十格清水必须位于围出的区域内。', 'Keep all ten pure-water blocks inside the enclosed area.'],
+  ['well-room', '水井庭园', 'Well Room', [[1, null, ['木制或石制门垫', 'wooden or stone doormat']], [1, null, ['水井', 'well']], [1, null, ['任意花朵', 'any flower']]],
+    '门垫要放在通常安装门的入口位置。', 'Place the doormat where the doorway would normally be.'],
 ];
 const recipes = [
   ['bedding', 1, [[3, 'dryGrass']], '前期床位，可用于卧室。', 'An early bed for bedrooms.'],
