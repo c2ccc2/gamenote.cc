@@ -1773,7 +1773,7 @@ for (const en of [false,true]) {
   for (const id of ['midgame', 'endgame']) {
     const target = base + 'walkthrough.html';
     const title = pageTitle('walkthrough');
-    const redirect = `<!doctype html><html lang="${en ? 'en' : 'zh-CN'}"><head><meta charset="utf-8"><title>${title} | GAME NOTE</title><link rel="canonical" href="https://gamenote.cc${target}"><meta http-equiv="refresh" content="0; url=${target}#${id}"></head><body><a href="${target}#${id}">${title}</a></body></html>`;
+    const redirect = `<!doctype html><html lang="${en ? 'en' : 'zh-CN'}"><head><meta charset="utf-8"><title>${title} | GAME NOTE</title><link rel="canonical" href="https://gamenote.cc${target}"><meta name="robots" content="noindex,follow"><meta http-equiv="refresh" content="0; url=${target}#${id}"></head><body><a href="${target}#${id}">${title}</a></body></html>`;
     const dir = path.join(__dirname, '..', base, id);
     fs.mkdirSync(dir, {recursive: true});
     fs.writeFileSync(path.join(dir, 'index.html'), redirect + '\n');
