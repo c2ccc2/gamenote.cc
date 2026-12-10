@@ -237,6 +237,7 @@ for (const en of [false, true]) {
     'item-shop': ['shops', '商店', 'Shops'],
     'reception-room': ['public-rooms', '公共设施', 'Public rooms'],
     'marsh-room': ['nature-rooms', '菌类、动物与庭园', 'Fungi, animals and gardens'],
+    chapel: ['civic-rooms', '公共活动', 'Civic rooms'],
   };
   const lookupPages = {
     recipes: '<ul>' + pages.filter(([id]) => recipeChildren.includes(id)).map(([id, zh, english]) =>
