@@ -37,13 +37,14 @@ for(const file of pages){
  $('link[href="/assets/navigation.css"]').remove();$('head').append('<link rel="stylesheet" href="/assets/navigation.css">');
  $('script[src="/assets/routes.js"]').remove();const source=$('script[src="/assets/content.js"]').first();if(source.length)source.before('<script src="/assets/routes.js"></script>');
  const hasDqbBreadcrumb=current.startsWith('/games/dragon-quest-builders-2/')&&$('.classic-crumb').length>0;
+ const hasCustomBreadcrumb=hasDqbBreadcrumb||(current.startsWith('/games/lies-of-p/')&&$('[data-lop-breadcrumb]').length>0);
  $('.note-navigation').remove();
- if(!hasDqbBreadcrumb){
+ if(!hasCustomBreadcrumb){
   $('.site-breadcrumb,.classic-crumb').remove();
   $('script[type="application/ld+json"]').each((_,node)=>{if($(node).text().includes('BreadcrumbList'))$(node).remove()});
  }
  const title=$('h1').first().text().trim()||$('title').text(),segments=current.split('/').filter(Boolean);
- if(segments.length&&!hasDqbBreadcrumb){
+ if(segments.length&&!hasCustomBreadcrumb){
   const items=[{label:'GAME NOTE',href:prefix}];let accumulated=prefix;
   const saltLabels=segments[1]==='salt-and-sanctuary'?saltBreadcrumbs[en?'en':'zh']:null;
   segments.forEach((segment,index)=>{accumulated+=segment+'/';const last=index===segments.length-1;const ancestor=path.join(root,accumulated.slice(1));if(!last&&!fs.existsSync(path.join(ancestor,'index.html'))&&!fs.existsSync(ancestor.replace(/[\\/]$/,'')+'.html'))return;items.push({label:last?title:saltLabels?.[segment]??(khazanClassic&&segment==='bosses'?(en?'Boss index':'BOSS图鉴'):khazanClassic&&segment==='characters'?(en?'Characters and NPCs':'人物与 NPC'):segment==='an-jing-wei-guang'?(en?'Well Dweller':'黯井微光'):en?(enNames[segment]||names[segment]):names[segment]||segment),href:accumulated,current:last})});

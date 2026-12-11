@@ -20,6 +20,12 @@ for (const route of routes) {
   assert.equal($('script[data-gamenote-gtm]').length, 1, `Missing shared analytics: ${url}`);
   assert.ok($('[data-pagefind-body]').text().length > 80, url);
   assert.equal($('.lop-prose details').length, 0, 'Core information must remain visible');
+  assert.equal($('[data-lop-breadcrumb]').length, 1, `Guide breadcrumb was replaced: ${url}`);
+  assert.equal($('[data-breadcrumb-schema]').length, 1, url);
+  assert.equal($('[data-lop-breadcrumb] [aria-current="page"]').length, 1, url);
+  assert.ok(!/[A-Za-z]/.test($('.classic-nav,.lop-toc,.lop-related').text()), `Mixed menu languages: ${url}`);
+  assert.ok(!/Games|endings|beginner|overture/.test($('[data-lop-breadcrumb]').text()), url);
+  assert.equal($('.classic-nav-group-items>a').length, groups.reduce((n, group) => n + group[2].length, 0), url);
   $('a[href],link[href],script[src],img[src]').each((_, el) => {
     const href = $(el).attr('href') || $(el).attr('src');
     if (!href.startsWith('/') && !href.startsWith('#')) return;
