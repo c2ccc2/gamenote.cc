@@ -121,7 +121,7 @@ xml('url').each((_, node) => {
   page('script,style,noscript,nav,.classic-sidebar,.site-breadcrumb,.classic-crumb').remove();
   assert.ok(page('main,article').text().trim(), `Missing readable sitemap content: ${url}`);
 });
-writeFile(sitemap, xml.xml());
+writeFile(sitemap, xml.xml().replace(/[ \t]+$/gm, ''));
 const llms = path.join(root, 'llms.txt');
 writeFile(llms, fs.readFileSync(llms, 'utf8').replace(/https:\/\/gamenote\.cc\/[^\s)]+/g, url => rewrite(url, '/')));
 console.log(`Published explicit HTML URLs from ${pages.length} directory pages.`);

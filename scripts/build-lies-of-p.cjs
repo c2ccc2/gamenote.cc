@@ -44,16 +44,20 @@ function inline(s) {
 }
 function render(md) {
   const lines = md.split('\n');
-  let html = '', toc = [], index = 0;
+  let html = '', index = 0;
   for (let i = 0; i < lines.length; i++) {
     let line = lines[i].trim();
     if (!line || /^# /.test(line) || /^---+$/.test(line)) continue;
     const h = line.match(/^(#{2,6})\s+(.+)$/);
     if (h) {
+      // The one-line summary is already shown below the page title.
+      if (h[1].length === 2 && h[2].trim() === '一句话') {
+        while (i + 1 < lines.length && !/^##\s+/.test(lines[i + 1].trim())) i++;
+        continue;
+      }
       // Editorial tasks stay in the source archive, outside the reader's guide.
       if (/待补|待办/.test(h[2])) { while (i + 1 < lines.length && !/^## /.test(lines[i + 1])) i++; continue; }
       const id = 'section-' + (++index);
-      if (h[1].length === 2) toc.push([id, plain(h[2])]);
       html += `<h${h[1].length} id="${id}">${inline(h[2])}</h${h[1].length}>`;
     } else if (line.startsWith('|')) {
       const rows = [];
@@ -80,7 +84,7 @@ function render(md) {
       html += `<${tag}>${items.map(t => `<li>${t}</li>`).join('')}</${tag}>`;
     } else html += `<p>${inline(line)}</p>`;
   }
-  return { html, toc };
+  return html;
 }
 const list = entries => `<ul class="lop-cards">${entries.map(p => `<li><h3><a href="${p.url}">${esc(menuLabel(p.title))}</a></h3><p>${esc(p.description)}</p></li>`).join('')}</ul>`;
 const urls = [];
@@ -102,15 +106,61 @@ function publish(url, title, description, body, group = '') {
   write(file, html);
   urls.push(url);
 }
-publish(base, '匹诺曹的谎言攻略', '从开局、武器配装到 Boss 打法、人性结局与区域收集，按当前问题查找本体和《序曲》攻略。', `<section class="lop-start"><h2>从这里开始</h2><p><a href="${base}beginner/first-five-hours/">初次游玩：开荒前 5 小时</a> · <a href="${base}bosses/overview/">卡关：Boss 顺序与打法</a> · <a href="${base}collectibles/regions/">查漏：本体区域点位</a></p><p>结局、人性、支线和收集页包含剧情剧透，请按当前进度阅读。当前收录 ${pages.length} 篇攻略，部分数值与路线仍待实机复核。</p></section>${groups.map(([id, name]) => `<section><h2><a href="${base + id}/">${menuLabel(name)}</a></h2>${list(pages.filter(p => p.group === id))}</section>`).join('')}`);
-for (const [id, name] of groups) publish(base + id + '/', name, `匹诺曹的谎言${name}：按问题进入详细攻略。`, list(pages.filter(p => p.group === id)), id);
-for (const p of pages) {
-  const { html, toc } = render(p.md);
-  const siblings = pages.filter(other => other.group === p.group && other.id !== p.id);
-  publish(p.url, p.title, p.description, `${['endings','overture'].includes(p.group) ? '<p class="lop-notice">本页包含剧情、结局或 DLC 剧透。</p>' : ''}<nav class="lop-toc" aria-label="本页目录" data-pagefind-ignore><strong>本页内容</strong><ul>${toc.map(([id, title]) => `<li><a href="#${id}">${esc(menuLabel(title))}</a></li>`).join('')}</ul></nav><div class="lop-prose">${html}</div><nav class="lop-related" aria-label="同栏目攻略" data-pagefind-ignore><h2>继续查阅</h2>${siblings.map(p => `<a href="${p.url}">${esc(menuLabel(p.title))}</a>`).join('')}</nav>`, p.group);
+const homeTopics = [
+  ['beginner', '先把开荒路线、加点和防御练熟。', ['first-five-hours', 'starting-weapons', 'stats']],
+  ['systems', '了解器官升级和武器耐久机制。', ['p-organ', 'durability']],
+  ['equipment', '比较武器组装、流派和配装推荐。', ['assembly', 'builds', 'recommendations']],
+  ['bosses', '按流程找首领，卡关时直接查对应打法。', ['overview', 'king-of-puppets', 'nameless-puppet']],
+  ['side-quests', '本体与《序曲》任务线：查起点、步骤、易漏选择和奖励。', ['toma', 'cecile', 'overture-goddard']],
+  ['collectibles', '按区域补唱片、石英、武器和易漏物品。', ['regions', 'records', 'weapons']],
+  ['endings', '核对人性、索菲亚选择和三个结局。含剧情剧透。', ['three-endings', 'humanity', 'sophia']],
+  ['overture', '进入《序曲》后查新武器、首领和区域点位。含扩展内容剧透。', ['entry', 'weapons', 'bosses']],
+];
+const homeArticleLink = (group, id) => {
+  const page = pages.find(p => p.group === group && p.id === id);
+  if (!page) throw new Error(`Missing Lies of P homepage link: ${group}/${id}`);
+  return `<a href="${page.url}">${esc(menuLabel(page.title))}</a>`;
+};
+const homeDescription = '从开局、武器配装到首领打法、人性结局与区域收集，按当前问题查找本体和《序曲》攻略。';
+const home = `<section class="lop-home-intro" aria-labelledby="lop-home-intro-title"><div><h2 id="lop-home-intro-title">游戏介绍</h2><p>克拉特的旅程围绕探索、武器组装与防御节奏展开。初次游玩可先确定开局武器和加点方向，沿区域推进并开启星象仪与捷径；遇到难打的首领，再按流程查招式与应对方法。</p><div class="lop-home-actions"><a class="lop-home-primary" href="${base}beginner/first-five-hours/">开始开荒攻略 <span aria-hidden="true">→</span></a><a href="${base}bosses/overview/">查看首领顺序 <span aria-hidden="true">→</span></a></div></div><img src="/assets/lies-of-p-title.svg" width="960" height="540" alt="匹诺曹的谎言攻略专题封面" loading="eager"></section>
+<section class="lop-home-route" aria-labelledby="lop-home-route-title"><div class="lop-home-section-head"><div><p class="lop-home-kicker">从这里开始</p><h2 id="lop-home-route-title">按现在遇到的问题查</h2></div></div><ol class="lop-home-route-list"><li><span class="lop-home-step">01</span><div><h3>${homeArticleLink('beginner', 'first-five-hours')}</h3><p>先确定开局、升级和探索顺序，减少前期走弯路。</p></div></li><li><span class="lop-home-step">02</span><div><h3>${homeArticleLink('bosses', 'overview')}</h3><p>按区域顺序找到当前首领，再进入单独的打法页。</p></div></li><li><span class="lop-home-step">03</span><div><h3>${homeArticleLink('collectibles', 'regions')}</h3><p>推进后按区域回查支线、物品和容易错过的点位。</p></div></li></ol></section>
+<section class="lop-home-library" aria-labelledby="lop-home-library-title"><div class="lop-home-section-head"><div><p class="lop-home-kicker">攻略目录</p><h2 id="lop-home-library-title">按主题查找</h2></div><p>共 ${pages.length} 篇攻略；进入栏目可查看全部文章。</p></div><div class="lop-home-topics">${homeTopics.map(([id, summary, highlights]) => `<section class="lop-home-topic"><h3><a href="${base + id}/">${esc(menuLabel(groups.find(g => g[0] === id)[1]))}<span aria-hidden="true"> →</span></a></h3><p>${esc(summary)}</p><ul>${highlights.map(articleId => `<li>${homeArticleLink(id, articleId)}</li>`).join('')}</ul></section>`).join('')}</div></section>
+<aside class="lop-home-note"><strong>阅读提示</strong><p>结局、人性、支线及收集攻略可能涉及剧情剧透。部分数值与路线仍在实机复核，请按当前进度查阅。</p></aside>`;
+publish(base, '匹诺曹的谎言攻略', homeDescription, home);
+const sideQuestChapters = {
+  toma: '本体 · 第二章', 'weeping-woman': '本体 · 第二章', venigni: '本体 · 第三章', cecile: '本体 · 第四章',
+  'old-lady': '本体 · 第六章', julian: '本体 · 第六章', adelina: '本体 · 第六章', belle: '本体 · 第七至九章',
+  'broken-puppet': '本体 · 第八章', hugo: '本体 · 第八章', 'alidoro-eugenie': '本体 · 第十章', 'test-subject-826': '本体 · 第十一章',
+  'overture-golden-seed': '序曲 · 第一章', 'overture-rosaura': '序曲 · 第一、三、四章', 'overture-goddard': '序曲 · 第一至四章',
+  'overture-crusher-puppet': '序曲 · 第三章', 'overture-salao': '序曲 · 第四章',
+};
+const sideQuestWarnings = new Set(['toma', 'cecile', 'julian', 'adelina', 'broken-puppet', 'alidoro-eugenie', 'overture-rosaura', 'overture-goddard', 'overture-crusher-puppet', 'overture-salao']);
+const sideQuestList = entries => `<ul class="lop-cards lop-quest-cards">${entries.map(p => `<li><p class="lop-quest-meta"><span>${esc(sideQuestChapters[p.id])}</span>${sideQuestWarnings.has(p.id) ? '<span class="lop-quest-warning">有易漏条件</span>' : ''}</p><h3><a href="${p.url}">${esc(menuLabel(p.title))}</a></h3><p>${esc(p.description)}</p></li>`).join('')}</ul>`;
+for (const [id, name] of groups) {
+  const entries = pages.filter(p => p.group === id);
+  const body = id === 'side-quests'
+    ? `<aside class="lop-quest-alert"><strong>优先检查</strong><p>废弃看守者前先找${homeArticleLink('side-quests', 'toma')}；大主教前交还${homeArticleLink('side-quests', 'cecile')}的圣印；人偶之王前给${homeArticleLink('side-quests', 'adelina')}苹果。${homeArticleLink('side-quests', 'julian')}的回答影响${homeArticleLink('side-quests', 'broken-puppet')}所需手势。《序曲》里先完成${homeArticleLink('side-quests', 'overture-goddard')}的对话与交付，再推进第四章。</p></aside><section><h2>本体支线与人物任务</h2><p>按章节顺序列出 12 条任务线。卡片显示章节、关键做法和奖励，进入详情可查看具体路线。</p>${sideQuestList(entries.filter(p => !p.id.startsWith('overture-')))}</section><section><h2>《序曲》支线</h2><p>按人物合并为 5 条任务线，其中罗莎乌拉需在三个地点依次完成。</p>${sideQuestList(entries.filter(p => p.id.startsWith('overture-')))}</section>`
+    : list(entries);
+  publish(base + id + '/', name, `匹诺曹的谎言${name}：按问题进入详细攻略。`, body, id);
 }
+for (const p of pages) {
+  const html = render(p.md);
+  const groupPages = pages.filter(other => other.group === p.group);
+  const position = groupPages.indexOf(p);
+  const linkedQuest = { toma: 'overture-golden-seed', 'overture-golden-seed': 'toma', julian: 'broken-puppet', 'broken-puppet': 'julian' }[p.id];
+  const related = p.group === 'side-quests'
+    ? [...new Set([groupPages[position - 1], groupPages[position + 1], groupPages.find(other => other.id === linkedQuest)].filter(Boolean))]
+    : groupPages.filter(other => other !== p);
+  publish(p.url, p.title, p.description, `${['endings','overture'].includes(p.group) ? '<p class="lop-notice">本页包含剧情、结局或 DLC 剧透。</p>' : ''}<div class="lop-prose">${html}</div><nav class="lop-related" aria-label="同栏目攻略" data-pagefind-ignore><h2>继续查阅</h2>${p.group === 'side-quests' ? `<a href="${base}side-quests/">支线任务列表</a>` : ''}${related.map(p => `<a href="${p.url}">${esc(menuLabel(p.title))}</a>`).join('')}</nav>`, p.group);
+}
+const oldBossErgo = base + 'equipment/boss-ergo';
+const mergedWeapons = base + 'collectibles/weapons.html';
+const redirect = `<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>普通武器 / 首领自我素兑换 | GAME NOTE</title><link rel="canonical" href="${origin + mergedWeapons}"><meta name="robots" content="noindex,follow"><meta http-equiv="refresh" content="0; url=${mergedWeapons}"></head><body><main><p><a href="${mergedWeapons}">查看普通武器 / 首领自我素兑换</a></p></main></body></html>\n`;
+write(path.join(root, oldBossErgo, 'index.html'), redirect);
+write(path.join(root, oldBossErgo + '.html'), redirect);
 const sitemap = path.join(root, 'sitemap.xml');
 let xml = fs.readFileSync(sitemap, 'utf8').replace(/<url>\s*<loc>https:\/\/gamenote\.cc\/games\/lies-of-p(?:\/|\.html)[\s\S]*?<\/url>/g, '');
+xml = xml.replace(/\s*<\/urlset>\s*$/, '</urlset>');
 xml = xml.replace('</urlset>', urls.map(url => `<url><loc>${origin + url}</loc></url>`).join('') + '</urlset>');
 write(sitemap, xml);
 console.log(`Built Lies of P: ${pages.length} articles, ${groups.length} categories and guide home.`);
