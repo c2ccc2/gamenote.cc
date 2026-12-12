@@ -40,7 +40,6 @@ const rewrite = (value, route) => {
 };
 
 function renderChrome($, route) {
- if($('script[src="/assets/content.js"]').length&&!$('script[src="/assets/guide-card-copy.js"]').length)$('script[src="/assets/site.js"]').before('<script src="/assets/guide-card-copy.js"></script>');
   if (!$('[data-site-header],[data-site-footer]').length) return;
   const en = $('html').attr('lang') === 'en';
   const prefix = en ? '/en' : '';
@@ -69,7 +68,7 @@ function publish({file, route, $}) {
       $(selector).each((_, node) => assert.ok($(node).text().trim(), `Missing static content in ${route} (${selector})`));
     }
   }
-  $('script[src="/assets/routes.js"],script[src="/assets/content.js"],script[src="/assets/content.en.js"]').remove();
+  $('script[src="/assets/routes.js"],script[src="/assets/content.js"],script[src="/assets/content.en.js"],script[src="/assets/guide-card-copy.js"]').remove();
   $('a[href],form[action],link[rel=canonical],link[hreflang],meta[property="og:url"]').each((_, node) => {
     const el = $(node);
     const attr = node.name === 'form' ? 'action' : node.name === 'meta' ? 'content' : 'href';
