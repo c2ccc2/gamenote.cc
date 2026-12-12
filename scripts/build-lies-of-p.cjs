@@ -31,13 +31,25 @@ const pages = groups.flatMap(([group, label, entries]) => entries.map(([id, name
   const description = plain(md.match(/## 一句话\s+([^\n]+)/)?.[1] || `${title}：查看操作要点、获取方式与注意事项。`);
   return { group, label, id, name, md, title, description, url: base + group + '/' + id + '/' };
 }));
+const articleAliases = {
+  '扩展内容新武器': 'overture/weapons',
+  '扩展内容新军团臂': 'overture/legion-arms',
+  '扩展内容区域点位': 'overture/regions',
+  '扩展内容怎么进入': 'overture/entry',
+  '扩展内容 100 奖杯遗漏': 'overture/trophies',
+  '扩展内容 100% 奖杯遗漏': 'overture/trophies',
+  '力量技巧元素配装': 'equipment/builds',
+  'GoldenLie真结局武器': 'endings/golden-lie',
+  '无名木偶隐藏Boss': 'endings/nameless-puppet-unlock',
+  '无名木偶隐藏首领': 'endings/nameless-puppet-unlock',
+};
 function inline(s) {
   const tokens = [];
   const token = html => { tokens.push(html); return `\u0000${tokens.length - 1}\u0000`; };
   s = s.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+|#[^\s)]+)\)/g, (_, title, url) => token(`<a href="${esc(url)}">${esc(title)}</a>`));
   s = s.replace(/https?:\/\/[^\s<>）]+/g, url => token(`<a href="${esc(url)}" rel="noopener noreferrer">${esc(url)}</a>`));
   s = s.replace(/《([^》]+)》/g, (all, name) => {
-    const p = pages.find(p => p.name.replace(/\s/g, '') === name.replace(/\s/g, '') || p.title === name);
+    const p = pages.find(p => p.name.replace(/\s/g, '') === name.replace(/\s/g, '') || p.title === name || `${p.group}/${p.id}` === articleAliases[name]);
     return p ? token(`<a href="${p.url}">${esc(all)}</a>`) : all;
   });
   return esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/`([^`]+)`/g, '<code>$1</code>').replace(/\u0000(\d+)\u0000/g, (_, n) => tokens[n]);
