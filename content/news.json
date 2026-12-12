@@ -651,5 +651,105 @@
       ],
       "showContents": false
     }
+  },
+  {
+    "slug": "dragon-quest-builders-2-guide-launched",
+    "game": "dragon-quest-builders-2",
+    "zh": {
+      "title": "建岛时卡住了？《创世小玩家 2》攻略专题上线",
+      "summary": "房间不判定、居民不工作、配方找不到？从岛屿流程到房间与素材，按建岛时遇到的问题查。",
+      "body": [
+        "玩《创世小玩家 2》，最烦的往往不是打不过，而是明明材料都齐了，房间却不判定；或者想做某个设施，却不知道设计图和素材从哪来。",
+        "所以这份攻略没有只按系统罗列内容，而是按你建岛时会遇到的问题来组织。",
+        "刚开始玩，可以跟着岛屿顺序推进主线。想先把岛建起来，就看岛屿流程；遇到房间不生效、居民不工作、配方找不到等问题，再直接查对应栏目。",
+        "你可以在这里找到："
+      ],
+      "showContents": false,
+      "bulletPoints": [
+        "岛屿流程和推进顺序",
+        "房间判定条件与常见错误",
+        "设计图、配方和素材出处",
+        "居民工作与设施用途",
+        "建造过程中容易漏掉的细节"
+      ],
+      "afterPoints": [
+        "不用每次从头翻攻略。需要一间房、一张设计图或一份材料时，直接查就好。"
+      ]
+    },
+    "en": {
+      "title": "Stuck building your island? The Dragon Quest Builders 2 guide is live",
+      "summary": "Rooms not registering, residents not working or recipes missing? Find help by the problem you encounter.",
+      "body": [
+        "In Dragon Quest Builders 2, the frustrating part is often not a battle: you have the materials, but the room does not register, or you cannot find a blueprint or ingredient for a facility.",
+        "This guide is organized around the problems you encounter while building your island.",
+        "Start with the island walkthroughs for story progression. When a room, resident or recipe gives you trouble, look up the corresponding section.",
+        "The guide covers:"
+      ],
+      "showContents": false,
+      "bulletPoints": [
+        "Island routes and progression order",
+        "Room requirements and common mistakes",
+        "Blueprints, recipes and material sources",
+        "Resident jobs and facility functions",
+        "Building details that are easy to miss"
+      ],
+      "afterPoints": [
+        "You do not need to reread the whole guide. Look up the room, blueprint or material you need."
+      ]
+    },
+    "type": "note",
+    "date": "2026-12-12"
+  },
+  {
+    "slug": "lies-of-p-guide-launched",
+    "game": "lies-of-p",
+    "zh": {
+      "title": "卡在克拉特的哪一步？《匹诺曹的谎言》攻略专题上线",
+      "summary": "从“开荒前 5 小时”到首领、武器组装、支线收集与人性结局，按当前遇到的问题查攻略。",
+      "body": [
+        "玩《匹诺曹的谎言》时，很多问题都发生在具体的一刻：",
+        "第一次面对 Boss 不知道该怎么躲，武器组装后不知道怎么搭配，打完一个区域才发现漏了收集，或者想知道人性结局和《序曲》到底怎么触发。",
+        "这份攻略就是为这些时刻准备的。",
+        "刚开局，可以先看“开荒前 5 小时”，了解前期路线、加点和武器养成；卡在首领时，从首领总表进入对应打法页；通关前，再按区域检查支线和收集。",
+        "你可以在这里找到："
+      ],
+      "showContents": false,
+      "bulletPoints": [
+        "前期开荒路线与新手建议",
+        "加点、养成和武器组装",
+        "首领招式与应对方法",
+        "支线任务和区域收集",
+        "人性结局条件",
+        "《序曲》相关内容"
+      ],
+      "afterPoints": [
+        "结局、人性、部分支线和《序曲》包含剧透，建议按自己的进度阅读。"
+      ]
+    },
+    "en": {
+      "title": "Where are you stuck in Krat? The Lies of P guide is live",
+      "summary": "Find help with your first five hours, bosses, weapon assembly, quests, collectibles, Humanity and Overture.",
+      "body": [
+        "Many questions in Lies of P arise at a specific moment.",
+        "You face a boss without knowing how to evade it, assemble a weapon without knowing what pairs well, finish an area before noticing a missed collectible, or wonder how Humanity endings and Overture are unlocked.",
+        "This guide is built for those moments.",
+        "Begin with the first-five-hours guide for early routes, stats and weapon progression. Use the boss index when stuck, and check quests and collectibles by area before finishing the game.",
+        "The guide covers:"
+      ],
+      "showContents": false,
+      "bulletPoints": [
+        "Early routes and beginner advice",
+        "Stats, progression and weapon assembly",
+        "Boss attacks and responses",
+        "Side quests and regional collectibles",
+        "Humanity and ending requirements",
+        "Overture content"
+      ],
+      "afterPoints": [
+        "Endings, Humanity, some quests and Overture contain spoilers. Read according to your current progress."
+      ]
+    },
+    "type": "note",
+    "date": "2026-12-12"
   }
 ]

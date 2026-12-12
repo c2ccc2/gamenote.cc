@@ -1119,5 +1119,197 @@
     "store": "https://store.steampowered.com/app/1627720/Lies_of_P/",
     "guide": "/games/lies-of-p/",
     "guideEn": "/games/lies-of-p/"
+  },
+  {
+    "slug": "crosscode",
+    "name": "远星物语",
+    "nameEn": "CrossCode",
+    "aliases": [
+      "远星物语",
+      "CrossCode"
+    ],
+    "category": "exploration-action",
+    "difficulty": "pending",
+    "year": "2018",
+    "platform": "PC（本条核对 Steam 版本）",
+    "platformEn": "PC (Steam version checked)",
+    "creator": "Radical Fish Games",
+    "cover": "/assets/catalog/crosscode.jpg",
+    "summary": "用近战与远程球击穿插战斗，在科幻世界探索城镇与迷宫，借属性变化解谜并收集装备。",
+    "features": [
+      "章节故事",
+      "迷宫解谜",
+      "装备成长"
+    ],
+    "store": "https://store.steampowered.com/app/368340/",
+    "source": "https://store.steampowered.com/app/368340/",
+    "status": "released",
+    "steamRelease": {
+      "checked": "2026-12-12",
+      "zh": "已发售（Steam）",
+      "en": "Released on Steam",
+      "nameNoteZh": "中文通行名用于检索，英文名用于商店对照。",
+      "nameNoteEn": "Chinese common name for lookup; English title for store matching."
+    }
+  },
+  {
+    "slug": "tails-of-iron",
+    "name": "钢铁之尾",
+    "nameEn": "Tails of Iron",
+    "aliases": [
+      "钢铁之尾",
+      "Tails of Iron"
+    ],
+    "category": "soulslike",
+    "difficulty": "pending",
+    "year": "2021",
+    "platform": "PC（本条核对 Steam 版本）",
+    "platformEn": "PC (Steam version checked)",
+    "creator": "Odd Bug Studio",
+    "cover": "/assets/catalog/tails-of-iron.jpg",
+    "summary": "扮演鼠王重建王国，在手绘黑暗童话中辨认攻击提示、格挡与闪避，收集武器护甲并准备战斗。",
+    "features": [
+      "手绘画面",
+      "首领挑战",
+      "装备搭配"
+    ],
+    "store": "https://store.steampowered.com/app/1283410/",
+    "source": "https://store.steampowered.com/app/1283410/",
+    "status": "released",
+    "steamRelease": {
+      "checked": "2026-12-12",
+      "zh": "已发售（Steam）",
+      "en": "Released on Steam",
+      "nameNoteZh": "中文通行名用于检索，英文名用于商店对照。",
+      "nameNoteEn": "Chinese common name for lookup; English title for store matching."
+    }
+  },
+  {
+    "slug": "grim-dawn",
+    "name": "恐怖黎明",
+    "nameEn": "Grim Dawn",
+    "aliases": [
+      "恐怖黎明",
+      "Grim Dawn"
+    ],
+    "category": "exploration-action",
+    "difficulty": "pending",
+    "year": "2016",
+    "platform": "PC（本条核对 Steam 版本）",
+    "platformEn": "PC (Steam version checked)",
+    "creator": "Crate Entertainment",
+    "cover": "/assets/catalog/grim-dawn.jpg",
+    "summary": "在末世世界探索地牢，以双职业、星座、装备词缀与制作构建角色，并挑战更高难度。",
+    "features": [
+      "双职业",
+      "刷装备",
+      "星座成长"
+    ],
+    "store": "https://store.steampowered.com/app/219990/",
+    "source": "https://store.steampowered.com/app/219990/",
+    "status": "released",
+    "steamRelease": {
+      "checked": "2026-12-12",
+      "zh": "已发售（Steam）",
+      "en": "Released on Steam",
+      "nameNoteZh": "中文通行名用于检索，英文名用于商店对照。",
+      "nameNoteEn": "Chinese common name for lookup; English title for store matching."
+    }
+  },
+  {
+    "slug": "torchlight-2",
+    "name": "火炬之光2",
+    "nameEn": "Torchlight II",
+    "aliases": [
+      "火炬之光2",
+      "Torchlight II"
+    ],
+    "category": "exploration-action",
+    "difficulty": "pending",
+    "year": "2012",
+    "platform": "PC（本条核对 Steam 版本）",
+    "platformEn": "PC (Steam version checked)",
+    "creator": "Runic Games",
+    "cover": "/assets/catalog/torchlight-2.jpg",
+    "summary": "选择职业，在随机地图中刷取装备、培养技能，带着宠物冒险，也可与朋友合作游玩。",
+    "features": [
+      "随机地图",
+      "职业配装",
+      "合作"
+    ],
+    "store": "https://store.steampowered.com/app/200710/",
+    "source": "https://store.steampowered.com/app/200710/",
+    "status": "released",
+    "steamRelease": {
+      "checked": "2026-12-12",
+      "zh": "已发售（Steam）",
+      "en": "Released on Steam",
+      "nameNoteZh": "中文通行名用于检索，英文名用于商店对照。",
+      "nameNoteEn": "Chinese common name for lookup; English title for store matching."
+    }
+  },
+  {
+    "slug": "halls-of-torment",
+    "name": "苦痛殿堂",
+    "nameEn": "Halls of Torment",
+    "aliases": [
+      "苦痛殿堂",
+      "Halls of Torment"
+    ],
+    "category": "exploration-action",
+    "difficulty": "pending",
+    "year": "2024",
+    "platform": "PC（本条核对 Steam 版本）",
+    "platformEn": "PC (Steam version checked)",
+    "creator": "Chasing Carrots",
+    "cover": "/assets/catalog/halls-of-torment.jpg",
+    "summary": "选择角色进入复古暗黑殿堂，在成群敌人中走位、升级技能并搭配装备，以多次挑战推进解锁。",
+    "features": [
+      "短局挑战",
+      "角色解锁",
+      "技能组合"
+    ],
+    "store": "https://store.steampowered.com/app/2218750/",
+    "source": "https://store.steampowered.com/app/2218750/",
+    "status": "released",
+    "steamRelease": {
+      "checked": "2026-12-12",
+      "zh": "已发售（Steam）",
+      "en": "Released on Steam",
+      "nameNoteZh": "中文通行名用于检索，英文名用于商店对照。",
+      "nameNoteEn": "Chinese common name for lookup; English title for store matching."
+    }
+  },
+  {
+    "slug": "no-rest-for-the-wicked",
+    "name": "恶意不息",
+    "nameEn": "No Rest for the Wicked",
+    "aliases": [
+      "恶意不息",
+      "No Rest for the Wicked"
+    ],
+    "category": "soulslike",
+    "difficulty": "pending",
+    "year": "2024",
+    "platform": "PC（本条核对 Steam 版本）",
+    "platformEn": "PC (Steam version checked)",
+    "creator": "Moon Studios GmbH",
+    "cover": "/assets/catalog/no-rest-for-the-wicked.jpg",
+    "summary": "在手工打造的岛屿世界进行讲究时机与耐力的战斗，探索区域、收集装备并发展据点。",
+    "features": [
+      "耐力战斗",
+      "区域探索",
+      "装备成长"
+    ],
+    "store": "https://store.steampowered.com/app/1371980/",
+    "source": "https://store.steampowered.com/app/1371980/",
+    "status": "released",
+    "steamRelease": {
+      "checked": "2026-12-12",
+      "zh": "抢先体验已开放（非正式版）",
+      "en": "Available in Early Access (not full release)",
+      "nameNoteZh": "中文通行名用于检索，英文名用于商店对照。",
+      "nameNoteEn": "Chinese common name for lookup; English title for store matching."
+    }
   }
 ]

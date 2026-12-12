@@ -173,7 +173,7 @@
   },
   "blasphemous": {
     "summary": "Travel through Cvstodia as the Penitent One, fighting and uncovering relics and secrets.",
-    "review": "Religious imagery and heavy pixel art give Blasphemous a distinct identity. Combat rewards caution, while its story asks you to assemble clues yourself.",
+    "review": "Religious imagery and pixel environments give it a distinct identity. Hidden paths, relics and collectibles reward revisits, while combat emphasizes timing and spacing. The atmosphere and secrets are the appeal; platforming and failure penalties can interrupt the flow. It suits players who enjoy piecing together obscure stories.",
     "fit": "Players drawn to striking art, secrets and punishing fights.",
     "caution": "Violent religious imagery and difficult combat are central to its tone.",
     "hours": "about 12–20 hours",
@@ -429,5 +429,59 @@
     "hoursNote": "Boss retries and optional collecting affect playtime.",
     "replayStatus": "Multiple endings",
     "replay": "See the Chinese ending guide for the choices involved."
+  },
+  "crosscode": {
+    "summary": "Combine melee and ranged attacks, explore a sci-fi world and solve elemental dungeon puzzles.",
+    "review": "An editorial impression from store information, not hands-on testing. Combat and puzzles share a satisfying core in the ball mechanics. The long dungeons may be demanding if you prefer uninterrupted battles.",
+    "fit": "Players drawn to the mechanics described above.",
+    "caution": "Check platform-specific modes and content.",
+    "hours": "About 35–55 hours",
+    "replayStatus": "Additional content",
+    "replay": "Further exploration and progression depend on the current version."
+  },
+  "tails-of-iron": {
+    "summary": "Rebuild a rat kingdom through hand-drawn dark fantasy, reading attacks and collecting weapons and armor.",
+    "review": "An editorial impression from store information, not hands-on testing. The contrast between a tiny rat kingdom and brutal encounters is appealing. It is a better fit for deliberate battles than for players seeking a traditional Metroidvania map.",
+    "fit": "Players drawn to the mechanics described above.",
+    "caution": "Check platform-specific modes and content.",
+    "hours": "About 8–15 hours",
+    "replayStatus": "Additional content",
+    "replay": "Further exploration and progression depend on the current version."
+  },
+  "grim-dawn": {
+    "summary": "Explore an apocalyptic world and develop builds through dual classes, devotion, loot and crafting.",
+    "review": "An editorial impression from store information, not hands-on testing. The appeal lies in studying builds and equipment combinations beyond a single clear. Many systems can overwhelm a first-time player.",
+    "fit": "Players drawn to the mechanics described above.",
+    "caution": "Check platform-specific modes and content.",
+    "hours": "About 25–40 hours",
+    "replayStatus": "Multiple difficulty progression",
+    "replay": "Further exploration and progression depend on the current version."
+  },
+  "torchlight-2": {
+    "summary": "Choose a class, develop skills and collect loot across randomized maps with pets and cooperative play.",
+    "review": "An editorial impression from store information, not hands-on testing. The light adventure tone pairs well with its loot rhythm. A good fit for approachable cooperative build experimentation rather than story-first play.",
+    "fit": "Players drawn to the mechanics described above.",
+    "caution": "Check platform-specific modes and content.",
+    "hours": "About 18–30 hours",
+    "replayStatus": "New Game Plus",
+    "replay": "Further exploration and progression depend on the current version."
+  },
+  "halls-of-torment": {
+    "summary": "Survive enemy hordes in retro dark-fantasy halls, combining abilities and equipment across repeated runs.",
+    "review": "An editorial impression from store information, not hands-on testing. The rewarding part is watching a build come together during a run. Better for repeated experiments than a continuous story or intricate map puzzles.",
+    "fit": "Players drawn to the mechanics described above.",
+    "caution": "Check platform-specific modes and content.",
+    "hours": "Runs typically around 30 minutes; total time depends on unlock goals",
+    "replayStatus": "Repeated runs",
+    "replay": "Repeated runs advance character, item and quest unlocks."
+  },
+  "no-rest-for-the-wicked": {
+    "summary": "Explore a handcrafted island with deliberate stamina-based combat, equipment and settlement progression.",
+    "review": "An editorial impression from store information, not hands-on testing. The attraction is deliberate close combat in handcrafted areas rather than damage numbers alone. Early Access means content and progression remain subject to change.",
+    "fit": "Players drawn to the mechanics described above.",
+    "caution": "Early Access: content and systems may change.",
+    "hours": "Early Access: varies by version",
+    "replayStatus": "Ongoing updates",
+    "replay": "Further exploration and progression depend on the current version."
   }
 }
