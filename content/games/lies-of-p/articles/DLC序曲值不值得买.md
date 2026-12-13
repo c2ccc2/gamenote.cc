@@ -29,7 +29,7 @@
 
 ## 常见误区
 
-- **以为能直接新号开玩**：需本体且要打到第九章（一周目）才解锁入口。
+- **以为能直接新号开玩**：需先拥有本体。一周目到第九章修复酒店星象仪后开放；更新至 1.9.0.0 后，二周目起可在第五章朝圣者大道进入。
 - **以为难度和本体一样**：扩展内容怪更硬，建议先降档或备好助战。
 - **以为会多结局**：序曲单一结局，本体结局条件不变。
 
@@ -42,5 +42,6 @@
 - Movies Games and Tech（6–8小时、前传叙事、难度劝退休闲玩家）https://moviesgamesandtech.com/2025/07/12/lies-of-p-overture-review/
 - NamuWiki（整体偏难、特殊助战强力、1.9.0.0 野外下调、体感体量）https://namu.moe/w/P%EC%9D%98%20%EA%B1%B0%EC%A7%93:%20%EC%84%9C%EA%B3%A1
 - 官方 DLC 页（前传、传奇 Stalker、新 Boss 与迷宫）https://www.liesofp.com/en-us/dlc-overture
+- 官方 1.9.0.0 更新说明（二周目起第五章开放入口）https://www.liesofp.com/en-us/news/update-notes-version-1-9-0-0-1-10-0-0
 
 > （注：部分内容由豆包 AI 生成）
