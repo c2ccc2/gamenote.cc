@@ -3,7 +3,8 @@ const writeFile = require('./lib/write-file.cjs');
 const fs=require('node:fs'),path=require('node:path'),cheerio=require('cheerio');
 const root=path.resolve(__dirname,'..'),container='GTM-W5W5PT67';
 const excluded=new Set(['.git','.github','node_modules','content','scripts','_research','pagefind']);
-function publicHtml(dir){return fs.readdirSync(dir,{withFileTypes:true}).flatMap(e=>e.isDirectory()?(excluded.has(e.name)?[]:publicHtml(path.join(dir,e.name))):e.name.endsWith('.html')?[path.join(dir,e.name)]:[])}
+const offlineMap=path.join(root,'assets','silksong-hd');
+function publicHtml(dir){return fs.readdirSync(dir,{withFileTypes:true}).flatMap(e=>e.isDirectory()?(excluded.has(e.name)||path.join(dir,e.name)===offlineMap?[]:publicHtml(path.join(dir,e.name))):e.name.endsWith('.html')?[path.join(dir,e.name)]:[])}
 const bootstrap=`(function(w,d,s,l,i){if(d.querySelector('script[src*="googletagmanager.com/gtm.js?id='+i+'"]'))return;w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${container}');`;
 const files=publicHtml(root);
 for(const file of files){

@@ -1,0 +1,72 @@
+html { scrollbar-gutter: stable; }
+@supports not (scrollbar-gutter: stable) { html { overflow-y: scroll; } }
+.silksong-guide {
+  margin: 8px;
+  background: #eaf0f2;
+  color: #293238;
+  font: 16px/1.75 system-ui, "Microsoft YaHei", sans-serif;
+}
+[data-theme="classic"].silksong-guide .classic-shell { width: 100%; max-width: 1500px; }
+[data-theme="classic"].silksong-guide .classic-main > article { max-width: none; }
+.silksong-guide .classic-crumb { overflow-wrap: anywhere; }
+.silksong-guide .classic-main article { margin-top: 20px; }
+.silksong-guide .classic-main h2 { color: #293d49; font-size: 1.25rem; }
+.silksong-guide .classic-main h3 { color: #293d49; font-size: 1.05rem; }
+.silksong-guide .classic-nav a.silk-nav-ancestor { background: #eaf0f2; font-weight: 700; }
+.silk-actions, .silk-jump { display: flex; gap: 8px; flex-wrap: wrap; }
+.silksong-guide .silk-actions a, .silk-jump a {
+  padding: 6px 10px;
+  background: #edf2f4;
+  border: 1px solid #b4c4ca;
+  font-size: .9rem;
+  font-weight: 600;
+}
+.silk-directory { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 12px; margin: 20px 0; }
+.silk-directory section, .silk-entry-body { border: 1px solid #cbd7dc; background: #f5f8f9; padding: 12px 16px; }
+.silk-directory h2, .silk-directory p, .silk-entry p { margin: 0; }
+.silk-directory h2 + p { margin-top: 6px; }
+.silk-entry { margin: 20px 0; }
+.silk-entry h2, .silk-entry h3 { margin: 0 0 6px; }
+.silksong-guide .classic-main [id] { scroll-margin-top: 16px; }
+.silksong-guide .classic-table th[scope="row"] { background: transparent; color: inherit; border: 1px solid #d5dee4; }
+.silk-sources, .silk-related { margin-top: 28px; border-top: 1px solid #cbd7dc; padding-top: 12px; }
+.silk-sources { font-size: .875rem; }
+.silk-sources ul { padding-left: 22px; columns: 2; }
+.silk-sources li { break-inside: avoid; }
+@media (max-width: 760px) {
+  .silk-sources ul { columns: 1; }
+}
+
+.silk-home { container-type: inline-size; }
+.silk-banner { display: grid; grid-template-columns: 44% 1fr; align-items: center; background: linear-gradient(110deg,#100e16 38%,#491922); color: #fff3df; }
+.silk-banner img { width: 100%; height: auto; display: block; mask-image: linear-gradient(to right,black 90%,transparent); }
+.silk-banner > div { padding: 24px 7%; }
+.silksong-guide .silk-banner h2 { margin: 0 0 10px; font: bold 1.5rem/1.4 Georgia,"Songti SC",serif; color: #ffdfa8; }
+.silk-banner p { margin: 0; }
+.silk-reading { max-width: 56rem; margin: 32px auto; line-height: 1.95; }
+.silksong-guide .silk-reading h2 { margin: 28px 0 12px; color: #802933; border-bottom: 1px solid #ded3c5; padding-bottom: 6px; }
+.silk-reading p { margin: 10px 0; }
+.silk-sources summary { cursor: pointer; color: #425867; }
+@container (max-width: 820px) {
+  .silk-banner { grid-template-columns: 1fr; }
+  .silk-banner img { mask-image: none; }
+  .silk-banner > div { padding: 18px; }
+  .silksong-guide .silk-banner h2 { font-size: 1.22rem; }
+}
+
+.silk-progress > p { padding: 10px 14px; background: #eef4f6; color: #405967; }
+.silk-progress output { font-weight: bold; }
+.silk-progress section > div { display: flex; align-items: center; gap: 12px; border-bottom: 1px solid #dce4e7; }
+.silk-progress label { display: flex; align-items: baseline; gap: 12px; flex: 1; padding: 11px 0; }
+.silk-progress label:has(input:not([hidden])) { cursor: pointer; }
+.silk-progress input { flex: none; width: 18px; height: 18px; margin: 0; accent-color: #316951; align-self: center; }
+.silk-progress section > div:has(:checked) { background: #edf6f1; }
+.silk-progress section > div a { flex: none; padding: 10px 4px; }
+.silk-choice { padding: 10px 14px; background: #fcf4e6; border-left: 3px solid #ad6931; }
+
+@media (max-width: 620px) {
+  .silksong-guide .silk-map-prices .classic-table { min-width: 0; width: 100%; table-layout: fixed; }
+  .silksong-guide .silk-map-prices .classic-table :is(th,td) { white-space: normal; overflow-wrap: anywhere; padding: 7px 4px; }
+  .silk-map-prices th:first-child { width: 24%; }
+  .silk-map-prices th:nth-child(2) { width: 18%; }
+}

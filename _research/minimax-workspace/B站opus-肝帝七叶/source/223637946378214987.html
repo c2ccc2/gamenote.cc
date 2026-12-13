@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <title>肝帝七叶的动态 - 哔哩哔哩</title>
+    
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
+    <meta name="format-detection" content="telephone=no, email=no"/>
+    <meta http-equiv="Content-Type" content="text/html" charset="utf-8">
+    <meta name="spm_prefix" content="333.1369"/>
+    <meta name="referrer" content="no-referrer-when-downgrade"/>
+    <meta name="renderer" content="webkit"/>
+    <meta name="keywords" content="Bilibili,哔哩哔哩,哔哩哔哩动画,哔哩哔哩弹幕网,弹幕视频,B站,弹幕,字幕,AMV,MAD,MTV,ANIME,动漫,动漫音乐,游戏,游戏解说,二次元,游戏视频,ACG,galgame,动画,番组,新番,初音,洛天依,vocaloid,日本动漫,国产动漫,手机游戏,网络游戏,电子竞技,ACG燃曲,ACG神曲,追新番,新番动漫,新番吐槽,巡音,镜音双子,千本樱,初音MIKU,舞蹈MMD,MIKUMIKUDANCE,洛天依原创曲,洛天依翻唱曲,洛天依投食歌,洛天依MMD,vocaloid家族,OST,BGM,动漫歌曲,日本动漫音乐,宫崎骏动漫音乐,动漫音乐推荐,燃系mad,治愈系mad,MAD MOVIE,MAD高燃"/>
+    <meta name="application-name" content="哔哩哔哩"/>
+    <meta name="theme-color" content="#4393E2"/>
+    <meta name="apple-mobile-web-app-capable" content="#yes"/>
+    <meta name="theme-color" content="black"/>
+    <meta name="apple-mobile-web-app-status-bar-style" content="#4393E2"/>
+
+    
+    <link rel="stylesheet" href="//s1.hdslb.com/bfs/seed/jinkela/short/bili-theme/map.css"/>
+    <link rel="stylesheet" href="//s1.hdslb.com/bfs/seed/jinkela/short/bili-theme/light_u.css"/>
+    <link id="__css-map__" rel="stylesheet" href="//s1.hdslb.com/bfs/seed/jinkela/short/bili-theme/light.css"/>
+  
+
+    <link rel="dns-prefetch" href="//s1.hdslb.com">
+    <link rel="apple-touch-icon" href="//static.hdslb.com/mobile/img/512.png"/>
+    <link rel="shortcut icon" href="//www.bilibili.com/favicon.ico">
+    <script>window._BiliGreyResult={"method":"base","grayVersion":"313062"}</script><script>/(SymbianOS|Phone|Android|PlayBook|Mobile|BB10|BlackBerry)/.test(window.navigator.userAgent)&&!/iPad/.test(window.navigator.userAgent)&&(window.location.href="https://m.bilibili.com"+window.location.pathname+window.location.search)</script>
+    <script type="text/javascript" src="//www.bilibili.com/gentleman/polyfill.js?features=Promise%2CObject.assign%2CString.prototype.includes%2CNumber.isNaN"></script>
+    <script type="text/javascript" src="//s1.hdslb.com/bfs/cm/cm-sdk/static/js/bili-collect.js"></script>
+    <style>.z-top-container{width:100%;min-height:64px}</style>
+    <script>
+      // bili-mirror 告警上报
+      var isBilibili = location.host.includes('bilibili.com')
+      var isSpider = !(navigator && navigator.userAgent) || /bot|spider/i.test(navigator.userAgent)
+      if (isBilibili && !isSpider) {
+        function getCookie(name) {
+          var match = document.cookie.match(new RegExp('(^| )' + name + '=([^;]+)'));
+          return match ? match[2] : null;
+        }
+        var pbExtra = {};
+        try {
+          var dynamicID = location.pathname.split('/').pop();
+          if (dynamicID && !isNaN(Number(dynamicID))) {
+            var ts = Date.now();
+            var buvid = getCookie('buvid3');
+            var readSessionID = [dynamicID, ts, buvid].join('_');
+            pbExtra.read_session_id = readSessionID;
+          }
+          var fromSpmid = new URLSearchParams(location.search).get('spm_id_from');
+          if (fromSpmid) {
+            pbExtra.from_spmid = fromSpmid;
+          }
+        } catch (error) {
+          console.warn('init pbExtra error', error);
+        }
+        function MirrorErrorFilterPlugin() {}
+        // 静态属性定义
+        MirrorErrorFilterPlugin.errorFilterList = ['extension', 'log-reporter', 'NS_ERROR_FILE_CORRUPTED', 'static.geetest.com']
+        MirrorErrorFilterPlugin.rejectionFilterList = ['extension', 'aborted', 'failed', 'timeout', 'network', '__GaiaRiskHit__', 'log-reporter', '/bfs/seed/jinkela/short/mini-login-v2']
+        MirrorErrorFilterPlugin.resourceFilterList = ['extension']
+        MirrorErrorFilterPlugin.cookieMidRegExp = /DedeUserID=(.+?);/
+        MirrorErrorFilterPlugin.notBiliResourceRegExp = /^(?!.*\.hdslb\.com|.*\.bilibili\.com).*$/
+        MirrorErrorFilterPlugin.prototype.checkInWhitelist = function(list, message, stack) {
+          if (!list || !list.length) return false
+          var isMsgMatch = message && list.some(function(str) {
+            return message.toLowerCase().indexOf(str) > -1
+          })
+          var isStackMatch = stack && list.some(function(str) {
+            return stack.toLowerCase().indexOf(str) > -1
+          })
+          return isMsgMatch || isStackMatch
+        }
+        MirrorErrorFilterPlugin.prototype.mirrorHandleBefore = function(type, data) {
+          var self = this
+          var message = data && data.message || ''
+          var stack = data && data.stack || ''
+          return new Promise(function(resolve) {
+            var isMatch = false
+            if (type === 'error') {
+              isMatch = self.checkInWhitelist(
+                MirrorErrorFilterPlugin.errorFilterList,
+                message,
+                stack
+              )
+            }
+            else if (type === 'unhandledrejection') {
+              isMatch = self.checkInWhitelist(
+                MirrorErrorFilterPlugin.rejectionFilterList,
+                message,
+                stack
+              )
+            }
+            else if (type === 'resource') {
+              var cookieMid = MirrorErrorFilterPlugin.cookieMidRegExp.exec(document.cookie)
+              MirrorErrorFilterPlugin.cookieMidRegExp.lastIndex = 0
+              if (!cookieMid) {
+                return resolve(false)
+              }
+              var isNotBiliResource = MirrorErrorFilterPlugin.notBiliResourceRegExp.test(message || '')
+              MirrorErrorFilterPlugin.notBiliResourceRegExp.lastIndex = 0
+              if (isNotBiliResource) {
+                return resolve(false)
+              }
+              isMatch = self.checkInWhitelist(
+                MirrorErrorFilterPlugin.resourceFilterList,
+                message,
+                stack
+              )
+            }
+
+            return resolve(!isMatch)
+          })
+        }
+        MirrorErrorFilterPlugin.prototype.mirrorHandleAfter = function() {
+          return Promise.resolve()
+        }
+        window.__MIRROR_CONFIG__ = {
+          origin: 'main',
+          module: 'opus-detail',
+          spmId: '333.1369',
+          plugins: new MirrorErrorFilterPlugin(),
+          config: {
+            isAutoInit: true,
+            whiteScreen: {
+              checkDom: ['#app'],
+              callback: status => {
+                console.log('白屏检测是否正常', status)
+              },
+              isSkeleton: false
+            }
+          },
+          pbOptions: {
+            feature: {
+              tech: true,
+              fingerPrint: true
+            },
+            extra: pbExtra
+          },
+        }
+      }
+    </script>
+    <script src="//s1.hdslb.com/bfs/seed/jinkela/short/b-mirror/biliMirror.umd.mini.js"></script>
+    <script src="//s1.hdslb.com/bfs/static/jinkela/long/bmg/register/cmpt.js"></script>
+    <script src="//s1.hdslb.com/bfs/seed/jinkela/short/bmg/register/fallback.js"></script>
+  <link rel="stylesheet" href="//s1.hdslb.com/bfs/static/2233-monorepo/opus-detail/css/opus-detail.1.9c7c2f394c2cc33b08c247e547db831fa0277df8.css"><link rel="stylesheet" href="//s1.hdslb.com/bfs/static/2233-monorepo/opus-detail/css/opus-detail.0.9c7c2f394c2cc33b08c247e547db831fa0277df8.css"></head>
+  <script>window.reportMsgObj={},window.reportConfig={sample:1,scrollTracker:!1,msgObjects:"reportMsgObj"}</script>
+  <body>
+    <header id="bili-header-container" style="height:64px">
+      <div class="z-top-container"></div>
+    </header>
+    <div id="opus-detail-app"></div>
+    <div id="app" data-server-rendered="true"><div class="bgc"></div> <div class="bg"></div> <div class="opus-detail"><div class="bili-opus-view"><div class="opus-module-author"><div class="opus-module-author__left"><div class="opus-module-author__avatar" style="width:48px;height:48px;"><div class="opus-module-author__avatar__default"><div class="b-img"><img src="//i0.hdslb.com/bfs/face/member/noface.jpg@96w_96h_1c" class="b-img__inner" onload="bmgCmptOnload(this)" onerror="bmgCmptOnerror(this)" ></div></div></div></div> <div class="opus-module-author__center"><div class="opus-module-author__name-row"><div class="opus-module-author__name" style="color:#FB7299;">肝帝七叶</div> <!----></div> <div class="opus-module-author__pub"><div class="opus-module-author__pub__text">编辑于 2019年02月23日 20:00</div> <!----></div></div> <div class="opus-module-author__right"><div class="opus-module-author__more"><div class="opus-more"><div data-type="more" class="opus-more__container opus-more__btn"><svg v="" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M13.7485 5.49841C13.7485 6.46404 12.9657 7.24683 12.0001 7.24683C11.0344 7.24683 10.2516 6.46404 10.2516 5.49841C10.2516 4.53279 11.0344 3.75 12.0001 3.75C12.9657 3.75 13.7485 4.53279 13.7485 5.49841ZM13.7484 18.4982C13.7484 19.4639 12.9656 20.2467 11.9999 20.2467C11.0343 20.2467 10.2515 19.4639 10.2515 18.4982C10.2515 17.5326 11.0343 16.7498 11.9999 16.7498C12.9656 16.7498 13.7484 17.5326 13.7484 18.4982ZM11.9999 13.7487C12.9656 13.7487 13.7484 12.9658 13.7484 12.0002C13.7484 11.0345 12.9656 10.2517 11.9999 10.2517C11.0343 10.2517 10.2515 11.0345 10.2515 12.0002C10.2515 12.9658 11.0343 13.7487 11.9999 13.7487Z" fill="currentColor"></path></svg> <div class="bili-cascader opus-more__cascader" style="flex-direction:row-reverse;display:none;"></div></div></div></div> <!----></div></div><div class="opus-module-content opus-paragraph-children"><p><span style="background:;color:;">广而告之</span><a href="//search.bilibili.com/all?keyword=%E6%81%90%E6%80%96%E6%B8%B8%E6%88%8F&amp;from_source=web_dynamic_tag" target="_blank" class="opus-text-rich-hl topic" style="font-size:17px;"><span>#恐怖游戏#​</span></a><span style="background:;color:;"> </span><a href="//search.bilibili.com/all?keyword=%E6%81%90%E6%80%96%E6%B8%B8%E6%88%8F%E5%AE%9E%E5%86%B5&amp;from_source=web_dynamic_tag" target="_blank" class="opus-text-rich-hl topic" style="font-size:17px;"><span>#恐怖游戏实况#​</span></a><span style="background:;color:;"> </span></p><div class="opus-para-pic"><div class="bili-album"><div class="bili-album__preview single"><div class="bili-album__preview__picture" style="width:257px;height:280px;"><!----> <div class="bili-album__preview__picture__img b-img sleepy"><img src="//i0.hdslb.com/bfs/album/7bd5b0bc573b04eadcc591f62c3c9ff004f13ba4.jpg@514w_560h_1e_1c" class="b-img__inner" loading="lazy" onload="bmgCmptOnload(this)" onerror="bmgCmptOnerror(this)" ></div> <!----> <!----></div></div> <div class="bili-album__watch" style="display:none;"><div class="bili-album__watch__control"><div class="bili-album__watch__control__option zoom-out"><svg style="width:14px;height:14px;"></svg> <span>收起</span></div><div class="bili-album__watch__control__option full-screen"><svg style="width:14px;height:14px;"></svg> <span>查看大图</span></div><div class="bili-album__watch__control__option ccw-rotation"><svg style="width:14px;height:14px;"></svg> <span>向左旋转</span></div><div class="bili-album__watch__control__option cw-rotation"><svg style="width:14px;height:14px;"></svg> <span>向右旋转</span></div></div> <div class="bili-album__watch__content"><img src=""> <!----> <!----> <!----> <!----> <!----></div> <!----></div></div></div></div><div></div></div> <!----></div> <div class="bili-popup" style="display:none;"><div class="bili-overlay" style="background-color:rgba(0,0,0,0.5);display:none;"></div> <div class="bili-popup__wrap" style="width:440px;max-height:560px;border-radius:4px;background-color:;transform:translateT(0px);display:none;"><!----> <div class="bili-popup__content" style="overflow:hidden;"><div class="coin-popup"><div class="coin-popup__title">给UP主投上硬币</div> <div class="coin-popup__close"></div> <div class="coin-popup__content"><div class="coin-popup__figure"><div class="coin-popup__figure__pic"><img src="//i0.hdslb.com/bfs/static/jinkela/video/asserts/22-coin-ani.png" alt="" class="coin-popup__figure__pic-img"></div> <div class="coin-popup__figure__label">1硬币</div></div><div class="coin-popup__figure"><div class="coin-popup__figure__pic"><img src="//i0.hdslb.com/bfs/static/jinkela/video/asserts/22-coin-ani.png" alt="" class="coin-popup__figure__pic-img"></div> <div class="coin-popup__figure__label">2硬币</div></div></div> <div class="coin-popup__footer"><button class="bili-button primary bili-button--medium">确定</button> <p>经验值+10（今日0/50）</p></div></div> <!----></div></div></div> <div class="bili-popup" style="display:none;"><div class="bili-overlay" style="background-color:rgba(0,0,0,0.5);display:none;"></div> <div class="bili-popup__wrap" style="width:400px;max-height:560px;border-radius:12px;background-color:;transform:translateT(0px);display:none;"><!----> <div class="bili-popup__content" style="overflow:hidden;"> <!----></div></div></div></div><script>window.__INITIAL_STATE__={"bmgDefDomain":"","isMac":false,"modern":true,"features":["onlyfansVote","onlyfansAssetsV2","onlyfansOpusCard","decorationCard","htmlNewStyle","ugcDelete","editable","opusPrivateVisible","opusTribeeApprovedThread","opusTribeeRejectThread","opusTribeeFeatured","opusTribeeModifyCategory","opusTribeeRemoveThread","opusTribeeCoin","tribeeEdit","avatarAutoTheme","avatarTypeOpus","sunflowerStyle","articleEnhance","cardsEnhance","eva3CardOpus","eva3CardVideo","eva3CardComment","eva3CardVote","eva3CardUser"],"id":"223637946378214987","detail":{"id_str":"223637946378214987","type":0,"basic":{"comment_type":11,"comment_id_str":"16273092","title":"肝帝七叶的动态 - 哔哩哔哩","uid":"2497217","tribee":null,"like_icon":{"id":"0","start_url":"","action_url":"","end_url":""},"editable":false,"aigc":false,"open_app_extra":"","rid_str":"16273092","article_type":0,"is_only_fans":false},"modules":[{"module_type":"MODULE_TYPE_AUTHOR","module_top":null,"module_title":null,"module_author":{"type":"AUTHOR_TYPE_NORMAL","avatar":{"container_size":{"width":1,"height":1},"layers":[],"fallback_layers":{"group_id":"","layers":[{"layer_id":"","visible":true,"general_spec":{"pos_spec":{"coordinate_pos":2,"axis_x":0.5,"axis_y":0.5},"size_spec":{"width":1,"height":1},"render_spec":{"opacity":1}},"layer_config":{"tags":{"AVATAR_LAYER":{"config_type":0},"GENERAL_CFG":{"config_type":1,"general_config":{"web_css_style":{"borderRadius":"50%"}}}},"is_critical":true,"allow_over_paint":false,"layer_mask":null},"resource":{"res_type":4,"res_animation":{"webp_src":{"src_type":1,"placeholder":6,"remote":{"url":"https:\u002F\u002Fi2.hdslb.com\u002Fbfs\u002Fface\u002F9d7938b7febb3ca66bc83e773eb838be7b442d54.gif","bfs_style":"widget-layer-avatar"}}}}},{"layer_id":"","visible":true,"general_spec":{"pos_spec":{"coordinate_pos":1,"axis_x":0.6250000000000001,"axis_y":0.6250000000000001},"size_spec":{"width":0.41666666666666663,"height":0.41666666666666663},"render_spec":{"opacity":1}},"layer_config":{"tags":{"GENERAL_CFG":{"config_type":1,"general_config":{"web_css_style":{"background-color":"var(--bg1)","border":"2px solid var(--bg1)","borderRadius":"50%","boxSizing":"border-box"}}},"ICON_LAYER":{"config_type":0}},"is_critical":false,"allow_over_paint":true,"layer_mask":null},"resource":{"res_type":3,"res_image":{"image_src":{"src_type":2,"placeholder":0,"local":1}}}}],"group_mask":null,"is_critical_group":true},"mid":"2497217"},"face":"https:\u002F\u002Fi2.hdslb.com\u002Fbfs\u002Fface\u002F9d7938b7febb3ca66bc83e773eb838be7b442d54.gif","face_nft":false,"nft_info":null,"name":"肝帝七叶","name_render":null,"label":"","mid":2497217,"jump_url":"\u002F\u002Fspace.bilibili.com\u002F2497217","following":null,"pub_ts":"1550908167","pub_time":"编辑于 2019年02月23日 20:00","pub_action":"","pub_location_text":"","pendant":{"pid":0,"name":"","image":"","expire":"0","image_enhance":"","image_enhance_frame":"","n_pid":"0"},"vip":{"type":2,"status":1,"due_date":"1797436800000","vip_pay_type":0,"theme_type":0,"label":{"path":"http:\u002F\u002Fi0.hdslb.com\u002Fbfs\u002Fvip\u002Flabel_annual.png","text":"年度大会员","label_theme":"annual_vip","text_color":"#FFFFFF","bg_style":1,"bg_color":"#FB7299","border_color":"","use_img_label":true,"img_label_uri_hans":"","img_label_uri_hant":"","img_label_uri_hans_static":"https:\u002F\u002Fi0.hdslb.com\u002Fbfs\u002Fvip\u002F8d4f8bfc713826a5412a0a27eaaac4d6b9ede1d9.png","img_label_uri_hant_static":"https:\u002F\u002Fi0.hdslb.com\u002Fbfs\u002Factivity-plat\u002Fstatic\u002F20220614\u002Fe369244d0b14644f5e1a06431e22a4d5\u002FVEW8fCC0hg.png"},"avatar_subscript":1,"nickname_color":"#FB7299","role":"3","avatar_subscript_url":"","tv_vip_status":0,"tv_vip_pay_type":0,"tv_due_date":"1765987200","avatar_icon":{"icon_type":1,"icon_resource":{"type":0,"url":""}}},"official_verify":{"type":-1,"desc":""},"decorate":null,"decoration_card":null,"is_top":false,"icon_badge":null,"views_text":"","official":{"role":0,"title":"","desc":"","type":-1},"more":{"rcmd_text":"","three_point_items":[{"label":"举报","type":"THREE_POINT_REPORT","params":{},"modal":null,"jump_url":""}]},"decorate_card":null,"identity_badges":[]},"module_collection":null,"module_dispute":null,"module_topic":null,"module_content":null,"module_reprint_source":null,"module_blocked":null,"module_extend":null,"module_copyright":null,"module_bottom":null,"module_stat":null,"module_item_null":null,"module_paywall":null,"module_tribee":null},{"module_type":"MODULE_TYPE_CONTENT","module_top":null,"module_title":null,"module_author":null,"module_collection":null,"module_dispute":null,"module_topic":null,"module_content":{"paragraphs":[{"para_type":1,"align":0,"format":{"align":0,"indent":null},"text":{"nodes":[{"type":"TEXT_NODE_TYPE_WORD","word":{"words":"广而告之","font_size":17,"color":"","dark_color":"","style":{"bold":false,"italic":false,"strikethrough":false,"underline":false,"background":""},"font_level":"","translated_words":"","bili_theme":"","bg_style":null},"rich":null,"formula":null,"user":null},{"type":"TEXT_NODE_TYPE_RICH","word":null,"rich":{"text":"#恐怖游戏#","orig_text":"#恐怖游戏#","type":"RICH_TEXT_NODE_TYPE_TOPIC","jump_url":"\u002F\u002Fsearch.bilibili.com\u002Fall?keyword=%E6%81%90%E6%80%96%E6%B8%B8%E6%88%8F","icon_url":"","icon_name":"","rid":"","emoji":null,"goods":null,"style":null,"pics":[],"video":null},"formula":null,"user":null},{"type":"TEXT_NODE_TYPE_WORD","word":{"words":" ","font_size":17,"color":"","dark_color":"","style":{"bold":false,"italic":false,"strikethrough":false,"underline":false,"background":""},"font_level":"","translated_words":"","bili_theme":"","bg_style":null},"rich":null,"formula":null,"user":null},{"type":"TEXT_NODE_TYPE_RICH","word":null,"rich":{"text":"#恐怖游戏实况#","orig_text":"#恐怖游戏实况#","type":"RICH_TEXT_NODE_TYPE_TOPIC","jump_url":"\u002F\u002Fsearch.bilibili.com\u002Fall?keyword=%E6%81%90%E6%80%96%E6%B8%B8%E6%88%8F%E5%AE%9E%E5%86%B5","icon_url":"","icon_name":"","rid":"","emoji":null,"goods":null,"style":null,"pics":[],"video":null},"formula":null,"user":null},{"type":"TEXT_NODE_TYPE_WORD","word":{"words":" ","font_size":17,"color":"","dark_color":"","style":{"bold":false,"italic":false,"strikethrough":false,"underline":false,"background":""},"font_level":"","translated_words":"","bili_theme":"","bg_style":null},"rich":null,"formula":null,"user":null}]},"pic":null,"line":null,"list":null,"link_card":null,"code":null,"heading":null,"blockquote":null},{"para_type":2,"align":0,"format":{"align":0,"indent":null},"text":null,"pic":{"pics":[{"url":"https:\u002F\u002Fi0.hdslb.com\u002Fbfs\u002Falbum\u002F7bd5b0bc573b04eadcc591f62c3c9ff004f13ba4.jpg","width":518,"height":565,"size":18.8203125,"live_url":"","aigc":0,"warning":null,"comment":""}],"style":1},"line":null,"list":null,"link_card":null,"code":null,"heading":null,"blockquote":null}]},"module_reprint_source":null,"module_blocked":null,"module_extend":null,"module_copyright":null,"module_bottom":null,"module_stat":null,"module_item_null":null,"module_paywall":null,"module_tribee":null},{"module_type":"MODULE_TYPE_STAT","module_top":null,"module_title":null,"module_author":null,"module_collection":null,"module_dispute":null,"module_topic":null,"module_content":null,"module_reprint_source":null,"module_blocked":null,"module_extend":null,"module_copyright":null,"module_bottom":null,"module_stat":{"forward":{"status":false,"count":0,"forbidden":false,"disabled":false,"silent":false,"hidden":false},"comment":{"status":false,"count":0,"forbidden":false,"disabled":false,"silent":false,"hidden":false},"like":{"status":false,"count":10,"forbidden":false,"disabled":false,"silent":false,"hidden":false},"coin":{"status":false,"count":0,"forbidden":false,"disabled":false,"silent":false,"hidden":true},"favorite":{"status":false,"count":0,"forbidden":false,"disabled":false,"silent":false,"hidden":false}},"module_item_null":null,"module_paywall":null,"module_tribee":null}]},"isClient":false,"isPreview":false,"fallback":{"id":"","type":0},"theme":"light","themeMode":"light","abtest":{"html_new_style":"ON"}};(function(){var s;(s=document.currentScript||document.scripts[document.scripts.length-1]).parentNode.removeChild(s);}());</script><script src="//s1.hdslb.com/bfs/static/2233-monorepo/opus-detail/1.opus-detail.9c7c2f394c2cc33b08c247e547db831fa0277df8.js" defer></script><script src="//s1.hdslb.com/bfs/static/2233-monorepo/opus-detail/opus-detail.9c7c2f394c2cc33b08c247e547db831fa0277df8.js" defer></script>
+    <script src="//s1.hdslb.com/bfs/seed/log/report/log-reporter.js"></script>
+  </body>
+</html>

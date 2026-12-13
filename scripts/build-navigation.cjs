@@ -37,7 +37,8 @@ for(const file of pages){
  $('link[href="/assets/navigation.css"]').remove();$('head').append('<link rel="stylesheet" href="/assets/navigation.css">');
  $('script[src="/assets/routes.js"]').remove();const source=$('script[src="/assets/content.js"]').first();if(source.length)source.before('<script src="/assets/routes.js"></script>');
  const hasDqbBreadcrumb=current.startsWith('/games/dragon-quest-builders-2/')&&$('.classic-crumb').length>0;
- const hasCustomBreadcrumb=hasDqbBreadcrumb||(current.startsWith('/games/lies-of-p/')&&$('[data-lop-breadcrumb]').length>0);
+ const silksong=current.startsWith('/games/hollow-knight-silksong/');
+ const hasCustomBreadcrumb=hasDqbBreadcrumb||(silksong&&$('.classic-crumb').length>0)||(current.startsWith('/games/lies-of-p/')&&$('[data-lop-breadcrumb]').length>0);
  $('.note-navigation').remove();
  if(!hasCustomBreadcrumb){
   $('.site-breadcrumb,.classic-crumb').remove();
@@ -85,6 +86,7 @@ for(const file of pages){
   const type=note?'Note':update?'Update':classic?(names[current.slice(base.length).split('/')[0]]||'Game'):(names[segments[0]]||'Home');
   const metadata={title,type,...(update?{category:update.type,...(update.game?{game:shared.games.find(game=>game.id===update.game)?.titleZh||''}:{})}:{}),...(classic?{game:'黯井微光 / Well Dweller'}:{}),...(note?{category:note.categoryLabel,...(note.game?{game:shared.games.find(g=>g.id===note.game)?.titleZh||''}:{})}:{})};
   if(current.startsWith('/games/astlibra-revision/')){metadata.game='神之天平 / ASTLIBRA Revision';metadata.type=names[segments[2]]||'游戏攻略'}
+  if(silksong){metadata.game=en?'Hollow Knight: Silksong':'空洞骑士：丝之歌';metadata.type=en?'Game guide':'游戏攻略'}
   for(const [key,value] of Object.entries(metadata))$('head').append(`<meta data-search-meta data-pagefind-meta="${key}[content]" content="${escape(value)}">`);
  }
  $('.classic-sidebar,.classic-banner,#related-notes,[data-site-header],[data-site-footer]').attr('data-pagefind-ignore','all');

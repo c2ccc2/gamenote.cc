@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>丝之歌 · 法洛姆高清底图（离线归档）</title>
+<style>
+  html,body{margin:0;height:100%;background:#0b0e11;color:#d7dee3;
+    font-family:"Microsoft YaHei","PingFang SC",system-ui,sans-serif;font-size:14px}
+  .box{max-width:760px;margin:0 auto;padding:56px 24px}
+  h1{font-size:20px;margin:0 0 6px;font-weight:600}
+  .sub{color:#6b7a84;font-size:12px;margin-bottom:28px;line-height:1.8}
+  a.card{display:block;text-decoration:none;color:inherit;border:1px solid #2a333a;
+    background:#12171b;border-radius:6px;padding:14px 16px;margin-bottom:12px}
+  a.card:hover{background:#161d22;border-color:#3d4b55}
+  a.card b{display:block;font-size:14px;color:#e6eef3;margin-bottom:5px}
+  a.card span{font-size:12px;color:#7d8d97;line-height:1.7}
+  .tag{display:inline-block;font-size:11px;color:#8fb8cc;border:1px solid #2f4552;
+    border-radius:3px;padding:1px 6px;margin-left:6px;vertical-align:2px}
+  pre{background:#12171b;border:1px solid #232c33;border-radius:5px;padding:12px 14px;
+    font-family:Consolas,monospace;font-size:12px;color:#b9c7cf;overflow:auto;line-height:1.7}
+  .foot{margin-top:30px;color:#5d6d76;font-size:12px;line-height:1.9}
+  a{color:#6fb3d8}
+</style>
+</head>
+<body>
+<div class="box">
+  <h1>丝之歌 · 法洛姆高清底图</h1>
+  <div class="sub">
+    离线归档 · 底图作者 RainingChain &amp; IdoManti · 数据取自 scripterswar.com 现网内嵌 JSON<br>
+    整图 20500×15000（113 MB）· 瓦片 3624 张（ss_v4）+ 85 张（素描层）· POI 1419 个 · 图标 83 个
+  </div>
+
+  <a class="card" href="地图.html">
+    <b>交互地图<span class="tag">推荐</span></b>
+    <span>瓦片底图 + 1419 个 POI 叠加 · 分类筛选 · 搜索 · 区域名/区域框· 实拍图与游戏内素描双图层</span>
+  </a>
+
+  <a class="card" href="看图器.html">
+    <b>整图看图器</b>
+    <span>网页以高清瓦片铺出整图；本地双击有原始 PNG 时直接看原图。支持缩放、拖拽和平移。</span>
+  </a>
+
+  <div class="foot">
+    <b>自建瓦片服务</b>：用 <code>tiles/ss_v4/</code> + <code>tiles.json</code> 喂给任意瓦片服务器，
+    数据用 <code>silksong_map_data_current.json</code>。注意文件名首段是 <code>n = maxZoom - z</code>，
+    不是 Leaflet 的 z，直接拿会全图空白。<br>
+    <b>本机起个服务</b>（可选，交互地图双击也能直接用）：<br>
+    <pre>cd 丝之歌地图-高清底图
+python serve.py</pre>
+    然后开 http://127.0.0.1:8765/地图.html<br>
+    <b>来源与版权</b>：底图取自《空洞骑士：丝之歌》游戏截图，属 Team Cherry 系列作品素材，仅供个人学习与离线查阅。
+  </div>
+</div>
+</body>
+</html>

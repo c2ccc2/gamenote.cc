@@ -1,6 +1,7 @@
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),vm=require('node:vm'),cheerio=require('cheerio');
 const root=path.resolve(__dirname,'..'),id='GTM-W5W5PT67',skip=new Set(['.git','.github','node_modules','content','scripts','_research','pagefind']);let count=0,classic=0;
-function check(dir){for(const entry of fs.readdirSync(dir,{withFileTypes:true})){const file=path.join(dir,entry.name);if(entry.isDirectory()){if(!skip.has(entry.name))check(file)}else if(entry.name.endsWith('.html')){
+const offlineMap=path.join(root,'assets','silksong-hd');
+function check(dir){for(const entry of fs.readdirSync(dir,{withFileTypes:true})){const file=path.join(dir,entry.name);if(entry.isDirectory()){if(!skip.has(entry.name)&&file!==offlineMap)check(file)}else if(entry.name.endsWith('.html')){
  const $=cheerio.load(fs.readFileSync(file,'utf8')),script=$('script[data-gamenote-gtm]');
  assert.equal(script.length,1,'One GTM bootstrap: '+file);assert.equal(script.attr('data-gamenote-gtm'),id);
  assert.equal($('script').filter((_,n)=>($(n).text()+' '+($(n).attr('src')||'')).includes(id)).length,1,'No duplicate GTM: '+file);

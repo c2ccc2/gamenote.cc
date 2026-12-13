@@ -1,0 +1,12 @@
+.silk-map { color: #263b44; }
+.silk-map-intro { margin: 0 0 12px; }
+.silk-map-workspace { border: 1px solid #a9bbc4; }
+.silk-map-canvas { min-width: 0; min-height: 540px; height: min(72vh, 900px); background: #16212a; }
+.silk-map-canvas.leaflet-container { background: #16212a; font: 14px/1.4 system-ui, sans-serif; }
+.silk-map-label { color: #d9e7e9; font: 650 12px/1.4 system-ui, sans-serif; text-shadow: 0 1px 3px #10191e, 0 0 6px #10191e; pointer-events: none; }
+.silk-map-detail { display: block; opacity: .78; font-size: .85em; }
+.silk-map-popup strong { display: block; font-size: 1.1em; }
+.silk-map [hidden] { display: none; }
+@media (max-width: 850px) {
+  .silk-map-canvas { min-height: 380px; height: 60vh; }
+}
