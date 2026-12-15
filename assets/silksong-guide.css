@@ -70,3 +70,17 @@ html { scrollbar-gutter: stable; }
   .silk-map-prices th:first-child { width: 24%; }
   .silk-map-prices th:nth-child(2) { width: 18%; }
 }
+
+.silk-boss-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(395px,100%),1fr)); gap:14px; }
+.silk-boss-grid h3, .silk-boss-grid p { margin: 0 0 6px; }
+.silk-boss-grid p:last-child { margin-bottom:0; }
+.silk-boss-grid strong { color:#802933; }
+.silk-boss-filter { padding:12px; margin-bottom:12px; background:#eef4f6; }
+.silk-boss-filter input { box-sizing:border-box; max-width:100%; padding:7px; font:inherit; border:1px solid #aabcc6; }
+.silk-boss-index [hidden] { display:none; }
+.silk-ticks { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr)); gap:6px; }
+.silk-ticks label { display:flex; gap:9px; align-items:flex-start; padding:9px; background:#f6f9fa; border:1px solid #cad6dc; cursor:pointer; line-height:1.55; overflow-wrap:anywhere; }
+.silk-ticks input { flex:none; margin:.24em 0 0; width:1.15em; height:1.15em; accent-color:#256653; }
+.silk-ticks label:has(:checked) { background:#e4f3ea; border-color:#84ac99; }
+[data-counter] output { color:#24556a; font-weight:700; font-variant-numeric:tabular-nums; }
+[data-counter] > p:first-of-type { position:sticky; top:0; z-index:1; padding:8px; background:#eef4f6; }

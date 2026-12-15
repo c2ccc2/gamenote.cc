@@ -82,13 +82,17 @@ const pageGroups = [
   ]],
   ['introduction', '介绍', 'Introduction'],
   ['quests', '支线', 'Side quests', [
+    ['shops','人物与商店','NPCs and shops','按区域查商人位置、价格与补货条件。','Find merchants, key prices and restock conditions by region.'],
     ['wishes', '祈愿与跳蚤', 'Wishes and fleas', '核对第三幕祈愿进度，查跳蚤庆典和苍白油奖励。', 'Check Act 3 requirements, the Flea Festival and Pale Oil rewards.'],
     ['sea-of-sorrow', '悲恸之海 · 扩展入口', 'Sea of Sorrow · Expansion access', '查扩展的开启时机与海湾入口。', 'Find when and where to enter the expansion.'],
   ]],
   ['items', '物品与收集', 'Items and collectibles', [
+    ['completion','全收集与完成度','Completion checklist','逐项核对完成度与跳蚤，自动保存勾选。','Track completion and rescued fleas in this browser.'],
+    ['secrets','隐藏区域与秘密','Secrets and hidden areas','按能力回访暗墙、隐藏工坊与忆境。','Revisit hidden walls, workshops and memories as you unlock abilities.'],
     ['collectibles', '碎片、苍白油与钥匙', 'Fragments, oil and keys', '查生命、灵丝和织针升级的材料，以及简易钥匙门。', 'Find health, Silk and needle upgrade materials and Simple Key doors.'],
   ]],
   ['equipment', '装备', 'Equipment', [
+    ['skills','丝之技能','Silk Skills','六种丝技能的获取路线、消耗与实战搭配。','Routes, costs and combat setups for six Silk Skills.'],
     ['needle', '织针强化', 'Needle upgrades', '对照每级伤害、苍白油与念珠需求。', 'Compare damage, Pale Oil and Rosary costs at every tier.'],
     ['abilities', '移动能力与披风', 'Movement and cloaks', '查冲刺、攀墙、飞针索与二段跳的获取地点。', 'Find dash, wall climb, Clawline and double jump.'],
     ['tools', '红、蓝、黄工具', 'Red, blue and yellow tools', '查常用工具的效果、初始携带量和获取方式。', 'Look up selected tools, starting capacity and acquisition.'],
@@ -105,9 +109,9 @@ const pageGroups = [
 
 const menu = [
   ['walkthrough', ['walkthrough/act-1', 'walkthrough/act-2', 'walkthrough/act-3', 'maps/area-maps', 'maps', 'maps/interactive-map']],
-  ['introduction', ['equipment/abilities']],
-  ['equipment', ['equipment/needle', 'equipment/tools', 'equipment/crests', 'items/collectibles']],
-  ['quests', ['quests/wishes', 'shakra', 'quests/sea-of-sorrow']],
+  ['introduction', ['equipment/abilities','equipment/skills']],
+  ['equipment', ['equipment/needle', 'equipment/tools', 'equipment/crests', 'items/collectibles','items/completion','items/secrets']],
+  ['quests', ['quests/wishes', 'quests/shops', 'shakra', 'quests/sea-of-sorrow']],
   ['bosses', bossActs.flatMap(([, , , encounters]) => encounters.map(([id]) => 'bosses/' + id))],
 ];
 
@@ -121,6 +125,119 @@ const walkthroughNotes = {
   abyss: ['噬钟者只有红色头部和浅色尾端能受伤。它贴地穿过时下劈借力，落地前看头顶有没有落钟。','Only Bell Eater’s red head and pale tail take damage. Bounce over a ground pass and watch for falling bells as you land.'],
   'lower-docks': ['监工兄弟在场时，先清工人，再从侧面打西格尼斯。格隆投出的长矛落地后会爆炸，避开矛尖再靠近。','Clear the workers and attack Signis from the side. Gron’s spears explode after landing, so keep clear of the tips.'],
   'last-dive': ['失心蕾丝连续突刺两次后仍可能接第三击。跳过地面的触手，看到脚下冒出小尖端就横移躲开虚空柱。她摆出格挡姿势时收手，等整套攻势结束再缚丝。','Lost Lace can follow two dashes with a third attack. Jump over low tendrils and sidestep small spikes before they erupt into void pillars. Stop when she guards and wait until the entire sequence ends to Bind.'],
+};
+
+const locketLocations = [
+  ["猎者小径 · 从野兽礼拜堂向下探索，检查礼拜堂下方。","Hunter’s March · Search directly below the Chapel of the Beast."],
+  ["远野 · 向 Mort 支付 150 念珠。错过后，第三幕可在风蚀长阶向格林德尔支付 250 念珠补买。","Far Fields · Pay Mort 150 Rosaries. If missed, buy it from Grindle in Blasted Steps for 250 in Act 3."],
+  ["灰沼 · 从钟道站向西走，先查站外左侧。","Greymoor · Take the west exit from the Bellway and search to the left."],
+  ["骸底镇 · 到过灰沼后完成 Volatile Flintbeetles 祈愿。若没完成，第三幕去髓骨洞窟幸存者营地，在修理工 Flick 身旁的地上拾取。","Bone Bottom · Complete Volatile Flintbeetles after reaching Greymoor. In Act 3, check the ground beside Flick at Survivor’s Camp in the Marrow if you missed the wish."],
+  ["髓骨洞窟 · 学会蛛攀术后回钟道站，往右上方攀爬。","The Marrow · Climb northeast of the Bellway with Cling Grip."],
+  ["沙噬虫道 · 用简易钥匙打开石门，借蛛攀术前往西南角，检查大型虫尸旁。","Wormways · Unlock the stone gate with a Simple Key. Use Cling Grip to reach the large corpse in the southwest."],
+  ["钟心镇 · 解救居民后，找芙蕾花 330 念珠购买。","Bellhart · Buy from Frey for 330 Rosaries after freeing the town."],
+  ["风蚀长阶 · 从第一张长椅出发，蹬墙进入上方房间。","Blasted Steps · Wall jump into the room above the first bench."],
+  ["腐汁泽 · 从钟道站往左上走，寻找隐藏房间。","Bilewater · Search for a hidden room northwest of the Bellway."],
+  ["圣咏殿 · 击败幽影或特罗比奥后，从圣堡工厂东侧绕到大钟道上方。","Choral Chambers · After Phantom or Trobbio, approach the space above the Grand Bellway from the eastern Underworks."],
+  ["圣堡工厂 · 找到忏悔室附近的长椅，向上跳，穿过长椅上方的假天花板。","Underworks · Jump through the false ceiling above the benches near the confessional."],
+  ["深坞 · 用飞针索打通下层，击败监工兄弟后，去潜水钟西侧。","Deep Docks · Use Clawline to reach the Forebrothers. Defeat them and search west of the diving bell."],
+  ["低语书库 · 先找通往室外的出口，再检查出口下方。","Whispering Vaults · Look immediately below the exit to the open air."],
+  ["卡拉卡沙川 · 带上飞针索，进入左侧第一个大房间。","Sands of Karak · Bring Clawline into the first large room on the left."],
+  ["灰沼 · 拿到雪灵披风后回中途酒馆，在室内左门上方二段跳。","Greymoor · Double jump above the left door inside Halfway Home."],
+  ["忆廊 · 在中央区域找模仿壳木林的房间，带雪灵披风探索左侧。","Memorium · Use Faydown Cloak in the left Shellwood exhibit in the central rooms."],
+  ["罪石牢狱 · 带叛教者钥匙和雪灵披风，检查连接钟道站与上层的近路洞穴。","The Slab · Bring the Key of Apostate and Faydown Cloak to the shortcut cave between the Bellway and upper levels."],
+  ["腐汁泽 · 带雪灵披风到隐藏长椅左侧，敲破虫茧后再调查露出的遗骸。","Bilewater · With Faydown Cloak, go west from the hidden bench. Break the cocoon to reveal the body holding the locket."],
+  ["钟心镇 · 学会灵丝升腾后回钟屋，从屋外向上升到钟屋上方。","Bellhart · Use Silk Soar to reach the space above Bellhome."],
+  ["远野 · 用灵丝升腾进入歌后所在的上层区域，向东击败被黑丝控制的守卫。","Far Fields · Use Silk Soar to reach the upper route and defeat the black-threaded Skarrgard east of Karmelita."],
+  ["纺络湾 · 找 Squill 花 320 念珠购买。","Pharloom Bay · Purchase from Squill for 320 Rosaries."],
+  ["劫掠者堡垒 · 到东南码头，进入停靠在那里的船内搜索。","Scourer’s Fort · Board the ship moored at the southeastern dock."],
+  ["盐沫庄园 · 在堡垒顶部用简易钥匙开锁，调查望远镜发现庄园。完成钓鱼祈愿 Reeler’s Rite 后找 Scratch 领奖。","Saltbreak Manor · Use a Simple Key and the telescope atop the fort to discover the manor. Complete Reeler’s Rite and collect the reward from Scratch."],
+];
+
+const bossOpeningTips = {
+  "bosses/plasmalax": ["撞墙后头部露出来，能立刻追吗？","Is it safe to chase the head after a crash?","先看天花板的尘柱，再选落脚点。头在另一侧时，借身体下劈反弹过去，避开冲撞留下的泡泡再打头。战后沿坍塌通道撤离，先上潜艇坐长椅，再回纺络湾。","Check the dust overhead before choosing a landing. If the head is across the arena, bounce along the body and clear the bubble trail before striking. Escape the collapsing passage and rest aboard the submarine before returning to Pharloom Bay."],
+  "bosses/captain-blueblood": ["投弹手出现后，怎么找回血空档？","When can I heal once the bombers arrive?","把船长引到场地一侧，跳过横斩后往另一侧拉开。等连斩结束，再看落弹点。脚边有炮弹就继续走，等下一轮再缚丝。再战获胜后记得和船长交谈并缚丝，完成航海者纹章强化。","Draw the captain to one side, jump his sweep and move across the arena. Check the landing zones as his combo ends. If a shell is at your feet, keep moving and heal next time. After the rematch, speak to the captain and Bind to upgrade your crest."],
+  "bosses/dreadclaw": ["绿球出现时正好被逼到墙边怎么办？","How do I escape the corner when green orbs appear?","看到腹部发光就找回场地中央的空隙。长枪已经架平时，先躲突刺和横扫，清掉挡住退路的浮空怪再反击。拿到磁石后回劫掠者堡垒找 Meego，交付后再去船队。","Look for a path back to the center when the abdomen glows. If the spear is level, dodge the thrust and sweep before clearing the floating enemy blocking your escape. Take the Lodestone to Meego at the fort before heading to the fleet."],
+  "bosses/abersham": ["第一战打跑了它，为什么找不到巢穴？","Why is the nest missing after the first fight?","先回咸壳酒馆向 Gurly 汇报，再乘潜艇去大石柱群，爬到顶端。第二战别沿场边追，清出一处落脚点，等它俯冲经过再下劈。打赢后捡起羽毛，回酒馆交给 Gurly。","Report to Gurly at the tavern to unlock the submarine destination, then climb to the nest at the top. Keep a landing clear and bounce over the dive instead of chasing around the edges. Pick up the plume and bring it back to Gurly."],
+  "bosses/plasmidia": ["平台变少后，怎么阻止首领回血？","How do I interrupt healing as platforms disappear?","把追踪针引向当前平台边缘，提前选好下一处落点。首领缩进蓝色泡泡时，优先用留好的直针隔水打破泡泡，别为近身追击落入光柱。战后得到的深海珍珠装在蓝色槽，命中敌人可以充能。","Draw the homing needles to the edge and pick your next landing early. Save Straight Pins to pop the blue bubble across the water without crossing a light pillar. Equip the Deep Pearl reward in a blue slot and recharge it by hitting enemies."],
+  "bosses/bell-eater": ["跳过头尾时能顺便回血吗？","Can I heal while crossing the body?","先抬头找落钟之间的空隙，再用下劈反弹或披风缓降越过头尾。空中缚丝会让你停在落钟路径上。等它钻回地下，确认头顶安全再回血。","Look for a gap in the falling bells before bouncing or gliding over the body. Binding midair can leave you in a bell’s path. Wait until the boss burrows and the space overhead clears."],
+  "bosses/crawfather": ["陪审员挡路时能踩头吗？","Can I bounce over the jurors?","看头冠。高个和矮胖的陪审员都有尖刺，跳过时收针，落地后从侧面打。腾出一侧空地，把教父的三连啄引向另一侧。","Check their crowns. Jump over the tall and stocky jurors without striking their spikes. Hit from the side and keep one end clear to escape the three pecks."],
+  "bosses/gurr": ["陷阱还没打开，能挥针清掉吗？","Can I clear closed traps with the Needle?","挥针会让陷阱立即展开。格尔旋转抛出陷阱时先停手，吼叫后要等第三枚落下。看准空地再落脚，同时留意它是否钻地。","A strike springs the trap. Stop swinging during the spinning throw and watch for a third trap after the roar. Pick a clear landing and check whether Gurr has burrowed."],
+  "bosses/crust-king-khann": ["壳王跳起来时往哪里躲？","Where do I move when Khann jumps?","看见他在空中蓄力，向他正下方移动，让斜柱从身旁经过。地面横柱则要跳过。后半段交叉柱会连出两组，等第二组过去再贴身打。","Move beneath him as he charges in the air to avoid diagonal pillars. Jump the horizontal ones. Late in the fight, wait for both sets of crossing pillars before closing in."],
+  "bosses/watcher-at-the-edge": ["守望者掉下左边平台，能趁机缚丝吗？","Can I Bind when the Watcher falls left?","先往场内走，准备躲它从地下返回的跳劈。它能在空中转向，绕到背后也别停。等刀刃的下落方向确定再冲刺。","Move inward and prepare for a leaping slash from below. The Watcher can turn in midair even after you cross behind it. Dash once the blade starts to descend."],
+  "bosses/shrine-guardian-seth": ["接回盾牌后能马上反击吗？","Is the shield catch an opening?","看赛斯的脚有没有落地。空中接盾还能接落砸，先留住冲刺。第二阶段开场连续三砸后还有收尾动作，等他站稳再靠近。","Watch his feet. An airborne catch can lead straight into a slam. Save your dash. The three opening slams of phase two have a follow-up, so wait for Seth to land."],
+  "bosses/nyleth": ["中央平台塌了，先往哪边走？","Where do I go when the platform breaks?","先贴住没有荆棘的墙，观察对面能落脚的位置。花粉快封住这一侧时再用飞针索换墙。若花瓣收拢、墙刺消失，准备跳过横冲。","Cling to a clear wall and locate a thorn-free spot opposite. Cross with Clawline as pollen closes in. When petals fold and wall spikes vanish, jump the incoming charge."],
+  "bosses/karmelita": ["最后一段跟不上歌后的节奏怎么办？","How do I keep up in the last phase?","前两段让她自己靠近，收招后只补一针。把撒钉或机枢蝇留到第三段，沿撤退方向铺撒钉，或提前放出机枢蝇，自己专心躲下一招。","Let her approach in the first two phases and strike once after each combo. Save tools for the third. Lay traps along your retreat or release Cogflies early so you can focus on dodging."],
+  "bosses/palestag": ["一靠近就跑，什么时候才开战？","When does the chase become a fight?","沿发光羽毛继续追踪，途中先省下工具。看见它伏在地上，走近等它起身鸣叫再出手。战后检查场地，收齐五个记忆光球再走。","Follow the glowing feathers and save your tools. When the stag lies down, approach and wait for it to stand and call. Collect all five memory orbs before leaving."],
+  "bosses/clover-dancers": ["哪次停顿最适合回血？","Which pause is best for healing?","绿王子倒下、舞伴消失时立即缚丝，这场只有一次这样的硬直。重新起舞后两条冲刺线会错开，躲完第二条再瞄准绿王子。","Bind when the Green Prince falls and his partner vanishes. This stagger happens only once. Their dashes then fall out of sync. Dodge the second line before targeting the Prince."],
+  "bosses/pinstress": ["俯冲和金色横冲分别怎么接？","How do I punish each dive?","垂直俯冲先让出落点，再跳到针姬上方下劈。金色横冲要跳过她，落地转身出针。若她停住蓄好交叉斩，先留出后撤空间再靠近。","Step clear of a vertical dive and bounce over her landing. Jump a golden rush and turn to strike on landing. Leave room to retreat before approaching a charged cross slash."],
+  "bosses/plasmified-zango": ["想用针剂瓶结束战斗，必须一次抽完吗？","Must I finish all four extractions in one visit?","不用。每次抽取会削减 250 点生命上限，离开房间也会保留进度。等一轮喷液结束再靠近，看到它伏低就先躲滑行，累计抽取四次即可。","No. Each extraction cuts maximum health by 250 and persists across visits. Approach after a volley and back off when Zango crouches to slide. Four extractions finish the fight."],
+  "bosses/tormented-trobbio": ["他跳出台面了，火柱还会继续吗？","Do the pillars stop when Trobbio reappears?","第五道火柱出现时他就会跃出，后面还有两道。先看脚下火星，离开喷发点，再判断他是否保持平飞。确认平飞后才跳起追击。","He emerges on the fifth pillar with two still to come. Move off the sparks underfoot before looking up. Only jump to attack if he stays in level flight."],
+  "bosses/lost-garmond": ["躲过两刺，绕到背后安全吗？","Am I safe behind him after two thrusts?","第二刺后的停顿很短，第三刺更远还能转身。继续拉开，等他收枪再回击。若改成站定挥枪，退到侧面数完六下，别从头顶下劈。","The second thrust has a pause, but the third reaches farther and can turn. Keep moving until the lance retracts. For stationary swings, stay outside all six rather than bouncing overhead."],
+  "bosses/lost-lace": ["连续突刺后和大笑时，哪个空档更稳？","Which opening is safer for healing?","优先等笑声。躲过两次突刺后，她还能接跃斩或触手，保留二段跳越过地面的触手。听到大笑且缺血时立即缚丝。若血量充足又离得远，先看清旋转起手再靠近。","Save Bind for the laugh. Two thrusts can lead into a leaping slash or tendrils. Keep a second jump for ground hazards. Heal as the laugh begins. If healthy but far away, watch the spin start before closing in."],
+  "bosses/cogwork-dancers": ["第一名舞者停了，能追吗？","Can I chase the first dancer?","先看第二条光线。后半段两人错开冲刺，等第二名也穿过后再转身。缺血时等两人一起离场再缚丝。","Watch the second line. The dancers dash out of sync later on. Turn after both pass and save healing for when both leave."],
+  "bosses/the-unravelled": ["第二次倒地后，怎么避免被滚轮夹住？","How do I keep the rollers from trapping me?","先把滚轮引到场边，跳过它再回身打。消灭一只敌人还会补出滚轮，别把自己留在墙角。","Lure the roller to one edge and jump over it before attacking. Another roller can replace either enemy, so keep a way out."],
+  "bosses/trobbio": ["炸弹该打走还是拆掉？","Redirect or disarm a bomb?","还在跳的炸弹朝空墙打，停在脚边的优先挥针拆掉。先清出落脚点，再判断能不能回血。","Bat bouncing bombs toward an empty wall. Strike stationary ones at your feet to disarm them. Clear a landing before healing."],
+  "bosses/forebrothers": ["两兄弟同时在场，先打谁？","Which brother should I focus on?","先清工人，再盯住地面的西格尼斯。格隆投矛时留意矛尖落点，等爆炸过去再从侧面追击。","Clear the workers and focus on Signis on the ground. Track where Gron’s spear lands and wait for the blast before moving in from the side."],
+  "bosses/father-of-the-flame": ["为什么打中首领也攒不到灵丝？","Why am I gaining no Silk?","这场战斗打中首领不会回丝。进场前攒满，留给缚丝。高处灯笼够不着时，用下劈反弹接二段跳。","Hits on this boss yield no Silk. Enter with a full spool and reserve it for Bind. Bounce into a double jump to reach high lanterns."],
+  "bosses/broodmother": ["地上全是丝团，什么时候回血？","When can I heal above the webs?","第一阶段等两次吐丝和两只幼虫都出来，确认头顶安全再跳起缚丝。后段连续砸击时先躲到最后一次落地。","In the first phase, wait for two spits and both young, then check overhead before Binding in the air. Later, let the full slam sequence finish."],
+  "bosses/first-sinner": ["她停下缚丝时要跟着回血吗？","Should I heal when she binds?","先打断她。看到缚丝动作后约有两秒，隔得远就用远程工具补一次命中。开战前补满生命，解封时不会自动恢复。","Interrupt first. You have roughly two seconds to land a hit. Use a ranged tool if needed. Heal before breaking the seal as it will not refill health."],
+  "bosses/lugoli": ["半血后怎么躲污水？","How do I dodge the splash at half health?","吼叫后先看入水位置。跳入时两团，跃出时还有四团。别刚躲过第一波就冲过去，先看第二波的落点。","Track the dive after the roar. Two blobs fly out on entry and four on exit. Check the second set of landing spots before closing in."],
+  "bosses/raging-conchfly": ["螺壳和冲锋重叠，先躲哪个？","Shell or charge first?","螺壳会反弹四次。首领后缩压低身体时先跳过横冲，再看螺壳往哪边落，别急着转身攻击。","The shell bounces four times. When the boss draws back and lowers itself, jump the charge first. Check the next bounce before turning to attack."],
+  "bosses/voltvyrm": ["粉色圆圈出现就跳吗？","Should I jump as soon as circles appear?","六圈叠成三列时走进列间空隙。七圈铺满地面时才需要起跳，等轮廓亮起再跳，展开披风拖到电光消失。","When six circles overlap in three columns, walk between them. For seven across the floor, wait for the outlines to brighten, jump and glide until the discharge fades."],
+  "bosses/garmond-and-zaza": ["站在头顶下劈为什么会受伤？","Why does bouncing above them hurt?","扎扎站定后，加蒙德会连续五次扫过头顶。先退出枪尖范围，数完五下从侧面进攻。看到枪尖改朝前方再跳过冲锋。","When Zaza plants her feet, Garmond sweeps overhead five times. Back out of reach and approach from the side after five. Jump the charge when the lance points forward."],
+  "bosses/shakra": ["跳过突刺后为什么还会中环？","Why do I get hit behind Shakra?","她冲过去后可能回身投环。先看她的出手方向，等反弹的环也离开落点再追。若她瞬移到头顶停住，立刻横移。","She can throw backward after passing you. Check her aim and wait for the rebound to clear your landing. Step aside if she pauses overhead."],
+  "bosses/second-sentinel": ["后跳贴墙时能追击吗？","Should I follow the leap to the wall?","留在墙外等它出招。看见剪刃横在身前就停手，若已触发反击，先退出正面，等最后一斩过去。","Hold back and watch the blades. Stop attacking when they cross in front. If you trigger the counter, clear its path until the final slash passes."],
+  "bosses/groal": ["水面一直有敌人，怎么找回血空档？","How can I heal with enemies in the water?","等尖刺球出现，小怪会暂时减少。先离开球的轨迹，确认脚下水面没有翻涌再缚丝。频繁落水可提前装纯净花环。","Wait for the spiked ball to thin the crowd. Leave its path and check the water for ripples before Binding. Equip Purity Wreath if you often fall in."],
+  "bosses/summoned-saviour": ["怎样提前看出虚空弹的方向？","How can I read the void volley?","颗粒向你集中时准备连躲三发。三条尾巴同时散开颗粒时，注意两侧落下的四团虚空，落地后还会延迟斩击。","Converging particles signal three aimed shots. When particles spread from all three tails, watch for four blobs on the sides. They slash after a delay."],
+  "bosses/grand-mother-silk": ["尖刺平台堵住退路怎么办？","What if spikes block my escape?","平台升起后先躲紧跟着的飞针，再用两次普通攻击拆掉挡路的平台。留出能横移的位置，下一轮落刃时沿空隙走。","Dodge the needles that follow the rising platforms, then clear a blocking platform with two basic hits. Keep room to sidestep the next falling blades."],
+  "bosses/moss-mother": ["跳过俯冲却被落石砸中？",
+    "Getting hit after a dive?",
+    "跳过她时尽量落在场地中段，回身只打一针。她转头向上就停止追击，先看头顶灰尘。缺血时，等落石结束、幼虫清掉再缚丝。双首领战还要确认另一只没有压低身体。",
+    "Land near the middle after jumping the dive and turn for one hit. If she looks up, watch the dust overhead. Heal after the debris falls and the hatchlings are gone. In the double fight, check that the other mother is not lining up a dive."],
+  "bosses/bell-beast": ["出土时该跳还是走？",
+    "Jump or stay grounded?",
+    "低冲锋才起跳。场边尘柱冲到顶、同时听见低吼时，沿地面走向场内，让它从头顶飞过。中间冒灰时先让出中线。落钟时别急着缚丝，等最后一枚反弹离开落脚点。",
+    "Jump a low charge. When dust reaches the ceiling at the edge and you hear a growl, walk inward under the leap. Give up the center when dust appears there. Let the last bell bounce clear before Binding."],
+  "bosses/skull-tyrant": ["两场战斗分别退到哪里？",
+    "Where can I retreat in each fight?",
+    "初战先认准下层入口的小空间。血量低时退进去缚丝，等暴君靠近再用丝之矛。骸底镇遭袭时改用通往苔藓洞穴的坑口隔开它。即使它过不来，也要等头顶落石停下。",
+    "In the cave, use the lower entrance recess to Bind and aim Silkspear as the Tyrant approaches. In Bone Bottom, keep the pit to Moss Grotto between you. Check overhead for falling rocks even across the gap."],
+  "bosses/lace": ["跪地和跌出平台，哪次能回血？",
+    "Stagger or fall off the platform?",
+    "蕾丝在平台内侧跪下时，缺血就停手缚丝。若她跌出边缘，立刻移到中线旁边，留出她回场的位置。摇篮再战时别一直退到边缘，跳过突刺后往内侧落地。",
+    "Bind when Lace kneels on solid ground. If she falls off, move just off center to leave space for her return. In the Cradle, jump over the thrust and land inward to avoid backing into a gap."],
+  "bosses/fourth-chorus": ["平台快沉了，还要追着打头吗？",
+    "What if my platform starts sinking?",
+    "先选相邻平台，横移落稳后再上挑。阶段转换时，沉下的平台会浮起。头部倒下的这段时间只做一件事，缺血就缚丝，满血再贴近输出。",
+    "Choose the next platform before attacking upward. Sunken platforms return between phases. Use the head collapse for one purpose at a time. Heal if hurt or close in to attack at full health."],
+  "bosses/savage-beastfly": ["小怪堵路，往哪里躲？",
+    "How do I escape a crowd?",
+    "礼拜堂里先把小怪引到同一侧，等兽蝇飞到头顶再横移，把砸击留给身后的敌人。远野再战开场先站侧边，等中间平台沉下再选落点。",
+    "In the chapel, draw the small enemies together and move sideways when the fly is overhead so its slam lands on them. In Far Fields, start to one side and let the middle platform sink before choosing a landing."],
+  "bosses/moorwing": ["躲过俯冲又被旋刃追上？",
+    "Caught by blades after a dive?",
+    "先留出身后一段空地。后半段跳过俯冲后继续看旋刃，等它经过再回身。两枚旋刃交叉时，记住落地后朝自己滑来的那一枚，跳过它再判断能否缚丝。",
+    "Leave space behind you. Late in the fight, watch for the trailing blade before turning after a dive. When two blades cross, track the one sliding toward you and jump it before considering a heal."],
+  "bosses/sister-splinter": ["藤墙封路时先打哪边？",
+    "Which vine wall should I clear?",
+    "先看爪子。已经发亮就先躲，等第三击结束再决定缚丝还是拆墙。优先打开能回到场地中央的方向，等她尖叫召唤时再清另一侧。",
+    "Check the claws first. If one glows, dodge and wait for the third hit before choosing between healing and clearing vines. Open a path toward the center first and clear the other side during the summoning scream."],
+  "bosses/widow": ["落钟时被逼到墙角？",
+    "Cornered by falling bells?",
+    "看丝线找出离自己最近的空档，小步移过去，把冲刺留给贴地冲锋。后半段先看钟反弹去哪里，确认退路还在，再决定补一针还是回血。",
+    "Step into the nearest gap between threads and save your dash for the ground rush. Later, follow the bounce and check your escape route before choosing a hit or a heal."],
+  "bosses/great-conchflies": ["两只同时进攻，先看哪一只？",
+    "Which fly should I watch?",
+    "先躲正在钻击的那只。另一只悬停吐壳时，有余裕才挥针反弹。集中攻击其中一只即可结束战斗，别为追另一只横穿两条攻击路线。",
+    "Dodge the drilling fly first. Reflect the hovering fly’s shell only if you have room. Focus on one target to end the fight without crossing both attack paths."],
+  "bosses/last-judge": ["火环之间能站着回血吗？",
+    "Can I heal between the fire rings?",
+    "长吼后先跟着空隙移动，火环还会错位。等最后一轮经过、裁决者力竭再缚丝。最后一击后也要退到远端，爆炸结束再回来。",
+    "Keep moving with the gaps after the long roar. Wait for the last ring to pass and the Judge to tire before Binding. Retreat to the far end after the final hit until the explosion clears."],
+  "bosses/phantom": ["最后对冲后为什么还要继续打？",
+    "Why did the duel continue?",
+    "最后迎面冲刺时看屏幕提示，按灵丝技能键完成格挡。错过提示就先恢复正常躲招节奏。她消失时站稳，等看见新位置再转身，避免追着残影出针。",
+    "Watch the prompt during the final charge and press the Silk Skill button to parry. If you miss it, resume dodging. When Phantom vanishes, wait for her new position before turning to strike."],
 };
 
 const routeHelp = [
@@ -263,28 +380,9 @@ for (const en of [false, true]) {
     patrol: [['quests/wishes', 'songclave'], ['walkthrough/act-2', 'conductor-melody']],
     water: [['walkthrough/act-3', 'three-souls']],
     spikes: [['walkthrough/act-2', 'cradle'], ['walkthrough/act-3', 'soul-snare']],
-    'map-check': [['maps/area-maps']],
-    'trail-end': [['equipment/abilities', 'faydown-cloak'], ['bosses/groal']],
-    duel: [['bosses/shakra'], ['quests/wishes', 'lost-fleas']],
-    submarine: [['bosses/plasmalax', 'arena'], ['bosses/captain-blueblood', 'bay']],
-    fleet: [['bosses/dreadclaw', 'arena'], ['bosses/captain-blueblood', 'hatchery']],
-    optional: [['bosses/abersham', 'hunt'], ['items/collectibles', 'bay-key'], ['bosses/plasmidia', 'arena']],
-    'first-trip': [['shakra', 'first-meeting'], ['equipment/tools', 'compass']],
-    'silk-and-bind': [['equipment/tools', 'warding-bell']],
-    'needle-bounce': [['equipment/crests', 'hunter'], ['equipment/crests', 'wanderer']],
-    benches: [['equipment/tools'], ['equipment/crests']],
-    'map-reading': [['maps/area-maps'], ['shakra', 'recall']],
-    loadout: [['equipment/crests', 'reaper'], ['equipment/crests', 'beast']],
-    upgrades: [['items/collectibles'], ['equipment/needle']],
-    transport: [['walkthrough/act-1', 'bellshrine-check'], ['maps/travel', 'bellways']],
-    silkspear: [['walkthrough/act-1', 'marrow'], ['bosses/bell-beast']],
-    'swift-step': [['walkthrough/act-1', 'deep-docks'], ['bosses/lace', 'deep-docks']],
-    'drifters-cloak': [['walkthrough/act-1', 'far-fields'], ['bosses/fourth-chorus']],
-    'cling-grip': [['bosses/sister-splinter'], ['bosses/widow']],
-    needolin: [['walkthrough/act-1', 'citadel-gates'], ['walkthrough/act-2', 'melody-check']],
-    clawline: [['walkthrough/act-2', 'citadel'], ['bosses/trobbio']],
-    'faydown-cloak': [['equipment/abilities', 'clawline'], ['shakra', 'trail-end']],
-    'silk-soar': [['walkthrough/act-3', 'abyss'], ['walkthrough/act-3', 'ancient-hearts']],
+
+
+
   };
   const shrineStops = [
     [4,'髓骨洞窟','The Marrow','从钟兽战场往东，检查通往深坞方向的钟殿。','Head east from the Bell Beast arena toward Deep Docks.'],
@@ -307,8 +405,8 @@ for (const en of [false, true]) {
     tr('钟殿','Shrine') + '</th><th>' + tr('回查路线','Where to check') + '</th></tr></thead><tbody>' +
     shrineStops.map(([uid,zh,english,tip,tipEn]) => '<tr><th scope="row">' + tr(zh,english) +
       '</th><td>' + tr(tip,tipEn) + ' ' + pointLink(uid,'定位附近长椅','Nearby bench') + '</td></tr>').join('') + '</tbody></table></div>';
-  const guidedPages = new Set([content.introduction, content['equipment/abilities'], content.shakra,
-    content['quests/sea-of-sorrow'], ...bossActs.flatMap(([, , , bosses]) => bosses.map(([key]) => content['bosses/' + key]))]);
+  const guidedPages = new Set([
+    ...bossActs.flatMap(([, , , bosses]) => bosses.map(([key]) => content['bosses/' + key]))]);
   const renderEntries = (rows, heading = 'h2', notes = {}) => rows.map(([id, zh, english, zhBody, enBody]) => {
     const points = rows === content['walkthrough/act-2'] ? actTwoPoints[id] :
       rows === content['walkthrough/act-3'] && id === 'three-souls' ?
@@ -320,17 +418,22 @@ for (const en of [false, true]) {
         return link(page, label, anchor ? '#' + anchor : '');
       }).join(' · ') : '';
     const note = notes[id];
+    const labels = rows === content['equipment/abilities']
+      ? tr(['获取','用法','操作提示'], ['Where to learn it','How to use it','Practice tip']) : [];
+    const paragraphs = tr(zhBody,enBody).split('\n').map((line,i) =>
+      (labels[i] ? '<strong>' + labels[i] + '</strong>　' : '') + escape(line)
+    ).join('</p><p>');
     return '<section class="silk-entry" id="' + id + '"><' + heading + '>' + escape(tr(zh, english)) +
-      '</' + heading + '><div class="silk-entry-body"><p>' + escape(tr(zhBody, enBody)).replaceAll('\n', '</p><p>') + '</p>' +
+      '</' + heading + '><div class="silk-entry-body"><p>' + paragraphs + '</p>' +
       (id === 'bellshrine-check' ? shrineTable : '') +
       (points ? '<p>' + tr('地图定位　','Map · ') + points.map(point => pointLink(...point)).join(' → ') + '</p>' : '') +
       (guides ? '<p>' + guides + '</p>' : '') +
       (note ? '<p><strong>' + tr('战斗提示　', 'Combat tip · ') + '</strong>' + escape(tr(...note)) + '</p>' : '') + '</div></section>';
   }).join('');
   const toolGroups = [
-    ['red', '红色 · 攻击', 'Red · Attack', ['straight-pin', 'threefold-pin', 'throwing-ring']],
-    ['blue', '蓝色 · 防护与攻击距离', 'Blue · Defense and reach', ['magma-bell', 'warding-bell', 'longclaw']],
-    ['yellow', '黄色 · 探索', 'Yellow · Exploration', ['compass', 'magnetite-brooch', 'silkspeed-anklets']],
+    ['red', '红色 · 攻击、增益与采集', 'Red · Attacks, buffs and gathering', ['straight-pin', 'threefold-pin', 'throwing-ring', 'sting-shard', 'cogfly', 'flea-brew', 'tacks', 'needle-phial', 'flintslate', 'plasmium-phial', 'silkshot', 'snare-setter', 'longpin', 'curveclaw', 'pimpillo', 'conchcutter', 'cogwork-wheel', 'delvers-drill', 'rosary-cannon', 'voltvessels', 'saltpillo', 'linecaster']],
+    ['blue', '蓝色 · 防护、灵丝与攻击强化', 'Blue · Defense, Silk and attack boosts', ['magma-bell', 'warding-bell', 'longclaw', 'pollip-pouch', 'claw-mirror', 'fractured-mask', 'wreath-of-purity', 'multibinder', 'druids-eye', 'injector-band', 'weavelight', 'sawtooth-circlet', 'spool-extender', 'reserve-bind', 'memory-crystal', 'snitch-pick', 'volt-filament', 'quick-sling', 'wispfire-lantern', 'egg-of-flealia', 'pin-badge', 'salt-satchel', 'deep-pearl']],
+    ['yellow', '黄色 · 探索与移动', 'Yellow · Exploration and movement', ['compass', 'magnetite-brooch', 'silkspeed-anklets', 'shard-pendant', 'weighted-belt', 'ascendants-grip', 'magnetite-dice', 'thiefs-mark', 'barbed-bracelet', 'spider-strings', 'dead-bugs-purse', 'shell-satchel', 'scuttlebrace', 'trextant']],
   ];
   const renderDirectory = children => '<div class="silk-directory">' + children.map(child => {
     const { labels, descriptions } = pages.get(child);
@@ -410,19 +513,101 @@ for (const en of [false, true]) {
       'Cover art, game names and related game assets belong to Team Cherry and their respective rights holders.') +
     '</p><ul>' + sources.map(([href, zh, english]) => '<li>' + externalLink(href, tr(zh, english)) + '</li>').join('') + '</ul></details></footer>';
 
+  function wishInstructions(id) {
+    const [, , , zh, english] = content['quests/wishes'].find(row => row[0] === id);
+    return escape(tr(zh, english));
+  }
+  // Reuse encounter advice so the route and boss guides stay in sync.
+  const encounterText = (boss, key) => {
+    const [, , , zh, english] = content['bosses/' + boss].find(row => row[0] === key);
+    return [zh, english];
+  };
+  const seaRoute = content['quests/sea-of-sorrow'].flatMap(row => {
+    switch (row[0]) {
+      case 'submarine': return [
+        ['submarine','加莫加研究所 · 生质拉克斯与潜艇','Gamorga laboratory · Plasmalax and the submarine',
+          '拿到研究员钥匙后沿通道下行，先坐长椅，再开岛底部研究区的门。读尽头便条会让地板坍塌，换好工具再读。打赢后沿坍塌通道撤离，上潜艇坐长椅。',
+          'Find the Researcher’s Key and rest at the bench on the way down. Unlock the lab at the bottom of the island. Change tools before reading the last note, which drops you into the arena. After the fight, escape the collapsing passage and rest aboard the submarine.'],
+        ['plasmalax-fight','生质拉克斯 · 怎么绕到头部？','Plasmalax · Reaching the head', ...encounterText('plasmalax','attacks')],
+        ['bay-defense','纺络湾防守 · 蓝血船长初战','Defending Pharloom Bay · First duel', ...encounterText('captain-blueblood','bay')],
+        ['bay-wishes','祈愿墙没更新，怎么接后续任务？','How do I refresh the Wishwall?', ...encounterText('captain-blueblood','bay-wishes')],
+      ];
+      case 'fleet': return [
+        ['fleet','劫掠者堡垒与溺亡海渊 · 取磁石','Scourer’s Fort and Drowned Depths · Lodestone', ...encounterText('dreadclaw','arena')],
+        ['dreadclaw-fight','恐怖之爪 · 突刺与召唤物','Dreadclaw · Thrusts and summons', ...encounterText('dreadclaw','attacks')],
+        ['fleet-escape','交付磁石 · 登舰与撤离','Returning the Lodestone and escaping the fleet', ...encounterText('dreadclaw','lodestone')],
+        ['captain-rematch','再战蓝血船长 · 强化航海者纹章','Captain Blueblood rematch · Crest upgrade', ...encounterText('captain-blueblood','cannon')],
+      ];
+      case 'optional': return [
+        ['optional','可选狩猎 · 贪食者阿伯沙姆','Optional hunt · Abersham',
+          '蓝血船长初战后，在纺络湾祈愿墙接狩猎任务。去咸壳酒馆找 Gurly，坐长椅后往楼上走。第一战把它打退就回吧台汇报，确认潜艇航点出现大石柱群，再前往顶端的巢穴。',
+          'After the first duel with Blueblood, take the hunt at the bay Wishwall. Speak to Gurly at the tavern, rest and climb upstairs. When Abersham retreats, report back at the bar to unlock the next submarine destination. Sail there and climb to the nest.'],
+        ['hunt-reward','巢穴再战 · 羽毛交给谁？','The nest · Returning the plume', ...encounterText('abersham','plume')],
+        ['manor','可选钓鱼 · 开放盐沫庄园','Optional fishing · Unlock Saltbreak Manor', ...content['items/collectibles'].find(item => item[0] === 'bay-key').slice(3)],
+        ['lure','钓了 36 次，为什么没有生质诱饵？','Why didn’t 36 catches unlock the lure?', ...encounterText('plasmidia','lure-key')],
+        ['deep-pearl','暗池首领 · 破泡与深海珍珠','Hidden pool · Breaking the bubble and earning Deep Pearl', ...encounterText('plasmidia','deep-pearl')],
+      ];
+      default: return [row];
+    }
+  });
+  const endingSteps = [
+    ['编织者女王','Weaver Queen',
+      '在没有受诅咒的状态下击败崇高圣母灵丝，战后选择缚丝。看完结局读回原存档，会回到战前的存档点。若你已经受诅咒，先完成下一项再解除诅咒，回来补这个结局。',
+      'Defeat Grand Mother Silk while free of the curse and choose Bind. Reload to return to the save point before the fight. If already cursed, do the next ending first, cure the curse and return for this one.'],
+    ['畸咒子嗣','Twisted Child',
+      '完成灰根的花芯收集祈愿，把腐汁泽的扭曲花蕾交给她，完成重生仪式。确认诅咒纹章已经锁定，再回摇篮击败崇高圣母灵丝。此时无法用工具、灵丝技能或缚丝回血。看完结局再读档，找灰沼的亚纳比完成除虫任务。若已解咒取得女巫纹章，这个存档就错过了该结局。',
+      'Finish Greyroot’s Pollip wish, bring her the Twisted Bud from Bilewater and complete Rite of Rebirth. With the Cursed Crest locked in, defeat Grand Mother Silk without tools, Silk Skills or healing through Bind. Reload afterward and complete Infestation Operation with Yarnaby in Greymoor. Once you have the Witch Crest, this ending is unavailable on that save.'],
+    ['缚丝囚神','Snared Silk',
+      '确认前两个结局都已看完，再完成「丝与魂」，把三份灵魂和陷阱设置器交给看守人。再次击败崇高圣母灵丝，这次选择演奏织忆弦针。字幕结束后反复选择被黑丝缠住的存档进入第三幕。此后无法回到第二幕补结局。',
+      'After seeing both earlier endings, finish Silk and Soul by delivering the three souls and Snare Setter to the Caretaker. Beat Grand Mother Silk again and play the Needolin. After the credits, repeatedly select the silk-bound save to enter Act 3. This closes both Act 2 endings.'],
+    ['虚空的姐妹','Sister of the Void',
+      '第三幕交付三颗古之心，完成赤红忆境，带永绽花找巴洛修复潜水钟。再次下潜，在茧中击败失心蕾丝。看完读档会回到深渊最后的长椅，可以再次挑战最终战。',
+      'In Act 3, turn in three Old Hearts, finish the Red Memory and bring the Everbloom to Ballow for repairs. Dive again and defeat Lost Lace inside the cocoon. Reloading returns you to the last bench in the Abyss for another attempt.'],
+  ];
+  const endings = '<section id="endings"><h2>' + tr('同一存档看结局的推荐顺序','Suggested ending order on one save') +
+    '</h2><p class="silk-choice">' + tr('两个容易错过的节点：解咒前先看「畸咒子嗣」，触发陷阱前先看完第二幕两个结局。下面包含结局条件。',
+      'Ending spoilers below. See Twisted Child before curing the curse. See both Act 2 endings before triggering the trap.') +
+    '</p>' + endingSteps.map(([zh,title,body,bodyEn],i) => '<h3>' + (i+1) + '. ' + tr(zh,title) + '</h3><p>' +
+      tr(body,bodyEn) + '</p>').join('') + '<h3 id="mister-mushroom">' + tr('附加过场 · 蘑菇先生的七次会面','Extra scene · Seven meetings with Mister Mushroom') + '</h3><p>' +
+    tr('第三幕学会灵丝升腾后，从蚤托邦向东进入腐殖渠。往洞窟右上方走，站到亮光正下方，向上升腾进入小凹室。调查发光石碑，确认祈愿栏出现 Passing of the Age。',
+      'After learning Silk Soar in Act 3, head east from Fleatopia into Putrified Ducts. In the upper right, stand under the light and launch into the alcove. Read the glowing tablet and check that Passing of the Age appears in your wishes.') +
+    '</p><p>' + tr('严格按下列顺序走。看到蓝色蘑菇冒出孢子，就站在上面演奏织忆弦针。与蘑菇先生交谈到他离开，再去下一站。雪灵山顶可以直接对话。',
+      'Visit these stops in order. Play the Needolin over the blue mushrooms where spores rise, then speak to Mister Mushroom until he leaves. At Mount Fay you can talk to him directly.') +
+    '</p><ol>' + [
+      ['苔藓洞穴','Moss Grotto','从废弃礼拜堂往下跳，落到下层通道后向右走，沿地面找蓝色蘑菇。','Drop below the Ruined Chapel and follow the lower path east. Watch the ground for mushrooms.'],
+      ['骸底镇','Bone Bottom','从祈愿墙往右走到髓骨洞窟入口。先别进门，爬到门口左上方的小平台。','Walk east from the Wishwall. Before entering the Marrow, climb to the ledge above and left of the doorway.'],
+      ['远野','Far Fields','沿区域向东走到需要演奏才能开启的织巢门前。在门外的蘑菇处停下。','Head east to the Weavenest door that opens to music. Check the mushrooms just outside.'],
+      ['灰沼','Greymoor','用蛛攀术和飞针索上到通往火灵竹丛的高处，从路面的小洞落到下方藏身处。','Climb and grapple toward the upper Wisp Thicket entrance. Drop through the small opening in the floor.'],
+      ['罪石牢狱','The Slab','从钟道站长椅出发向右，找到通往第一罪人战场的牢笼，在牢笼左边找孢子。','Go east from the Bellway bench toward the First Sinner’s cage. Look for spores to its left.'],
+      ['雪灵山','Mount Fay','回到取得雪灵披风的山顶。蘑菇先生已经现身，走近交谈，等他离开后再下山。','Return to the summit where you obtained Faydown Cloak. Speak to him in the open and wait for him to leave.'],
+      ['无名小镇下方','Below Nameless Town','从摇篮顶端右侧平台向上看，对准天花板窄缝使用灵丝升腾。沿隐藏通道进入边境洞穴，落到蘑菇旁演奏，完成最后一次对话。','At the Cradle summit, use Silk Soar from the right platform into the narrow ceiling gap. Follow the passage into the Border Caves and drop to the mushrooms. Play and speak to him one last time.'],
+    ].map(([zh,enTitle,cn,english]) => '<li><strong>' + tr(zh,enTitle) + '</strong>　' + tr(cn,english) + '</li>').join('') +
+    '</ol><p>' + tr('如果下一站没有反应，先回上一站确认对话已结束。最后一次会面后检查祈愿是否完成，再去深渊击败失心蕾丝。若之前已看过「虚空的姐妹」，读回存档补完祈愿，再打一次最终战即可观看附加过场。',
+      'If a stop is empty, check that the previous conversation ended. Confirm the wish is complete before defeating Lost Lace in the Abyss. If you already saw Sister of the Void, reload, finish the wish and repeat the final fight for the extra scene.') + '</p></section>';
   const supplemental = {
-    bosses: '<p>' + tr(
-      '按首次可遭遇的幕次查找首领。蕾丝、残暴的兽蝇和蓝血船长等有多场遭遇，可在同一篇攻略内切换。沙克拉和加蒙德的友好切磋请在第三幕前完成；蒙召救主只在钢魂模式出现。',
-      'Find bosses by the first act in which they are available. Rematches such as Lace, Savage Beastfly and Captain Blueblood are covered on the same page. Spar with Shakra and Garmond before Act 3. Summoned Saviour appears in Steel Soul only.',
-    ) + '</p>' + jump(bossActs) + bossActs.map(([act, zh, english, encounters]) =>
-      '<section id="' + act + '"><h2>' + tr(zh, english) + '</h2>' +
-      renderDirectory(encounters.map(([id]) => 'bosses/' + id)) +
-      (act === 'act-2' ? '<p>' + link('bosses/lace', tr('蕾丝 · 摇篮再战', 'Lace rematch in the Cradle'), '#cradle') + '</p>' : '') +
-      '</section>').join(''),
+    ...require('../content/games/hollow-knight-silksong-guides.cjs')(content,tr,escape,renderEntries,jump),
+    'quests/sea-of-sorrow': '<p>' + tr('想先拿潜艇，按纺络湾、Clambite Cove、捕捞者木筏、加莫加的顺序走。四钟谜题和钓具收集可以稍后回访。海湾防守结束后，接「悲恸之海」继续船队主线。','For the submarine, travel from Pharloom Bay to Clambite Cove, the raft and Gamorga. Return for the bells and jigs later. After defending the bay, take Sea of Sorrow to follow the fleet.') + '</p>' + jump(seaRoute) + renderEntries(seaRoute),
+    bosses: '<p>' + tr('按首次遭遇的幕次排列。沙克拉和加蒙德的切磋请在第三幕前完成。蒙召救主只在钢魂模式出现。',
+      'Grouped by first encounter. Spar with Shakra and Garmond before Act 3. Summoned Saviour only appears in Steel Soul mode.') +
+      '</p><div class="silk-boss-index"><div class="silk-boss-filter" hidden><label>' + tr('查找首领','Find a boss') +
+      ' <input type="search" placeholder="' + tr('名称、地点或招式','Name, area or attack') + '"></label> <output aria-live="polite"></output></div>' +
+      jump(bossActs) + bossActs.map(([act, zh, english, encounters]) =>
+        '<section id="' + act + '"><h2>' + tr(zh, english) + '</h2><div class="silk-boss-grid">' +
+        encounters.map(([id,cn,name,desc,descEn]) => {
+          const route = 'bosses/' + id;
+          const entries = content[route];
+          const strategy = entries.find(([key]) => ['attacks','tactics','counter','patterns','slam','blades','opening','ranged','bay','shelter'].includes(key));
+          const [, , , tip, tipEn] = strategy;
+          const extra = { lace:'cradle', 'savage-beastfly':'far-fields', 'captain-blueblood':'cannon' }[id];
+          const rematch = extra && entries.find(([key]) => key === extra);
+          return '<section class="silk-entry-body"><h3>' + link(route,tr(cn,name)) + '</h3><p>' + escape(tr(desc,descEn)) +
+            '</p><p><strong>' + tr('应对　','Tactics · ') + '</strong>' + escape(tr(tip,tipEn)) + '</p>' +
+            (rematch ? '<p><strong>' + tr('再战　','Rematch · ') + '</strong>' + escape(tr(rematch[3],rematch[4])) + '</p>' : '') + '</section>';
+        }).join('') + '</div></section>').join('') + '</div>',
     walkthrough: '<p>' + tr(
       '本篇主线分三幕。第一幕目标是进入圣堡，第二幕目标是集齐三重旋律并抵达摇篮。第二幕可以直接结局，也可以完成「丝与魂」开启第三幕。',
       'The base game has three acts. Act 1 leads to the Citadel. Act 2 takes you through the Threefold Melody and up to the Cradle, where you can finish the story or complete Silk and Soul to open Act 3.',
-    ) + '</p>' + checklist + routeFinder + '<p>' + tr(
+    ) + '</p><p><a href="#endings">' + tr('结局顺序与错过提醒（含剧透）','Ending order and missables (spoilers)') + '</a></p>' + checklist + endings + routeFinder + '<p>' + tr(
       '免费扩展《悲恸之海》在第二幕中段起开放入口。',
       'The free Sea of Sorrow expansion can be accessed from midway through Act 2.',
     ) + ' ' + link('quests/sea-of-sorrow', tr('查看扩展入口', 'Find the expansion entrance')) + '</p>',
@@ -430,17 +615,71 @@ for (const en of [false, true]) {
       'After defeating Widow, speak to Pinmaster Plinney in Bellhart for the first upgrade. Each later tier costs one Pale Oil, and the last two also cost Rosaries. Damage below is the base value for standard needle attacks.') + '</p>' +
       table(tr('织针强化表', 'Needle upgrade costs'),
         [tr('强化次数', 'Upgrades'), tr('基础伤害', 'Base damage'), tr('苍白油', 'Pale Oil'), tr('念珠', 'Rosaries')], needleUpgrades) +
-      '<h2>' + tr('从第一次强化到满级', 'From the first upgrade to the last') + '</h2><ol><li>' +
-      link('bosses/widow', tr('解救钟心镇', 'Free Bellhart')) +
-      tr('后完成免费强化，再和钉匠交谈，交油前先接', ', claim the free upgrade, then talk to Plinney again before handing over oil. Accept ') +
-      link('quests/wishes', tr('「钉匠的油」', 'Pinmaster’s Oil'), '#pinmasters-oil') + tr('。', '.') + '</li><li>' +
-      link('items/collectibles', tr('第二幕收集两份苍白油', 'Collect two oils in Act 2'), '#pale-oil') +
-      tr('。第一份可直接交，第二份需另付 450 念珠。手头只有一份时也能先升到 13 点伤害。', '. Spend the first to reach 13 damage. The second costs another 450 Rosaries.') + '</li><li>' +
-      link('items/collectibles', tr('第三幕去蚤托邦领最后一份', 'Claim the final oil in Fleatopia in Act 3'), '#pale-oil-final') +
-      tr('，预留 680 念珠。四次强化合计需要 3 份苍白油和 1,130 念珠。', ' and set aside 680 Rosaries. All four upgrades cost three oils and 1,130 Rosaries in total.') + '</li></ol>',
-    'equipment/tools': jump(toolGroups) + toolGroups.map(([id, zh, english, tools]) =>
+      '<h2>' + tr('第一幕 · 免费强化到 9 点','Act 1 · Reach 9 damage for free') + '</h2><p>' +
+      tr('在钟心镇上方的钟殿击败黑寡妇，回镇找钉匠完成第一次强化。再和他交谈，接下「钉匠的油」。如果背包里已有苍白油，先接祈愿再交油，以免错过任务记录。',
+        'Defeat Widow above Bellhart and return to the Pinmaster for the free upgrade. Speak to him again to accept Pinmaster’s Oil before handing over any oil you already have.') +
+      '</p><h2>' + tr('第二幕 · 圣咏殿的苍白油，升到 13 点','Act 2 · Choral Chambers oil for 13 damage') + '</h2><p>' +
+      tr('目标在圣咏殿东北角。若从圣咏殿一侧看得见却够不到，先进入低语书库，从与目标相邻的房间绕回圣咏殿，用蛛攀术沿墙上去。拿到油就能回钟心镇强化，这次不用付念珠。',
+        'Head for the northeast corner of the Choral Chambers. If the ledge is out of reach, enter the Whispering Vaults and loop back through the adjoining room. Use Cling Grip to climb to the oil. Take it straight to Bellhart for an upgrade with no Rosary fee.') +
+      '</p><h2>' + tr('第二幕 · 纺络美味，升到 17 点','Act 2 · Great Taste of Pharloom for 17 damage') + '</h2><p>' +
+      wishInstructions('great-taste') + '</p><p>' +
+      tr('受诅咒时酒馆不卖陈年花蜜，先解除诅咒再回来。交齐五样食物，向默格温领油。买花蜜的 480 念珠和强化的 450 念珠分开支付，两笔共 930 念珠。',
+        'Lift any curse before buying the nectar. Turn in all five foods and collect the oil from Mergwin. Budget 930 Rosaries for this route, including 480 for nectar and 450 for the upgrade.') +
+      '</p><h2>' + tr('第三幕 · 终末狂喜，升到 21 点','Act 3 · Ecstasy of the End for 21 damage') + '</h2><p>' +
+      wishInstructions('ecstasy') + '</p><p>' +
+      tr('带最后一份油和 680 念珠回钟心镇。四次强化共用 3 份苍白油，钉匠共收 1,130 念珠。算上陈年花蜜，两项合计 1,610 念珠。',
+        'Bring the last oil and 680 Rosaries to Bellhart. Across all four upgrades the Pinmaster takes three oils and 1,130 Rosaries. Including the nectar brings the total to 1,610.') + '</p>',
+    'equipment/crests': '<p>' + tr('连续踩敌人过尖刺，先试垂直下劈的漫游者。常常打空小目标，可以换收割者。喜欢用红色工具就选建筑师，习惯远程使用灵丝技能则选萨满。野兽和女巫都需要命中敌人才能回血，换装后先在长椅附近练习。','Try Wanderer for repeated vertical bounces over spikes or Reaper for a wider sweep against small targets. Choose Architect for red tools or Shaman for ranged Silk Skills. Beast and Witch both need a target to heal, so practice near a bench first.') + '</p>' +
+      jump([['eva','伊娃与开槽','Eva and slots'],['lockets','本篇纪念盒','Base game lockets'],['sea-lockets','扩展纪念盒','Expansion lockets'],...content['equipment/crests']]) +
+      '<section id="eva"><h2>' + tr('伊娃与纹章升级','Eva and crest upgrades') + '</h2><p>' +
+      tr('在纹章菜单选中锁住的工具槽，消耗忆境纪念盒即可开槽，无需坐长椅。首次在阿特拉织巢见到伊娃，她就能强化猎手纹章。若房间入口有符文挡路，先检查自己是否处于诅咒或生质化状态，解除后再来。',
+        'Select a locked tool slot in the crest menu and spend a Memory Locket, even away from a bench. Eva can upgrade Hunter Crest on your first visit to Weavenest Atla. If a rune blocks entry, return after clearing the cursed or plasmified state.') + '</p><p>' +
+      tr('伊娃会统计猎手纹章以外的所有纹章，初始开放的灵丝技能槽和工具槽也算。例如漫游者入手时计 4 槽，用 3 个纪念盒开满后计 7 槽。背包里的纪念盒不计数。若只差一两个槽领奖，优先开其他纹章的槽。',
+        'Eva counts open Silk Skill and tool slots across every crest except Hunter. Starting slots count too. Wanderer contributes four on pickup and seven after spending three lockets. Unused lockets do not count. To reach the next reward, unlock slots outside Hunter Crest.') +
+      '</p><ul><li>' + tr('12 槽 · 获得一个独立黄色槽，换纹章仍能使用。','12 slots · Gain a yellow slot shared across crests.') +
+      '</li><li>' + tr('20 槽 · 再获得一个独立蓝色槽。','20 slots · Add a shared blue slot.') +
+      '</li><li>' + tr('27 槽 · 第二次强化猎手纹章。','27 slots · Upgrade Hunter Crest a second time.') +
+      '</li><li>' + tr('32 槽 · 应伊娃的请求对她缚丝，学会 Sylphsong，以后坐长椅可快速回满灵丝。','32 slots · Bind Eva at her request to learn Sylphsong. Resting at a bench now rapidly refills Silk.') +
+      '</li></ul></section>' +
+      [['lockets','忆境纪念盒 · 本篇 20 处','Memory Lockets · 20 base-game locations',0,20],
+       ['sea-lockets','悲恸之海 · 另 3 处','Sea of Sorrow · 3 more locations',20,23]]
+        .map(([id,zh,title,start,end]) => '<section id="' + id + '"><h2>' + tr(zh,title) + '</h2><ol start="' + (start+1) + '">' +
+          locketLocations.slice(start,end).map(pair => '<li>' + escape(tr(...pair)) + '</li>').join('') + '</ol></section>').join('') +
+      renderEntries(content['equipment/crests']),
+    'equipment/tools': '<p>' + tr('在长椅按槽位颜色装备工具。探索陌生区域先带罗盘，缺甲壳碎片时换碎壳挂坠。挑战首领前检查红色工具余量，常用远程攻击可搭配直针和花芯囊。', 'Match tools to slot colors at a bench. Equip Compass in new areas or Shard Pendant when low on Shell Shards. Check red tool charges before a boss fight. Pair Straight Pin with Pollip Pouch for ranged venom damage.') + '</p>' + jump([...toolGroups, ['tool-pouch','工具袋','Tool Pouch'], ['crafting-kit','制作套件','Crafting Kit'], ['craftmetal','制造金属','Craftmetal']]) + toolGroups.map(([id, zh, english, tools]) =>
       '<section id="' + id + '"><h2>' + tr(zh, english) + '</h2>' +
-      renderEntries(content['equipment/tools'].filter(([key]) => tools.includes(key)), 'h3') + '</section>').join(''),
+      renderEntries(content['equipment/tools'].filter(([key]) => tools.includes(key)), 'h3') + '</section>').join('') +
+      '<section id="tool-pouch"><h2>' + tr('工具袋 · 增加携带量','Tool Pouch · Carry more supplies') + '</h2><p>' +
+      tr('每次升级把甲壳碎片上限提高 100，从 400 最多升到 800。直针的携带量依次为 12、15、18、21、24 枚。念珠炮的容量固定，储液针管和投线器也不靠工具袋增加次数。',
+        'Each pouch adds 100 to your Shell Shard limit, from 400 to 800. Straight Pin capacity progresses from 12 to 15, 18, 21 and 24. Rosary Cannon capacity stays fixed. Needle Phial and Linecaster do not gain charges.') +
+      '</p><ol>' + [
+        ['远野 · 在朝圣者歇脚处找 Mort，花 220 念珠购买。错过后可在第三幕用雪灵披风前往风蚀长阶，找格林德尔原价补买。两处算同一份。','Far Fields · Pay Mort 220 Rosaries at Pilgrim’s Rest. In Act 3, use Faydown Cloak to reach Grindle in Blasted Steps. He sells the same missed upgrade at the same price.'],
+        ['髓骨洞窟 · 解救钟心镇后回去找 Loddie。第一轮挑战命中目标 15 次即可领取。若第三幕才来，检查他原来所在位置的桌子。','The Marrow · After freeing Bellhart, hit the target 15 times in Loddie’s first challenge. In Act 3, check the table where he used to stand.'],
+        ['灰沼 · 在中途酒馆找 Nuu 领取猎人日志并接 Bugs of Pharloom。击败并记录 100 种不同敌人后回去交付。每种击败一次即可，无需刷满日志笔记。','Greymoor · Visit Nuu at Halfway Home for the Hunter’s Journal and Bugs of Pharloom. Record 100 distinct enemies and return. One defeat per species counts without completing the notes.'],
+        ['蚤托邦 · 累计救出 22 只跳蚤，亲自到腐殖渠边缘发现苍白湖。回车队告诉团长，搬迁后到新营地领奖。无需等到救齐 30 只。','Fleatopia · Rescue 22 fleas and visit Pale Lake at the edge of Putrified Ducts. Report to Mooshka and collect the pouch at the new camp. You can do this before finding all 30.'],
+      ].map(pair => '<li>' + tr(...pair) + '</li>').join('') + '</ol></section>' +
+      '<section id="crafting-kit"><h2>' + tr('制作套件 · 提高工具伤害','Crafting Kit · Increase tool damage') + '</h2><p>' +
+      tr('制作套件和工具袋分别升级。以直针为例，单次伤害从 5 依次升到 8、11、14、17。投掷环单次命中从 4 升到 6、9、11、14。燧石板的织针增伤比例不会随套件提高。',
+        'Kits upgrade damage independently of pouch capacity. Straight Pin damage progresses from 5 to 8, 11, 14 and 17. Throwing Ring damage per hit goes from 4 to 6, 9, 11 and 14. Kits do not increase Flintslate’s damage bonus.') +
+      '</p><ol>' + [
+        ['深坞 · 向熔炉之女支付 180 念珠。经常用直针清理飞敌的话，初到深坞就可以先买。','Deep Docks · Pay Forge Daughter 180 Rosaries. A useful early purchase if you rely on Straight Pins against flying enemies.'],
+        ['灰沼 · 解救钟心镇后，去中途酒馆找克雷格接「清除鸦虫」。先清屋顶，再去灰沼东部找大型鸦虫，交回 25 份鸦虫皮领取套件。','Greymoor · After freeing Bellhart, speak to Creige at Halfway Home for Crawbug Clearing. Start on the roof, hunt larger bugs in eastern Greymoor and return 25 Crawbug Husks.'],
+        ['圣堡工厂 · 取得飞针索后，到第十二席建筑师处花 450 念珠购买。','Underworks · Get Clawline and buy the kit from the Twelfth Architect for 450 Rosaries.'],
+        ['风蚀长阶 · 取得雪灵披风后，找格林德尔花 700 念珠购买。','Blasted Steps · Return with Faydown Cloak and pay Grindle 700 Rosaries.'],
+      ].map(pair => '<li>' + tr(...pair) + '</li>').join('') + '</ol><p>' +
+      tr('升级预算：三份付费套件共 1,330 念珠，加上工具袋的 220 念珠，共需 1,550 念珠。其余四份通过挑战、祈愿和车队搬迁获得。',
+        'The three paid kits cost 1,330 Rosaries. Add 220 for the pouch and the total is 1,550. The other four upgrades come from challenges, wishes and the caravan move.') + '</p></section>' +
+      '<section id="craftmetal"><h2>' + tr('制造金属 · 本篇八份','Craftmetal · Eight base-game locations') + '</h2><ol>' +
+      [
+        ['骸底镇 · 向佩布支付 60 念珠。若错过，第三幕用雪灵披风去风蚀长阶找格林德尔，花 120 念珠补买同一份。','Bone Bottom · Pay Pebb 60 Rosaries. In Act 3, use Faydown Cloak to reach Grindle in Blasted Steps and buy the missed piece for 120.'],
+        ['髓骨洞窟 · 东北部猎者小径入口往西，在大房间炸开岩石通道。','Marrow · Open the explosive rock tunnel in the large room west of the Hunter’s March entrance.'],
+        ['深坞 · 到通往远野的最下层房间，检查西南角锁门后的宝箱。','Deep Docks · Open the chest behind the southwest gate in the lowest room connecting to Far Fields.'],
+        ['风蚀长阶 · 末代裁决者战场前一个房间，从中间洞口落入隐藏区域。','Blasted Steps · Drop through the central hole in the room before Last Judge.'],
+        ['圣歌盟地 · 完成 The Lost Merchant 后向 Jubilana 支付 180 念珠。','Songclave · Pay Jubilana 180 Rosaries after The Lost Merchant.'],
+        ['火灵竹丛 · 拿到雪灵披风后，二段跳敲开隐藏通道的天花板。','Wisp Thicket · Double jump with Faydown Cloak to break the ceiling.'],
+        ['圣堡工厂 · 到飞针索取得点正下方，走到东部通道尽头。','Underworks · Follow the eastern tunnel directly below the Clawline pickup to its end.'],
+        ['苍白湖 · 从腐殖渠进入湖区，一直游到最东端上岸。','Pale Lake · Enter from Putrified Ducts and swim to the eastern shore.'],
+      ].map(pair => '<li>' + tr(...pair) + '</li>').join('') + '</ol></section>',
     'maps/area-maps': '<div class="silk-map-prices"><p>' + tr('本篇共 28 张区域地图。首次到髓骨洞窟，花 100 念珠买本区地图和羽毛笔。再买罗盘共需 170，加上苔藓之地地图共需 210。坐长椅时把罗盘装进黄色槽即可显示当前位置。',
       'There are 28 base-game maps. At the first stall, 100 Rosaries buys the Marrow map and Quill. Budget 170 with the Compass or 210 with the Mosslands map as well. Equip the Compass in a yellow slot at a bench to see your position.') +
       '</p><h2>' + tr('错过沙克拉，去哪里补买？','Where to find Shakra after missing a stall') + '</h2><p>' +
@@ -482,14 +721,13 @@ for (const en of [false, true]) {
     'walkthrough/act-1': ['maps/area-maps', 'bosses', 'walkthrough/act-2'],
     'walkthrough/act-2': ['maps/area-maps', 'equipment/abilities', 'walkthrough/act-3'],
     'walkthrough/act-3': ['quests/wishes', 'shakra', 'equipment/abilities'],
-    'quests/wishes': ['walkthrough/act-3', 'shakra', 'bosses/lugoli', 'equipment/needle'],
-    'equipment/abilities': ['walkthrough/act-1', 'walkthrough/act-2'],
-    'equipment/needle': ['items/collectibles', 'quests/wishes'],
-    'items/collectibles': ['quests/wishes', 'maps/interactive-map'],
-    'equipment/tools': ['shakra', 'equipment/crests', 'maps/interactive-map'],
-    'equipment/crests': ['bosses/savage-beastfly', 'equipment/tools', 'equipment/abilities'],
+
+
+
+
+
     'maps/travel': ['maps/area-maps', 'maps/interactive-map'],
-    'shakra': ['maps/area-maps', 'bosses/shakra', 'walkthrough/act-3'],
+
     'bosses/shakra': ['shakra'],
     'bosses/trobbio': ['bosses/tormented-trobbio', 'walkthrough/act-2'],
     'bosses/tormented-trobbio': ['bosses/trobbio', 'walkthrough/act-3'],
@@ -529,12 +767,14 @@ for (const en of [false, true]) {
           children.map(child => navLink(child)).join('') + '</div></section>';
       }).join('');
     const rows = content[id];
-    const body = id === '' ? home : supplemental[id] || (rows ? (rows.length > 2 ? jump(rows) : '') +
+    const tip = bossOpeningTips[id];
+    const opening = tip ? '<section class="silk-choice"><h2>' + escape(tr(tip[0],tip[1])) +
+      '</h2><p>' + escape(tr(tip[2],tip[3])) + '</p></section>' : '';
+    const body = id === '' ? home : supplemental[id] || (rows ? opening + (rows.length > 2 ? jump(rows) : '') +
       renderEntries(rows, 'h2', id.startsWith('walkthrough/') ? walkthroughNotes : undefined) : renderDirectory(page.children));
-    const more = id.startsWith('walkthrough/') ? '' : id === 'quests/sea-of-sorrow'
-      ? link('bosses', tr('悲恸之海首领攻略', 'Sea of Sorrow boss strategies'), '#sea-of-sorrow')
+    const more = tip || id.startsWith('walkthrough/') || id === 'quests/sea-of-sorrow' ? ''
       : related[id]?.map(key => link(key, tr(...pages.get(key).labels))).join(' · ');
-    const childLinks = id === 'introduction' ? renderDirectory(page.children) : '';
+
     const html = `<!doctype html>
 <html lang="${lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${escape(id ? title + ' | ' + name : title)} | GAME NOTE</title><meta name="description" content="${escape(descriptions ? tr(...descriptions) : intro)}">
@@ -547,7 +787,7 @@ for (const en of [false, true]) {
 <div class="classic-shell"><aside class="classic-sidebar" data-pagefind-ignore="all"><a class="classic-brand" href="${prefix}/">GAME NOTE CLASSIC</a>
 <details open><summary>${tr('攻略目录', 'Guide directory')}</summary><nav class="classic-nav" aria-label="${tr('攻略目录', 'Guide directory')}">${nav}</nav></details></aside>
 <main id="main" class="classic-main">${breadcrumb(crumbs, 'classic')}${classicLanguage(route, en)}
-<h1>${escape(title)}</h1><article data-pagefind-body>${body}${childLinks}${more ? '<nav class="silk-related" aria-label="' + tr('相关攻略', 'Related guides') + '">' + more + '</nav>' : ''}</article>
+<h1>${escape(title)}</h1><article data-pagefind-body>${body}${more ? '<nav class="silk-related" aria-label="' + tr('相关攻略', 'Related guides') + '">' + more + '</nav>' : ''}</article>
 </main></div></body></html>
 `;
     const output = path.join(root, prefix, route);
