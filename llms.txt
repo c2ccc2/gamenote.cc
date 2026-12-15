@@ -12,8 +12,8 @@ Follow the language links on each page to read the matching translation.
 - [GAME NOTE](https://gamenote.cc/): Chinese homepage with the game archive, recent guide updates and original editorial notes.
 - [English Homepage](https://gamenote.cc/en.html): English entry point with corresponding guide, update and editorial-note links.
 - [Game Archive](https://gamenote.cc/games.html): Directory of Islets, ENDER LILIES and the ongoing Well Dweller guide project.
-- [Islets Guide](https://islets.gamenote.cc/): Separate existing guide site for Islets, covering exploration, abilities, bosses and collectible reference material.
-- [ENDER LILIES Guide](https://ender-lilies.gamenote.cc/): Separate existing guide site for ENDER LILIES; it has not been migrated into the main directory.
+- [Islets Guide](https://gamenote.cc/games/islets.html): Bilingual Islets guide, covering exploration, abilities, bosses and collectible reference material.
+- [ENDER LILIES Guide](https://gamenote.cc/games/ender-lilies.html): Bilingual ENDER LILIES walkthrough, maps, spirits, relics and endings.
 
 ## Well Dweller / 黯井微光
 

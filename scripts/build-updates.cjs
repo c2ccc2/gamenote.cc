@@ -9,7 +9,7 @@ for(const en of [false,true]){
  for(const update of data.updates){
   if(seen.has(update.slug))throw Error('Duplicate update slug');seen.add(update.slug);
   const url=routes.updateUrl(update.slug,en),game=data.games.find(game=>game.id===update.game),project=game?(en?game.title:game.titleZh):'GAME NOTE';
-  const localized=url=>en&&(/^\/(games|catalog|news)\//.test(url || '')||(/^\/notes\//.test(url || '')&&fs.existsSync(path.join(root,'en',url,'index.html'))))?'/en'+url:url;
+  const localized=url=>en&&/^\/games\/ender-lilies(?:\/|\.)/.test(url)?url+"?lang=en":en&&(/^\/(games|catalog|news)\//.test(url || '')||(/^\/notes\//.test(url || '')&&fs.existsSync(path.join(root,'en',url,'index.html'))))?'/en'+url:url;
   const related=update.relatedUrl==='/updates/'?prefix+'updates/':localized(update.relatedUrl);
   let body=`<p>${escape(update.description)}</p>`;
   if(update.noteSlug){

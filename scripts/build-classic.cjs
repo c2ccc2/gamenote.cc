@@ -51,7 +51,11 @@ const groups=[
 ];
 const states={draft:'资料持续整理中','in-progress':'资料持续整理中',partial:'资料持续整理中',empty:'条目待核验', 'guide-ready':'攻略已整理 · 持续复核',complete:'已整理并复核',updated:'已修订'};
 const updates=shared.updates.filter(u=>u.game==='an-jing-wei-guang').sort((a,b)=>b.date.localeCompare(a.date));
-const updateList=limit=>`<ul class="classic-updates">${updates.slice(0,limit).map(u=>`<li><time datetime="${esc(u.date)}">${esc(u.date)}</time>${link(u.title,u.url)}<p>${esc(u.description)}</p></li>`).join('')}</ul>`;
+const updateList=(limit,home=false)=>`<ul class="classic-updates">${updates.slice(0,limit).map(u=>{
+ const progress=home && u.slug==='well-dweller-guide-progress-2026-11-17';
+ const links=progress ? u.details.map(section=>link(section.title,section.url)).join(' · ') : '';
+ return `<li${progress?' id="guide-progress"':''}><time datetime="${esc(u.date)}">${esc(u.date)}</time>${link(u.title,u.url)}<p>${esc(u.description)}</p>${links}</li>`;
+}).join('')}</ul>`;
 const imageBlock=i=>approvedImage(i)?`<div class="classic-image-block center"><figure><a href="${href(i.src)}" aria-label="查看原图"><img src="${href(i.src)}" alt="${esc(i.caption)}" width="${i.width||460}" height="${i.height||215}" loading="lazy"></a><figcaption>${esc(i.caption)}${i.type==='video-frame'?' · '+esc(i.source.split(' · ')[0]):''}</figcaption></figure></div>`:'';
 function safeGuide(entity,key='guide'){
  const field=entity.fields[key];if(!confirmed(field)||!Array.isArray(field.value))return '';
@@ -205,13 +209,8 @@ function facts(e,{map=false}={}){
  return out;
 }
 
-const guideProgress=updates.find(u=>u.slug==='well-dweller-guide-progress-2026-11-17');
 page('','黯井微光 / Well Dweller','黯井微光 Well Dweller：游戏资料、区域、Boss、能力、收集、任务和 41 项成就目录。',
  '<p>'+esc(game.description)+'</p>'+
- heading('攻略更新','guide-progress')+
- '<p><time datetime="'+esc(guideProgress.date)+'">'+esc(guideProgress.date)+'</time> · '+link(guideProgress.title,guideProgress.url)+'</p>'+
- '<p>'+esc(guideProgress.description)+'</p>'+
- list(guideProgress.details.map(section=>[section.title,section.url]))+
  table('游戏基础资料',['项目','资料'],[
  ['中文名',game.nameZh],['英文名',game.nameEn],['开发者',publicValue(game,'developer')],
  ['发行',publicValue(game,'publishers',[]).join(' / ')],['发售日',publicValue(game,'releaseDate')],
@@ -224,7 +223,7 @@ page('','黯井微光 / Well Dweller','黯井微光 Well Dweller：游戏资料�
  ['区域',areas.filter(canPublish).length+' 个区域已有路线或参考节点'],['Boss / encounter',bosses.filter(e=>confirmed(e.fields.referenceStrategy)||confirmed(e.fields.attacks)).length+' 场遭遇已有战斗要点'],
  ['能力 / 系统',abilities.length+' 项能力可查用途与获取路线'],['收集','20 个灵魂、23 张书页、27 枚工坊代币及 32 件饰物均有查漏表'],
  ['任务',quests.filter(canPublish).length+' 条任务已有推进提示'],['成就',achievements.length+' 条已整理 / '+publicValue(game,'steamAchievements')+' 项 Steam 成就']
- ])+heading('最近更新')+updateList(5),{status:'in-progress'});
+ ])+heading('最近更新')+updateList(5,true),{status:'in-progress'});
 const progressionHelp=[
  ["排水道升降机还没修好","找齐三件电梯部件，再回中央帐篷旁的升降机。若还差一件，先按部件路线确认漏了哪条支路。","修理升降机攻略","quests/repair-the-elevator/"],
  ["码头大门没开","在码头找齐三块门石，跟地图标记回大门。门后的战斗结束后继续到篝火，完成船员与 Barge 的对话才能驾驶载具。","码头推进路线","walkthrough/the-docks/"],

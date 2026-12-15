@@ -84,7 +84,7 @@ const pageGroups = [
   ['quests', '支线', 'Side quests', [
     ['shops','人物与商店','NPCs and shops','按区域查商人位置、价格与补货条件。','Find merchants, key prices and restock conditions by region.'],
     ['wishes', '祈愿与跳蚤', 'Wishes and fleas', '核对第三幕祈愿进度，查跳蚤庆典和苍白油奖励。', 'Check Act 3 requirements, the Flea Festival and Pale Oil rewards.'],
-    ['sea-of-sorrow', '悲恸之海 · 扩展入口', 'Sea of Sorrow · Expansion access', '查扩展的开启时机与海湾入口。', 'Find when and where to enter the expansion.'],
+    ['sea-of-sorrow', '悲恸之海', 'Sea of Sorrow', '从苍白湖到船队决战，查采蛋、四钟、航海者纹章和钓鱼奖励。', 'From Pale Lake to the fleet, including eggs, bells, Seafarer Crest and fishing rewards.'],
   ]],
   ['items', '物品与收集', 'Items and collectibles', [
     ['completion','全收集与完成度','Completion checklist','逐项核对完成度与跳蚤，自动保存勾选。','Track completion and rescued fleas in this browser.'],
@@ -524,6 +524,16 @@ for (const en of [false, true]) {
   };
   const seaRoute = content['quests/sea-of-sorrow'].flatMap(row => {
     switch (row[0]) {
+      case 'first-visit': return [row,
+        ['eggs','采蛋 · 五处巢穴找齐六枚蛋','Egg Gathering · Six eggs in five nests',
+          '在纺络湾祈愿墙接单。从镇子左边的平台上崖，先向右找两只守巢的鸟，尽快清掉，别让它们叫来援兵。捡第一枚后继续上爬，向右跳过平台，念珠后面的大鸟守着第二枚。\n转向左上，贴最左侧墙连续蹬跳，进有鱿鱼的岩洞拿第三枚。从洞口往右走，看到底部有刺、上面只有一只鸟的小平台，从上方落下拿第四枚。\n回到上层一路向右，到尽头跳上断柱，蹬墙上行，钻进左边的小洞。清掉大鸟后在同一个巢收齐最后两枚，确认计数到六再下山。回祈愿墙交付，领取沉重念珠项链。若只有五枚，先查断柱旁的双蛋巢。',
+          'Accept at the Pharloom Bay Wishwall. Climb the platforms west of town and turn right onto a ledge guarded by two birds. Clear them before they call for help. For egg two, climb higher and head right past Rosaries to a large bird.\nDouble back to the upper left. Wall jump up the outer wall into the squid cave for egg three. Head east and drop onto the tiny ledge guarded by one bird, avoiding the spikes underneath. That gives you four.\nTake the high route all the way east and jump to the broken pillar. Climb it and enter the cave on the left. Defeat the large bird and check the nest for both remaining eggs. Confirm six before descending to the Wishwall for a Heavy Rosary Necklace.'],
+      ];
+      case 'bells': return [row,
+        ['seafarer','航海者纹章 · 敲完钟还差哪一步？','Seafarer Crest · After the bells',
+          '望远镜只会标出劫掠者堡垒。坐船登陆后先往上走，到堡垒顶部找遗骸缚丝，完成「海之力」。如果已能去堡垒却没有纹章，直接回顶部，不必重敲四座钟。\n在长椅换上纹章。先找单个敌人练习，平刺挂住后接追击，借后退拉开距离。身后有尖刺时用移动取消挂接。缚丝分三段，每段恢复一格生命，开战前先熟悉每段的节奏。',
+          'The telescope marks Scourer’s Fort. Sail there and climb to the summit. Bind at the remains to finish Strength of the Sea. If the fort is already on your chart, go straight to the summit and skip the bells.\nEquip the Crest at a bench. Practise on one target. Catch it with a forward stab and follow up to recoil out of range. Cancel the grapple with movement if spikes are behind you. Bind heals in three separate pulses of one Mask each.'],
+      ];
       case 'submarine': return [
         ['submarine','加莫加研究所 · 生质拉克斯与潜艇','Gamorga laboratory · Plasmalax and the submarine',
           '拿到研究员钥匙后沿通道下行，先坐长椅，再开岛底部研究区的门。读尽头便条会让地板坍塌，换好工具再读。打赢后沿坍塌通道撤离，上潜艇坐长椅。',
@@ -550,6 +560,14 @@ for (const en of [false, true]) {
       default: return [row];
     }
   });
+  seaRoute.push(
+    ['charged-rend','强化后 · 尖刺为什么消失了？','Evolved Crest · Where did the spikes go?',
+      '在孵化岩再战蓝血船长，战后缚丝取得强化。此后缚丝每恢复一格生命就存一层强化，最多三层，看界面上伸出的尖刺即可确认。追击撕裂每次用一层，追加三段伤害。\n受伤或坐长椅会清空层数，深海珍珠和碎裂面具挡住的伤害也会清空。想试效果，先坐长椅换装，再离开长椅缚丝，找单个敌人试追击。',
+      'Bind after the rematch with Captain Blueblood at Hatchery Rock. Each Mask healed by Bind grants one charge, up to three. Count the extended spikes on the display. A rend spends one charge for three extra hits.\nResting or taking damage clears the charges, even if Deep Pearl or Fractured Mask absorbs the hit. Equip the Crest first, leave the bench, then Bind and test a rend on a lone enemy.'],
+    ['sea-check','扩展完成度 · 七项逐一排查','Seven checks for expansion completion',
+      '先查三件工具。找商人花 350 念珠买寻宝仪，交四枚钓具换盐袋，再从劫掠者堡垒寝室向右走，在潜艇旁取盐爆弹。采蛋奖励是项链，不占完成度。\n堡垒和船队各一项。顶部遗骸给航海者纹章，船长再战后缚丝给强化。只打完纺络湾防守还不够。\n钓鱼线两项。接庄园任务拿投线器，交齐 36 种渔获后拿诱饵去暗池，击败隐藏首领取深海珍珠。若已拿投线器却缺最后一点，检查珍珠是否入手。',
+      'Check three tools first. Buy Trextant for 350 Rosaries, trade four Squib Jigs for Salt Satchel and head right from the sleeping quarters in Scourer’s Fort to find Saltpillo by the submarine. The egg necklace adds no percentage.\nCheck both Crest stages. Bind at the summit of the fort, then again after the captain rematch. Defending the bay alone does not grant the evolution.\nFishing accounts for two tools. Start the manor job for Linecaster. Turn in 36 distinct catches, collect the lure and defeat the hidden boss at the dark pool for Deep Pearl.']
+  );
   const endingSteps = [
     ['编织者女王','Weaver Queen',
       '在没有受诅咒的状态下击败崇高圣母灵丝，战后选择缚丝。看完结局读回原存档，会回到战前的存档点。若你已经受诅咒，先完成下一项再解除诅咒，回来补这个结局。',
@@ -655,7 +673,7 @@ for (const en of [false, true]) {
       '</p><ol>' + [
         ['远野 · 在朝圣者歇脚处找 Mort，花 220 念珠购买。错过后可在第三幕用雪灵披风前往风蚀长阶，找格林德尔原价补买。两处算同一份。','Far Fields · Pay Mort 220 Rosaries at Pilgrim’s Rest. In Act 3, use Faydown Cloak to reach Grindle in Blasted Steps. He sells the same missed upgrade at the same price.'],
         ['髓骨洞窟 · 解救钟心镇后回去找 Loddie。第一轮挑战命中目标 15 次即可领取。若第三幕才来，检查他原来所在位置的桌子。','The Marrow · After freeing Bellhart, hit the target 15 times in Loddie’s first challenge. In Act 3, check the table where he used to stand.'],
-        ['灰沼 · 在中途酒馆找 Nuu 领取猎人日志并接 Bugs of Pharloom。击败并记录 100 种不同敌人后回去交付。每种击败一次即可，无需刷满日志笔记。','Greymoor · Visit Nuu at Halfway Home for the Hunter’s Journal and Bugs of Pharloom. Record 100 distinct enemies and return. One defeat per species counts without completing the notes.'],
+        ['灰沼 · 在中途酒馆找 Nuu 领取猎人日志并接「纺络众生」。击败并记录 100 种不同敌人后回去交付。每种击败一次即可，无需刷满日志笔记。','Greymoor · Visit Nuu at Halfway Home for the Hunter’s Journal and Bugs of Pharloom. Record 100 distinct enemies and return. One defeat per species counts without completing the notes.'],
         ['蚤托邦 · 累计救出 22 只跳蚤，亲自到腐殖渠边缘发现苍白湖。回车队告诉团长，搬迁后到新营地领奖。无需等到救齐 30 只。','Fleatopia · Rescue 22 fleas and visit Pale Lake at the edge of Putrified Ducts. Report to Mooshka and collect the pouch at the new camp. You can do this before finding all 30.'],
       ].map(pair => '<li>' + tr(...pair) + '</li>').join('') + '</ol></section>' +
       '<section id="crafting-kit"><h2>' + tr('制作套件 · 提高工具伤害','Crafting Kit · Increase tool damage') + '</h2><p>' +
@@ -675,7 +693,7 @@ for (const en of [false, true]) {
         ['髓骨洞窟 · 东北部猎者小径入口往西，在大房间炸开岩石通道。','Marrow · Open the explosive rock tunnel in the large room west of the Hunter’s March entrance.'],
         ['深坞 · 到通往远野的最下层房间，检查西南角锁门后的宝箱。','Deep Docks · Open the chest behind the southwest gate in the lowest room connecting to Far Fields.'],
         ['风蚀长阶 · 末代裁决者战场前一个房间，从中间洞口落入隐藏区域。','Blasted Steps · Drop through the central hole in the room before Last Judge.'],
-        ['圣歌盟地 · 完成 The Lost Merchant 后向 Jubilana 支付 180 念珠。','Songclave · Pay Jubilana 180 Rosaries after The Lost Merchant.'],
+        ['圣歌盟地 · 完成「失踪的商人」 后向 Jubilana 支付 180 念珠。','Songclave · Pay Jubilana 180 Rosaries after The Lost Merchant.'],
         ['火灵竹丛 · 拿到雪灵披风后，二段跳敲开隐藏通道的天花板。','Wisp Thicket · Double jump with Faydown Cloak to break the ceiling.'],
         ['圣堡工厂 · 到飞针索取得点正下方，走到东部通道尽头。','Underworks · Follow the eastern tunnel directly below the Clawline pickup to its end.'],
         ['苍白湖 · 从腐殖渠进入湖区，一直游到最东端上岸。','Pale Lake · Enter from Putrified Ducts and swim to the eastern shore.'],

@@ -5,7 +5,7 @@ const root=path.resolve(__dirname,'..'),origin='https://gamenote.cc',base='/game
 function content(en){const context={window:{GAMENOTE_ROUTES:routes}};for(const file of ['content.js',...(en?['content.en.js']:[]),'guide-card-copy.js'])vm.runInNewContext(fs.readFileSync(path.join(root,'assets',file),'utf8'),context);return context.window.GAMENOTE_CONTENT}
 const zh=content(false),english=content(true),data=loadClassicData(root),escape=routes.escape;
 const records={walkthrough:[...data.areas,...data.walkthroughs],maps:data.areas,bosses:data.bosses,abilities:data.abilities,collectibles:data.collectibles,quests:data.quests,achievements:data.achievements,challenges:data.challenges};
-const names={'lies-of-p':'匹诺曹的谎言',catalog:'游戏图鉴',news:'动态',games:'Games',notes:'Notes',updates:'Updates',about:'About',search:'Search',walkthrough:'流程攻略','side-quests':'支线任务','the-first-berserker-khazan':'第一狂战士：卡赞',maps:'地图',bosses:'Boss',abilities:'能力',collectibles:'收集',quests:'任务',challenges:'挑战',achievements:'成就',systems:'系统',secrets:'隐藏内容', 'key-items':'Key Items','time-trials':'Time Trials'};
+const names={islets:'Islets','ender-lilies':'ENDER LILIES','lies-of-p':'匹诺曹的谎言',catalog:'游戏图鉴',news:'动态',games:'Games',notes:'Notes',updates:'Updates',about:'About',search:'Search',walkthrough:'流程攻略','side-quests':'支线任务','the-first-berserker-khazan':'第一狂战士：卡赞',maps:'地图',bosses:'Boss',abilities:'能力',collectibles:'收集',quests:'任务',challenges:'挑战',achievements:'成就',systems:'系统',secrets:'隐藏内容', 'key-items':'Key Items','time-trials':'Time Trials'};
 const enNames={catalog:'Game Catalog',news:'News','the-first-berserker-khazan':'The First Berserker: Khazan',walkthrough:'Walkthrough','side-quests':'Side missions',maps:'Maps',bosses:'Bosses',abilities:'Abilities',collectibles:'Collectibles',quests:'Quests',challenges:'Challenges',achievements:'Achievements',systems:'Systems',secrets:'Secrets'};
 Object.assign(names,{'phantom-blade-zero':'影之刃零','astlibra-revision':'神之天平',equipment:'装备与道具',skills:'嘉隆技能',postgame:'新章与结局'});
 Object.assign(enNames,{'phantom-blade-zero':'Phantom Blade Zero','astlibra-revision':'ASTLIBRA Revision',equipment:'Equipment',skills:'KARON skills',postgame:'Postscript'});
@@ -22,6 +22,7 @@ for(const file of pages){
  if(process.argv.includes('--astlibra')&&file!==path.join(root,'index.html')&&file!==path.join(root,'en','index.html')&&!file.replaceAll('\\','/').includes('/games/astlibra-revision/')&&!/\/(?:en\/)?games\/index\.html$/.test(file.replaceAll('\\','/'))&&!/\/(?:en\/)?catalog\/(?:astlibra-revision\/)?index\.html$/.test(file.replaceAll('\\','/')))continue;
  if(process.argv.includes('--khazan')&&!file.replaceAll('\\','/').includes('/games/the-first-berserker-khazan/'))continue;
  const url='/'+path.relative(root,file).replaceAll('\\','/').replace(/index\.html$/,''),en=url.startsWith('/en/'),current=url.replace(/^\/en\//,'/'),prefix=en?'/en/':'/',shared=en?english:zh;
+ if(current.startsWith('/games/islets/'))continue;
  let $=cheerio.load(fs.readFileSync(file,'utf8'));const classic=$('body').hasClass('classic'),khazanClassic=$('body').hasClass('khazan-classic');
  $('link[href="/assets/image-viewer.css"],script[src="/assets/image-viewer.js"]').remove();
  // Rebuilding a page must not retain whitespace left by the removed viewer script.
@@ -86,6 +87,7 @@ for(const file of pages){
   const type=note?'Note':update?'Update':classic?(names[current.slice(base.length).split('/')[0]]||'Game'):(names[segments[0]]||'Home');
   const metadata={title,type,...(update?{category:update.type,...(update.game?{game:shared.games.find(game=>game.id===update.game)?.titleZh||''}:{})}:{}),...(classic?{game:'黯井微光 / Well Dweller'}:{}),...(note?{category:note.categoryLabel,...(note.game?{game:shared.games.find(g=>g.id===note.game)?.titleZh||''}:{})}:{})};
   if(current.startsWith('/games/astlibra-revision/')){metadata.game='神之天平 / ASTLIBRA Revision';metadata.type=names[segments[2]]||'游戏攻略'}
+  if(['islets','ender-lilies'].includes(segments[1])){metadata.game=names[segments[1]];metadata.type='游戏攻略'}
   if(silksong){metadata.game=en?'Hollow Knight: Silksong':'空洞骑士：丝之歌';metadata.type=en?'Game guide':'游戏攻略'}
   for(const [key,value] of Object.entries(metadata))$('head').append(`<meta data-search-meta data-pagefind-meta="${key}[content]" content="${escape(value)}">`);
  }

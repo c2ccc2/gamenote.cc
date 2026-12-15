@@ -221,7 +221,8 @@
     ],
     "source": "https://store.steampowered.com/app/1669420/Islets/",
     "store": "https://store.steampowered.com/app/1669420/Islets/",
-    "guide": "https://islets.gamenote.cc/"
+    "guide": "/games/islets.html",
+    "guideEn": "/en/games/islets.html"
   },
   {
     "slug": "crypt-custodian",
@@ -262,7 +263,8 @@
     ],
     "source": "https://store.steampowered.com/app/1369630/ENDER_LILIES/",
     "store": "https://store.steampowered.com/app/1369630/ENDER_LILIES/",
-    "guide": "https://ender-lilies.gamenote.cc/"
+    "guide": "/games/ender-lilies.html",
+    "guideEn": "/games/ender-lilies.html?lang=en"
   },
   {
     "slug": "ender-magnolia",

@@ -16,6 +16,7 @@ function indexFiles(dir) {
 
 const pages = ['catalog','news','games','notes','updates','about','search','en']
   .flatMap(dir => indexFiles(path.join(root, dir)))
+  .filter(file => !process.argv.includes('--islets') || /[\\/]games[\\/]islets[\\/]/.test(file))
   .map(file => {
     const route = '/' + path.relative(root, file).split(path.sep).join('/').replace(/index\.html$/, '');
     const $ = cheerio.load(fs.readFileSync(file, 'utf8'));
@@ -102,7 +103,7 @@ function publish({file, route, $}) {
 
 for (const page of pages) publish(page);
 const homepage = path.join(root, 'index.html');
-publish({file: homepage, route: '/', $: cheerio.load(fs.readFileSync(homepage, 'utf8'))});
+if (!process.argv.includes('--islets')) publish({file: homepage, route: '/', $: cheerio.load(fs.readFileSync(homepage, 'utf8'))});
 
 const sitemap = path.join(root, 'sitemap.xml');
 const xml = cheerio.load(fs.readFileSync(sitemap, 'utf8'), {xmlMode: true});

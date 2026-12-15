@@ -3,8 +3,8 @@ window.GAMENOTE_CONTENT = {
     {id:'hollow-knight-silksong',slug:'hollow-knight-silksong',title:'Hollow Knight: Silksong',titleZh:'空洞骑士：丝之歌',cover:'/assets/catalog/hollow-knight-silksong.jpg',status:'in-progress',guideUrl:'/games/hollow-knight-silksong/',description:'查阅三幕主线、早期祈愿、首领打法、装备获取、地图与沙克拉。',sections:['Walkthrough','Bosses','Maps','Equipment','Collectibles'],featured:true,order:10},
     {
       id: 'islets', slug: 'islets', title: 'Islets', titleZh: 'Islets',
-      cover: '/assets/islets-cover.avif', status: 'Complete', type: 'subdomain',
-      guideUrl: 'https://islets.gamenote.cc/',
+      cover: '/assets/islets-cover.avif', status: 'Complete', type: 'directory',
+      guideUrl: '/games/islets.html',
       description: '驾驶飞艇穿梭于破碎岛屿，寻找磁力核心并重新连接世界。',
       platforms: ['PC', 'Switch', 'PlayStation', 'Xbox'],
       genres: ['动作冒险', '类银河恶魔城'],
@@ -13,8 +13,8 @@ window.GAMENOTE_CONTENT = {
     },
     {
       id: 'ender-lilies', slug: 'ender-lilies', title: 'ENDER LILIES', titleZh: '终焉之莉莉：骑士寂夜',
-      cover: '/assets/ender-lilies-cover.png', status: 'Complete', type: 'subdomain',
-      guideUrl: 'https://ender-lilies.gamenote.cc/',
+      cover: '/assets/ender-lilies-cover.png', status: 'Complete', type: 'directory',
+      guideUrl: '/games/ender-lilies.html',
       description: '在死亡之雨笼罩的边陲之国探索、净化污秽灵魂。',
       platforms: ['PC', 'Switch', 'PlayStation', 'Xbox'],
       genres: ['动作角色扮演', '类银河恶魔城'],
@@ -179,8 +179,8 @@ window.GAMENOTE_CONTENT = {
     { slug: 'well-dweller-guide-scaffolding', date: '2026-09-26', game: 'an-jing-wei-guang', title: '章节、Boss 与地图页面骨架建立', type: 'Site', relatedUrl: '/games/an-jing-wei-guang/walkthrough/', description: '建立五个章节、四个 Boss 与地图详情模板，正文待实测。' },
     { slug: 'classic-content-generation', date: '2026-09-26', game: 'an-jing-wei-guang', title: 'Classic 内容数据与静态生成机制建立', type: 'Site', relatedUrl: '/games/an-jing-wei-guang/updates/', description: '统一目录、分页与图文组件，保留经典专题阅读布局。' },
     { slug: 'classic-framework', date: '2026-09-26', game: 'an-jing-wei-guang', title: 'GAME NOTE CLASSIC 专题框架建立', type: 'Site', relatedUrl: '/games/an-jing-wei-guang/updates/', description: '建立专题目录与图文攻略栏目；游戏内容待实测补充。' },
-    { slug: 'islets-boss-notes', date: '2026-09-26', game: 'islets', title: '补充 Boss 战斗说明与主站入口', type: 'Boss', relatedUrl: 'https://islets.gamenote.cc/boss-list.html', description: '补足首领攻略中的战斗节奏与相关入口。' },
-    { slug: 'ender-lilies-pages-deployment', date: '2026-09-26', game: 'ender-lilies', title: '主站链接与 Pages 部署完成', type: 'Site', relatedUrl: 'https://ender-lilies.gamenote.cc/', description: '完成跨站入口与部署校验。' },
+    { slug: 'islets-boss-notes', date: '2026-09-26', game: 'islets', title: '补充 Boss 战斗说明与主站入口', type: 'Boss', relatedUrl: '/games/islets/boss-list.html', description: '补足首领攻略中的战斗节奏与相关入口。' },
+    { slug: 'ender-lilies-pages-deployment', date: '2026-09-26', game: 'ender-lilies', title: '主站链接与 Pages 部署完成', type: 'Site', relatedUrl: '/games/ender-lilies.html', description: '完成跨站入口与部署校验。' },
     { slug: 'gamenote-archive-structure', date: '2026-09-26', game: null, title: 'GAME NOTE 信息架构开始升级', type: 'Site', relatedUrl: '/updates/', description: '建立 Game Archive、Notes 与更新记录。' }
   ]
 };

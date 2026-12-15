@@ -132,7 +132,7 @@ module.exports = {
       '在盐沫庄园接钓鱼祈愿，取得钓竿。交付 36 种不同渔获解锁宅邸房间里的生质诱饵。带诱饵到溺亡海渊底部的隐蔽水池垂钓，就能引出首领。战后获得 Deep Pearl。',
       'Take the fishing Wish at Saltbreak Manor to get the Linecaster. Turn in 36 distinct catches to unlock the room containing the Lifeblood Lure. Cast it into the hidden pool at the bottom of Drowned Depths to summon Plasmidia for the Deep Pearl tool.'],
     ['lure-key', '已经钓了 36 次，为什么没有诱饵？', 'Why 36 catches may not unlock the lure',
-      '到盐沫庄园找 Scratch 接 Reeler’s Rite 并领取钓竿。交付时按不同种类计数，同一种钓多次只算一种。交齐 36 种后找 Scratch 拿房间钥匙，进庄园里上锁的房间取生质诱饵，再去溺亡海渊底部的暗池下竿。',
+      '到盐沫庄园找 Scratch 接钓鱼祈愿 并领取钓竿。交付时按不同种类计数，同一种钓多次只算一种。交齐 36 种后找 Scratch 拿房间钥匙，进庄园里上锁的房间取生质诱饵，再去溺亡海渊底部的暗池下竿。',
       'Take Reeler’s Rite from Scratch at Saltbreak Manor to obtain the Linecaster. Count distinct species handed in, with duplicates counting only once. After 36 species, collect the room key from Scratch, retrieve the Lifeblood Lure inside the manor and cast in the concealed pool at the bottom of Drowned Depths.'],
     ['attacks', '追踪针、光柱与回血泡泡', 'Homing needles, light pillars and healing bubbles',
       '追踪针飞来时先拉开，避免连续跳到同一落点。平台亮起光柱预告时换位；后段平台会消失，提前练习水面与空中衔接。它躲进蓝色泡泡时优先打破泡泡，避免让它持续回复。',
