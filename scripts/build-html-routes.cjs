@@ -101,7 +101,7 @@ function publish({file, route, $}) {
   writeFile(file, legacy.html() + '\n');
 }
 
-for (const page of pages) publish(page);
+for (const page of pages.filter(({file}) => !process.argv.includes('--bloodstained') || file.includes('bloodstained-ritual-of-the-night') || ['games/index.html','en/index.html','en/games/index.html','catalog/index.html','en/catalog/index.html'].includes(path.relative(root,file).split(path.sep).join('/')))) publish(page);
 const homepage = path.join(root, 'index.html');
 if (!process.argv.includes('--islets')) publish({file: homepage, route: '/', $: cheerio.load(fs.readFileSync(homepage, 'utf8'))});
 

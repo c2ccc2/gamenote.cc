@@ -22,7 +22,7 @@ for(const file of pages){
  if(process.argv.includes('--astlibra')&&file!==path.join(root,'index.html')&&file!==path.join(root,'en','index.html')&&!file.replaceAll('\\','/').includes('/games/astlibra-revision/')&&!/\/(?:en\/)?games\/index\.html$/.test(file.replaceAll('\\','/'))&&!/\/(?:en\/)?catalog\/(?:astlibra-revision\/)?index\.html$/.test(file.replaceAll('\\','/')))continue;
  if(process.argv.includes('--khazan')&&!file.replaceAll('\\','/').includes('/games/the-first-berserker-khazan/'))continue;
  const url='/'+path.relative(root,file).replaceAll('\\','/').replace(/index\.html$/,''),en=url.startsWith('/en/'),current=url.replace(/^\/en\//,'/'),prefix=en?'/en/':'/',shared=en?english:zh;
- if(current.startsWith('/games/islets/'))continue;
+ if(current.startsWith('/games/islets/')||current.startsWith('/games/bloodstained-ritual-of-the-night/'))continue;
  let $=cheerio.load(fs.readFileSync(file,'utf8'));const classic=$('body').hasClass('classic'),khazanClassic=$('body').hasClass('khazan-classic');
  $('link[href="/assets/image-viewer.css"],script[src="/assets/image-viewer.js"]').remove();
  // Rebuilding a page must not retain whitespace left by the removed viewer script.

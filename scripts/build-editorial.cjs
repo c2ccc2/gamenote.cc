@@ -133,7 +133,7 @@ function references(record){
 const indexable=[];
 for(const file of files){
  const url='/'+path.relative(root,file).replaceAll('\\','/').replace(/index\.html$/,''),en=url.startsWith('/en/'),current=url.replace(/^\/en\//,'/'),prefix=en?'/en':'',classic=current.startsWith(base);
- if(current.startsWith('/games/islets/')){indexable.push(origin+url);continue}
+ if(current.startsWith('/games/islets/')||current.startsWith('/games/bloodstained-ritual-of-the-night/')){indexable.push(origin+url);continue}
  const $=cheerio.load(fs.readFileSync(file,'utf8')),article=classic?$('.classic-main > article'):$('.article');
  const parts=classic?current.slice(base.length).split('/').filter(Boolean):[],record=classic?({walkthrough:data.areas,maps:data.areas,bosses:data.bosses,abilities:data.abilities,achievements:data.achievements,collectibles:parts[1]==='key-items'&&parts[2]?data.keyItems:data.collectibles,quests:data.quests,challenges:data.challenges}[parts[0]]||[]).find(e=>e.slug===(parts[2]||parts[1])):null;
  $('[data-editorial],script[data-article-schema],script[data-site-schema]').remove();

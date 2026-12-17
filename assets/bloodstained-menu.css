@@ -1,0 +1,40 @@
+.bloodstained-shell {
+  --directory-bg: #182344;
+  --directory-text: #eef3ff;
+  --directory-accent: #a7e4de;
+  --directory-line: #64749a;
+  --directory-hover: #ffffff14;
+  --directory-active: #bcece3;
+  --directory-active-text: #172749;
+}
+
+[data-theme="classic"] .bloodstained-shell .classic-sidebar {
+  background-color: var(--directory-bg);
+  border-color: var(--directory-line);
+  color: var(--directory-text);
+  scrollbar-color: var(--directory-line) var(--directory-bg);
+}
+
+[data-theme="classic"] .bloodstained-shell :is(.classic-brand, .classic-nav a) {
+  color: var(--directory-text);
+  border-color: var(--directory-line);
+}
+
+[data-theme="classic"] .bloodstained-shell :is(.classic-nav h2, .classic-group-toggle, .classic-sidebar details > summary) {
+  color: var(--directory-accent);
+  border-color: var(--directory-line);
+}
+
+[data-theme="classic"] .bloodstained-shell :is(.classic-nav a, .classic-group-toggle, .classic-sidebar summary):hover {
+  background-color: var(--directory-hover);
+}
+
+[data-theme="classic"] .bloodstained-shell :is(.classic-nav a, .classic-group-toggle, .classic-sidebar summary):focus-visible {
+  outline-color: var(--directory-accent);
+}
+
+[data-theme="classic"] .bloodstained-shell .classic-nav a[aria-current="page"] {
+  background-color: var(--directory-active);
+  border-left-color: var(--directory-accent);
+  color: var(--directory-active-text);
+}

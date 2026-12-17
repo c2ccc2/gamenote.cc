@@ -1,0 +1,5 @@
+---
+layout: null
+permalink: /sitemap.XML
+---
+{% include_relative sitemap.xml -%}
