@@ -5,7 +5,55 @@
   <author><name>GAME NOTE</name></author>
   <link rel="self" href="https://gamenote.cc/atom.xml" />
   <link rel="alternate" href="https://gamenote.cc/" />
-  <updated>2026-12-18T09:01:35.307Z</updated>
+  <updated>2026-12-18T14:57:05.743Z</updated>
+  <entry>
+    <id>https://gamenote.cc/news.html</id>
+    <title>动态 | GAME NOTE</title>
+    <link rel="alternate" href="https://gamenote.cc/news.html" />
+    <updated>2026-12-18T14:57:05.743Z</updated>
+  </entry>
+  <entry>
+    <id>https://gamenote.cc/en/news.html</id>
+    <title>News | GAME NOTE</title>
+    <link rel="alternate" href="https://gamenote.cc/en/news.html" />
+    <updated>2026-12-18T14:57:05.743Z</updated>
+  </entry>
+  <entry>
+    <id>https://gamenote.cc/news/bloodstained-ritual-of-the-night-guide-library-note.html</id>
+    <title>从探索城堡到碎片养成，《血污：夜之仪式》攻略专题 | GAME NOTE</title>
+    <link rel="alternate" href="https://gamenote.cc/news/bloodstained-ritual-of-the-night-guide-library-note.html" />
+    <updated>2026-12-18T14:57:05.743Z</updated>
+  </entry>
+  <entry>
+    <id>https://gamenote.cc/news/hollow-knight-silksong-guide-library-note.html</id>
+    <title>下一站该去哪？《空洞骑士：丝之歌》攻略专题 | GAME NOTE</title>
+    <link rel="alternate" href="https://gamenote.cc/news/hollow-knight-silksong-guide-library-note.html" />
+    <updated>2026-12-18T14:57:05.743Z</updated>
+  </entry>
+  <entry>
+    <id>https://gamenote.cc/news/guide-feedback-now-available.html</id>
+    <title>GAME NOTE 新增反馈功能，欢迎一起完善攻略 | GAME NOTE</title>
+    <link rel="alternate" href="https://gamenote.cc/news/guide-feedback-now-available.html" />
+    <updated>2026-12-18T14:57:05.743Z</updated>
+  </entry>
+  <entry>
+    <id>https://gamenote.cc/en/news/bloodstained-ritual-of-the-night-guide-library-note.html</id>
+    <title>From castle exploration to shard upgrades: the Bloodstained: Ritual of the Night guide | GAME NOTE</title>
+    <link rel="alternate" href="https://gamenote.cc/en/news/bloodstained-ritual-of-the-night-guide-library-note.html" />
+    <updated>2026-12-18T14:57:05.743Z</updated>
+  </entry>
+  <entry>
+    <id>https://gamenote.cc/en/news/hollow-knight-silksong-guide-library-note.html</id>
+    <title>Where to go next? The Hollow Knight: Silksong guide | GAME NOTE</title>
+    <link rel="alternate" href="https://gamenote.cc/en/news/hollow-knight-silksong-guide-library-note.html" />
+    <updated>2026-12-18T14:57:05.743Z</updated>
+  </entry>
+  <entry>
+    <id>https://gamenote.cc/en/news/guide-feedback-now-available.html</id>
+    <title>Feedback is now available on GAME NOTE | GAME NOTE</title>
+    <link rel="alternate" href="https://gamenote.cc/en/news/guide-feedback-now-available.html" />
+    <updated>2026-12-18T14:57:05.743Z</updated>
+  </entry>
   <entry>
     <id>https://gamenote.cc/</id>
     <title>GAME NOTE | 游戏图鉴、攻略与创作手记</title>
@@ -173,12 +221,6 @@
     <title>Where are you stuck in Krat? The Lies of P guide is live | GAME NOTE</title>
     <link rel="alternate" href="https://gamenote.cc/en/news/lies-of-p-guide-launched.html" />
     <updated>2026-12-18T09:01:35.193Z</updated>
-  </entry>
-  <entry>
-    <id>https://gamenote.cc/en/news.html</id>
-    <title>News | GAME NOTE</title>
-    <link rel="alternate" href="https://gamenote.cc/en/news.html" />
-    <updated>2026-12-18T09:01:35.190Z</updated>
   </entry>
   <entry>
     <id>https://gamenote.cc/en/news/dragon-quest-builders-2-guide-launched.html</id>
@@ -9635,12 +9677,6 @@
     <title>卡在克拉特的哪一步？《匹诺曹的谎言》攻略专题上线 | GAME NOTE</title>
     <link rel="alternate" href="https://gamenote.cc/news/lies-of-p-guide-launched.html" />
     <updated>2026-12-18T09:01:25.167Z</updated>
-  </entry>
-  <entry>
-    <id>https://gamenote.cc/news.html</id>
-    <title>动态 | GAME NOTE</title>
-    <link rel="alternate" href="https://gamenote.cc/news.html" />
-    <updated>2026-12-18T09:01:25.164Z</updated>
   </entry>
   <entry>
     <id>https://gamenote.cc/news/dragon-quest-builders-2-guide-launched.html</id>

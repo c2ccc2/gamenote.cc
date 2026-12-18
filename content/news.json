@@ -751,5 +751,88 @@
     },
     "type": "note",
     "date": "2026-12-12"
+  },
+  {
+    "slug": "hollow-knight-silksong-guide-library-note",
+    "type": "note",
+    "date": "2026-12-18",
+    "game": "hollow-knight-silksong",
+    "zh": {
+      "title": "下一站该去哪？《空洞骑士：丝之歌》攻略专题",
+      "summary": "从三幕主线、地图探索到首领打法、纹章与工具，帮你找到法鲁姆的下一条路。",
+      "body": [
+        "探索法鲁姆时，最容易遇到的问题是眼前的路暂时走不通，或者发现了新的能力，却记不清之前有哪些地方值得回访。",
+        "本站的《空洞骑士：丝之歌》攻略将三幕主线和地图探索结合起来。第一次游玩可以顺着当前篇章推进，遇到难打的首领再查具体招式和应对办法；想尝试不同战斗风格，也可以从纹章、工具和技能入手。",
+        "攻略专题收录了以下内容："
+      ],
+      "bulletPoints": ["三幕主线流程与区域推进", "地图、制图师与探索路线", "首领战与应对方法", "纹章、工具、技能与针的强化", "收集品、隐藏内容与完成度"],
+      "afterPoints": ["建议按自己的探索进度查阅，尤其是第三幕和隐藏内容，留一些发现给自己。"]
+    },
+    "en": {
+      "title": "Where to go next? The Hollow Knight: Silksong guide",
+      "summary": "Explore Pharloom with three-act walkthroughs, maps, boss strategies, crests and tools.",
+      "body": [
+        "Exploring Pharloom often means reaching a blocked passage or gaining an ability and trying to remember which earlier areas are worth revisiting.",
+        "Our Hollow Knight: Silksong guide brings together the three-act walkthrough and map exploration. Follow your current act, look up individual bosses when you get stuck, or browse crests, tools and skills to try a different combat style.",
+        "The guide covers:"
+      ],
+      "bulletPoints": ["Three-act walkthrough and area progression", "Maps, the mapmaker and exploration routes", "Boss fights and strategies", "Crests, tools, skills and needle upgrades", "Collectibles, secrets and completion"],
+      "afterPoints": ["Read according to your exploration progress, especially when looking up Act 3 and secrets, to preserve some of the discoveries for yourself."]
+    }
+  },
+  {
+    "slug": "bloodstained-ritual-of-the-night-guide-library-note",
+    "type": "note",
+    "date": "2026-12-18",
+    "game": "bloodstained-ritual-of-the-night",
+    "zh": {
+      "title": "从探索城堡到碎片养成，《血污：夜之仪式》攻略专题",
+      "summary": "主线流程、能力解锁、装备搭配、碎片图鉴与炼金料理，按探索和养成需求查阅。",
+      "body": [
+        "米莉娅姆探索恶魔城堡的过程中，打倒敌人获得的碎片、装备和素材都会影响接下来的战斗与探索。想弄清某个碎片由谁掉落，或者某件武器需要哪些制作材料时，往往需要反复查询。",
+        "本站的《血污：夜之仪式》攻略把城堡推进与养成资料放在同一个专题中。卡在地图时，可以查主线及关键能力；准备强化角色时，可以从武器、碎片和炼金料理的图鉴入手。",
+        "攻略专题收录了以下内容："
+      ],
+      "bulletPoints": ["主线流程、地图、传送与隐藏房间", "关键能力与探索路线", "武器招式、装备和恶魔图鉴", "碎片获取、等级与强化机制", "炼金、烹饪、支线任务和成就"],
+      "afterPoints": ["无论是第一次探索城堡，还是通关后补齐收集，都可以按当前目标查找对应资料。"]
+    },
+    "en": {
+      "title": "From castle exploration to shard upgrades: the Bloodstained: Ritual of the Night guide",
+      "summary": "Find walkthroughs, ability unlocks, equipment, shards, crafting and cooking in one guide library.",
+      "body": [
+        "As Miriam explores the demon-infested castle, shards, equipment and materials obtained from enemies shape both combat and exploration. Finding a particular shard drop or the ingredients for a weapon often requires looking up several details.",
+        "Our Bloodstained: Ritual of the Night guide brings castle progression and character development together. Check the walkthrough and key abilities when you reach a blocked route, or browse weapons, shards, crafting and cooking when preparing an upgrade.",
+        "The guide covers:"
+      ],
+      "bulletPoints": ["Story progression, maps, warps and hidden rooms", "Key abilities and exploration routes", "Weapon techniques, equipment and demons", "Shard acquisition, grades and upgrades", "Crafting, cooking, side quests and achievements"],
+      "afterPoints": ["Whether exploring the castle for the first time or completing collections after the ending, you can look up the information that fits your current goal."]
+    }
+  },
+  {
+    "slug": "guide-feedback-now-available",
+    "type": "note",
+    "date": "2026-12-18",
+    "zh": {
+      "title": "GAME NOTE 新增反馈功能，欢迎一起完善攻略",
+      "summary": "现在可以直接在支持反馈的攻略页面提交纠错、攻略求助和意见建议，也可以在攻略总目录申请新增游戏攻略。",
+      "body": [
+        "攻略内容需要不断核对和完善。为了让大家更方便地指出问题、补充资料或提出想看的内容，GAME NOTE 增加了站内反馈功能。",
+        "目前，《盐与避难所》《勇者斗恶龙 创世小玩家 2》和《血污：夜之仪式》的相关攻略页面已提供反馈入口。在页面顶部点击“反馈”，选择类型并填写详细说明，即可提交。",
+        "你可以通过反馈功能告诉我们："
+      ],
+      "bulletPoints": ["页面纠错：发现名称、地图位置、流程或数据有误，请写明具体内容及建议的修改。", "攻略求助：遇到卡关、找不到物品或缺少任务说明，可以告诉我们希望补充哪些资料。", "意见建议：如果攻略结构、搜索或阅读体验还有改进空间，欢迎提出建议。", "申请新增攻略：在攻略总目录点击“申请新增攻略”，填写游戏名称及希望查阅的内容。"],
+      "afterPoints": ["反馈会自动关联当前页面，联系方式选填。如果希望后续沟通，可以留下邮箱等联系方式。请在正文中避免填写个人信息。", "感谢每一位愿意帮助 GAME NOTE 完善攻略的玩家。你的反馈会为后续的内容核对和更新提供参考。"]
+    },
+    "en": {
+      "title": "Feedback is now available on GAME NOTE",
+      "summary": "Report corrections, ask for guide help, share suggestions or request a new game guide directly on the site.",
+      "body": [
+        "Game guides benefit from continued checking and improvement. GAME NOTE now offers an on-site feedback feature to make reporting problems, sharing information and requesting content easier.",
+        "Feedback is currently available on supported pages in the Salt and Sanctuary, Dragon Quest Builders 2 and Bloodstained: Ritual of the Night guides. Click Feedback near the top of the page, select a category and enter your details to submit.",
+        "Here is what you can send us:"
+      ],
+      "bulletPoints": ["Corrections: identify inaccurate names, map locations, walkthrough instructions or data, and suggest a fix.", "Guide requests: tell us which areas, items or quests need more explanation.", "Suggestions: share ideas for improving guide structure, search or reading experience.", "New game guides: select Request a new guide in the guide directory and enter the game name and content you would like to see."],
+      "afterPoints": ["Feedback automatically includes the current page. Contact details are optional. If you would like us to be able to follow up, you can leave an email address or other contact details. Please avoid personal information in the message itself.", "Thank you to everyone helping improve GAME NOTE. Your feedback will inform future content checks and updates."]
+    }
   }
 ]
