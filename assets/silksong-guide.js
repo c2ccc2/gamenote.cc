@@ -86,6 +86,10 @@ for (const panel of document.querySelectorAll('[data-counter]')) {
       else if (group.id === 'fleas') fleas = n;
       else base += points;
     }
+    if (!panel.querySelector('#tools')) {
+      output.textContent = (en ? 'Remaining ' : '还差 ') + (7-sea) + '%';
+      return;
+    }
     output.textContent = (en ? 'Base ' : '本篇 ') + base + '% + ' + (en ? 'Expansion ' : '扩展 ') + sea +
       '% = ' + (base + sea) + '% · ' + (en ? 'Fleas ' : '跳蚤 ') + fleas + ' / 30';
   }

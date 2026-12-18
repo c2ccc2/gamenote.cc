@@ -1,0 +1,619 @@
+[
+  {
+    "id": "item-potion",
+    "name_zh": "生命药水",
+    "name_en": "Potion",
+    "category": "恢复消耗品",
+    "effect": "恢复 50 HP",
+    "stack_size": "9",
+    "obtain_method": "商店/宝箱/炼金",
+    "source_enemy": "—",
+    "location": "阿文特村 Dominique 商店；密涅瓦号等早期宝箱",
+    "price_buy": "200G",
+    "price_sell": "20G",
+    "recipe_id": "recipe-potion",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-116",
+      "SRC-120",
+      "SRC-122"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "早期基础红药；恢复量来自第三方摘要，实机以游戏内为准。"
+  },
+  {
+    "id": "item-high-potion",
+    "name_zh": "高级生命药水",
+    "name_en": "High Potion",
+    "category": "恢复消耗品",
+    "effect": "恢复 250 HP",
+    "stack_size": "5",
+    "obtain_method": "商店/炼金",
+    "source_enemy": "—",
+    "location": "制作一次后可能进入商店；炼金可由 Potion 合成",
+    "price_buy": "1000G",
+    "price_sell": "100G",
+    "recipe_id": "recipe-high-potion",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-116",
+      "SRC-118",
+      "SRC-122"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "合成材料与数量见 recipes.json。"
+  },
+  {
+    "id": "item-ex-potion",
+    "name_zh": "终极生命药水",
+    "name_en": "Ex Potion",
+    "category": "恢复消耗品",
+    "effect": "完全恢复 HP",
+    "stack_size": "3",
+    "obtain_method": "炼金",
+    "source_enemy": "—",
+    "location": "后期炼金制作",
+    "price_buy": "10000G",
+    "price_sell": "1000G",
+    "recipe_id": "recipe-ex-potion",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-116",
+      "SRC-118",
+      "SRC-122"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "高价终极红药。"
+  },
+  {
+    "id": "item-ether",
+    "name_zh": "以太",
+    "name_en": "Ether",
+    "category": "恢复消耗品",
+    "effect": "恢复 30 MP",
+    "stack_size": "9",
+    "obtain_method": "商店/敌人掉落/宝箱",
+    "source_enemy": "Ghost 等",
+    "location": "阿文特村商店；早期城堡/密涅瓦号线索",
+    "price_buy": "100G",
+    "price_sell": "10G",
+    "recipe_id": "recipe-ether",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-116",
+      "SRC-120",
+      "SRC-122"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "蓝药基础款。"
+  },
+  {
+    "id": "item-high-ether",
+    "name_zh": "高级以太",
+    "name_en": "High Ether",
+    "category": "恢复消耗品",
+    "effect": "恢复 150 MP",
+    "stack_size": "5",
+    "obtain_method": "商店/炼金",
+    "source_enemy": "—",
+    "location": "制作一次后可能进入商店；炼金合成",
+    "price_buy": "500G",
+    "price_sell": "50G",
+    "recipe_id": "recipe-high-ether",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-116",
+      "SRC-118",
+      "SRC-122"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "合成材料见 recipes.json。"
+  },
+  {
+    "id": "item-ex-ether",
+    "name_zh": "终极以太",
+    "name_en": "Ex Ether",
+    "category": "恢复消耗品",
+    "effect": "完全恢复 MP",
+    "stack_size": "3",
+    "obtain_method": "炼金",
+    "source_enemy": "—",
+    "location": "后期炼金制作",
+    "price_buy": "5000G",
+    "price_sell": "500G",
+    "recipe_id": "recipe-ex-ether",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-116",
+      "SRC-118",
+      "SRC-122"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "高价终极蓝药。"
+  },
+  {
+    "id": "item-mithridate",
+    "name_zh": "解毒剂",
+    "name_en": "Mithridate",
+    "category": "状态消耗品",
+    "effect": "解除中毒",
+    "stack_size": "9",
+    "obtain_method": "商店/炼金",
+    "source_enemy": "—",
+    "location": "阿文特村商店；炼金制作",
+    "price_buy": "300G",
+    "price_sell": "30G",
+    "recipe_id": "recipe-mithridate",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-116",
+      "SRC-118",
+      "SRC-122"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "对中毒状态生效。"
+  },
+  {
+    "id": "item-holy-water",
+    "name_zh": "圣水",
+    "name_en": "Holy Water",
+    "category": "状态消耗品",
+    "effect": "解除诅咒",
+    "stack_size": "9",
+    "obtain_method": "商店/炼金",
+    "source_enemy": "—",
+    "location": "阿文特村商店；炼金制作",
+    "price_buy": "300G",
+    "price_sell": "30G",
+    "recipe_id": "recipe-holy-water",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-116",
+      "SRC-118",
+      "SRC-122"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "对诅咒状态生效。"
+  },
+  {
+    "id": "item-stonethaw",
+    "name_zh": "石化解除药",
+    "name_en": "Stonethaw",
+    "category": "状态消耗品",
+    "effect": "解除石化",
+    "stack_size": "9",
+    "obtain_method": "商店/炼金",
+    "source_enemy": "—",
+    "location": "阿文特村商店；炼金制作",
+    "price_buy": "300G",
+    "price_sell": "30G",
+    "recipe_id": "recipe-stonethaw",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-116",
+      "SRC-118",
+      "SRC-122"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "对石化状态生效。"
+  },
+  {
+    "id": "item-poison",
+    "name_zh": "毒药",
+    "name_en": "Poison",
+    "category": "状态消耗品（有害）",
+    "effect": "使自身中毒并持续掉血；不是解毒药",
+    "stack_size": "9",
+    "obtain_method": "商店/炼金",
+    "source_enemy": "—",
+    "location": "阿文特村商店；炼金制作",
+    "price_buy": "2000G",
+    "price_sell": "200G",
+    "recipe_id": "recipe-poison",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-116",
+      "SRC-117",
+      "SRC-120",
+      "SRC-122"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "GameFAQs/StrategyWiki 描述为“A substance that poisons you and drains health over a period of time”；同时是毒系碎片强化/炼金材料线索。"
+  },
+  {
+    "id": "item-waystone",
+    "name_zh": "回城石",
+    "name_en": "Waystone",
+    "category": "功能消耗品",
+    "effect": "返回阿文特村传送点",
+    "stack_size": "9",
+    "obtain_method": "商店/宝箱",
+    "source_enemy": "—",
+    "location": "阿文特村商店；早期宝箱",
+    "price_buy": "100G",
+    "price_sell": "10G",
+    "recipe_id": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-116",
+      "SRC-120",
+      "SRC-122"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "可在探索中快速回城；传送后需重新跑图。"
+  },
+  {
+    "id": "item-panacea",
+    "name_zh": "万能药",
+    "name_en": "Panacea",
+    "category": "状态消耗品",
+    "effect": "解除多种异常状态",
+    "stack_size": "9",
+    "obtain_method": "商店/炼金",
+    "source_enemy": "—",
+    "location": "阿文特村商店；炼金制作",
+    "price_buy": "1000G",
+    "price_sell": "100G",
+    "recipe_id": "recipe-panacea",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-116",
+      "SRC-118",
+      "SRC-122"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "具体可解除状态列表待游戏内核对。"
+  },
+  {
+    "id": "item-faerie-medicine",
+    "name_zh": "妖精伤药",
+    "name_en": "Faerie Medicine",
+    "category": "使魔消耗品",
+    "effect": "使魔恢复 HP",
+    "stack_size": "待核",
+    "obtain_method": "炼金",
+    "source_enemy": "—",
+    "location": "妖精使魔相关炼金制作",
+    "price_buy": "200G",
+    "price_sell": "20G",
+    "recipe_id": "recipe-faerie-medicine",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-116",
+      "SRC-118",
+      "SRC-122"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "使魔系统消耗品。"
+  },
+  {
+    "id": "item-faerie-elixir",
+    "name_zh": "妖精秘药",
+    "name_en": "Faerie Elixir",
+    "category": "使魔消耗品",
+    "effect": "使魔恢复大量 HP",
+    "stack_size": "待核",
+    "obtain_method": "炼金",
+    "source_enemy": "—",
+    "location": "妖精使魔相关炼金制作",
+    "price_buy": "1000G",
+    "price_sell": "100G",
+    "recipe_id": "recipe-faerie-elixir",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-116",
+      "SRC-118",
+      "SRC-122"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "使魔系统消耗品。"
+  },
+  {
+    "id": "item-faerie-allheal",
+    "name_zh": "妖精灵药",
+    "name_en": "Faerie Allheal",
+    "category": "使魔消耗品",
+    "effect": "使魔完全恢复 HP",
+    "stack_size": "待核",
+    "obtain_method": "炼金",
+    "source_enemy": "—",
+    "location": "妖精使魔相关炼金制作",
+    "price_buy": "10000G",
+    "price_sell": "1000G",
+    "recipe_id": "recipe-faerie-allheal",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-116",
+      "SRC-118",
+      "SRC-122"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "使魔系统消耗品。"
+  },
+  {
+    "id": "item-faerie-panacea",
+    "name_zh": "妖精万能药",
+    "name_en": "Faerie Panacea",
+    "category": "使魔消耗品",
+    "effect": "解除使魔异常状态",
+    "stack_size": "待核",
+    "obtain_method": "炼金",
+    "source_enemy": "—",
+    "location": "妖精使魔相关炼金制作",
+    "price_buy": "1000G",
+    "price_sell": "100G",
+    "recipe_id": "recipe-faerie-panacea",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-116",
+      "SRC-118",
+      "SRC-122"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "使魔系统消耗品。"
+  },
+  {
+    "id": "item-hp-max-up",
+    "name_zh": "最大 HP 提升",
+    "name_en": "HP Max Up",
+    "category": "永久强化拾取",
+    "effect": "永久提升最大 HP",
+    "stack_size": "1",
+    "obtain_method": "宝箱/探索",
+    "source_enemy": "—",
+    "location": "城堡/区域隐藏宝箱或探索拾取线索",
+    "price_buy": "—",
+    "price_sell": "—",
+    "recipe_id": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-117",
+      "SRC-122"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "具体拾取点需与 chests.json 逐条对应。"
+  },
+  {
+    "id": "item-mp-max-up",
+    "name_zh": "最大 MP 提升",
+    "name_en": "MP Max Up",
+    "category": "永久强化拾取",
+    "effect": "永久提升最大 MP",
+    "stack_size": "1",
+    "obtain_method": "宝箱/探索",
+    "source_enemy": "—",
+    "location": "城堡/区域隐藏宝箱或探索拾取线索",
+    "price_buy": "—",
+    "price_sell": "—",
+    "recipe_id": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-117",
+      "SRC-122"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "具体拾取点需与 chests.json 逐条对应。"
+  },
+  {
+    "id": "item-capacity-up",
+    "name_zh": "子弹容量提升",
+    "name_en": "Capacity Up",
+    "category": "永久强化拾取",
+    "effect": "提升枪械/子弹容量",
+    "stack_size": "1",
+    "obtain_method": "宝箱/探索",
+    "source_enemy": "—",
+    "location": "区域宝箱或任务奖励线索",
+    "price_buy": "—",
+    "price_sell": "—",
+    "recipe_id": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-117",
+      "SRC-122"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "与火器武器和枪手配装相关。"
+  },
+  {
+    "id": "item-discount-card",
+    "name_zh": "折扣卡",
+    "name_en": "Discount Card",
+    "category": "贵重品",
+    "effect": "商店购买价格降低",
+    "stack_size": "1",
+    "obtain_method": "任务/商店线",
+    "source_enemy": "—",
+    "location": "阿文特村相关任务/商店解锁线索",
+    "price_buy": "—",
+    "price_sell": "—",
+    "recipe_id": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-117",
+      "SRC-123"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "折扣比例与解锁条件待核。"
+  },
+  {
+    "id": "item-8bit-coin",
+    "name_zh": "8 位硬币",
+    "name_en": "8-bit Coin",
+    "category": "贵重品/素材",
+    "effect": "用于 8-bit 武器相关炼金或兑换",
+    "stack_size": "1",
+    "obtain_method": "隐藏 Boss/任务/探索",
+    "source_enemy": "—",
+    "location": "8-bit Nightmare 与 8 位武器线相关",
+    "price_buy": "—",
+    "price_sell": "—",
+    "recipe_id": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-117",
+      "SRC-109"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "获取来源存在版本/任务冲突，需单独核对。"
+  },
+  {
+    "id": "item-16bit-coin",
+    "name_zh": "16 位硬币",
+    "name_en": "16-bit Coin",
+    "category": "贵重品/素材",
+    "effect": "用于 16-bit 武器相关炼金或兑换",
+    "stack_size": "1",
+    "obtain_method": "隐藏 Boss/任务/探索",
+    "source_enemy": "—",
+    "location": "16 位武器线相关",
+    "price_buy": "—",
+    "price_sell": "—",
+    "recipe_id": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-117",
+      "SRC-109"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "获取来源待核。"
+  },
+  {
+    "id": "item-32bit-coin",
+    "name_zh": "32 位硬币",
+    "name_en": "32-bit Coin",
+    "category": "贵重品/素材",
+    "effect": "用于 32-bit 武器相关炼金或兑换",
+    "stack_size": "1",
+    "obtain_method": "隐藏 Boss/任务/探索",
+    "source_enemy": "—",
+    "location": "32 位武器线相关",
+    "price_buy": "—",
+    "price_sell": "—",
+    "recipe_id": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-117",
+      "SRC-109"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "获取来源待核。"
+  },
+  {
+    "id": "item-silver-bromide",
+    "name_zh": "银溴化物",
+    "name_en": "Silver Bromide",
+    "category": "剧情贵重品",
+    "effect": "关键剧情/道具线索",
+    "stack_size": "1",
+    "obtain_method": "Boss/宝箱",
+    "source_enemy": "—",
+    "location": "Valac 战后金箱等线索",
+    "price_buy": "—",
+    "price_sell": "—",
+    "recipe_id": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-117",
+      "SRC-008"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "具体用途与后续交付对象需任务表核对。"
+  }
+]

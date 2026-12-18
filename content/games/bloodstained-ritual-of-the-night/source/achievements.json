@@ -1,0 +1,2907 @@
+[
+  {
+    "id": "ach-overlord",
+    "name_zh": "魔王",
+    "name_en": "Overlord",
+    "platform": "Steam / PS4 / Xbox / Switch（以当前平台成就列表为准）",
+    "group": "本体通用",
+    "category": "成就总览",
+    "trophy_tier": "白金",
+    "condition": "收集所有其他奖杯/成就（PS 文案：Collect every other trophy；Steam 文案：Unlock all other achievements）。",
+    "official_description_en": "Collect every other trophy. (PS) / Unlock all other achievements. (Steam/Epic)",
+    "threshold_status": "official_qualitative",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-133",
+      "SRC-135",
+      "SRC-136"
+    ],
+    "platform_variants": {
+      "PS": "Collect every other trophy.",
+      "Steam/Epic": "Unlock all other achievements."
+    },
+    "prerequisites": [
+      "完成其余全部成就/奖杯"
+    ],
+    "method": "最后逐项扫尾；注意 DLC 奖杯是否计入平台白金/全成就以当前平台列表为准。",
+    "related_page": "../10-成就奖杯/成就奖杯总览.md",
+    "related_boss_id": null,
+    "miss_risk": "高",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-132",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "PS 与 Steam 文案存在平台差异；DLC 独立奖杯组是否计入白金需以主机/商店当前列表为准。",
+    "localized_names": {
+      "ps9_zh_hant": "魔王",
+      "a9vg_zh_cn": "魔王",
+      "gamebonfire_zh_cn": "魔王"
+    },
+    "epic_page_visibility": "hidden",
+    "localized_name_source_ids": [
+      "SRC-137",
+      "SRC-132",
+      "SRC-138"
+    ],
+    "name_zh_status": "ps9_a9vg_listed"
+  },
+  {
+    "id": "ach-cartographer",
+    "name_zh": "地图专家",
+    "name_en": "Cartographer",
+    "platform": "Steam / PS4 / Xbox / Switch（以当前平台成就列表为准）",
+    "group": "本体通用",
+    "category": "探索收集",
+    "trophy_tier": "金",
+    "condition": "完成地图（Steam 指南称 100% 地图完成）。",
+    "official_description_en": "Complete the map.",
+    "threshold_status": "official_qualitative",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-133",
+      "SRC-135",
+      "SRC-136"
+    ],
+    "community_thresholds": [
+      {
+        "metric": "地图完成度",
+        "value": "100%",
+        "source_ids": [
+          "SRC-135"
+        ],
+        "status": "community_only",
+        "note": "官方英文仅为 Complete the map；100% 为社区指南与常见完成度口径，游戏内统计以档案/地图界面为准。"
+      }
+    ],
+    "prerequisites": [
+      "探索全部区域并激活传送点"
+    ],
+    "method": "按区域补宝箱、隐藏房、传送点和关键房间，地图完成度以档案/地图界面为准。",
+    "related_page": "../04-地图与收集/地图宝箱总览.md",
+    "related_boss_id": null,
+    "miss_risk": "高",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-132",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "地图 100% 与成就统计口径需在游戏内档案确认。 v2.4 校准：官方英文未写 100%，100% 为社区指南口径。",
+    "localized_names": {
+      "epic_zh_cn": "地图专家",
+      "ps9_zh_hant": "地圖專家",
+      "ps9_alt_zh": "地图专家",
+      "a9vg_zh_cn": "地图专家",
+      "gamebonfire_zh_cn": "地图专家"
+    },
+    "epic_page_visibility": "visible",
+    "localized_name_source_ids": [
+      "SRC-133",
+      "SRC-137",
+      "SRC-132",
+      "SRC-138"
+    ],
+    "name_zh_status": "epic_ps9_a9vg_crosschecked"
+  },
+  {
+    "id": "ach-item-collector",
+    "name_zh": "物品收藏家",
+    "name_en": "Item Collector",
+    "platform": "Steam / PS4 / Xbox / Switch（以当前平台成就列表为准）",
+    "group": "本体通用",
+    "category": "收集",
+    "trophy_tier": "金",
+    "condition": "完成物品图鉴/物品列表。",
+    "official_description_en": "Complete the item list.",
+    "threshold_status": "official_qualitative",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-133",
+      "SRC-135",
+      "SRC-136"
+    ],
+    "prerequisites": [
+      "收集或制作档案物品列表中的物品"
+    ],
+    "method": "对照档案左侧物品列表补齐掉落、商店、炼金和任务物品；恶魔、碎片、任务、招式和 Boss 徽章不计入物品进度。",
+    "related_page": "../08-道具炼金料理/道具与料理图鉴总览.md",
+    "related_boss_id": null,
+    "miss_risk": "高",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-132",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "Steam 指南明确恶魔、碎片、任务、技术和 Boss 徽章不计入物品列表。",
+    "localized_names": {
+      "epic_zh_cn": "物品收集者",
+      "ps9_zh_hant": "物品收藏家",
+      "a9vg_zh_cn": "物品收藏家",
+      "gamebonfire_zh_cn": "物品收藏家"
+    },
+    "epic_page_visibility": "visible",
+    "localized_name_source_ids": [
+      "SRC-133",
+      "SRC-137",
+      "SRC-132",
+      "SRC-138"
+    ],
+    "name_zh_status": "epic_ps9_a9vg_crosschecked",
+    "zh_name_conflict": "Epic 简中作“物品收集者”，PS9/3DM/篝火作“物品收藏家”。"
+  },
+  {
+    "id": "ach-demonologist",
+    "name_zh": "恶魔学家",
+    "name_en": "Demonologist",
+    "platform": "Steam / PS4 / Xbox / Switch（以当前平台成就列表为准）",
+    "group": "本体通用",
+    "category": "战斗收集",
+    "trophy_tier": "金",
+    "condition": "完成恶魔图鉴（含 Boss）。",
+    "official_description_en": "Complete the demon list.",
+    "threshold_status": "official_qualitative",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-133",
+      "SRC-135",
+      "SRC-136"
+    ],
+    "prerequisites": [
+      "击杀对应怪物与 Boss"
+    ],
+    "method": "按怪物图鉴补杀漏怪，Boss 也计入恶魔列表；与碎片图鉴分开统计。",
+    "related_page": "../05-Boss索引/Boss索引.md",
+    "related_boss_id": null,
+    "miss_risk": "高",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-132",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "怪物中文正式名和掉落需结合 `bosses.json` 与怪物资料继续核对。",
+    "localized_names": {
+      "epic_zh_cn": "恶魔学家",
+      "ps9_zh_hant": "惡魔學家",
+      "a9vg_zh_cn": "恶魔学家",
+      "gamebonfire_zh_cn": "恶魔学家"
+    },
+    "epic_page_visibility": "visible",
+    "localized_name_source_ids": [
+      "SRC-133",
+      "SRC-137",
+      "SRC-132",
+      "SRC-138"
+    ],
+    "name_zh_status": "epic_ps9_a9vg_crosschecked"
+  },
+  {
+    "id": "ach-shardmaster",
+    "name_zh": "碎片专家",
+    "name_en": "Shardmaster",
+    "platform": "Steam / PS4 / Xbox / Switch（以当前平台成就列表为准）",
+    "group": "本体通用",
+    "category": "碎片",
+    "trophy_tier": "银",
+    "condition": "吸收所有种类碎片。",
+    "official_description_en": "Absorb every type of shard. (PS) / Absorbed every single shard. (Steam/Epic)",
+    "threshold_status": "official_qualitative",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-133",
+      "SRC-135",
+      "SRC-136"
+    ],
+    "platform_variants": {
+      "PS": "Absorb every type of shard.",
+      "Steam/Epic": "Absorbed every single shard."
+    },
+    "prerequisites": [
+      "获得全部碎片类型"
+    ],
+    "method": "通过怪物掉落、宝箱、任务、商店和炼金合成补齐；部分碎片需合成或后期能力。",
+    "related_page": "../06-碎片图鉴/碎片图鉴总览.md",
+    "related_boss_id": null,
+    "miss_risk": "高",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-132",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "碎片总数与合成路径以 `shards.json` 为准。",
+    "localized_names": {
+      "epic_zh_cn": "碎片专家",
+      "ps9_zh_hant": "碎片專家",
+      "a9vg_zh_cn": "碎片专家",
+      "gamebonfire_zh_cn": "碎片专家"
+    },
+    "epic_page_visibility": "visible",
+    "localized_name_source_ids": [
+      "SRC-133",
+      "SRC-137",
+      "SRC-132",
+      "SRC-138"
+    ],
+    "name_zh_status": "epic_ps9_a9vg_crosschecked"
+  },
+  {
+    "id": "ach-kickstopper",
+    "name_zh": "跳踢者",
+    "name_en": "Kickstopper",
+    "platform": "Steam / PS4 / Xbox / Switch（以当前平台成就列表为准）",
+    "group": "本体通用",
+    "category": "战斗统计",
+    "trophy_tier": "银",
+    "condition": "不落地完成 10 次跳踢。",
+    "official_description_en": "Jump kick 10 times without touching the ground.",
+    "threshold_status": "official_exact",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-133",
+      "SRC-135",
+      "SRC-136"
+    ],
+    "prerequisites": [
+      "获得二段跳或下踢/跳踢能力"
+    ],
+    "method": "在空中使用跳踢命中敌人并弹起，连续累计 10 次，期间不要落地。",
+    "related_page": "../11-系统机制/系统机制总览.md",
+    "related_boss_id": null,
+    "miss_risk": "低",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-132",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "可在早期可弹怪处反复练习。",
+    "localized_names": {
+      "epic_zh_cn": "跳踢者",
+      "ps9_zh_hant": "跳踢者",
+      "a9vg_zh_cn": "跳踢者",
+      "gamebonfire_zh_cn": "跳踢者"
+    },
+    "epic_page_visibility": "visible",
+    "localized_name_source_ids": [
+      "SRC-133",
+      "SRC-137",
+      "SRC-132",
+      "SRC-138"
+    ],
+    "name_zh_status": "epic_ps9_a9vg_crosschecked"
+  },
+  {
+    "id": "ach-marathon",
+    "name_zh": "马拉松",
+    "name_en": "Marathon",
+    "platform": "Steam / PS4 / Xbox / Switch（以当前平台成就列表为准）",
+    "group": "本体通用",
+    "category": "统计",
+    "trophy_tier": "银",
+    "condition": "移动 42.195 公里。",
+    "official_description_en": "Travel 42.195 kilometers.",
+    "threshold_status": "official_exact",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-133",
+      "SRC-135",
+      "SRC-136"
+    ],
+    "prerequisites": [
+      "无"
+    ],
+    "method": "正常探索、刷怪和跑图自然累计；也可在安全区域反复移动。",
+    "related_page": "../11-系统机制/系统机制总览.md",
+    "related_boss_id": null,
+    "miss_risk": "低",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-132",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "统计可在档案/个人数据中查看。",
+    "localized_names": {
+      "epic_zh_cn": "马拉松",
+      "ps9_zh_hant": "馬拉松",
+      "a9vg_zh_cn": "马拉松",
+      "gamebonfire_zh_cn": "马拉松"
+    },
+    "epic_page_visibility": "visible",
+    "localized_name_source_ids": [
+      "SRC-133",
+      "SRC-137",
+      "SRC-132",
+      "SRC-138"
+    ],
+    "name_zh_status": "epic_ps9_a9vg_crosschecked"
+  },
+  {
+    "id": "ach-gilded-youth",
+    "name_zh": "有钱人",
+    "name_en": "Gilded Youth",
+    "platform": "Steam / PS4 / Xbox / Switch（以当前平台成就列表为准）",
+    "group": "本体通用",
+    "category": "统计",
+    "trophy_tier": "银",
+    "condition": "一次性持有至少 500,000G。",
+    "official_description_en": "Amass a fortune of at least 500,000 G.",
+    "threshold_status": "official_exact",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-133",
+      "SRC-135",
+      "SRC-136"
+    ],
+    "prerequisites": [
+      "无"
+    ],
+    "method": "刷金、出售材料/装备并保持当前金币达到阈值；注意是当前持有金额，不是累计收入。",
+    "related_page": "../08-道具炼金料理/道具炼金料理总览.md",
+    "related_boss_id": null,
+    "miss_risk": "中",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-132",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "与 True Haggler 的累计出售口径不同。",
+    "localized_names": {
+      "epic_zh_cn": "有钱人",
+      "ps9_zh_hant": "有錢人",
+      "a9vg_zh_cn": "有钱人",
+      "gamebonfire_zh_cn": "有钱人"
+    },
+    "epic_page_visibility": "visible",
+    "localized_name_source_ids": [
+      "SRC-133",
+      "SRC-137",
+      "SRC-132",
+      "SRC-138"
+    ],
+    "name_zh_status": "epic_ps9_a9vg_crosschecked"
+  },
+  {
+    "id": "ach-true-haggler",
+    "name_zh": "真商人",
+    "name_en": "True Haggler",
+    "platform": "Steam / PS4 / Xbox / Switch（以当前平台成就列表为准）",
+    "group": "本体通用",
+    "category": "统计",
+    "trophy_tier": "银",
+    "condition": "累计出售物品获得至少 100,000G。",
+    "official_description_en": "Earn at least 100,000 G in total item sales.",
+    "threshold_status": "official_exact",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-133",
+      "SRC-135",
+      "SRC-136"
+    ],
+    "prerequisites": [
+      "解锁 Dominique 商店"
+    ],
+    "method": "在阿文特村商店持续出售材料、装备和多余料理；统计累计销售额。",
+    "related_page": "../08-道具炼金料理/道具炼金料理总览.md",
+    "related_boss_id": null,
+    "miss_risk": "中",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-132",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "第三方指南对“累计出售”和商店消费统计有歧义，以游戏内成就说明为准。",
+    "localized_names": {
+      "epic_zh_cn": "真商人",
+      "ps9_zh_hant": "真商人",
+      "a9vg_zh_cn": "真商人",
+      "gamebonfire_zh_cn": "真商人"
+    },
+    "epic_page_visibility": "visible",
+    "localized_name_source_ids": [
+      "SRC-133",
+      "SRC-137",
+      "SRC-132",
+      "SRC-138"
+    ],
+    "name_zh_status": "epic_ps9_a9vg_crosschecked"
+  },
+  {
+    "id": "ach-dare-to-devour",
+    "name_zh": "食物研究家",
+    "name_en": "Dare to Devour",
+    "platform": "Steam / PS4 / Xbox / Switch（以当前平台成就列表为准）",
+    "group": "本体通用",
+    "category": "料理",
+    "trophy_tier": "银",
+    "condition": "食用 20 种不同料理。",
+    "official_description_en": "Consume 20 different recipes.",
+    "threshold_status": "official_exact",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-133",
+      "SRC-135",
+      "SRC-136"
+    ],
+    "prerequisites": [
+      "解锁 Johannes 料理功能"
+    ],
+    "method": "制作、购买或拾取不同餐食并食用；首次食用永久加成不影响“不同料理”计数。",
+    "related_page": "../08-道具炼金料理/道具与料理图鉴总览.md",
+    "related_boss_id": null,
+    "miss_risk": "中",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-132",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "可结合 `foods.json` 的 67 种料理逐项核对。",
+    "localized_names": {
+      "epic_zh_cn": "食物研究家",
+      "ps9_zh_hant": "食物研究家",
+      "ps9_alt_zh": "大胃王挑战",
+      "a9vg_zh_cn": "食物研究家",
+      "gamebonfire_zh_cn": "食物研究家"
+    },
+    "epic_page_visibility": "visible",
+    "localized_name_source_ids": [
+      "SRC-133",
+      "SRC-137",
+      "SRC-132",
+      "SRC-138"
+    ],
+    "name_zh_status": "epic_ps9_a9vg_crosschecked",
+    "zh_name_conflict": "PS9 页面另出现“大胃王挑战”别名/副标题，需确认是否为奖杯名或攻略站标注。"
+  },
+  {
+    "id": "ach-arvantvilles-angel",
+    "name_zh": "村落守护者",
+    "name_en": "Arvantville’s Angel",
+    "platform": "Steam / PS4 / Xbox / Switch（以当前平台成就列表为准）",
+    "group": "本体通用",
+    "category": "支线任务",
+    "trophy_tier": "银",
+    "condition": "完成 30 个任务。",
+    "official_description_en": "Complete 30 quests.",
+    "threshold_status": "official_exact",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-133",
+      "SRC-135",
+      "SRC-136"
+    ],
+    "prerequisites": [
+      "推进阿文特村任务线"
+    ],
+    "method": "清村庄 NPC 委托，包括苏西 21 项料理任务和其他讨伐/纪念/道具任务。",
+    "related_page": "../09-支线任务/支线任务总览.md",
+    "related_boss_id": null,
+    "miss_risk": "中",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-132",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "任务计数是否包含剧情道具链/讨伐任务需游戏内任务日志确认。",
+    "localized_names": {
+      "epic_zh_cn": "阿万特维尔守护者",
+      "ps9_zh_hant": "村落守護者",
+      "ps9_alt_zh": "村庄守护者",
+      "a9vg_zh_cn": "村落守护者",
+      "gamebonfire_zh_cn": "阿万特维尔守护者"
+    },
+    "epic_page_visibility": "visible",
+    "localized_name_source_ids": [
+      "SRC-133",
+      "SRC-137",
+      "SRC-132",
+      "SRC-138"
+    ],
+    "name_zh_status": "epic_ps9_a9vg_crosschecked",
+    "zh_name_conflict": "Epic/篝火音译为“阿万特维尔守护者”，PS9/3DM 意译为“村落守护者/村庄守护者”。"
+  },
+  {
+    "id": "ach-bloodstained",
+    "name_zh": "血咒之城 / 赤魂",
+    "name_en": "Bloodstained",
+    "platform": "Steam / PS4 / Xbox / Switch（以当前平台成就列表为准）",
+    "group": "本体通用",
+    "category": "战斗统计",
+    "trophy_tier": "银",
+    "condition": "吸收大量血液；Steam 指南称使用 Blood Steal 吸收 1000 升血液。",
+    "official_description_en": "Take in a large quantity of blood.",
+    "threshold_status": "official_qualitative",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-133",
+      "SRC-135",
+      "SRC-136"
+    ],
+    "community_thresholds": [
+      {
+        "metric": "血液吸收量",
+        "value": "1000 升",
+        "source_ids": [
+          "SRC-135"
+        ],
+        "status": "community_only",
+        "note": "官方英文仅为 Take in a large quantity of blood；1000 升来自 Steam 社区指南，不是已实机验证的官方阈值。"
+      }
+    ],
+    "prerequisites": [
+      "获得 Blood Steal 碎片"
+    ],
+    "method": "装备吸血碎片，在血系敌人密集处持续吸收；1000 升为第三方指南阈值。",
+    "related_page": "../06-碎片图鉴/碎片图鉴总览.md",
+    "related_boss_id": null,
+    "miss_risk": "中",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-132",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "中文译名存在“血咒之城/赤魂”差异；具体阈值待实机核对。 v2.4 校准：官方英文未给血液升数；1000 升为社区指南阈值。",
+    "localized_names": {
+      "epic_zh_cn": "赤魂",
+      "ps9_zh_hant": "血咒之城",
+      "ps9_alt_zh": "血污",
+      "a9vg_zh_cn": "血咒之城",
+      "gamebonfire_zh_cn": "赤魂"
+    },
+    "epic_page_visibility": "visible",
+    "localized_name_source_ids": [
+      "SRC-133",
+      "SRC-137",
+      "SRC-132",
+      "SRC-138"
+    ],
+    "name_zh_status": "epic_ps9_a9vg_crosschecked",
+    "zh_name_conflict": "Epic 作“赤魂”，PS9/3DM 作“血咒之城”，PS9 括号另见“血污”。"
+  },
+  {
+    "id": "ach-growing-pains",
+    "name_zh": "成长期 / 成长之痛",
+    "name_en": "Growing Pains",
+    "platform": "Steam / PS4 / Xbox / Switch（以当前平台成就列表为准）",
+    "group": "本体通用",
+    "category": "统计",
+    "trophy_tier": "银",
+    "condition": "达到 50 级。",
+    "official_description_en": "Reach level 50.",
+    "threshold_status": "official_exact",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-133",
+      "SRC-135",
+      "SRC-136"
+    ],
+    "prerequisites": [
+      "无"
+    ],
+    "method": "正常推进、刷怪和完成任务累计经验；可在后期刷高经验敌人。",
+    "related_page": "../11-系统机制/系统机制总览.md",
+    "related_boss_id": null,
+    "miss_risk": "低",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-132",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "等级上限与经验曲线以当前版本为准。",
+    "localized_names": {
+      "epic_zh_cn": "成长之痛",
+      "ps9_zh_hant": "成長期",
+      "ps9_alt_zh": "成长期",
+      "a9vg_zh_cn": "成长期",
+      "gamebonfire_zh_cn": "成长之痛"
+    },
+    "epic_page_visibility": "visible",
+    "localized_name_source_ids": [
+      "SRC-133",
+      "SRC-137",
+      "SRC-132",
+      "SRC-138"
+    ],
+    "name_zh_status": "epic_ps9_a9vg_crosschecked",
+    "zh_name_conflict": "Epic/篝火作“成长之痛”，PS9/3DM 作“成长期”。"
+  },
+  {
+    "id": "ach-moonwalker",
+    "name_zh": "月球漫步",
+    "name_en": "Moonwalker",
+    "platform": "Steam / PS4 / Xbox / Switch（以当前平台成就列表为准）",
+    "group": "本体通用",
+    "category": "战斗统计",
+    "trophy_tier": "铜",
+    "condition": "多次使用后退/滑步；Steam 指南称累计后退 100 米。",
+    "official_description_en": "Backstep, backstep, backstep. A lot.",
+    "threshold_status": "official_qualitative",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-133",
+      "SRC-135",
+      "SRC-136"
+    ],
+    "community_thresholds": [
+      {
+        "metric": "后退距离",
+        "value": "100 米",
+        "source_ids": [
+          "SRC-135"
+        ],
+        "status": "community_only",
+        "note": "官方英文仅为 Backstep, backstep, backstep. A lot.；100 米来自 Steam 社区指南，不是已实机验证的官方阈值。"
+      }
+    ],
+    "prerequisites": [
+      "无"
+    ],
+    "method": "反复使用 Backstep 后退动作累计距离。",
+    "related_page": "../11-系统机制/系统机制总览.md",
+    "related_boss_id": null,
+    "miss_risk": "低",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-132",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "100 米为第三方指南口径。 v2.4 校准：官方英文未给后退米数；100 米为社区指南阈值。",
+    "localized_names": {
+      "epic_zh_cn": "月球漫步",
+      "ps9_zh_hant": "月球漫步",
+      "a9vg_zh_cn": "月球漫步",
+      "gamebonfire_zh_cn": "月球漫步"
+    },
+    "epic_page_visibility": "visible",
+    "localized_name_source_ids": [
+      "SRC-133",
+      "SRC-137",
+      "SRC-132",
+      "SRC-138"
+    ],
+    "name_zh_status": "epic_ps9_a9vg_crosschecked"
+  },
+  {
+    "id": "ach-able-alchemist",
+    "name_zh": "能干的炼金术士 / 强力炼金术士",
+    "name_en": "Able Alchemist",
+    "platform": "Steam / PS4 / Xbox / Switch（以当前平台成就列表为准）",
+    "group": "本体通用",
+    "category": "炼金",
+    "trophy_tier": "铜",
+    "condition": "转化/炼成物品 10 次。",
+    "official_description_en": "Transmute items 10 times.",
+    "threshold_status": "official_exact",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-133",
+      "SRC-135",
+      "SRC-136"
+    ],
+    "prerequisites": [
+      "解锁 Johannes 炼金功能"
+    ],
+    "method": "在 Johannes 处使用 Transmute 制作/转化 10 次。",
+    "related_page": "../08-道具炼金料理/道具炼金料理总览.md",
+    "related_boss_id": null,
+    "miss_risk": "低",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-132",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "PS 文案为 10 次，Steam 指南称 10 种不同物品；计数口径待核。 v2.4 校准：官方英文为 Transmute items 10 times；“制作 10 种不同物品”的计数口径仍需实机确认。",
+    "localized_names": {
+      "epic_zh_cn": "强力炼金术士",
+      "ps9_zh_hant": "能幹的鍊金術師",
+      "a9vg_zh_cn": "能干的鍊金术师",
+      "gamebonfire_zh_cn": "强力炼金术士"
+    },
+    "epic_page_visibility": "visible",
+    "localized_name_source_ids": [
+      "SRC-133",
+      "SRC-137",
+      "SRC-132",
+      "SRC-138"
+    ],
+    "name_zh_status": "epic_ps9_a9vg_crosschecked",
+    "zh_name_conflict": "Epic/篝火作“强力炼金术士”，PS9/3DM 作“能干的炼金术士”。"
+  },
+  {
+    "id": "ach-shardbinder",
+    "name_zh": "碎片黏著者 / 碎片人",
+    "name_en": "Shardbinder",
+    "platform": "Steam / PS4 / Xbox / Switch（以当前平台成就列表为准）",
+    "group": "本体通用",
+    "category": "碎片",
+    "trophy_tier": "铜",
+    "condition": "吸收第一个碎片。",
+    "official_description_en": "Absorb your first shard.",
+    "threshold_status": "official_qualitative",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-133",
+      "SRC-135",
+      "SRC-136"
+    ],
+    "prerequisites": [
+      "无"
+    ],
+    "method": "早期击杀敌人后吸收掉落碎片，通常为流程早期首个成就。",
+    "related_page": "../06-碎片图鉴/碎片图鉴总览.md",
+    "related_boss_id": null,
+    "miss_risk": "低",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-132",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "无明显错过风险。",
+    "localized_names": {
+      "epic_zh_cn": "碎片人",
+      "ps9_zh_hant": "碎片黏著者",
+      "a9vg_zh_cn": "碎片黏著者",
+      "gamebonfire_zh_cn": "碎片人"
+    },
+    "epic_page_visibility": "visible",
+    "localized_name_source_ids": [
+      "SRC-133",
+      "SRC-137",
+      "SRC-132",
+      "SRC-138"
+    ],
+    "name_zh_status": "epic_ps9_a9vg_crosschecked",
+    "zh_name_conflict": "Epic/篝火作“碎片人”，PS9/3DM 作“碎片黏著者”。"
+  },
+  {
+    "id": "ach-treasure-hunter",
+    "name_zh": "宝藏猎人",
+    "name_en": "Treasure Hunter",
+    "platform": "Steam / PS4 / Xbox / Switch（以当前平台成就列表为准）",
+    "group": "本体通用",
+    "category": "探索收集",
+    "trophy_tier": "铜",
+    "condition": "打开 100 个宝箱。",
+    "official_description_en": "Open 100 chests.",
+    "threshold_status": "official_exact",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-133",
+      "SRC-135",
+      "SRC-136"
+    ],
+    "prerequisites": [
+      "无"
+    ],
+    "method": "按 `chests.json` 和区域页补宝箱，注意绿色宝箱与隐藏房间。",
+    "related_page": "../04-地图与收集/地图宝箱总览.md",
+    "related_boss_id": null,
+    "miss_risk": "中",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-132",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "宝箱总数与区域覆盖仍在持续补全。",
+    "localized_names": {
+      "epic_zh_cn": "宝藏猎人",
+      "ps9_zh_hant": "寶藏獵人",
+      "a9vg_zh_cn": "宝藏猎人",
+      "gamebonfire_zh_cn": "宝藏猎人"
+    },
+    "epic_page_visibility": "visible",
+    "localized_name_source_ids": [
+      "SRC-133",
+      "SRC-137",
+      "SRC-132",
+      "SRC-138"
+    ],
+    "name_zh_status": "epic_ps9_a9vg_crosschecked"
+  },
+  {
+    "id": "ach-demon-hunter",
+    "name_zh": "恶魔猎人",
+    "name_en": "Demon Hunter",
+    "platform": "Steam / PS4 / Xbox / Switch（以当前平台成就列表为准）",
+    "group": "本体通用",
+    "category": "战斗统计",
+    "trophy_tier": "铜",
+    "condition": "击杀 1000 只恶魔。",
+    "official_description_en": "Slay 1,000 demons.",
+    "threshold_status": "official_exact",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-133",
+      "SRC-135",
+      "SRC-136"
+    ],
+    "prerequisites": [
+      "无"
+    ],
+    "method": "探索和刷怪过程中自然累计；可配合经验/金币刷点。",
+    "related_page": "../05-Boss索引/Boss索引.md",
+    "related_boss_id": null,
+    "miss_risk": "低",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-132",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "统计口径为普通恶魔与 Boss 击杀是否都计入，以游戏内说明为准。",
+    "localized_names": {
+      "epic_zh_cn": "恶魔猎人",
+      "ps9_zh_hant": "惡魔獵人",
+      "a9vg_zh_cn": "恶魔猎人",
+      "gamebonfire_zh_cn": "恶魔猎人"
+    },
+    "epic_page_visibility": "visible",
+    "localized_name_source_ids": [
+      "SRC-133",
+      "SRC-137",
+      "SRC-132",
+      "SRC-138"
+    ],
+    "name_zh_status": "epic_ps9_a9vg_crosschecked"
+  },
+  {
+    "id": "ach-make-a-wish",
+    "name_zh": "许个愿",
+    "name_en": "Make a Wish",
+    "platform": "Steam / PS4 / Xbox / Switch（以当前平台成就列表为准）",
+    "group": "本体通用",
+    "category": "统计",
+    "trophy_tier": "铜",
+    "condition": "破坏 1000 个烛台。",
+    "official_description_en": "Break 1,000 candleholders.",
+    "threshold_status": "official_exact",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-133",
+      "SRC-135",
+      "SRC-136"
+    ],
+    "prerequisites": [
+      "无"
+    ],
+    "method": "沿途攻击蜡烛/烛台，可获得金币、MP 或道具。",
+    "related_page": "../04-地图与收集/地图宝箱总览.md",
+    "related_boss_id": null,
+    "miss_risk": "低",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-132",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "烛台数量与刷新机制待补。",
+    "localized_names": {
+      "epic_zh_cn": "许个愿",
+      "ps9_zh_hant": "許個願",
+      "a9vg_zh_cn": "许个愿",
+      "gamebonfire_zh_cn": "许个愿"
+    },
+    "epic_page_visibility": "visible",
+    "localized_name_source_ids": [
+      "SRC-133",
+      "SRC-137",
+      "SRC-132",
+      "SRC-138"
+    ],
+    "name_zh_status": "epic_ps9_a9vg_crosschecked"
+  },
+  {
+    "id": "ach-down-pat",
+    "name_zh": "掌握",
+    "name_en": "Down Pat",
+    "platform": "Steam / PS4 / Xbox / Switch（以当前平台成就列表为准）",
+    "group": "本体通用",
+    "category": "武器",
+    "trophy_tier": "铜",
+    "condition": "精通一项武器招式。",
+    "official_description_en": "Master a weapon technique.",
+    "threshold_status": "official_qualitative",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-133",
+      "SRC-135",
+      "SRC-136"
+    ],
+    "prerequisites": [
+      "获得武器并解锁招式"
+    ],
+    "method": "在武器招式页反复使用对应招式，直到熟练度条满；书架可能提供招式提示。",
+    "related_page": "../07-武器装备/武器图鉴总览.md",
+    "related_boss_id": null,
+    "miss_risk": "中",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-132",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "不同武器类别共享招式掌握规则需实机确认。",
+    "localized_names": {
+      "epic_zh_cn": "掌握",
+      "ps9_zh_hant": "掌握",
+      "a9vg_zh_cn": "掌握",
+      "gamebonfire_zh_cn": "掌握"
+    },
+    "epic_page_visibility": "visible",
+    "localized_name_source_ids": [
+      "SRC-133",
+      "SRC-137",
+      "SRC-132",
+      "SRC-138"
+    ],
+    "name_zh_status": "epic_ps9_a9vg_crosschecked"
+  },
+  {
+    "id": "ach-bookworm",
+    "name_zh": "书呆子",
+    "name_en": "Bookworm",
+    "platform": "Steam / PS4 / Xbox / Switch（以当前平台成就列表为准）",
+    "group": "本体通用",
+    "category": "隐藏收集",
+    "trophy_tier": "铜",
+    "condition": "向 OD 借 10 本书。",
+    "official_description_en": "Borrow 10 books.",
+    "threshold_status": "official_exact",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-133",
+      "SRC-135",
+      "SRC-136"
+    ],
+    "prerequisites": [
+      "到达里弗人工意识并解锁 OD 图书馆"
+    ],
+    "method": "在 OD 处借阅 10 本不同书籍；OD 剧情与通关后内容见专题页。",
+    "related_page": "../02-主线流程/20-通关后与OD.md",
+    "related_boss_id": null,
+    "miss_risk": "中",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-132",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "借书数量、归还机制和书籍清单待补。",
+    "localized_names": {
+      "epic_zh_cn": "书呆子",
+      "ps9_zh_hant": "書呆子",
+      "a9vg_zh_cn": "书呆子",
+      "gamebonfire_zh_cn": "书呆子"
+    },
+    "epic_page_visibility": "visible",
+    "localized_name_source_ids": [
+      "SRC-133",
+      "SRC-137",
+      "SRC-132",
+      "SRC-138"
+    ],
+    "name_zh_status": "epic_ps9_a9vg_crosschecked"
+  },
+  {
+    "id": "ach-scrap-heaper",
+    "name_zh": "碎片成堆 / 分解专家",
+    "name_en": "Scrap Heaper",
+    "platform": "Steam / PS4 / Xbox / Switch（以当前平台成就列表为准）",
+    "group": "本体通用",
+    "category": "炼金",
+    "trophy_tier": "铜",
+    "condition": "分解物品 10 次。",
+    "official_description_en": "Break down items into materials 10 times.",
+    "threshold_status": "official_exact",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-133",
+      "SRC-135",
+      "SRC-136"
+    ],
+    "prerequisites": [
+      "解锁 Johannes 分解功能"
+    ],
+    "method": "在 Johannes 处选择 Dismantle，将多余装备/材料分解为素材。",
+    "related_page": "../08-道具炼金料理/道具炼金料理总览.md",
+    "related_boss_id": null,
+    "miss_risk": "低",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-132",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "分解产物与材料数量见后续配方表。",
+    "localized_names": {
+      "epic_zh_cn": "碎片成堆",
+      "ps9_zh_hant": "碎片成堆",
+      "a9vg_zh_cn": "碎片成堆",
+      "gamebonfire_zh_cn": "碎片成堆"
+    },
+    "epic_page_visibility": "visible",
+    "localized_name_source_ids": [
+      "SRC-133",
+      "SRC-137",
+      "SRC-132",
+      "SRC-138"
+    ],
+    "name_zh_status": "epic_ps9_a9vg_crosschecked"
+  },
+  {
+    "id": "ach-mightve-known",
+    "name_zh": "我就知道",
+    "name_en": "Might’ve Known",
+    "platform": "Steam / PS4 / Xbox / Switch（以当前平台成就列表为准）",
+    "group": "本体通用",
+    "category": "探索收集",
+    "trophy_tier": "铜",
+    "condition": "发现一个隐藏可破坏墙。",
+    "official_description_en": "Discovered a hidden breakable wall.",
+    "threshold_status": "official_qualitative",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-133",
+      "SRC-135",
+      "SRC-136"
+    ],
+    "prerequisites": [
+      "无"
+    ],
+    "method": "攻击可疑墙壁、地板或破墙，进入隐藏房间；早期城堡即可完成。",
+    "related_page": "../04-地图与收集/地图宝箱总览.md",
+    "related_boss_id": null,
+    "miss_risk": "低",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-132",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "可结合 `hidden_rooms.json` 查漏。",
+    "localized_names": {
+      "epic_zh_cn": "我就知道",
+      "ps9_zh_hant": "我就知道",
+      "a9vg_zh_cn": "我就知道",
+      "gamebonfire_zh_cn": "我就知道"
+    },
+    "epic_page_visibility": "visible",
+    "localized_name_source_ids": [
+      "SRC-133",
+      "SRC-137",
+      "SRC-132",
+      "SRC-138"
+    ],
+    "name_zh_status": "epic_ps9_a9vg_crosschecked"
+  },
+  {
+    "id": "ach-a-new-you",
+    "name_zh": "全新的你",
+    "name_en": "A New You",
+    "platform": "Steam / PS4 / Xbox / Switch（以当前平台成就列表为准）",
+    "group": "本体通用",
+    "category": "隐藏事件",
+    "trophy_tier": "铜",
+    "condition": "改变发型。",
+    "official_description_en": "Change your hairstyle.",
+    "threshold_status": "official_qualitative",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-133",
+      "SRC-135",
+      "SRC-136"
+    ],
+    "prerequisites": [
+      "到达狄恩斯赫特大教堂/遇到发型 NPC"
+    ],
+    "method": "找到友好的剪发/发型相关 NPC 或敌人并更换发型；具体位置以游戏内为准。",
+    "related_page": "../02-主线流程/07-狄恩斯赫特大教堂.md",
+    "related_boss_id": null,
+    "miss_risk": "中",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-132",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "发型 NPC 位置与可换发型清单待核。",
+    "localized_names": {
+      "epic_zh_cn": "全新的你",
+      "ps9_zh_hant": "全新的你",
+      "a9vg_zh_cn": "全新的你",
+      "gamebonfire_zh_cn": "全新的你"
+    },
+    "epic_page_visibility": "visible",
+    "localized_name_source_ids": [
+      "SRC-133",
+      "SRC-137",
+      "SRC-132",
+      "SRC-138"
+    ],
+    "name_zh_status": "epic_ps9_a9vg_crosschecked"
+  },
+  {
+    "id": "ach-army-of-the-night",
+    "name_zh": "暗夜军团",
+    "name_en": "Army of the Night",
+    "platform": "Steam / PS4 / Xbox / Switch（以当前平台成就列表为准）",
+    "group": "本体隐藏",
+    "category": "主线剧情",
+    "trophy_tier": "银",
+    "condition": "观看完整制作人员名单/片尾字幕。",
+    "official_description_en": "Watch the entirety of the credits.",
+    "threshold_status": "official_qualitative",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-134",
+      "SRC-135",
+      "SRC-136"
+    ],
+    "prerequisites": [
+      "通关并进入片尾"
+    ],
+    "method": "通关后不要跳过 credits，等待字幕播放完成。",
+    "related_page": "../02-主线流程/19-冰墓与终局.md",
+    "related_boss_id": null,
+    "miss_risk": "低",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-132",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "需完成对应结局后触发。",
+    "localized_names": {
+      "ps9_zh_hant": "暗夜軍團",
+      "a9vg_zh_cn": "暗夜军团",
+      "gamebonfire_zh_cn": "暗夜军团"
+    },
+    "epic_page_visibility": "hidden",
+    "localized_name_source_ids": [
+      "SRC-137",
+      "SRC-132",
+      "SRC-138"
+    ],
+    "name_zh_status": "ps9_a9vg_listed"
+  },
+  {
+    "id": "ach-dethroned",
+    "name_zh": "废除王位 / 废黜魔王",
+    "name_en": "Dethroned",
+    "platform": "Steam / PS4 / Xbox / Switch（以当前平台成就列表为准）",
+    "group": "本体隐藏",
+    "category": "主线 Boss",
+    "trophy_tier": "银",
+    "condition": "消灭魔王（Eradicate the king of demons）。",
+    "official_description_en": "Eradicate the king of demons.",
+    "threshold_status": "official_qualitative",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-134",
+      "SRC-135",
+      "SRC-136"
+    ],
+    "prerequisites": [
+      "推进终局主线"
+    ],
+    "method": "挑战终局魔王；具体 Boss 与结局分支以游戏内 Boss 战为准。",
+    "related_page": "../02-主线流程/19-冰墓与终局.md",
+    "related_boss_id": "boss-bael",
+    "miss_risk": "高",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-132",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "“魔王”对应 Bael、吉贝尔还是其他终局形态需结合结局链复核。",
+    "localized_names": {
+      "ps9_zh_hant": "廢除王位",
+      "ps9_alt_zh": "废黜王位",
+      "a9vg_zh_cn": "废除王位",
+      "gamebonfire_zh_cn": "废除王位"
+    },
+    "epic_page_visibility": "hidden",
+    "localized_name_source_ids": [
+      "SRC-137",
+      "SRC-132",
+      "SRC-138"
+    ],
+    "name_zh_status": "ps9_a9vg_listed",
+    "zh_name_conflict": "PS9 主名“废除王位”，括号另见“废黜王位”。"
+  },
+  {
+    "id": "ach-deja-vu",
+    "name_zh": "既视感",
+    "name_en": "Déjà vu",
+    "platform": "Steam / PS4 / Xbox / Switch（以当前平台成就列表为准）",
+    "group": "本体隐藏",
+    "category": "隐藏事件",
+    "trophy_tier": "铜",
+    "condition": "反复弹跳某把椅子。",
+    "official_description_en": "Bounce a certain chair repeatedly.",
+    "threshold_status": "official_qualitative",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-134",
+      "SRC-135",
+      "SRC-136"
+    ],
+    "prerequisites": [
+      "到达 OD 图书馆"
+    ],
+    "method": "在 OD 的椅子处反复坐/弹跳，触发隐藏事件。",
+    "related_page": "../02-主线流程/20-通关后与OD.md",
+    "related_boss_id": null,
+    "miss_risk": "中",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-132",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "椅子位置与触发次数待实机确认。",
+    "localized_names": {
+      "ps9_zh_hant": "既視感",
+      "a9vg_zh_cn": "既视感",
+      "gamebonfire_zh_cn": "既视感"
+    },
+    "epic_page_visibility": "hidden",
+    "localized_name_source_ids": [
+      "SRC-137",
+      "SRC-132",
+      "SRC-138"
+    ],
+    "name_zh_status": "ps9_a9vg_listed"
+  },
+  {
+    "id": "ach-recital",
+    "name_zh": "演唱会",
+    "name_en": "Recital",
+    "platform": "Steam / PS4 / Xbox / Switch（以当前平台成就列表为准）",
+    "group": "本体隐藏",
+    "category": "隐藏事件",
+    "trophy_tier": "铜",
+    "condition": "聆听妖精的歌。",
+    "official_description_en": "Use the piano with the Carabosse familiar.",
+    "threshold_status": "official_qualitative",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-134",
+      "SRC-135",
+      "SRC-136"
+    ],
+    "prerequisites": [
+      "获得/装备 Carabosse 妖精使魔"
+    ],
+    "method": "装备对应使魔后使用钢琴或触发妖精演唱事件；具体地点待核。",
+    "related_page": "../11-系统机制/系统机制总览.md",
+    "related_boss_id": null,
+    "miss_risk": "中",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-132",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "使魔名称、钢琴位置和触发条件需核对。",
+    "localized_names": {
+      "ps9_zh_hant": "演唱會",
+      "a9vg_zh_cn": "演唱会",
+      "gamebonfire_zh_cn": "演唱会"
+    },
+    "epic_page_visibility": "hidden",
+    "localized_name_source_ids": [
+      "SRC-137",
+      "SRC-132",
+      "SRC-138"
+    ],
+    "name_zh_status": "ps9_a9vg_listed"
+  },
+  {
+    "id": "ach-storm-abolisher",
+    "name_zh": "风暴废除者",
+    "name_en": "Storm Abolisher",
+    "platform": "Steam / PS4 / Xbox / Switch（以当前平台成就列表为准）",
+    "group": "本体隐藏",
+    "category": "Boss",
+    "trophy_tier": "铜",
+    "condition": "消灭漩涡成因 Vepar。",
+    "official_description_en": "Defeat Vepar.",
+    "threshold_status": "official_qualitative",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-134",
+      "SRC-135",
+      "SRC-136"
+    ],
+    "prerequisites": [
+      "进入密涅瓦号帆船"
+    ],
+    "method": "击败密涅瓦号 Boss 威沛/海妖 Vepar。",
+    "related_page": "../02-主线流程/03-密涅瓦号帆船.md",
+    "related_boss_id": "boss-vepar",
+    "miss_risk": "低",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-132",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "首个主线 Boss，通常不会错过。",
+    "localized_names": {
+      "ps9_zh_hant": "風暴廢除者",
+      "a9vg_zh_cn": "风暴废除者",
+      "gamebonfire_zh_cn": "风暴废除者"
+    },
+    "epic_page_visibility": "hidden",
+    "localized_name_source_ids": [
+      "SRC-137",
+      "SRC-132",
+      "SRC-138"
+    ],
+    "name_zh_status": "ps9_a9vg_listed"
+  },
+  {
+    "id": "ach-samurai-showdown",
+    "name_zh": "武士对决",
+    "name_en": "Samurai Showdown",
+    "platform": "Steam / PS4 / Xbox / Switch（以当前平台成就列表为准）",
+    "group": "本体隐藏",
+    "category": "Boss",
+    "trophy_tier": "铜",
+    "condition": "击退武士斩月。",
+    "official_description_en": "Defeat Zangetsu.",
+    "threshold_status": "official_qualitative",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-134",
+      "SRC-135",
+      "SRC-136"
+    ],
+    "prerequisites": [
+      "进入城堡入口"
+    ],
+    "method": "击败城堡入口第一次斩月。",
+    "related_page": "../02-主线流程/05-城堡入口.md",
+    "related_boss_id": "boss-zangetsu",
+    "miss_risk": "低",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-132",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "与获得斩月刀流程相关。",
+    "localized_names": {
+      "ps9_zh_hant": "武士對決",
+      "a9vg_zh_cn": "武士对决",
+      "gamebonfire_zh_cn": "武士对决"
+    },
+    "epic_page_visibility": "hidden",
+    "localized_name_source_ids": [
+      "SRC-137",
+      "SRC-132",
+      "SRC-138"
+    ],
+    "name_zh_status": "ps9_a9vg_listed"
+  },
+  {
+    "id": "ach-show-of-hands",
+    "name_zh": "展示手 / 愤怒艺术品",
+    "name_en": "Show of Hands",
+    "platform": "Steam / PS4 / Xbox / Switch（以当前平台成就列表为准）",
+    "group": "本体隐藏",
+    "category": "Boss",
+    "trophy_tier": "铜",
+    "condition": "消灭愤怒的艺术品 Craftwork。",
+    "official_description_en": "Defeat Craftwork.",
+    "threshold_status": "official_qualitative",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-134",
+      "SRC-135",
+      "SRC-136"
+    ],
+    "prerequisites": [
+      "推进狄恩斯赫特大教堂"
+    ],
+    "method": "击败大教堂水晶巨手/工艺作品 Craftwork。",
+    "related_page": "../02-主线流程/07-狄恩斯赫特大教堂.md",
+    "related_boss_id": "boss-craftwork",
+    "miss_risk": "低",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-132",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "中文 Boss 名待统一。",
+    "localized_names": {
+      "ps9_zh_hant": "展示手",
+      "a9vg_zh_cn": "展示手",
+      "gamebonfire_zh_cn": "举手表决"
+    },
+    "epic_page_visibility": "hidden",
+    "localized_name_source_ids": [
+      "SRC-137",
+      "SRC-132",
+      "SRC-138"
+    ],
+    "name_zh_status": "ps9_a9vg_listed",
+    "zh_name_conflict": "篝火社区译名为“举手表决”，PS9/3DM 作“展示手”。"
+  },
+  {
+    "id": "ach-wing-clipper",
+    "name_zh": "风切割者",
+    "name_en": "Wing Clipper",
+    "platform": "Steam / PS4 / Xbox / Switch（以当前平台成就列表为准）",
+    "group": "本体隐藏",
+    "category": "Boss",
+    "trophy_tier": "铜",
+    "condition": "消灭铁侯爵 Andrealphus。",
+    "official_description_en": "Defeat Andrealphus.",
+    "threshold_status": "official_qualitative",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-134",
+      "SRC-135",
+      "SRC-136"
+    ],
+    "prerequisites": [
+      "进入里弗人工意识"
+    ],
+    "method": "击败里弗人工意识 Boss 安德雷斐斯。",
+    "related_page": "../02-主线流程/09-里弗人工意识.md",
+    "related_boss_id": "boss-andrealphus",
+    "miss_risk": "低",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-132",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "区域与 Boss 对应关系以 Boss 索引为准。",
+    "localized_names": {
+      "ps9_zh_hant": "風切割者",
+      "a9vg_zh_cn": "风切割者",
+      "gamebonfire_zh_cn": "切翼者"
+    },
+    "epic_page_visibility": "hidden",
+    "localized_name_source_ids": [
+      "SRC-137",
+      "SRC-132",
+      "SRC-138"
+    ],
+    "name_zh_status": "ps9_a9vg_listed",
+    "zh_name_conflict": "篝火社区译名为“切翼者”，PS9/3DM 作“风切割者”。"
+  },
+  {
+    "id": "ach-snake-charmer",
+    "name_zh": "耍蛇人",
+    "name_en": "Snake Charmer",
+    "platform": "Steam / PS4 / Xbox / Switch（以当前平台成就列表为准）",
+    "group": "本体隐藏",
+    "category": "Boss",
+    "trophy_tier": "铜",
+    "condition": "消灭双头龙 Valac。",
+    "official_description_en": "Defeat Valac.",
+    "threshold_status": "official_qualitative",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-134",
+      "SRC-135",
+      "SRC-136"
+    ],
+    "prerequisites": [
+      "进入双龙塔"
+    ],
+    "method": "击败双龙塔 Boss 华列克/瓦拉克 Valac。",
+    "related_page": "../02-主线流程/08-双龙塔.md",
+    "related_boss_id": "boss-valac",
+    "miss_risk": "低",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-132",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "击败双龙塔 Boss 华列克/瓦拉克 Valac；区域页为双龙塔。",
+    "localized_names": {
+      "ps9_zh_hant": "耍蛇人",
+      "a9vg_zh_cn": "耍蛇人",
+      "gamebonfire_zh_cn": "耍蛇人"
+    },
+    "epic_page_visibility": "hidden",
+    "localized_name_source_ids": [
+      "SRC-137",
+      "SRC-132",
+      "SRC-138"
+    ],
+    "name_zh_status": "ps9_a9vg_listed"
+  },
+  {
+    "id": "ach-loco-motive",
+    "name_zh": "疯狂机动",
+    "name_en": "Loco Motive",
+    "platform": "Steam / PS4 / Xbox / Switch（以当前平台成就列表为准）",
+    "group": "本体隐藏",
+    "category": "Boss",
+    "trophy_tier": "铜",
+    "condition": "消灭暴走列车 Glutton Train。",
+    "official_description_en": "Defeat Glutton Train.",
+    "threshold_status": "official_qualitative",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-134",
+      "SRC-135",
+      "SRC-136"
+    ],
+    "prerequisites": [
+      "进入邪恶之桥"
+    ],
+    "method": "击败暴食火车/暴食列车 Glutton Train。",
+    "related_page": "../02-主线流程/10-邪恶之桥.md",
+    "related_boss_id": "boss-glutton-train",
+    "miss_risk": "低",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-132",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "列车战与通行证剧情链相关。",
+    "localized_names": {
+      "ps9_zh_hant": "瘋狂機動",
+      "ps9_alt_zh": "疯狂机关",
+      "a9vg_zh_cn": "疯狂机动",
+      "gamebonfire_zh_cn": "火车头"
+    },
+    "epic_page_visibility": "hidden",
+    "localized_name_source_ids": [
+      "SRC-137",
+      "SRC-132",
+      "SRC-138"
+    ],
+    "name_zh_status": "ps9_a9vg_listed",
+    "zh_name_conflict": "PS9 括号作“疯狂机关”，篝火作“火车头”，库内工作译名保留“疯狂机动”。"
+  },
+  {
+    "id": "ach-speed-demon",
+    "name_zh": "速度恶魔",
+    "name_en": "Speed Demon",
+    "platform": "Steam / PS4 / Xbox / Switch（以当前平台成就列表为准）",
+    "group": "本体隐藏",
+    "category": "Boss",
+    "trophy_tier": "铜",
+    "condition": "消灭超音速地狱狂徒 Bathin。",
+    "official_description_en": "Defeat Bathin.",
+    "threshold_status": "official_qualitative",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-134",
+      "SRC-135",
+      "SRC-136"
+    ],
+    "prerequisites": [
+      "进入地下巫术实验室"
+    ],
+    "method": "击败地下巫术实验室 Boss 巴钦/巴辛 Bathin。",
+    "related_page": "../02-主线流程/11-地下巫术实验室.md",
+    "related_boss_id": "boss-bathin",
+    "miss_risk": "低",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-132",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "战后获得 Reflector Ray 相关能力。",
+    "localized_names": {
+      "ps9_zh_hant": "速度惡魔",
+      "a9vg_zh_cn": "速度恶魔",
+      "gamebonfire_zh_cn": "速度恶魔"
+    },
+    "epic_page_visibility": "hidden",
+    "localized_name_source_ids": [
+      "SRC-137",
+      "SRC-132",
+      "SRC-138"
+    ],
+    "name_zh_status": "ps9_a9vg_listed"
+  },
+  {
+    "id": "ach-dragonslayer",
+    "name_zh": "伐龙者",
+    "name_en": "Dragonslayer",
+    "platform": "Steam / PS4 / Xbox / Switch（以当前平台成就列表为准）",
+    "group": "本体隐藏",
+    "category": "Boss",
+    "trophy_tier": "铜",
+    "condition": "消灭深渊龙 Abyssal Guardian。",
+    "official_description_en": "Defeat the Abyssal Guardian.",
+    "threshold_status": "official_qualitative",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-134",
+      "SRC-135",
+      "SRC-136"
+    ],
+    "prerequisites": [
+      "获得 Reflector Ray 等能力后探索里弗人工意识"
+    ],
+    "method": "击败深渊守护者/深渊龙 Abyssal Guardian。",
+    "related_page": "../02-主线流程/09-里弗人工意识.md",
+    "related_boss_id": null,
+    "miss_risk": "中",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-132",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "Boss 尚未单独录入 `bosses.json`，后续补 ID 与区域。",
+    "localized_names": {
+      "ps9_zh_hant": "伐龍者",
+      "ps9_alt_zh": "屠龙者",
+      "a9vg_zh_cn": "伐龙者",
+      "gamebonfire_zh_cn": "屠龙者"
+    },
+    "epic_page_visibility": "hidden",
+    "localized_name_source_ids": [
+      "SRC-137",
+      "SRC-132",
+      "SRC-138"
+    ],
+    "name_zh_status": "ps9_a9vg_listed",
+    "zh_name_conflict": "PS9/3DM 作“伐龙者”，PS9 括号与篝火作“屠龙者”。"
+  },
+  {
+    "id": "ach-just-a-flicker",
+    "name_zh": "只是一瞬间",
+    "name_en": "Just a Flicker",
+    "platform": "Steam / PS4 / Xbox / Switch（以当前平台成就列表为准）",
+    "group": "本体隐藏",
+    "category": "主线结局",
+    "trophy_tier": "铜",
+    "condition": "完成与朋友的约定；Steam 指南称不使用斩月刀击杀吉贝尔。",
+    "official_description_en": "Kill Gebel without the Zangetsuto.",
+    "threshold_status": "official_qualitative",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-134",
+      "SRC-135",
+      "SRC-136"
+    ],
+    "prerequisites": [
+      "到达终焉之间吉贝尔战"
+    ],
+    "method": "在吉贝尔战/结局分支中选择不使用斩月刀的路线；与 Usurper 对照。",
+    "related_page": "../02-主线流程/17-终焉之间.md",
+    "related_boss_id": "boss-gebel",
+    "miss_risk": "高",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-132",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "结局分支、道具持有和击杀条件需实机核对。 v2.4 校准：公开英文条件为 Kill Gebel without the Zangetsuto；与 Usurper 的分支关系仍需实机确认。",
+    "localized_names": {
+      "ps9_zh_hant": "只是一瞬間",
+      "a9vg_zh_cn": "只是一瞬间",
+      "gamebonfire_zh_cn": "转瞬之间"
+    },
+    "epic_page_visibility": "hidden",
+    "localized_name_source_ids": [
+      "SRC-137",
+      "SRC-132",
+      "SRC-138"
+    ],
+    "name_zh_status": "ps9_a9vg_listed",
+    "zh_name_conflict": "篝火作“转瞬之间”，PS9/3DM 作“只是一瞬间”。"
+  },
+  {
+    "id": "ach-tourniquet",
+    "name_zh": "止血带",
+    "name_en": "Tourniquet",
+    "platform": "Steam / PS4 / Xbox / Switch（以当前平台成就列表为准）",
+    "group": "本体隐藏",
+    "category": "Boss",
+    "trophy_tier": "铜",
+    "condition": "消灭吸血少女 Bloodless。",
+    "official_description_en": "Defeat Bloodless.",
+    "threshold_status": "official_qualitative",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-134",
+      "SRC-135",
+      "SRC-136"
+    ],
+    "prerequisites": [
+      "推进狄恩斯赫特大教堂/获得反射器射线后"
+    ],
+    "method": "击败无血 Bloodless。",
+    "related_page": "../02-主线流程/07-狄恩斯赫特大教堂.md",
+    "related_boss_id": "boss-bloodless",
+    "miss_risk": "低",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-132",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "Boss 中文正式名待统一。",
+    "localized_names": {
+      "ps9_zh_hant": "止血帶",
+      "a9vg_zh_cn": "止血带",
+      "gamebonfire_zh_cn": "止血者"
+    },
+    "epic_page_visibility": "hidden",
+    "localized_name_source_ids": [
+      "SRC-137",
+      "SRC-132",
+      "SRC-138"
+    ],
+    "name_zh_status": "ps9_a9vg_listed",
+    "zh_name_conflict": "篝火作“止血者”，PS9/3DM 作“止血带”。"
+  },
+  {
+    "id": "ach-hermetically-sealed",
+    "name_zh": "密封炼金师 / 执念炼金术士",
+    "name_en": "Hermetically Sealed",
+    "platform": "Steam / PS4 / Xbox / Switch（以当前平台成就列表为准）",
+    "group": "本体隐藏",
+    "category": "Boss",
+    "trophy_tier": "铜",
+    "condition": "制服炼金术士 Alfred。",
+    "official_description_en": "Defeat Alfred.",
+    "threshold_status": "official_qualitative",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-134",
+      "SRC-135",
+      "SRC-136"
+    ],
+    "prerequisites": [
+      "进入隐藏沙漠"
+    ],
+    "method": "击败隐藏沙漠 Boss 阿尔弗雷德 Alfred。",
+    "related_page": "../02-主线流程/13-隐藏沙漠.md",
+    "related_boss_id": "boss-alfred",
+    "miss_risk": "低",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-132",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "与沙漠/炼金术剧情相关。",
+    "localized_names": {
+      "ps9_zh_hant": "執念的鍊金術師",
+      "ps9_alt_zh": "固执炼金",
+      "a9vg_zh_cn": "执念的鍊金术师",
+      "gamebonfire_zh_cn": "执念的炼金术士"
+    },
+    "epic_page_visibility": "hidden",
+    "localized_name_source_ids": [
+      "SRC-137",
+      "SRC-132",
+      "SRC-138"
+    ],
+    "name_zh_status": "ps9_a9vg_listed",
+    "zh_name_conflict": "PS9 括号另见“固执炼金”；库内工作译名曾写“密封炼金师/执念炼金术士”，需以游戏内为准。"
+  },
+  {
+    "id": "ach-transcendence",
+    "name_zh": "超越",
+    "name_en": "Transcendence",
+    "platform": "Steam / PS4 / Xbox / Switch（以当前平台成就列表为准）",
+    "group": "本体隐藏",
+    "category": "Boss",
+    "trophy_tier": "铜",
+    "condition": "战胜自己 Doppelganger。",
+    "official_description_en": "Defeat Doppelganger.",
+    "threshold_status": "official_qualitative",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-134",
+      "SRC-135",
+      "SRC-136"
+    ],
+    "prerequisites": [
+      "进入秘密巫术实验室"
+    ],
+    "method": "击败分身 Doppelganger。",
+    "related_page": "../02-主线流程/14-秘密巫术实验室.md",
+    "related_boss_id": "boss-doppelganger",
+    "miss_risk": "中",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-132",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "Boss 会复制玩家能力，战斗准备见区域页。",
+    "localized_names": {
+      "ps9_zh_hant": "超越",
+      "a9vg_zh_cn": "超越",
+      "gamebonfire_zh_cn": "超越"
+    },
+    "epic_page_visibility": "hidden",
+    "localized_name_source_ids": [
+      "SRC-137",
+      "SRC-132",
+      "SRC-138"
+    ],
+    "name_zh_status": "ps9_a9vg_listed"
+  },
+  {
+    "id": "ach-rodeo-star",
+    "name_zh": "牛仔竞技之星",
+    "name_en": "Rodeo Star",
+    "platform": "Steam / PS4 / Xbox / Switch（以当前平台成就列表为准）",
+    "group": "本体隐藏",
+    "category": "Boss",
+    "trophy_tier": "铜",
+    "condition": "消灭骷髅半马 Orobas。",
+    "official_description_en": "Eradicate the skeletal demihorse.",
+    "threshold_status": "official_qualitative",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-134",
+      "SRC-135",
+      "SRC-136"
+    ],
+    "prerequisites": [
+      "进入地狱炎窟"
+    ],
+    "method": "击败欧若博司 Orobas，战后获得 Invert 相关能力。",
+    "related_page": "../02-主线流程/15-地狱炎窟.md",
+    "related_boss_id": "boss-orobas",
+    "miss_risk": "低",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-132",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "Boss 战与倒置能力解锁相关。",
+    "localized_names": {
+      "ps9_zh_hant": "牛仔競技之星",
+      "ps9_alt_zh": "牛仔之星",
+      "a9vg_zh_cn": "牛仔竞技之星",
+      "gamebonfire_zh_cn": "竞技之星"
+    },
+    "epic_page_visibility": "hidden",
+    "localized_name_source_ids": [
+      "SRC-137",
+      "SRC-132",
+      "SRC-138"
+    ],
+    "name_zh_status": "ps9_a9vg_listed",
+    "zh_name_conflict": "篝火简作“竞技之星”，PS9 括号另见“牛仔之星”。"
+  },
+  {
+    "id": "ach-his-blade",
+    "name_zh": "他的刀刃",
+    "name_en": "His Blade",
+    "platform": "Steam / PS4 / Xbox / Switch（以当前平台成就列表为准）",
+    "group": "本体隐藏",
+    "category": "主线武器",
+    "trophy_tier": "铜",
+    "condition": "继承恶魔畏惧的刀（获得斩月刀）。",
+    "official_description_en": "Get the Zangetsuto.",
+    "threshold_status": "official_qualitative",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-134",
+      "SRC-135",
+      "SRC-136"
+    ],
+    "prerequisites": [
+      "击败第一次斩月"
+    ],
+    "method": "完成城堡入口斩月战后获得/继承 Zangetsuto；具体获得流程待核。",
+    "related_page": "../02-主线流程/05-城堡入口.md",
+    "related_boss_id": "boss-zangetsu",
+    "miss_risk": "中",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-132",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "斩月刀与后续吉贝尔结局分支相关。",
+    "localized_names": {
+      "ps9_zh_hant": "他的刀刃",
+      "a9vg_zh_cn": "他的刀刃",
+      "gamebonfire_zh_cn": "他的刀刃"
+    },
+    "epic_page_visibility": "hidden",
+    "localized_name_source_ids": [
+      "SRC-137",
+      "SRC-132",
+      "SRC-138"
+    ],
+    "name_zh_status": "ps9_a9vg_listed"
+  },
+  {
+    "id": "ach-all-bets-are-off",
+    "name_zh": "下赌注",
+    "name_en": "All Bets Are Off",
+    "platform": "Steam / PS4 / Xbox / Switch（以当前平台成就列表为准）",
+    "group": "本体隐藏",
+    "category": "Boss",
+    "trophy_tier": "铜",
+    "condition": "消灭高赌公爵 Valefar。",
+    "official_description_en": "Eradicate the duke of high rollers.",
+    "threshold_status": "official_qualitative",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-134",
+      "SRC-135",
+      "SRC-136"
+    ],
+    "prerequisites": [
+      "进入巨兽之巢"
+    ],
+    "method": "击败巨兽之巢 Boss 华利弗/瓦列弗 Valefar。",
+    "related_page": "../02-主线流程/18-巨兽之巢.md",
+    "related_boss_id": "boss-valefar",
+    "miss_risk": "中",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-132",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "区域内还有 Harrier 赛跑与 Accelerator 碎片线索。",
+    "localized_names": {
+      "ps9_zh_hant": "下賭注",
+      "ps9_alt_zh": "世事难料",
+      "a9vg_zh_cn": "下赌注",
+      "gamebonfire_zh_cn": "下赌注"
+    },
+    "epic_page_visibility": "hidden",
+    "localized_name_source_ids": [
+      "SRC-137",
+      "SRC-132",
+      "SRC-138"
+    ],
+    "name_zh_status": "ps9_a9vg_listed",
+    "zh_name_conflict": "PS9 括号另见“世事难料”。"
+  },
+  {
+    "id": "ach-moonscraper",
+    "name_zh": "逐月者 / 月亮铲子",
+    "name_en": "Moonscraper",
+    "platform": "Steam / PS4 / Xbox / Switch（以当前平台成就列表为准）",
+    "group": "本体隐藏",
+    "category": "Boss",
+    "trophy_tier": "铜",
+    "condition": "消灭死月夫人 Gremory。",
+    "official_description_en": "Eradicate the mistress of the deathly moon.",
+    "threshold_status": "official_qualitative",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-134",
+      "SRC-135",
+      "SRC-136"
+    ],
+    "prerequisites": [
+      "推进冰墓与终局"
+    ],
+    "method": "击败格莫瑞 Gremory。",
+    "related_page": "../02-主线流程/19-冰墓与终局.md",
+    "related_boss_id": "boss-gremory",
+    "miss_risk": "高",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-132",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "与月相、Dimension Shift 和终局流程相关。",
+    "localized_names": {
+      "ps9_zh_hant": "月亮鏟子",
+      "ps9_alt_zh": "月亮刮刀",
+      "a9vg_zh_cn": "月亮铲子",
+      "gamebonfire_zh_cn": "月亮铲子"
+    },
+    "epic_page_visibility": "hidden",
+    "localized_name_source_ids": [
+      "SRC-137",
+      "SRC-132",
+      "SRC-138"
+    ],
+    "name_zh_status": "ps9_a9vg_listed",
+    "zh_name_conflict": "PS9 括号作“月亮刮刀”；库内工作译名曾写“逐月者/月亮铲子”。"
+  },
+  {
+    "id": "ach-usurper",
+    "name_zh": "新城主",
+    "name_en": "Usurper",
+    "platform": "Steam / PS4 / Xbox / Switch（以当前平台成就列表为准）",
+    "group": "本体隐藏",
+    "category": "主线结局",
+    "trophy_tier": "铜",
+    "condition": "见证城堡新主人崛起；Steam 指南称使用斩月刀击杀吉贝尔。",
+    "official_description_en": "Observe the rise of the castle's new master.",
+    "threshold_status": "official_qualitative",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-134",
+      "SRC-135",
+      "SRC-136"
+    ],
+    "prerequisites": [
+      "到达终焉之间吉贝尔战并持有斩月刀"
+    ],
+    "method": "在吉贝尔战/结局分支中使用斩月刀路线；与 Just a Flicker 对照。",
+    "related_page": "../02-主线流程/17-终焉之间.md",
+    "related_boss_id": "boss-gebel",
+    "miss_risk": "高",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-132",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "结局分支和成就互斥关系需实机确认。 v2.4 校准：官方英文描述为 Observe the rise of the castle's new master；社区指南将方法写为使用斩月刀击杀吉贝尔。",
+    "localized_names": {
+      "ps9_zh_hant": "新城主",
+      "ps9_alt_zh": "篡位者",
+      "a9vg_zh_cn": "新城主",
+      "gamebonfire_zh_cn": "新城主"
+    },
+    "epic_page_visibility": "hidden",
+    "localized_name_source_ids": [
+      "SRC-137",
+      "SRC-132",
+      "SRC-138"
+    ],
+    "name_zh_status": "ps9_a9vg_listed",
+    "zh_name_conflict": "PS9 括号另见“篡位者”；社区方法为斩月刀路线击杀吉贝尔，仍需实机确认。"
+  },
+  {
+    "id": "ach-manic-mansion",
+    "name_zh": "狂躁老窝",
+    "name_en": "Manic Mansion",
+    "platform": "Steam / PS4 等；Classic II: Dominique’s Curse DLC",
+    "group": "DLC Classic II",
+    "category": "DLC",
+    "trophy_tier": "铜",
+    "condition": "征服地狱堡垒（Overcome the Infernal Fortress）。",
+    "official_description_en": "Overcome the Infernal Fortress.",
+    "threshold_status": "official_qualitative",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-133",
+      "SRC-136"
+    ],
+    "prerequisites": [
+      "拥有并进入 Classic II: Dominique’s Curse DLC"
+    ],
+    "method": "完成 Classic II 地狱堡垒主线段。",
+    "related_page": "../12-DLC与模式/DLC与模式总览.md",
+    "related_boss_id": null,
+    "miss_risk": "高",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-133",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "DLC 剧情、关卡名和解锁条件以官方版本为准。",
+    "localized_names": {
+      "ps9_zh_hant": "狂躁豪宅"
+    },
+    "epic_page_visibility": "hidden",
+    "localized_name_source_ids": [
+      "SRC-137"
+    ],
+    "name_zh_status": "ps9_listed",
+    "zh_name_conflict": "PS9 作“狂躁豪宅”，库内工作译名曾作“狂躁老窝”。",
+    "dlc_branch": {
+      "dlc_title_zh": "经典模式 II：多米尼克的诅咒",
+      "dlc_title_en": "Classic II: Dominique’s Curse",
+      "group_composition_ps9": "白0 / 金0 / 银1 / 铜11 / 共12",
+      "stage_or_event": "地狱堡垒/炼狱要塞（Infernal Fortress）推进",
+      "branch_type": "关卡推进",
+      "verification": "source_listed_partial"
+    },
+    "localized_descriptions": {
+      "ps9_zh_hant": "征服地狱堡垒。"
+    }
+  },
+  {
+    "id": "ach-like-clockwork",
+    "name_zh": "非常准时",
+    "name_en": "Like Clockwork",
+    "platform": "Steam / PS4 等；Classic II: Dominique’s Curse DLC",
+    "group": "DLC Classic II",
+    "category": "DLC",
+    "trophy_tier": "铜",
+    "condition": "从钟表噩梦中醒来（Wake from a Clockwork Nightmare）。",
+    "official_description_en": "Wake from a Clockwork Nightmare.",
+    "threshold_status": "official_qualitative",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-133",
+      "SRC-136"
+    ],
+    "prerequisites": [
+      "进入 Classic II 钟表噩梦段"
+    ],
+    "method": "完成钟表噩梦相关关卡/事件。",
+    "related_page": "../12-DLC与模式/DLC与模式总览.md",
+    "related_boss_id": null,
+    "miss_risk": "高",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-133",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "具体触发与关卡顺序待 DLC 专题补全。",
+    "localized_names": {
+      "ps9_zh_hant": "像是發條",
+      "ps9_alt_zh": "像是发条"
+    },
+    "epic_page_visibility": "hidden",
+    "localized_name_source_ids": [
+      "SRC-137"
+    ],
+    "name_zh_status": "ps9_listed",
+    "zh_name_conflict": "PS9 作“像是发条”，库内工作译名曾作“非常准时”。",
+    "dlc_branch": {
+      "dlc_title_zh": "经典模式 II：多米尼克的诅咒",
+      "dlc_title_en": "Classic II: Dominique’s Curse",
+      "group_composition_ps9": "白0 / 金0 / 银1 / 铜11 / 共12",
+      "stage_or_event": "钟表噩梦（Clockwork Nightmare）事件/关卡",
+      "branch_type": "关卡事件",
+      "verification": "source_listed_partial"
+    },
+    "localized_descriptions": {
+      "ps9_zh_hant": "从钟表噩梦中醒来。"
+    }
+  },
+  {
+    "id": "ach-fortress-water-demons",
+    "name_zh": "水妖要塞",
+    "name_en": "Fortress of Water Demons",
+    "platform": "Steam / PS4 等；Classic II: Dominique’s Curse DLC",
+    "group": "DLC Classic II",
+    "category": "DLC",
+    "trophy_tier": "铜",
+    "condition": "逃离堕落之城（Escape the Fallen City）。",
+    "official_description_en": "Escape the Fallen City.",
+    "threshold_status": "official_qualitative",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-133",
+      "SRC-136"
+    ],
+    "prerequisites": [
+      "进入 Classic II 堕落之城段"
+    ],
+    "method": "完成水妖要塞/堕落之城逃离段。",
+    "related_page": "../12-DLC与模式/DLC与模式总览.md",
+    "related_boss_id": null,
+    "miss_risk": "高",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-133",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "中文译名来自 P9 港版奖杯页。",
+    "localized_names": {
+      "ps9_zh_hant": "水惡魔堡壘",
+      "ps9_alt_zh": "水魔堡垒"
+    },
+    "epic_page_visibility": "hidden",
+    "localized_name_source_ids": [
+      "SRC-137"
+    ],
+    "name_zh_status": "ps9_listed",
+    "zh_name_conflict": "PS9 作“水恶魔堡垒/水魔堡垒”，库内工作译名曾作“水妖要塞”。",
+    "dlc_branch": {
+      "dlc_title_zh": "经典模式 II：多米尼克的诅咒",
+      "dlc_title_en": "Classic II: Dominique’s Curse",
+      "group_composition_ps9": "白0 / 金0 / 银1 / 铜11 / 共12",
+      "stage_or_event": "堕落之城（Fallen City）逃离段",
+      "branch_type": "关卡逃离",
+      "verification": "source_listed_partial"
+    },
+    "localized_descriptions": {
+      "ps9_zh_hant": "逃离堕落之城。"
+    }
+  },
+  {
+    "id": "ach-gateway-to-abyss",
+    "name_zh": "通往深渊之门",
+    "name_en": "Gateway to Abyss",
+    "platform": "Steam / PS4 等；Classic II: Dominique’s Curse DLC",
+    "group": "DLC Classic II",
+    "category": "DLC",
+    "trophy_tier": "铜",
+    "condition": "让格莫瑞知道谁是老大（Show Gremory who’s boss）。",
+    "official_description_en": "Show Gremory who's boss.",
+    "threshold_status": "official_qualitative",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-133",
+      "SRC-136"
+    ],
+    "prerequisites": [
+      "推进 Classic II 并遇到 Gremory"
+    ],
+    "method": "在 DLC 中击败 Gremory。",
+    "related_page": "../12-DLC与模式/DLC与模式总览.md",
+    "related_boss_id": "boss-gremory",
+    "miss_risk": "高",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-133",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "DLC 与本体 Gremory 战是否为同一战斗需核对。",
+    "localized_names": {
+      "ps9_zh_hant": "深淵大門",
+      "ps9_alt_zh": "炼狱之门"
+    },
+    "epic_page_visibility": "hidden",
+    "localized_name_source_ids": [
+      "SRC-137"
+    ],
+    "name_zh_status": "ps9_listed",
+    "zh_name_conflict": "PS9 作“深渊大门/炼狱之门”，库内工作译名曾作“通往深渊之门”。",
+    "dlc_branch": {
+      "dlc_title_zh": "经典模式 II：多米尼克的诅咒",
+      "dlc_title_en": "Classic II: Dominique’s Curse",
+      "group_composition_ps9": "白0 / 金0 / 银1 / 铜11 / 共12",
+      "stage_or_event": "DLC 中击败 Gremory/格莫瑞",
+      "branch_type": "Boss 分支",
+      "verification": "source_listed_partial"
+    },
+    "localized_descriptions": {
+      "ps9_zh_hant": "让格莫瑞知道谁是老大。"
+    }
+  },
+  {
+    "id": "ach-believe-in-the-dawn",
+    "name_zh": "相信黎明",
+    "name_en": "Believe in the Dawn",
+    "platform": "Steam / PS4 等；Classic II: Dominique’s Curse DLC",
+    "group": "DLC Classic II",
+    "category": "DLC",
+    "trophy_tier": "铜",
+    "condition": "征服恶魔之王（Conquer the King of Demons）。",
+    "official_description_en": "Conquer the King of Demons.",
+    "threshold_status": "official_qualitative",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-133",
+      "SRC-136"
+    ],
+    "prerequisites": [
+      "推进 Classic II 终局"
+    ],
+    "method": "完成 Classic II 最终魔王战。",
+    "related_page": "../12-DLC与模式/DLC与模式总览.md",
+    "related_boss_id": null,
+    "miss_risk": "高",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-133",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "最终 Boss 名称与剧情待 DLC 专题核验。",
+    "localized_names": {
+      "ps9_zh_hant": "相信黎明"
+    },
+    "epic_page_visibility": "hidden",
+    "localized_name_source_ids": [
+      "SRC-137"
+    ],
+    "name_zh_status": "ps9_listed",
+    "dlc_branch": {
+      "dlc_title_zh": "经典模式 II：多米尼克的诅咒",
+      "dlc_title_en": "Classic II: Dominique’s Curse",
+      "group_composition_ps9": "白0 / 金0 / 银1 / 铜11 / 共12",
+      "stage_or_event": "Classic II 最终魔王战/征服恶魔之王",
+      "branch_type": "最终 Boss",
+      "verification": "source_listed_partial"
+    },
+    "localized_descriptions": {
+      "ps9_zh_hant": "征服恶魔之王。"
+    }
+  },
+  {
+    "id": "ach-discerning-eye",
+    "name_zh": "敏锐的目光 / 火眼金睛",
+    "name_en": "A Discerning Eye",
+    "platform": "Steam / PS4 等；Classic II: Dominique’s Curse DLC",
+    "group": "DLC Classic II",
+    "category": "DLC",
+    "trophy_tier": "铜",
+    "condition": "识破恶魔的谎言（Catch a demon in a lie）。",
+    "official_description_en": "Catch a demon in a lie.",
+    "threshold_status": "official_qualitative",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-133",
+      "SRC-136"
+    ],
+    "prerequisites": [
+      "进入 Classic II 对应恶魔事件"
+    ],
+    "method": "在恶魔说谎/伪装事件中选择正确识破方式。",
+    "related_page": "../12-DLC与模式/DLC与模式总览.md",
+    "related_boss_id": null,
+    "miss_risk": "高",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-133",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "具体恶魔与对话选项待补。",
+    "localized_names": {
+      "epic_zh_cn": "火眼金睛",
+      "ps9_zh_hant": "明辨眼眸",
+      "ps9_alt_zh": "敏锐眼光"
+    },
+    "epic_page_visibility": "visible",
+    "localized_name_source_ids": [
+      "SRC-133",
+      "SRC-137"
+    ],
+    "name_zh_status": "epic_ps9_listed",
+    "zh_name_conflict": "Epic 作“火眼金睛”，PS9 作“明辨眼眸/敏锐眼光”，库内工作译名保留“敏锐的目光/火眼金睛”。",
+    "dlc_branch": {
+      "dlc_title_zh": "经典模式 II：多米尼克的诅咒",
+      "dlc_title_en": "Classic II: Dominique’s Curse",
+      "group_composition_ps9": "白0 / 金0 / 银1 / 铜11 / 共12",
+      "stage_or_event": "恶魔说谎/伪装事件中识破谎言",
+      "branch_type": "剧情选择",
+      "verification": "source_listed_partial"
+    },
+    "localized_descriptions": {
+      "epic_zh_cn": "抓住撒谎的恶魔。",
+      "ps9_zh_hant": "抓到撒谎的恶魔。"
+    }
+  },
+  {
+    "id": "ach-organ-trade",
+    "name_zh": "器官交易",
+    "name_en": "Organ Trade",
+    "platform": "Steam / PS4 等；Classic II: Dominique’s Curse DLC",
+    "group": "DLC Classic II",
+    "category": "DLC",
+    "trophy_tier": "铜",
+    "condition": "通过残片兑换赚取 1000 金币（Earn 1000 Coins via Remains Exchange）。",
+    "official_description_en": "Earn 1000 Coins via Remains Exchange.",
+    "threshold_status": "official_exact",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-133",
+      "SRC-136"
+    ],
+    "prerequisites": [
+      "解锁 Remains Exchange/残片兑换"
+    ],
+    "method": "累计通过残片兑换获得 1000 Coins。",
+    "related_page": "../12-DLC与模式/DLC与模式总览.md",
+    "related_boss_id": null,
+    "miss_risk": "高",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-133",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "“Coins”是否为 DLC 专属货币需核对。",
+    "localized_names": {
+      "epic_zh_cn": "器官交易",
+      "ps9_zh_hant": "器官交易"
+    },
+    "epic_page_visibility": "visible",
+    "localized_name_source_ids": [
+      "SRC-133",
+      "SRC-137"
+    ],
+    "name_zh_status": "epic_ps9_listed",
+    "dlc_branch": {
+      "dlc_title_zh": "经典模式 II：多米尼克的诅咒",
+      "dlc_title_en": "Classic II: Dominique’s Curse",
+      "group_composition_ps9": "白0 / 金0 / 银1 / 铜11 / 共12",
+      "stage_or_event": "残片/残物兑换累计收益",
+      "branch_type": "累计统计",
+      "verification": "source_listed_partial"
+    },
+    "localized_descriptions": {
+      "epic_zh_cn": "通过残片兑换赚取 1000 金币。",
+      "ps9_zh_hant": "经由残物交易赚取 1000 金币。"
+    }
+  },
+  {
+    "id": "ach-perfect-selection",
+    "name_zh": "完美选择",
+    "name_en": "Perfect Selection",
+    "platform": "Steam / PS4 等；Classic II: Dominique’s Curse DLC",
+    "group": "DLC Classic II",
+    "category": "DLC",
+    "trophy_tier": "铜",
+    "condition": "购买所有可用碎片及升级（Buy every available Shard and Upgrade）。",
+    "official_description_en": "Buy every available Shard and Upgrade.",
+    "threshold_status": "official_qualitative",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-133",
+      "SRC-136"
+    ],
+    "prerequisites": [
+      "解锁 DLC 商店/碎片升级"
+    ],
+    "method": "购买并升级全部可用碎片，资源消耗较高。",
+    "related_page": "../12-DLC与模式/DLC与模式总览.md",
+    "related_boss_id": null,
+    "miss_risk": "高",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-133",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "是否包含本体碎片、DLC 碎片和全部升级等级待核。",
+    "localized_names": {
+      "epic_zh_cn": "完美选择",
+      "ps9_zh_hant": "完美選擇"
+    },
+    "epic_page_visibility": "visible",
+    "localized_name_source_ids": [
+      "SRC-133",
+      "SRC-137"
+    ],
+    "name_zh_status": "epic_ps9_listed",
+    "dlc_branch": {
+      "dlc_title_zh": "经典模式 II：多米尼克的诅咒",
+      "dlc_title_en": "Classic II: Dominique’s Curse",
+      "group_composition_ps9": "白0 / 金0 / 银1 / 铜11 / 共12",
+      "stage_or_event": "购买所有可用碎片及升级",
+      "branch_type": "商店/养成收集",
+      "verification": "source_listed_partial"
+    },
+    "localized_descriptions": {
+      "epic_zh_cn": "购买所有可用的碎片并升级。",
+      "ps9_zh_hant": "购买每一个碎片并升级。"
+    }
+  },
+  {
+    "id": "ach-nailed-it",
+    "name_zh": "秒杀全场",
+    "name_en": "Nailed It",
+    "platform": "Steam / PS4 等；Classic II: Dominique’s Curse DLC",
+    "group": "DLC Classic II",
+    "category": "DLC",
+    "trophy_tier": "铜",
+    "condition": "冲刺攻击后立即攻击敌人 25 次。",
+    "official_description_en": "Strike a foe immediately after a dash attack 25 times.",
+    "threshold_status": "official_exact",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-133",
+      "SRC-136"
+    ],
+    "prerequisites": [
+      "掌握冲刺攻击"
+    ],
+    "method": "在冲刺攻击命中后立刻衔接普通攻击，累计 25 次。",
+    "related_page": "../12-DLC与模式/DLC与模式总览.md",
+    "related_boss_id": null,
+    "miss_risk": "中",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-133",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "计数是否要求命中敌人需以游戏内说明为准。",
+    "localized_names": {
+      "epic_zh_cn": "秒杀全场",
+      "ps9_zh_hant": "搞定",
+      "ps9_alt_zh": "搞定了"
+    },
+    "epic_page_visibility": "visible",
+    "localized_name_source_ids": [
+      "SRC-133",
+      "SRC-137"
+    ],
+    "name_zh_status": "epic_ps9_listed",
+    "zh_name_conflict": "Epic 作“秒杀全场”，PS9 作“搞定/搞定了”。",
+    "dlc_branch": {
+      "dlc_title_zh": "经典模式 II：多米尼克的诅咒",
+      "dlc_title_en": "Classic II: Dominique’s Curse",
+      "group_composition_ps9": "白0 / 金0 / 银1 / 铜11 / 共12",
+      "stage_or_event": "冲刺攻击后立即追击命中累计 25 次",
+      "branch_type": "战斗统计",
+      "verification": "source_listed_partial"
+    },
+    "localized_descriptions": {
+      "epic_zh_cn": "冲刺攻击后立即攻击敌人 25 次。",
+      "ps9_zh_hant": "在快速攻击 25 次以后立刻重击一个敌人。"
+    }
+  },
+  {
+    "id": "ach-limbo-coin",
+    "name_zh": "地狱边境金币",
+    "name_en": "Limbo Coin",
+    "platform": "Steam / PS4 等；Classic II: Dominique’s Curse DLC",
+    "group": "DLC Classic II",
+    "category": "DLC",
+    "trophy_tier": "铜",
+    "condition": "无伤击败任意地狱公爵（Defeat any Duke of Hell without taking damage）。",
+    "official_description_en": "Defeat any Duke of Hell without taking damage.",
+    "threshold_status": "official_qualitative",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-133",
+      "SRC-136"
+    ],
+    "prerequisites": [
+      "遇到 Duke of Hell 类敌人/Boss"
+    ],
+    "method": "选择任意地狱公爵并保持无伤通关。",
+    "related_page": "../12-DLC与模式/DLC与模式总览.md",
+    "related_boss_id": null,
+    "miss_risk": "高",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-133",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "无伤判定、可重复挑战对象和奖励待核。",
+    "localized_names": {
+      "epic_zh_cn": "地狱边境金币",
+      "ps9_zh_hant": "地獄邊境金幣",
+      "ps9_alt_zh": "地狱边境硬币"
+    },
+    "epic_page_visibility": "visible",
+    "localized_name_source_ids": [
+      "SRC-133",
+      "SRC-137"
+    ],
+    "name_zh_status": "epic_ps9_listed",
+    "zh_name_conflict": "Epic 作“金币”，PS9 括号作“硬币”；英文均为 Coin。",
+    "dlc_branch": {
+      "dlc_title_zh": "经典模式 II：多米尼克的诅咒",
+      "dlc_title_en": "Classic II: Dominique’s Curse",
+      "group_composition_ps9": "白0 / 金0 / 银1 / 铜11 / 共12",
+      "stage_or_event": "无伤击败任意地狱公爵（Duke of Hell）",
+      "branch_type": "无伤挑战",
+      "verification": "source_listed_partial"
+    },
+    "localized_descriptions": {
+      "epic_zh_cn": "在不承受任何伤害的情况下打败地狱魔神。",
+      "ps9_zh_hant": "毫髮無傷地擊倒任一地獄公爵。"
+    }
+  },
+  {
+    "id": "ach-hunter-coin",
+    "name_zh": "猎手金币",
+    "name_en": "Hunter Coin",
+    "platform": "Steam / PS4 等；Classic II: Dominique’s Curse DLC",
+    "group": "DLC Classic II",
+    "category": "DLC",
+    "trophy_tier": "铜",
+    "condition": "无伤击败任意猎手（Defeat any Hunter without taking damage）。",
+    "official_description_en": "Defeat any Hunter without taking damage.",
+    "threshold_status": "official_qualitative",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-133",
+      "SRC-136"
+    ],
+    "prerequisites": [
+      "遇到 Hunter 类敌人/Boss"
+    ],
+    "method": "选择任意猎手并保持无伤通关。",
+    "related_page": "../12-DLC与模式/DLC与模式总览.md",
+    "related_boss_id": null,
+    "miss_risk": "高",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-133",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "Hunter 具体名单与解锁条件待核。",
+    "localized_names": {
+      "epic_zh_cn": "猎手金币",
+      "ps9_zh_hant": "獵人金幣",
+      "ps9_alt_zh": "猎人硬币"
+    },
+    "epic_page_visibility": "visible",
+    "localized_name_source_ids": [
+      "SRC-133",
+      "SRC-137"
+    ],
+    "name_zh_status": "epic_ps9_listed",
+    "zh_name_conflict": "Epic 作“猎手金币”，PS9 作“猎人金币/猎人硬币”。",
+    "dlc_branch": {
+      "dlc_title_zh": "经典模式 II：多米尼克的诅咒",
+      "dlc_title_en": "Classic II: Dominique’s Curse",
+      "group_composition_ps9": "白0 / 金0 / 银1 / 铜11 / 共12",
+      "stage_or_event": "无伤击败任意猎手（Hunter）",
+      "branch_type": "无伤挑战",
+      "verification": "source_listed_partial"
+    },
+    "localized_descriptions": {
+      "epic_zh_cn": "在不承受任何伤害的情况下打败任何猎手。",
+      "ps9_zh_hant": "毫髮無傷地擊倒任一獵人。"
+    }
+  },
+  {
+    "id": "ach-in-the-end",
+    "name_zh": "终章",
+    "name_en": "In The End",
+    "platform": "Steam / PS4 等；Classic II: Dominique’s Curse DLC",
+    "group": "DLC Classic II",
+    "category": "DLC",
+    "trophy_tier": "银",
+    "condition": "经历每一次命运转折（Experience every twist of fate）。",
+    "official_description_en": "Experience every twist of fate.",
+    "threshold_status": "official_qualitative",
+    "official_text_source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-133",
+      "SRC-136"
+    ],
+    "prerequisites": [
+      "推进 Classic II 多分支/结局"
+    ],
+    "method": "完成 DLC 全部结局或关键分支事件。",
+    "related_page": "../12-DLC与模式/DLC与模式总览.md",
+    "related_boss_id": null,
+    "miss_risk": "高",
+    "source_ids": [
+      "SRC-130",
+      "SRC-131",
+      "SRC-133",
+      "SRC-136"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "DLC 结局数量与分支条件待补。",
+    "localized_names": {
+      "ps9_zh_hant": "在最後",
+      "ps9_alt_zh": "在最后"
+    },
+    "epic_page_visibility": "hidden",
+    "localized_name_source_ids": [
+      "SRC-137"
+    ],
+    "name_zh_status": "ps9_listed",
+    "zh_name_conflict": "PS9 作“在最后”，库内工作译名曾作“终章”。",
+    "dlc_branch": {
+      "dlc_title_zh": "经典模式 II：多米尼克的诅咒",
+      "dlc_title_en": "Classic II: Dominique’s Curse",
+      "group_composition_ps9": "白0 / 金0 / 银1 / 铜11 / 共12",
+      "stage_or_event": "经历 DLC 每一次命运转折/关键分支",
+      "branch_type": "剧情分支",
+      "verification": "source_listed_partial"
+    },
+    "localized_descriptions": {
+      "ps9_zh_hant": "经历每一次命运转折。"
+    }
+  }
+]

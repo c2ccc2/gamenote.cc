@@ -1,0 +1,2001 @@
+[
+  {
+    "id": "equip-aries-horns",
+    "name_zh": "羊角头饰",
+    "name_en": "Aries Horns",
+    "slot": "头部",
+    "equip_slot": "head",
+    "category": "头部",
+    "defense": "DEF 1",
+    "resistances": [],
+    "effect": "默认头部装备",
+    "set_bonus": "",
+    "obtain_method": "初始装备",
+    "location": "开局默认装备",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-112"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "名称与中文正式名待游戏内核对。"
+  },
+  {
+    "id": "equip-hairband",
+    "name_zh": "发带",
+    "name_en": "Hairband",
+    "slot": "头部",
+    "equip_slot": "head",
+    "category": "头部",
+    "defense": "DEF 2；INT 1",
+    "resistances": [],
+    "effect": "普通发带",
+    "set_bonus": "",
+    "obtain_method": "宝箱/炼金",
+    "location": "密涅瓦号绿箱线索；亦可炼金",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-112"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "宝箱与制作来源需交叉核对。"
+  },
+  {
+    "id": "equip-pirate-hat",
+    "name_zh": "海盗帽",
+    "name_en": "Pirate Hat",
+    "slot": "头部",
+    "equip_slot": "head",
+    "category": "头部",
+    "defense": "DEF 3；STR 1；LCK 2",
+    "resistances": [
+      "打击",
+      "冰"
+    ],
+    "effect": "海盗风格帽子",
+    "set_bonus": "",
+    "obtain_method": "宝箱/炼金",
+    "location": "密涅瓦号绿箱线索；亦可炼金",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-112"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "抗性口径来自第三方摘要。"
+  },
+  {
+    "id": "equip-dullahammer-helm",
+    "name_zh": "杜拉罕头盔",
+    "name_en": "Dullahammer Helm",
+    "slot": "头部",
+    "equip_slot": "head",
+    "category": "头部",
+    "defense": "DEF 3；STR 1；CON 1",
+    "resistances": [
+      "斩击"
+    ],
+    "effect": "杜拉罕风格头盔",
+    "set_bonus": "",
+    "obtain_method": "敌人掉落",
+    "location": "Dullahammer 掉落",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-112"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "掉落率待补。"
+  },
+  {
+    "id": "equip-circlet",
+    "name_zh": "头环",
+    "name_en": "Circlet",
+    "slot": "头部",
+    "equip_slot": "head",
+    "category": "头部",
+    "defense": "DEF 2；INT 1；MND 1",
+    "resistances": [],
+    "effect": "基础头环",
+    "set_bonus": "",
+    "obtain_method": "商店",
+    "location": "阿文特村商店线索",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-112"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "购买价格与解锁条件待核。"
+  },
+  {
+    "id": "equip-garbo-hat",
+    "name_zh": "嘉宝帽",
+    "name_en": "Garbo Hat",
+    "slot": "头部",
+    "equip_slot": "head",
+    "category": "头部",
+    "defense": "DEF 3；CON 2",
+    "resistances": [],
+    "effect": "时尚帽子",
+    "set_bonus": "",
+    "obtain_method": "商店",
+    "location": "阿文特村商店线索",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-112"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "部分摘要另记 MND 加成，需以游戏内装备面板为准。"
+  },
+  {
+    "id": "equip-santa-hat",
+    "name_zh": "圣诞帽",
+    "name_en": "Santa Hat",
+    "slot": "头部",
+    "equip_slot": "head",
+    "category": "头部",
+    "defense": "DEF 4；LCK 3",
+    "resistances": [],
+    "effect": "节日外观帽",
+    "set_bonus": "",
+    "obtain_method": "宝箱",
+    "location": "狄恩斯赫特大教堂返回入口方向纵向房间，下层中央地板破坏后隐藏区",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-112"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "本地宝箱表 chest-cathedral-007。"
+  },
+  {
+    "id": "equip-beast-beret",
+    "name_zh": "野兽贝雷帽",
+    "name_en": "Beast Beret",
+    "slot": "头部",
+    "equip_slot": "head",
+    "category": "头部",
+    "defense": "DEF 5；STR 1；CON 1",
+    "resistances": [
+      "斩击"
+    ],
+    "effect": "兽皮贝雷帽",
+    "set_bonus": "",
+    "obtain_method": "宝箱/炼金",
+    "location": "幽静花园马车区域下层右侧铁处女后方；Craftwork 取得后可进入",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-112"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "本地宝箱表 chest-garden-003。"
+  },
+  {
+    "id": "equip-feather-crown",
+    "name_zh": "羽毛皇冠",
+    "name_en": "Feather Crown",
+    "slot": "头部",
+    "equip_slot": "head",
+    "category": "头部",
+    "defense": "DEF 5；STR 2；MND 3",
+    "resistances": [],
+    "effect": "羽毛装饰皇冠",
+    "set_bonus": "",
+    "obtain_method": "宝箱/炼金",
+    "location": "里弗人工意识 Andrealphus Boss 房右上角，击败后二段跳取得",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-112",
+      "SRC-108"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "本地宝箱表 chest-livre-004。"
+  },
+  {
+    "id": "equip-crow-hat",
+    "name_zh": "乌鸦帽",
+    "name_en": "Crow Hat",
+    "slot": "头部",
+    "equip_slot": "head",
+    "category": "头部",
+    "defense": "DEF 7；MND 2",
+    "resistances": [],
+    "effect": "黑色乌鸦帽",
+    "set_bonus": "",
+    "obtain_method": "宝箱",
+    "location": "城堡入口上层倒置路线，装备 Aegis Plate 通过尖刺走廊后取得",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-112",
+      "SRC-114"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "本地宝箱表 chest-entrance-007；可通往东方实验室。"
+  },
+  {
+    "id": "equip-gadget-band",
+    "name_zh": "装置发带",
+    "name_en": "Gadget Band",
+    "slot": "头部",
+    "equip_slot": "head",
+    "category": "头部",
+    "defense": "DEF 7；STR 2",
+    "resistances": [
+      "石化"
+    ],
+    "effect": "带装置的发带",
+    "set_bonus": "",
+    "obtain_method": "宝箱",
+    "location": "双龙塔齿轮/倒置路线附近绿箱",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-112",
+      "SRC-114"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "具体房间坐标待地图复核。"
+  },
+  {
+    "id": "equip-witches-hat",
+    "name_zh": "女巫帽",
+    "name_en": "Witch’s Hat",
+    "slot": "头部",
+    "equip_slot": "head",
+    "category": "头部",
+    "defense": "DEF 6；INT 数值来源冲突",
+    "resistances": [],
+    "effect": "提升魔力恢复/集中相关效果（第三方描述）",
+    "set_bonus": "",
+    "obtain_method": "商店/炼金",
+    "location": "阿文特村商店或炼金解锁线索",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-112",
+      "SRC-106",
+      "SRC-113"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "SRC-112 摘要记 INT 2，SRC-113 记 INT 6；未核实前不合并。"
+  },
+  {
+    "id": "equip-bunny-ears",
+    "name_zh": "兔耳",
+    "name_en": "Bunny Ears",
+    "slot": "头部",
+    "equip_slot": "head",
+    "category": "头部",
+    "defense": "DEF 7；LCK 5",
+    "resistances": [],
+    "effect": "兔耳外观与幸运加成",
+    "set_bonus": "",
+    "obtain_method": "商店/制作",
+    "location": "阿文特村商店/制作线索",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-108",
+      "SRC-106"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "价格与解锁条件待核。"
+  },
+  {
+    "id": "equip-gunslingers-hat",
+    "name_zh": "枪手帽",
+    "name_en": "Gunslinger’s Hat",
+    "slot": "头部",
+    "equip_slot": "head",
+    "category": "头部",
+    "defense": "DEF 10；STR 3；CON 1",
+    "resistances": [],
+    "effect": "弹药消耗翻倍，但枪械伤害提升",
+    "set_bonus": "",
+    "obtain_method": "炼金",
+    "location": "炼金制作；商店/任务解锁链待补",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-112",
+      "SRC-108"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "效果描述来自第三方装备表。"
+  },
+  {
+    "id": "equip-ribbon",
+    "name_zh": "缎带",
+    "name_en": "Ribbon",
+    "slot": "头部",
+    "equip_slot": "head",
+    "category": "头部",
+    "defense": "DEF 10；LCK 7",
+    "resistances": [
+      "毒",
+      "诅咒",
+      "石化"
+    ],
+    "effect": "蝴蝶翼般发饰；幸运与异常抗性",
+    "set_bonus": "",
+    "obtain_method": "敌人掉落/后期收集",
+    "location": "Titania 等妖精类敌人掉落；终焉之间等后期区域可刷",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-108",
+      "SRC-105"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "掉落率与具体敌人待补。"
+  },
+  {
+    "id": "equip-travelers-hat",
+    "name_zh": "旅人宽檐帽",
+    "name_en": "Traveler’s Hat",
+    "slot": "头部",
+    "equip_slot": "head",
+    "category": "头部",
+    "defense": "DEF 11；STR 6",
+    "resistances": [],
+    "effect": "适合长途旅行的宽檐帽",
+    "set_bonus": "",
+    "obtain_method": "宝箱",
+    "location": "隐藏沙漠 Zepar 隐藏房，击杀后站其位置按上开启隐藏箱",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-112"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "本地宝箱表 chest-desert-014。"
+  },
+  {
+    "id": "equip-kitsune-mask",
+    "name_zh": "狐面",
+    "name_en": "Kitsune Mask",
+    "slot": "头部",
+    "equip_slot": "head",
+    "category": "头部",
+    "defense": "DEF 13；INT 5；MND 3",
+    "resistances": [
+      "诅咒"
+    ],
+    "effect": "狐灵面具",
+    "set_bonus": "",
+    "obtain_method": "宝箱",
+    "location": "东方实验室红色传送门大厅最左侧拱门传送后，破坏左侧墙隐藏房",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-108"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "本地宝箱表 chest-oriental-002。"
+  },
+  {
+    "id": "equip-valkyrie-tiara",
+    "name_zh": "女武神头冠",
+    "name_en": "Valkyrie Tiara",
+    "slot": "头部",
+    "equip_slot": "head",
+    "category": "头部",
+    "defense": "DEF 12；LCK 7",
+    "resistances": [],
+    "effect": "女武神头冠，适合刷取幸运配装",
+    "set_bonus": "",
+    "obtain_method": "宝箱",
+    "location": "巨兽之巢 Valefar Boss 房左侧高台/隐藏壁龛",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-108",
+      "SRC-105"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "本地宝箱表 chest-den-012；战前可跳上拾取，精确隐藏房路径待地图复核。"
+  },
+  {
+    "id": "equip-pleiades",
+    "name_zh": "昴星冠",
+    "name_en": "Pleiades",
+    "slot": "头部",
+    "equip_slot": "head",
+    "category": "头部",
+    "defense": "DEF 15；STR/INT/CON/MND/LCK 各 +5",
+    "resistances": [],
+    "effect": "宝石如星群的珍贵头冠",
+    "set_bonus": "",
+    "obtain_method": "炼金",
+    "location": "后期炼金制作；材料链待补",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-108",
+      "SRC-105"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "SRC-105 提到 Orichalcum、Diamonds、Alexandrite，需配方表核对。"
+  },
+  {
+    "id": "equip-tunic",
+    "name_zh": "束腰外衣",
+    "name_en": "Tunic",
+    "slot": "身体",
+    "equip_slot": "body",
+    "category": "身体",
+    "defense": "DEF 2",
+    "resistances": [],
+    "effect": "朴素布衣",
+    "set_bonus": "",
+    "obtain_method": "宝箱/炼金",
+    "location": "密涅瓦号宝箱或炼金制作",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-110"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "早期防具。"
+  },
+  {
+    "id": "equip-leather-chestguard",
+    "name_zh": "皮革胸甲",
+    "name_en": "Leather Chestguard",
+    "slot": "身体",
+    "equip_slot": "body",
+    "category": "身体",
+    "defense": "DEF 3",
+    "resistances": [],
+    "effect": "鞣制皮革胸甲",
+    "set_bonus": "",
+    "obtain_method": "宝箱/炼金",
+    "location": "城堡入口击败 Sabnock 后左侧平台上行再右侧落下房间",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-110"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "本地宝箱表 chest-entrance-001。"
+  },
+  {
+    "id": "equip-country-dress",
+    "name_zh": "乡村连衣裙",
+    "name_en": "Country Dress",
+    "slot": "身体",
+    "equip_slot": "body",
+    "category": "身体",
+    "defense": "DEF 3；INT 1；MND 2",
+    "resistances": [],
+    "effect": "普通朴素连衣裙",
+    "set_bonus": "",
+    "obtain_method": "宝箱/炼金",
+    "location": "密涅瓦号甲板断桅左侧上层平台",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-110"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "本地宝箱表 chest-galleon-003。"
+  },
+  {
+    "id": "equip-bronze-chestguard",
+    "name_zh": "青铜胸甲",
+    "name_en": "Bronze Chestguard",
+    "slot": "身体",
+    "equip_slot": "body",
+    "category": "身体",
+    "defense": "DEF 5",
+    "resistances": [],
+    "effect": "青铜胸甲",
+    "set_bonus": "",
+    "obtain_method": "炼金",
+    "location": "炼金制作",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-110"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "材料待补。"
+  },
+  {
+    "id": "equip-chemise",
+    "name_zh": "薄纱衬衣",
+    "name_en": "Chemise",
+    "slot": "身体",
+    "equip_slot": "body",
+    "category": "身体",
+    "defense": "DEF 4；INT 2；MND 3",
+    "resistances": [],
+    "effect": "细麻布连衣裙",
+    "set_bonus": "",
+    "obtain_method": "炼金",
+    "location": "炼金制作",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-110"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "材料待补。"
+  },
+  {
+    "id": "equip-scale-armor",
+    "name_zh": "鳞甲",
+    "name_en": "Scale Armor",
+    "slot": "身体",
+    "equip_slot": "body",
+    "category": "身体",
+    "defense": "DEF 7",
+    "resistances": [],
+    "effect": "金属鳞片编织护甲",
+    "set_bonus": "",
+    "obtain_method": "敌人掉落/炼金",
+    "location": "Blood Grinder Knight 等敌人掉落线索；亦可炼金",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-110"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "敌人编号与掉落率待核。"
+  },
+  {
+    "id": "equip-iron-breastplate",
+    "name_zh": "铁胸甲",
+    "name_en": "Iron Breastplate",
+    "slot": "身体",
+    "equip_slot": "body",
+    "category": "身体",
+    "defense": "DEF 11",
+    "resistances": [],
+    "effect": "不阻碍动作的铁胸甲",
+    "set_bonus": "",
+    "obtain_method": "敌人掉落/炼金",
+    "location": "Buer Armor 等敌人掉落线索；亦可炼金",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-110"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "敌人编号与掉落率待核。"
+  },
+  {
+    "id": "equip-brigandine",
+    "name_zh": "铆钉甲",
+    "name_en": "Brigandine",
+    "slot": "身体",
+    "equip_slot": "body",
+    "category": "身体",
+    "defense": "DEF 9；CON 2；MND 2",
+    "resistances": [
+      "打击 +5"
+    ],
+    "effect": "内侧铆接金属片护甲",
+    "set_bonus": "",
+    "obtain_method": "任务/炼金",
+    "location": "任务 #04 奖励线索；亦可炼金",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-110"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "任务中文名称与编号待任务表核对。"
+  },
+  {
+    "id": "equip-kung-fu-vest",
+    "name_zh": "功夫背心",
+    "name_en": "Kung Fu Vest",
+    "slot": "身体",
+    "equip_slot": "body",
+    "category": "身体",
+    "defense": "DEF 9；STR 2",
+    "resistances": [],
+    "effect": "便于移动的东方传统背心",
+    "set_bonus": "",
+    "obtain_method": "宝箱/炼金",
+    "location": "幽静花园宝箱；亦可炼金",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-110"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "具体宝箱与本地 chest-garden 线索需对应。"
+  },
+  {
+    "id": "equip-chainmail",
+    "name_zh": "锁子甲",
+    "name_en": "Chainmail",
+    "slot": "身体",
+    "equip_slot": "body",
+    "category": "身体",
+    "defense": "DEF 14",
+    "resistances": [
+      "斩击 +3",
+      "打击 +3"
+    ],
+    "effect": "多枚小金属环连接的护甲",
+    "set_bonus": "",
+    "obtain_method": "炼金",
+    "location": "炼金制作",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-110"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "材料待补。"
+  },
+  {
+    "id": "equip-crusaders-armor",
+    "name_zh": "十字军铠甲",
+    "name_en": "Crusader’s Armor",
+    "slot": "身体",
+    "equip_slot": "body",
+    "category": "身体",
+    "defense": "DEF 16；STR 1；INT 1",
+    "resistances": [
+      "诅咒"
+    ],
+    "effect": "刻有十字的铠甲",
+    "set_bonus": "",
+    "obtain_method": "宝箱",
+    "location": "狄恩斯赫特大教堂 Craftwork Boss 房右上出口房间",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-112",
+      "SRC-108"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "本地宝箱表 chest-cathedral-006。"
+  },
+  {
+    "id": "equip-riding-habit",
+    "name_zh": "骑装",
+    "name_en": "Riding Habit",
+    "slot": "身体",
+    "equip_slot": "body",
+    "category": "身体",
+    "defense": "DEF 20；CON 2",
+    "resistances": [],
+    "effect": "有弹性的骑装",
+    "set_bonus": "",
+    "obtain_method": "破墙/炼金",
+    "location": "双龙塔破墙线索；亦可炼金",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-112"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "具体破墙房间待地图复核。"
+  },
+  {
+    "id": "equip-duelists-guard",
+    "name_zh": "决斗者护胸",
+    "name_en": "Duelist’s Guard",
+    "slot": "身体",
+    "equip_slot": "body",
+    "category": "身体",
+    "defense": "DEF 22；STR 2；INT 2",
+    "resistances": [
+      "光 +10"
+    ],
+    "effect": "决斗者胸甲",
+    "set_bonus": "",
+    "obtain_method": "任务/炼金",
+    "location": "苏西/任务奖励线索；亦可炼金",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-112"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "任务名称待核。"
+  },
+  {
+    "id": "equip-silver-breastplate",
+    "name_zh": "银胸甲",
+    "name_en": "Silver Breastplate",
+    "slot": "身体",
+    "equip_slot": "body",
+    "category": "身体",
+    "defense": "DEF 27；CON 3",
+    "resistances": [],
+    "effect": "辟邪银胸甲",
+    "set_bonus": "",
+    "obtain_method": "炼金",
+    "location": "炼金制作",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-112",
+      "SRC-108"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "材料待补。"
+  },
+  {
+    "id": "equip-assassins-vest",
+    "name_zh": "刺客背心",
+    "name_en": "Assassin’s Vest",
+    "slot": "身体",
+    "equip_slot": "body",
+    "category": "身体",
+    "defense": "DEF 23；STR 1",
+    "resistances": [
+      "斩击 +2",
+      "毒 +10"
+    ],
+    "effect": "提升攻击速度的刺客装束",
+    "set_bonus": "",
+    "obtain_method": "炼金/敌人掉落",
+    "location": "Assassin 敌人掉落线索；亦可炼金",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-112",
+      "SRC-108"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "攻速加成数值待核。"
+  },
+  {
+    "id": "equip-crystal-armor",
+    "name_zh": "水晶铠甲",
+    "name_en": "Crystal Armor",
+    "slot": "身体",
+    "equip_slot": "body",
+    "category": "身体",
+    "defense": "DEF 30",
+    "resistances": [
+      "暗 +10"
+    ],
+    "effect": "水晶鳞片特制铠甲，抗暗",
+    "set_bonus": "",
+    "obtain_method": "宝箱/炼金",
+    "location": "冰墓传送房左侧并向下一个房间的绿箱；亦可炼金",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-112",
+      "SRC-108"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "本地宝箱表 chest-glacial-004。"
+  },
+  {
+    "id": "equip-aegis-plate",
+    "name_zh": "埃癸斯胸甲",
+    "name_en": "Aegis Plate",
+    "slot": "身体",
+    "equip_slot": "body",
+    "category": "身体",
+    "defense": "DEF 25",
+    "resistances": [],
+    "effect": "免疫陷阱与危险环境造成的全部伤害",
+    "set_bonus": "",
+    "obtain_method": "宝箱",
+    "location": "双龙塔右塔倒置路线；需 Invert 后取得",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-112",
+      "SRC-114",
+      "SRC-004",
+      "SRC-005"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "v1.9 已建线索；本地 chest-entrance-007 为取得后继续路线，不是同一宝箱。"
+  },
+  {
+    "id": "equip-dragon-armor",
+    "name_zh": "龙鳞甲",
+    "name_en": "Dragon Armor",
+    "slot": "身体",
+    "equip_slot": "body",
+    "category": "身体",
+    "defense": "DEF 33",
+    "resistances": [
+      "火 +4",
+      "冰 +4"
+    ],
+    "effect": "龙鳞编织护甲",
+    "set_bonus": "",
+    "obtain_method": "炼金",
+    "location": "炼金制作",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-112",
+      "SRC-108"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "材料待补。"
+  },
+  {
+    "id": "equip-spiked-breastplate",
+    "name_zh": "尖刺胸甲",
+    "name_en": "Spiked Breastplate",
+    "slot": "身体",
+    "equip_slot": "body",
+    "category": "身体",
+    "defense": "DEF 36",
+    "resistances": [],
+    "effect": "接触敌人时造成伤害",
+    "set_bonus": "",
+    "obtain_method": "宝箱/炼金",
+    "location": "秘密巫术实验室 Doppelganger 战后左侧上行，穿过尖刺墙障碍课程；亦可炼金",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-112"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "本地宝箱表 chest-secret-003。"
+  },
+  {
+    "id": "equip-flame-mail",
+    "name_zh": "火焰锁甲",
+    "name_en": "Flame Mail",
+    "slot": "身体",
+    "equip_slot": "body",
+    "category": "身体",
+    "defense": "DEF 37；STR 8",
+    "resistances": [
+      "火 +10"
+    ],
+    "effect": "燃烧般的护甲",
+    "set_bonus": "",
+    "obtain_method": "炼金/敌人掉落",
+    "location": "Volcano Morte 等敌人掉落线索；亦可炼金",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-112",
+      "SRC-108"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "敌人与掉落率待核。"
+  },
+  {
+    "id": "equip-shinobi-garb",
+    "name_zh": "忍者服",
+    "name_en": "Shinobi Garb",
+    "slot": "身体",
+    "equip_slot": "body",
+    "category": "身体",
+    "defense": "DEF 39；STR 5；INT 3",
+    "resistances": [
+      "暗 +8",
+      "毒 +8",
+      "诅咒 +8",
+      "石化 +5"
+    ],
+    "effect": "可无声移动的远东服装",
+    "set_bonus": "",
+    "obtain_method": "敌人掉落/炼金",
+    "location": "Ninja 敌人掉落线索；亦可炼金",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-112",
+      "SRC-108"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "潜行效果与数值待核。"
+  },
+  {
+    "id": "equip-kalasiris",
+    "name_zh": "卡拉西里斯裙",
+    "name_en": "Kalasiris",
+    "slot": "身体",
+    "equip_slot": "body",
+    "category": "身体",
+    "defense": "DEF 39；INT 5；LCK 5",
+    "resistances": [],
+    "effect": "古埃及富裕阶层的透明束腰衣",
+    "set_bonus": "",
+    "obtain_method": "炼金",
+    "location": "后期炼金制作",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-108"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "中文正式名待核；材料链待补。"
+  },
+  {
+    "id": "equip-coronation-gown",
+    "name_zh": "加冕礼服",
+    "name_en": "Coronation Gown",
+    "slot": "身体",
+    "equip_slot": "body",
+    "category": "身体",
+    "defense": "DEF 48；STR/INT/CON/MND/LCK 各 +5",
+    "resistances": [
+      "火",
+      "冰",
+      "雷"
+    ],
+    "effect": "女王般的华丽礼服",
+    "set_bonus": "",
+    "obtain_method": "炼金",
+    "location": "后期炼金制作；SRC-105 提到 Silk Dress、Cashmere、Alexandrite",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-108",
+      "SRC-105"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "配方与材料数量待 recipes.json 补全。"
+  },
+  {
+    "id": "equip-valkyrie-dress",
+    "name_zh": "女武神礼服",
+    "name_en": "Valkyrie Dress",
+    "slot": "身体",
+    "equip_slot": "body",
+    "category": "身体",
+    "defense": "DEF 40；LCK 7",
+    "resistances": [],
+    "effect": "女武神风格礼服，幸运刷取配装",
+    "set_bonus": "",
+    "obtain_method": "宝箱",
+    "location": "双龙塔 Valac Boss 房顶部，需 Invert 后进入破口绿箱",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-108",
+      "SRC-105",
+      "SRC-114"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "SRC-114 称 IGA Pack 相关路线；版本归属需复核。"
+  },
+  {
+    "id": "equip-rusted-ring",
+    "name_zh": "生锈戒指",
+    "name_en": "Rusted Ring",
+    "slot": "饰品",
+    "equip_slot": "accessory",
+    "category": "饰品",
+    "defense": "DEF 1；CON 1",
+    "resistances": [],
+    "effect": "生锈的戒指",
+    "set_bonus": "",
+    "obtain_method": "宝箱/炼金",
+    "location": "密涅瓦号主甲板右侧 Dullahammer 守卫宝箱；亦可炼金",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-111"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "本地宝箱表 chest-galleon-004。"
+  },
+  {
+    "id": "equip-ring",
+    "name_zh": "戒指",
+    "name_en": "Ring",
+    "slot": "饰品",
+    "equip_slot": "accessory",
+    "category": "饰品",
+    "defense": "DEF 2；MND 1",
+    "resistances": [],
+    "effect": "便宜普通戒指",
+    "set_bonus": "",
+    "obtain_method": "商店/炼金",
+    "location": "阿文特村普通商店；亦可炼金",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-111",
+      "SRC-106"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "价格待核。"
+  },
+  {
+    "id": "equip-necklace",
+    "name_zh": "项链",
+    "name_en": "Necklace",
+    "slot": "饰品",
+    "equip_slot": "accessory",
+    "category": "饰品",
+    "defense": "DEF 3；INT 1；MND 1",
+    "resistances": [],
+    "effect": "搭配多数服装的简单项链",
+    "set_bonus": "",
+    "obtain_method": "商店",
+    "location": "阿文特村商店线索",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-111"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "价格待核。"
+  },
+  {
+    "id": "equip-safe-ring",
+    "name_zh": "安全戒指",
+    "name_en": "Safe Ring",
+    "slot": "饰品",
+    "equip_slot": "accessory",
+    "category": "饰品",
+    "defense": "DEF 15；ATK -10",
+    "resistances": [],
+    "effect": "以攻击力换取高防御",
+    "set_bonus": "",
+    "obtain_method": "宝箱/任务/炼金",
+    "location": "密涅瓦号破墙线索、Abigail 任务奖励；亦可炼金",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-111",
+      "SRC-112"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "任务编号与中文奖励名待核。"
+  },
+  {
+    "id": "equip-unicorn-ring",
+    "name_zh": "独角兽戒指",
+    "name_en": "Unicorn Ring",
+    "slot": "饰品",
+    "equip_slot": "accessory",
+    "category": "饰品",
+    "defense": "DEF 1；INT 1；MND 2",
+    "resistances": [
+      "光 +5",
+      "毒 +5"
+    ],
+    "effect": "放大恢复道具效果",
+    "set_bonus": "",
+    "obtain_method": "宝箱/敌人掉落/炼金",
+    "location": "狄恩斯赫特大教堂 Craftwork Boss 房右下出口房间；Gamigin 掉落线索；亦可炼金",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-111",
+      "SRC-112"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "本地宝箱表 chest-cathedral-005。"
+  },
+  {
+    "id": "equip-flame-ring",
+    "name_zh": "火焰戒指",
+    "name_en": "Flame Ring",
+    "slot": "饰品",
+    "equip_slot": "accessory",
+    "category": "饰品",
+    "defense": "DEF 3",
+    "resistances": [
+      "火 +10"
+    ],
+    "effect": "强化火焰能力",
+    "set_bonus": "",
+    "obtain_method": "炼金",
+    "location": "炼金制作；商店摘要亦有售价线索",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-111",
+      "SRC-106"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "具体强化公式待核。"
+  },
+  {
+    "id": "equip-ice-ring",
+    "name_zh": "冰霜戒指",
+    "name_en": "Ice Ring",
+    "slot": "饰品",
+    "equip_slot": "accessory",
+    "category": "饰品",
+    "defense": "DEF 3",
+    "resistances": [
+      "冰 +10"
+    ],
+    "effect": "强化冰霜能力",
+    "set_bonus": "",
+    "obtain_method": "炼金",
+    "location": "炼金制作；商店摘要亦有售价线索",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-111",
+      "SRC-106"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "具体强化公式待核。"
+  },
+  {
+    "id": "equip-thunder-ring",
+    "name_zh": "雷电戒指",
+    "name_en": "Thunder Ring",
+    "slot": "饰品",
+    "equip_slot": "accessory",
+    "category": "饰品",
+    "defense": "DEF 3",
+    "resistances": [
+      "雷 +10"
+    ],
+    "effect": "强化雷电能力",
+    "set_bonus": "",
+    "obtain_method": "炼金",
+    "location": "炼金制作；商店摘要亦有售价线索",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-111",
+      "SRC-106"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "具体强化公式待核。"
+  },
+  {
+    "id": "equip-critical-ring",
+    "name_zh": "暴击戒指",
+    "name_en": "Critical Ring",
+    "slot": "饰品",
+    "equip_slot": "accessory",
+    "category": "饰品",
+    "defense": "DEF 1",
+    "resistances": [],
+    "effect": "提高暴击概率",
+    "set_bonus": "",
+    "obtain_method": "宝箱/破墙",
+    "location": "禁忌地下水道缆车房间右侧下落路径，用功夫靴招式上右上高台后破墙",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-111",
+      "SRC-112"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "本地宝箱表 chest-water-006。"
+  },
+  {
+    "id": "equip-assassins-ring",
+    "name_zh": "刺客戒指",
+    "name_en": "Assassin’s Ring",
+    "slot": "饰品",
+    "equip_slot": "accessory",
+    "category": "饰品",
+    "defense": "DEF 0",
+    "resistances": [],
+    "effect": "略微提高暴击伤害与暴击频率",
+    "set_bonus": "",
+    "obtain_method": "敌人掉落",
+    "location": "Assassin 敌人掉落",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-111",
+      "SRC-112"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "掉落率待补。"
+  },
+  {
+    "id": "equip-lethality-ring",
+    "name_zh": "致命戒指",
+    "name_en": "Lethality Ring",
+    "slot": "饰品",
+    "equip_slot": "accessory",
+    "category": "饰品",
+    "defense": "DEF 1",
+    "resistances": [],
+    "effect": "提高暴击伤害",
+    "set_bonus": "",
+    "obtain_method": "破墙/任务",
+    "location": "地狱炎窟传送房左侧两格房间左上角假墙；任务奖励线索",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-111",
+      "SRC-112"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "本地宝箱表 chest-inferno-004。"
+  },
+  {
+    "id": "equip-traversers-ring",
+    "name_zh": "旅者戒指",
+    "name_en": "Traverser’s Ring",
+    "slot": "饰品",
+    "equip_slot": "accessory",
+    "category": "饰品",
+    "defense": "DEF 1",
+    "resistances": [],
+    "effect": "按地图探索完成度提升攻击力",
+    "set_bonus": "",
+    "obtain_method": "破墙/宝箱",
+    "location": "里弗人工意识破墙线索；禁忌地下水道宝箱线索",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-111",
+      "SRC-112"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "成长公式与上限未核实。"
+  },
+  {
+    "id": "equip-silver-power-ring",
+    "name_zh": "白银力量戒指",
+    "name_en": "Silver Power Ring",
+    "slot": "饰品",
+    "equip_slot": "accessory",
+    "category": "饰品",
+    "defense": "DEF 待核",
+    "resistances": [],
+    "effect": "按击败敌人数量提升力量",
+    "set_bonus": "",
+    "obtain_method": "隐藏房/任务",
+    "location": "地下巫术实验室上层走廊墙洞另一侧，需 Reflector Ray 射入并进入；Abigail 任务线索",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-112"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "本地宝箱表 chest-lab-005；成长上限待核。"
+  },
+  {
+    "id": "equip-rose-ring",
+    "name_zh": "玫瑰戒指",
+    "name_en": "Rose Ring",
+    "slot": "饰品",
+    "equip_slot": "accessory",
+    "category": "饰品",
+    "defense": "DEF 待核",
+    "resistances": [],
+    "effect": "强化魔力玫瑰效果",
+    "set_bonus": "",
+    "obtain_method": "宝箱/破墙",
+    "location": "禁忌地下水道缆车房间末端台下左侧蓝箱旁绿箱；教堂破墙线索",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-112"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "本地宝箱表 chest-water-005。"
+  },
+  {
+    "id": "equip-skull-necklace",
+    "name_zh": "骷髅项链",
+    "name_en": "Skull Necklace",
+    "slot": "饰品",
+    "equip_slot": "accessory",
+    "category": "饰品",
+    "defense": "DEF 待核",
+    "resistances": [
+      "暗",
+      "诅咒"
+    ],
+    "effect": "提高魔法伤害，但增加魔法消耗",
+    "set_bonus": "",
+    "obtain_method": "隐藏房",
+    "location": "地下巫术实验室脆弱地板下方隐藏房",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-112"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "本地宝箱表 chest-lab-004；数值待核。"
+  },
+  {
+    "id": "equip-weighted-ring",
+    "name_zh": "负重戒指",
+    "name_en": "Weighted Ring",
+    "slot": "饰品",
+    "equip_slot": "accessory",
+    "category": "饰品",
+    "defense": "DEF 1",
+    "resistances": [],
+    "effect": "提高经验获取",
+    "set_bonus": "",
+    "obtain_method": "宝箱",
+    "location": "隐藏沙漠 Reflector Ray 壁龛；冰墓水晶铠甲房间左上角破墙隐藏点",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-112"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "本地宝箱表 chest-desert-016、chest-glacial-006；两处来源需确认是否同名同物。"
+  },
+  {
+    "id": "equip-cutpurses-ring",
+    "name_zh": "扒手戒指",
+    "name_en": "Cutpurse’s Ring",
+    "slot": "饰品",
+    "equip_slot": "accessory",
+    "category": "饰品",
+    "defense": "DEF 1；LCK 3",
+    "resistances": [],
+    "effect": "提高金币掉落率",
+    "set_bonus": "",
+    "obtain_method": "破墙/任务",
+    "location": "秘密巫术实验室最大房间中层右侧公牛雕像面向的右墙；Lindsay 任务线索",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-112"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "本地宝箱表 chest-secret-005。"
+  },
+  {
+    "id": "equip-plunderers-ring",
+    "name_zh": "掠夺者戒指",
+    "name_en": "Plunderer’s Ring",
+    "slot": "饰品",
+    "equip_slot": "accessory",
+    "category": "饰品",
+    "defense": "DEF 1；LCK 5",
+    "resistances": [],
+    "effect": "提高道具掉落率",
+    "set_bonus": "",
+    "obtain_method": "破墙/任务",
+    "location": "禁忌地下水道破墙线索；Lindsay 任务线索",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-112"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "与 Cutpurse’s Ring 的金币/道具效果需区分。"
+  },
+  {
+    "id": "equip-risk-ring",
+    "name_zh": "风险戒指",
+    "name_en": "Risk Ring",
+    "slot": "饰品",
+    "equip_slot": "accessory",
+    "category": "饰品",
+    "defense": "DEF -50；ATK +15；CON -30；INT +15；MND -30",
+    "resistances": [
+      "斩",
+      "打",
+      "突",
+      "火",
+      "冰",
+      "雷",
+      "光",
+      "暗",
+      "毒"
+    ],
+    "effect": "以大幅负防御和部分属性换取攻击与异常抗性",
+    "set_bonus": "",
+    "obtain_method": "隐藏房",
+    "location": "地狱炎窟 Lethality Ring 房间右下墙角破墙进入隐藏房",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-112"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "本地宝箱表 chest-inferno-005；高风险配装。"
+  },
+  {
+    "id": "equip-demon-necklace",
+    "name_zh": "恶魔项链",
+    "name_en": "Demon Necklace",
+    "slot": "饰品",
+    "equip_slot": "accessory",
+    "category": "饰品",
+    "defense": "DEF 4",
+    "resistances": [
+      "暗"
+    ],
+    "effect": "第三方解释为缩短/改善碎片发动前摇；英文描述为使用碎片时消除弱点",
+    "set_bonus": "",
+    "obtain_method": "任务/敌人掉落",
+    "location": "Susie 任务或相关掉落线索",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-112",
+      "SRC-115"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "中文实测称提高施法速度，但具体帧数/比例未官方确认，禁止写成官方数值。"
+  },
+  {
+    "id": "equip-black-belt",
+    "name_zh": "黑带",
+    "name_en": "Black Belt",
+    "slot": "饰品",
+    "equip_slot": "accessory",
+    "category": "饰品",
+    "defense": "DEF 5；STR 3；CON 3",
+    "resistances": [],
+    "effect": "提高攻击速度",
+    "set_bonus": "",
+    "obtain_method": "宝箱",
+    "location": "幽静花园倒置路线绿箱线索",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-112"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "具体房间待地图复核。"
+  },
+  {
+    "id": "equip-gamblers-ring",
+    "name_zh": "赌徒戒指",
+    "name_en": "Gambler’s Ring",
+    "slot": "饰品",
+    "equip_slot": "accessory",
+    "category": "饰品",
+    "defense": "DEF 1；LCK 7",
+    "resistances": [],
+    "effect": "幸运与胆量加成",
+    "set_bonus": "",
+    "obtain_method": "隐藏房",
+    "location": "巨兽之巢漩涡进入后向东两屏死路蓝箱附近攻击相邻墙壁进入隐藏房",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-108",
+      "SRC-112"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "本地宝箱表 chest-den-001；任务线奖励关系待核。"
+  },
+  {
+    "id": "equip-warlocks-necklace",
+    "name_zh": "术士项链",
+    "name_en": "Warlock’s Necklace",
+    "slot": "饰品",
+    "equip_slot": "accessory",
+    "category": "饰品",
+    "defense": "DEF 3；INT 5",
+    "resistances": [],
+    "effect": "降低魔法消耗",
+    "set_bonus": "",
+    "obtain_method": "后期收集/商店线索",
+    "location": "后期饰品；具体获取点待补",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-108"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "中文正式名待核。"
+  },
+  {
+    "id": "equip-solomons-ring",
+    "name_zh": "所罗门戒指",
+    "name_en": "Solomon’s Ring",
+    "slot": "饰品",
+    "equip_slot": "accessory",
+    "category": "饰品",
+    "defense": "DEF 1；STR 6；INT 6；LCK 6",
+    "resistances": [],
+    "effect": "提高敌人掉落碎片的概率",
+    "set_bonus": "",
+    "obtain_method": "任务奖励",
+    "location": "Abigail 任务线最终奖励线索；SRC-105 称其位于农夫旁左侧",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-108",
+      "SRC-105"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "任务链与奖励条件待 quests.json 补全。"
+  },
+  {
+    "id": "equip-tattered-scarf",
+    "name_zh": "破旧围巾",
+    "name_en": "Tattered Scarf",
+    "slot": "围巾",
+    "equip_slot": "scarf",
+    "category": "围巾",
+    "defense": "DEF 1；MND 1",
+    "resistances": [],
+    "effect": "破旧围巾",
+    "set_bonus": "",
+    "obtain_method": "宝箱/炼金",
+    "location": "密涅瓦号第二存档点前竖井顶部右侧出口；亦可炼金",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-111",
+      "SRC-112"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "本地宝箱表 chest-galleon-011。"
+  },
+  {
+    "id": "equip-bat-wings",
+    "name_zh": "蝙蝠翼围巾",
+    "name_en": "Bat Wings",
+    "slot": "围巾",
+    "equip_slot": "scarf",
+    "category": "围巾",
+    "defense": "DEF 2；INT 2",
+    "resistances": [],
+    "effect": "蝙蝠翼造型围巾",
+    "set_bonus": "",
+    "obtain_method": "炼金/商店",
+    "location": "炼金制作；商店摘要亦有售价线索",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-112",
+      "SRC-106"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "价格与材料待核。"
+  },
+  {
+    "id": "equip-gunmans-scarf",
+    "name_zh": "枪手围巾",
+    "name_en": "Gunman’s Scarf",
+    "slot": "围巾",
+    "equip_slot": "scarf",
+    "category": "围巾",
+    "defense": "DEF 3；CON 2",
+    "resistances": [],
+    "effect": "提升枪械攻击速度",
+    "set_bonus": "",
+    "obtain_method": "炼金/商店",
+    "location": "炼金制作；商店摘要亦有售价线索",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-112",
+      "SRC-106"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "效果数值待核。"
+  },
+  {
+    "id": "equip-bunny-scarf",
+    "name_zh": "兔耳围巾",
+    "name_en": "Bunny Scarf",
+    "slot": "围巾",
+    "equip_slot": "scarf",
+    "category": "围巾",
+    "defense": "DEF 3；LCK 2",
+    "resistances": [
+      "冰",
+      "光"
+    ],
+    "effect": "兔子主题围巾",
+    "set_bonus": "",
+    "obtain_method": "炼金",
+    "location": "炼金制作",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-112"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "材料待补。"
+  },
+  {
+    "id": "equip-faerie-scarf",
+    "name_zh": "妖精围巾",
+    "name_en": "Faerie Scarf",
+    "slot": "围巾",
+    "equip_slot": "scarf",
+    "category": "围巾",
+    "defense": "DEF 3；INT 3",
+    "resistances": [
+      "雷"
+    ],
+    "effect": "妖精气息围巾",
+    "set_bonus": "",
+    "obtain_method": "宝箱/炼金",
+    "location": "禁忌地下水道绿箱线索；亦可炼金",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-112"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "具体宝箱待地图复核。"
+  },
+  {
+    "id": "equip-flame-scarf",
+    "name_zh": "火焰围巾",
+    "name_en": "Flame Scarf",
+    "slot": "围巾",
+    "equip_slot": "scarf",
+    "category": "围巾",
+    "defense": "DEF 4；STR 3",
+    "resistances": [
+      "火"
+    ],
+    "effect": "火焰主题围巾",
+    "set_bonus": "",
+    "obtain_method": "宝箱/炼金",
+    "location": "秘密巫术实验室进入的第一个熔岩大房间，Invert 到左上后用 Reflector Ray 进入小空间；亦可炼金",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-112"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "本地宝箱表 chest-inferno-008。"
+  },
+  {
+    "id": "equip-talisman-scarf",
+    "name_zh": "护身符围巾",
+    "name_en": "Talisman Scarf",
+    "slot": "围巾",
+    "equip_slot": "scarf",
+    "category": "围巾",
+    "defense": "DEF 5；CON 5",
+    "resistances": [
+      "暗",
+      "诅咒"
+    ],
+    "effect": "由多枚护身符制成",
+    "set_bonus": "",
+    "obtain_method": "宝箱",
+    "location": "东方实验室第一桥梁大房间桥下，需 Dimension Shift 进入桥下空间",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-112"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "本地宝箱表 chest-oriental-013。"
+  },
+  {
+    "id": "equip-over-the-rainbow",
+    "name_zh": "彩虹之上",
+    "name_en": "Over the Rainbow",
+    "slot": "围巾",
+    "equip_slot": "scarf",
+    "category": "围巾",
+    "defense": "DEF 7；STR/INT/CON/MND/LCK 各 +3",
+    "resistances": [
+      "火",
+      "冰",
+      "雷",
+      "光",
+      "诅咒",
+      "石化"
+    ],
+    "effect": "带来好运与祝福的稀有围巾",
+    "set_bonus": "",
+    "obtain_method": "炼金",
+    "location": "后期炼金制作",
+    "upgrade_recipe": "",
+    "related_pages": [
+      "../07-武器装备/装备图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-112",
+      "SRC-108"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "材料与配方待补。"
+  }
+]

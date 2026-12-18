@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """丝之歌地图 · 本地静态服务（可选）
 
-交互地图直接双击 地图.html 就能用（数据是同目录的 map-data.js，file:// 下能正常读）。
+交互地图直接双击 interactive-map.html 就能用（数据是同目录的 map-data.js，file:// 下能正常读）。
 想用 http:// 打开（比如想在手机上通过局域网访问），跑这个脚本：
 
     python serve.py            # 默认 127.0.0.1:8765

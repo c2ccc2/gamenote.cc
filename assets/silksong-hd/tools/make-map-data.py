@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""重新生成 地图.html 用的 map-data.js 与 tiles.json
+"""重新生成 interactive-map.html 用的 map-data.js 与 tiles.json
 
 用法（在 丝之歌地图-高清底图/ 目录下）：
     python tools/make-map-data.py

@@ -1,0 +1,1005 @@
+[
+  {
+    "id": "region-galleon-minerva",
+    "name_zh": "密涅瓦号帆船",
+    "name_en": "Galleon Minerva",
+    "order": 1,
+    "type": "opening_dungeon",
+    "summary": "开场船舰区域，完成教学、取得初始武器与碎片，击败海妖 Vepar 后抵达阿文特村。",
+    "entry_from": [
+      "开场剧情"
+    ],
+    "teleports": [],
+    "key_abilities": [
+      "Cerulean Splash / 蔚蓝飞溅碎片（开场小怪 Seama 掉落，名称待游戏内核对）",
+      "Flame Cannon / 火焰大炮碎片（Cannon Morte 掉落，用于点燃大炮）"
+    ],
+    "bosses": [
+      "boss-vepar"
+    ],
+    "important_items": [
+      "小刀",
+      "功夫鞋",
+      "药水",
+      "乡村连衣裙",
+      "HP Max Up",
+      "生锈戒指",
+      "外套",
+      "发带",
+      "1000G",
+      "MP Max Up",
+      "短管鸟铳",
+      "船的地图",
+      "短剑",
+      "破旧围巾",
+      "大剑",
+      "鞭子"
+    ],
+    "related_pages": [
+      "../02-主线流程/01-主线流程总览.md",
+      "../02-主线流程/03-密涅瓦号帆船.md",
+      "../05-Boss索引/Boss索引.md"
+    ],
+    "source_ids": [
+      "SRC-009",
+      "SRC-013",
+      "SRC-014",
+      "SRC-015",
+      "SRC-016"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "IGN、GameFAQs、Nintendo Life、Ludo、游民均有开局路线；宝箱数量与中文译名仍需游戏内截图/图鉴复核。"
+  },
+  {
+    "id": "region-arvantville",
+    "name_zh": "阿文特村",
+    "name_en": "Arvantville",
+    "order": 2,
+    "type": "hub",
+    "summary": "玩家据点与村庄枢纽，包含 Dominique 商店、Johannes 炼金/料理/碎片强化、Lindsay 等任务 NPC、存档与传送功能。",
+    "entry_from": [
+      "密涅瓦号帆船"
+    ],
+    "teleports": [
+      "村庄存档点",
+      "村庄上方绿色传送房（线索，待核验）"
+    ],
+    "key_abilities": [
+      "ability-village-key",
+      "ability-waystone",
+      "炼金与料理系统",
+      "任务系统"
+    ],
+    "bosses": [],
+    "important_items": [
+      "村庄钥匙",
+      "回城石/Waystone",
+      "子弹容量提升",
+      "精灵耳朵",
+      "双刃短刀",
+      "8-bit Coin",
+      "初始任务奖励"
+    ],
+    "related_pages": [
+      "../02-主线流程/00-新手入门.md",
+      "../02-主线流程/04-阿文特村.md",
+      "../08-道具炼金料理/道具炼金料理总览.md",
+      "../09-支线任务/支线任务总览.md"
+    ],
+    "source_ids": [
+      "SRC-009",
+      "SRC-013",
+      "SRC-015",
+      "SRC-016"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "IGN 搜索摘要、Ludo 完整抓取、Nintendo Life 与游民可交叉确认主要 NPC、村庄钥匙、相机/银溴化物线索和右侧村庄宝箱；具体任务奖励与中文物品名仍需逐页核验。"
+  },
+  {
+    "id": "region-entrance",
+    "name_zh": "城堡入口",
+    "name_en": "Entrance",
+    "order": 3,
+    "type": "dungeon",
+    "summary": "进入恶魔城堡后的早期区域，连接阿文特村、幽静花园与狄恩司赫特大教堂；先经花园绕回入口上层，再击败第一次斩月。",
+    "entry_from": [
+      "阿文特村右上房门/吊桥路线"
+    ],
+    "teleports": [
+      "入口 stained glass 传送房（斩月战前可激活）"
+    ],
+    "key_abilities": [],
+    "bosses": [
+      "boss-zangetsu"
+    ],
+    "important_items": [
+      "皮革胸甲",
+      "500G",
+      "短管鸟铳 Blunderbuss",
+      "致命靴",
+      "回城石",
+      "HP Max Up",
+      "子弹容量提升",
+      "高级治疗道具配方",
+      "乌尔夫伯特剑",
+      "Benjamin 支线"
+    ],
+    "related_pages": [
+      "../02-主线流程/01-主线流程总览.md",
+      "../02-主线流程/05-城堡入口.md",
+      "../05-Boss索引/Boss索引.md",
+      "../09-支线任务/支线任务总览.md"
+    ],
+    "source_ids": [
+      "SRC-018",
+      "SRC-020",
+      "SRC-021",
+      "SRC-010"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "Nintendo Life/IGN/GameFAQs 均显示入口与花园并非单向直线：入口下层可先探索，花园取得部分物品后返回入口上层 Boss 房。Benjamin 交付回城石可获得 1000G 与经验。"
+  },
+  {
+    "id": "region-garden-of-silence",
+    "name_zh": "幽静花园",
+    "name_en": "Garden of Silence",
+    "order": 4,
+    "type": "dungeon",
+    "summary": "城堡早期花园区域，先从入口绕行至此取得晨星锤、HP 上限等；击败 Craftwork 后返回，用工艺作品移动铁处女和马车石柱，乘马车进入右侧并通往双龙之塔。",
+    "entry_from": [
+      "城堡入口",
+      "狄恩司赫特大教堂（Craftwork 后可经传送/路线返回）"
+    ],
+    "teleports": [
+      "花园右侧 stained glass 传送房（Craftwork 后路线激活）"
+    ],
+    "key_abilities": [
+      "ability-craftwork"
+    ],
+    "bosses": [],
+    "important_items": [
+      "黑曜石装备/R",
+      "晨星锤 Morgenstern",
+      "MP Max Up",
+      "HP Max Up",
+      "野兽贝雷帽",
+      "功夫背心",
+      "500G",
+      "妖精治疗道具配方",
+      "子弹容量提升",
+      "煎蛋",
+      "钢琴/Carabosse 线索",
+      "Craftwork 相关马车路线",
+      "晨星锤",
+      "铁处女/马车石像",
+      "Revenant 隐藏 Boss 门",
+      "Warhorse’s Key 消耗路线"
+    ],
+    "related_pages": [
+      "../02-主线流程/01-主线流程总览.md",
+      "../02-主线流程/06-幽静花园.md",
+      "../03-关键能力/关键能力与解锁路线.md",
+      "../04-地图与收集/地图宝箱总览.md"
+    ],
+    "source_ids": [
+      "SRC-018",
+      "SRC-019",
+      "SRC-020",
+      "SRC-021",
+      "SRC-082"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "v0.5 已补花园主线与马车路线；v1.4 补战马钥匙对应的 Revenant 隐藏 Boss 门线索。"
+  },
+  {
+    "id": "region-dian-cecht-cathedral",
+    "name_zh": "狄恩司赫特大教堂",
+    "name_en": "Dian Cécht Cathedral",
+    "order": 5,
+    "type": "dungeon",
+    "summary": "斩月战后从入口左侧进入的早期教堂区域；击败 Craftwork 取得工艺作品碎片，返回花园启动马车。后期还会因反射器射线、反转等能力返回补收集。",
+    "entry_from": [
+      "城堡入口斩月战后左侧通道"
+    ],
+    "teleports": [
+      "教堂 stained glass 传送房",
+      "教堂中部 Boss 前存档房"
+    ],
+    "key_abilities": [
+      "ability-craftwork",
+      "ability-reflector-ray",
+      "ability-invert"
+    ],
+    "bosses": [
+      "boss-craftwork",
+      "boss-bloodless"
+    ],
+    "important_items": [
+      "Critical Swing 技巧",
+      "Shortcut 技能碎片",
+      "MP Max Up",
+      "舞蹈面具",
+      "子弹容量提升",
+      "Hair Apparent (Braid)",
+      "圣诞帽",
+      "Unicorn Ring",
+      "Crusader's Armor",
+      "Silver Knight Familiar",
+      "Macuahuitl 后续路线"
+    ],
+    "related_pages": [
+      "../02-主线流程/01-主线流程总览.md",
+      "../02-主线流程/07-狄恩斯赫特大教堂.md",
+      "../05-Boss索引/Boss索引.md",
+      "../03-关键能力/关键能力与解锁路线.md"
+    ],
+    "source_ids": [
+      "SRC-019",
+      "SRC-020",
+      "SRC-021",
+      "SRC-022",
+      "SRC-010",
+      "SRC-034",
+      "SRC-035",
+      "SRC-036",
+      "SRC-033"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "早期主线 Boss 为 Craftwork；Bloodless 已由 IGN、Nintendo Life、GameFAQs 多源收敛至大教堂右上，需 Reflector Ray 到达；游侠第 20 页目录章节名保留为水道衔接差异。反射器射线与反转相关房间属于后期返回路线，不建议早期硬卡。",
+    "status": "partial"
+  },
+  {
+    "id": "region-towers-of-twin-dragons",
+    "name_zh": "双龙之塔",
+    "name_en": "Towers of Twin Dragons",
+    "order": 6,
+    "type": "dungeon",
+    "summary": "从幽静花园马车右侧进入的大型齿轮塔区。首次可经外侧斜坡、齿轮和塔内路线通往里弗人工意识；取得二段跳后返回，解锁高层、电梯、传送房与 Valac 战，战后拿银溴化物。",
+    "entry_from": [
+      "幽静花园右侧马车路线",
+      "里弗人工意识（双向连接）",
+      "二段跳后返回高层"
+    ],
+    "teleports": [
+      "双龙塔 stained glass 传送房（二段跳返回路线激活）",
+      "塔内电梯捷径（拉杆后连通入口）"
+    ],
+    "key_abilities": [
+      "ability-double-jump",
+      "ability-silver-bromide",
+      "ability-passplate",
+      "ability-invert",
+      "ability-dimension-shift"
+    ],
+    "bosses": [
+      "boss-valac"
+    ],
+    "important_items": [
+      "Hair Apparent IV",
+      "Sunglasses",
+      "Flying Edge",
+      "Hyperventilator",
+      "Partisan",
+      "Special Ammunition/R",
+      "Emerald",
+      "Sapphire",
+      "High Potion",
+      "Sweets/R",
+      "Carnot's Rebuke",
+      "MP Max Up",
+      "Invisible Blade",
+      "Riding Habit",
+      "Silver Bromide",
+      "Aegis Plate 后期反转返回线索"
+    ],
+    "related_pages": [
+      "../02-主线流程/08-双龙塔.md",
+      "../02-主线流程/09-里弗人工意识.md",
+      "../02-主线流程/10-邪恶之桥.md",
+      "../05-Boss索引/Boss索引.md",
+      "../04-地图与收集/地图宝箱总览.md"
+    ],
+    "source_ids": [
+      "SRC-019",
+      "SRC-024",
+      "SRC-025",
+      "SRC-026",
+      "SRC-028",
+      "SRC-004",
+      "SRC-010",
+      "SRC-013"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "首次进塔不必硬打 Valac；路线先通向里弗人工意识拿二段跳。二段跳后返回塔内高层、电梯和 Boss 房。Aegis Plate 属于后期 Invert 返回收集，不在首次主线强制。"
+  },
+  {
+    "id": "region-livre-ex-machina",
+    "name_zh": "里弗人工意识",
+    "name_en": "Livre Ex Machina",
+    "order": 7,
+    "type": "dungeon",
+    "summary": "机械书库风格区域，以可移动书架、隐藏墙、OD 图书馆和 Andrealphus 战为核心；击败 Andrealphus 获得二段跳，后续持照片找 OD 制作 Passplate。",
+    "entry_from": [
+      "双龙之塔塔内左下出口",
+      "双龙塔 stained glass 传送房",
+      "阿文特村传送房（后续往返）"
+    ],
+    "teleports": [
+      "里弗人工意识 stained glass 传送房",
+      "OD 房间/存档房路线"
+    ],
+    "key_abilities": [
+      "ability-double-jump",
+      "ability-identification-photo",
+      "ability-passplate",
+      "ability-reflector-ray"
+    ],
+    "bosses": [
+      "boss-andrealphus"
+    ],
+    "important_items": [
+      "Cookies/R",
+      "Crow Mask",
+      "HP Max Up",
+      "Waystone",
+      "MP Max Up",
+      "Feather Crown",
+      "OD 书籍增益",
+      "Identification 照片",
+      "Passplate 通行证",
+      "Reflector Ray 后期返回路线",
+      "Tome of Conquest 征服之卷",
+      "Standstill 静止水晶碎片",
+      "OD 战后眼镜/外观线索"
+    ],
+    "related_pages": [
+      "../02-主线流程/09-里弗人工意识.md",
+      "../02-主线流程/08-双龙塔.md",
+      "../02-主线流程/10-邪恶之桥.md",
+      "../03-关键能力/关键能力与解锁路线.md",
+      "../05-Boss索引/Boss索引.md"
+    ],
+    "source_ids": [
+      "SRC-023",
+      "SRC-025",
+      "SRC-026",
+      "SRC-004",
+      "SRC-010",
+      "SRC-013",
+      "SRC-075",
+      "SRC-076",
+      "SRC-077",
+      "SRC-082"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "OD 平时在图书馆区域；首次可借一本属性书，照片流程需在 Dominique 拍照后返回。通关后达到探索率要求可借《征服之卷》，到冰墓触发 OD 战；战后返回图书馆可借阅多本书。"
+  },
+  {
+    "id": "region-forbidden-underground-waterway",
+    "name_zh": "禁忌地下水道",
+    "name_en": "Forbidden Underground Waterway",
+    "order": 8,
+    "type": "dungeon",
+    "summary": "禁忌地下水道不是击败 Bathin 后立即进入的区域：需先用 Reflector Ray 在大教堂击败 Bloodless 取得 Blood Steal，再回城堡入口抽干血池进入。水道前段刷 Deeseama 获取 Aqua Stream，穿过尖刺水域通往隐藏沙漠；取得 Deep Sinker 后还可返回水下宝箱与秘密巫术实验室路线。",
+    "entry_from": [
+      "城堡入口血池/喷泉：装备 Blood Steal 抽干血池后从底部下落",
+      "水道 stained glass 传送房（Deeseama 水洞后激活，后续可往返）"
+    ],
+    "teleports": [
+      "禁忌地下水道 stained glass 传送房（Aqua Stream 水洞右侧出口）"
+    ],
+    "key_abilities": [
+      "ability-blood-steel",
+      "ability-aqua-stream",
+      "ability-reflector-ray",
+      "ability-deep-sinker"
+    ],
+    "bosses": [
+      "boss-deeseama"
+    ],
+    "important_items": [
+      "Penetrate 技巧",
+      "Detective’s Eye 碎片线索",
+      "Aqua Stream",
+      "HP Max Up",
+      "MP Max Up",
+      "Rose Ring",
+      "Critical Ring",
+      "Speed Belt 任务线索",
+      "水下宝箱（需 Deep Sinker）"
+    ],
+    "related_pages": [
+      "../02-主线流程/12-禁忌地下水道.md",
+      "../02-主线流程/07-狄恩斯赫特大教堂.md",
+      "../02-主线流程/13-隐藏沙漠.md",
+      "../03-关键能力/关键能力与解锁路线.md",
+      "../04-地图与收集/地图宝箱总览.md"
+    ],
+    "source_ids": [
+      "SRC-031",
+      "SRC-032",
+      "SRC-033",
+      "SRC-037"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "无血 Boss 房在大教堂右上；游侠目录章节名把无血放在水道页，容易误读。水道内 Deeseama 是精英怪/碎片来源，不是传统 Boss。"
+  },
+  {
+    "id": "region-bridge-of-evil",
+    "name_zh": "邪恶之桥",
+    "name_en": "Bridge of Evil",
+    "order": 9,
+    "type": "dungeon",
+    "summary": "从幽静花园右侧通往列车的桥梁/车站区域。持 Passplate 开门后与斩月同乘限时列车，穿过车厢击败暴食火车，战后进入地下巫术实验室。",
+    "entry_from": [
+      "幽静花园右侧底部出口",
+      "双龙塔/花园衔接大桥",
+      "列车战后通往地下巫术实验室"
+    ],
+    "teleports": [
+      "列车区域无常规传送房；可由花园/双龙塔传送房往返"
+    ],
+    "key_abilities": [
+      "ability-passplate",
+      "ability-hammer-knuckle"
+    ],
+    "bosses": [
+      "boss-glutton-train"
+    ],
+    "important_items": [
+      "Bullet Capacity Up",
+      "2000G 红箱",
+      "Honebami 日本刀",
+      "HP Max Up",
+      "Hammer Knuckle 碎片",
+      "列车隐藏恶魔 Kunekune 后期线索",
+      "列车隐藏恶魔 Kunekune",
+      "Resist Curses 类碎片线索"
+    ],
+    "related_pages": [
+      "../02-主线流程/10-邪恶之桥.md",
+      "../02-主线流程/08-双龙塔.md",
+      "../02-主线流程/09-里弗人工意识.md",
+      "../05-Boss索引/Boss索引.md",
+      "../13-FAQ卡点/FAQ与卡点排查.md"
+    ],
+    "source_ids": [
+      "SRC-025",
+      "SRC-026",
+      "SRC-027",
+      "SRC-028",
+      "SRC-004",
+      "SRC-006",
+      "SRC-013",
+      "SRC-080",
+      "SRC-081",
+      "SRC-085"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "列车前段有 5 分钟倒计时，只影响抵达 Boss 前的车厢；战后可重新进入补收集。Kunekune 需在座位望窗外等待，建议取得 Standstill 或使用 Invert 后挑战。"
+  },
+  {
+    "id": "region-underground-sorcery-lab",
+    "name_zh": "地下巫术实验室",
+    "name_en": "Underground Sorcery Lab",
+    "order": 10,
+    "type": "dungeon",
+    "summary": "列车战后进入的地下巫术实验室。清理 Bomber Morte、毒蛙与 Dominique 剧情后挑战 Bathin，击败获得 Reflector Ray；战后可拿 HP/MP、骷髅项链、白银力量戒指，并通过传送房返回大教堂。",
+    "entry_from": [
+      "邪恶之桥列车终点战后路线",
+      "列车终点垂直楼梯房间底部左侧门"
+    ],
+    "teleports": [
+      "地下巫术实验室 stained glass 传送房（Bathin 战后右侧出口，可传送至狄恩司赫特大教堂）"
+    ],
+    "key_abilities": [
+      "ability-reflector-ray"
+    ],
+    "bosses": [
+      "boss-bathin"
+    ],
+    "important_items": [
+      "Assassinate 技巧",
+      "Force Blast 技巧",
+      "HP Max Up",
+      "MP Max Up",
+      "Skull Necklace",
+      "Silver Power Ring",
+      "Reflector Ray",
+      "Mimic 宝箱怪"
+    ],
+    "related_pages": [
+      "../02-主线流程/11-地下巫术实验室.md",
+      "../02-主线流程/10-邪恶之桥.md",
+      "../05-Boss索引/Boss索引.md",
+      "../03-关键能力/关键能力与解锁路线.md"
+    ],
+    "source_ids": [
+      "SRC-027",
+      "SRC-029",
+      "SRC-030"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "Nintendo Life 与 GameFAQs 对 Bathin 数值、招式和战后收集一致；实验室传送房通向大教堂，是后续无血路线的关键中转。"
+  },
+  {
+    "id": "region-hidden-desert",
+    "name_zh": "隐藏沙漠",
+    "name_en": "Hidden Desert",
+    "order": 11,
+    "type": "dungeon",
+    "summary": "从禁忌地下水道后段尖刺水路进入的流沙沙漠区域；乘电梯到顶层击败 Alfred，战后电梯下一层取得 Deep Sinker，并可在区域内补 HP/MP、配方、饰品和隐藏宝箱。",
+    "entry_from": [
+      "禁忌地下水道后段尖刺水路（Aqua Stream）",
+      "Alfred 战后可经隐藏沙漠传送房返回禁忌地下水道，再走左下深水路线"
+    ],
+    "teleports": [
+      "隐藏沙漠 stained glass 传送房（具体房间以地图为准）"
+    ],
+    "key_abilities": [
+      "ability-aqua-stream",
+      "ability-reflector-ray",
+      "ability-deep-sinker"
+    ],
+    "bosses": [
+      "boss-alfred"
+    ],
+    "important_items": [
+      "Deep Sinker",
+      "Potent Ammunition/R 配方线索",
+      "Traveler’s Hat",
+      "Weighted Ring",
+      "HP Max Up",
+      "MP Max Up",
+      "Capacity Up"
+    ],
+    "related_pages": [
+      "../02-主线流程/13-隐藏沙漠.md",
+      "../02-主线流程/12-禁忌地下水道.md",
+      "../05-Boss索引/Boss索引.md",
+      "../03-关键能力/关键能力与解锁路线.md"
+    ],
+    "source_ids": [
+      "SRC-031",
+      "SRC-038",
+      "SRC-039",
+      "SRC-040",
+      "SRC-041",
+      "SRC-046",
+      "SRC-047"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "早期 regions.order=11 为地图/区域骨架编号；实际主线阶段为水道后进入沙漠，Alfred 战后返回水道左下再进入秘密巫术实验室。"
+  },
+  {
+    "id": "region-secret-sorcery-lab",
+    "name_zh": "秘密巫术实验室",
+    "name_en": "Secret Sorcery Lab",
+    "order": 12,
+    "type": "dungeon",
+    "summary": "由禁忌地下水道左下深水路线经 Deep Sinker 与 Reflector Ray 穿过狭缝进入；含断头台、尖刺墙和 Dominique/Alfred 剧情，Boss 为 Doppelganger，击败后获得 Shadow Tracer，战后通往地狱炎窟。",
+    "entry_from": [
+      "禁忌地下水道左下深水路线（Deep Sinker + Reflector Ray 穿过狭缝）"
+    ],
+    "teleports": [
+      "秘密巫术实验室左上 stained glass 传送房"
+    ],
+    "key_abilities": [
+      "ability-deep-sinker",
+      "ability-reflector-ray",
+      "ability-shadow-tracer"
+    ],
+    "bosses": [
+      "boss-doppelganger"
+    ],
+    "important_items": [
+      "Shadow Tracer",
+      "Spiked Breastplate",
+      "Cutpurse’s Ring",
+      "Mahogany/Crystal/Silk 等材料",
+      "Lamashtu/Dark Elemental 碎片线索"
+    ],
+    "related_pages": [
+      "../02-主线流程/14-秘密巫术实验室.md",
+      "../02-主线流程/12-禁忌地下水道.md",
+      "../02-主线流程/15-地狱炎窟.md",
+      "../05-Boss索引/Boss索引.md",
+      "../03-关键能力/关键能力与解锁路线.md"
+    ],
+    "source_ids": [
+      "SRC-010",
+      "SRC-031",
+      "SRC-042",
+      "SRC-043",
+      "SRC-044",
+      "SRC-045"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "秘密实验室不是从隐藏沙漠 Boss 房直接进入；Alfred 战后先取得 Deep Sinker，再返回禁忌地下水道左下深水路线。"
+  },
+  {
+    "id": "region-hellfire-cavern",
+    "name_zh": "地狱炎窟（灼岩炎窟）",
+    "name_en": "Inferno Cave",
+    "order": 13,
+    "type": "dungeon",
+    "summary": "从秘密巫术实验室下方/右侧出口进入的熔岩洞窟；经熔岩平台、存档房、书架与传送房到达 Orobas Boss 房。击败 Orobas 后取得 Invert，可倒置重力并回收洞内及旧区域的倒置收集，随后经禁忌地下水道返回双龙塔、城堡入口与东方实验室。",
+    "entry_from": [
+      "秘密巫术实验室战后右侧/下方出口（经实验室猫恶魔与 Macaron 房间路线）"
+    ],
+    "teleports": [
+      "地狱炎窟 stained glass 传送房（Boss 房附近）",
+      "Boss 前存档房（传送房与 Boss 房之间路线）"
+    ],
+    "key_abilities": [
+      "ability-reflector-ray",
+      "ability-invert"
+    ],
+    "bosses": [
+      "boss-orobas"
+    ],
+    "important_items": [
+      "Invert 反转碎片",
+      "Silk/Bixbite 材料蓝箱",
+      "Risk Ring",
+      "Lethality Ring",
+      "Ultimate Ammunition/R",
+      "Flame Scarf",
+      "Curry Powder/Bixbite",
+      "Lohengrin",
+      "Silk/Diamond",
+      "Egg Soufflé",
+      "K/IC/1783 书架文本"
+    ],
+    "related_pages": [
+      "../02-主线流程/15-地狱炎窟.md",
+      "../02-主线流程/14-秘密巫术实验室.md",
+      "../02-主线流程/12-禁忌地下水道.md",
+      "../02-主线流程/08-双龙塔.md",
+      "../02-主线流程/05-城堡入口.md",
+      "../05-Boss索引/Boss索引.md",
+      "../03-关键能力/关键能力与解锁路线.md"
+    ],
+    "source_ids": [
+      "SRC-043",
+      "SRC-048",
+      "SRC-049",
+      "SRC-050",
+      "SRC-051",
+      "SRC-052"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "英文正式区域名多作 Inferno Cave；早期中文攻略/目录有“地狱炎窟”“灼岩炎窟”等译法。Invert 是 Orobas 战后能力，不是进入本区前的前置。",
+    "aliases": [
+      "Hellfire Cavern",
+      "灼岩炎窟",
+      "地狱炎窟"
+    ]
+  },
+  {
+    "id": "region-hall-of-termination",
+    "name_zh": "终焉之间",
+    "name_en": "Hall of Termination",
+    "order": 15,
+    "type": "final_prep",
+    "summary": "终局剧情房间。早期可由里弗人工意识上层/反射器射线路线进入，但未取得斩月刀时击杀吉贝尔会进入早期坏结局；真结局路线需在东方实验室击败斩月二战、取得斩月刀后返回，削弱吉贝尔至红月出现并斩击红月，随后回幽静花园开启第二红月传送门。",
+    "entry_from": [
+      "早期路线：取得 Reflector Ray 后，经里弗人工意识上层/反射镜路线进入终焉之间；具体房间与 Abyssal Guardian 衔接以游戏内地图为准。",
+      "真结局路线：东方实验室斩月二战后取得 Zangetsuto，经传送房返回终焉之间。",
+      "红月后续：吉贝尔战斩月后，回幽静花园上层红月房进入巨兽之巢。"
+    ],
+    "teleports": [
+      {
+        "name_zh": "终焉之间 stained glass 传送房",
+        "name_en": "Hall of Termination Stained Glass Portal Room",
+        "location": "Boss 房路线中段的存档/传送竖房，具体房间以游戏内地图为准",
+        "status": "partial"
+      },
+      {
+        "name_zh": "终焉之间存档房",
+        "name_en": "Hall of Termination Save Room",
+        "location": "Boss 房门前左下出口附近",
+        "status": "partial"
+      }
+    ],
+    "key_abilities": [
+      "ability-zangetsuto",
+      "ability-invert",
+      "ability-reflector-ray"
+    ],
+    "bosses": [
+      "boss-gebel"
+    ],
+    "important_items": [
+      "Zangetsuto 斩月刀（前置关键武器）",
+      "Blutgang",
+      "Gram",
+      "Celeste's Key（名称待核）",
+      "Gauge Glasses",
+      "Hair Apparent XI",
+      "Legendary Equipment/R",
+      "Fine Equipment/R",
+      "Capacity Up",
+      "HP Max Up",
+      "MP Max Up",
+      "8-bit Nightmare 隐藏区域入口",
+      "Millionaire's Bane 隐藏 Boss 门"
+    ],
+    "related_pages": [
+      "../02-主线流程/17-终焉之间.md",
+      "../02-主线流程/01-主线流程总览.md",
+      "../02-主线流程/06-幽静花园.md",
+      "../05-Boss索引/Boss索引.md",
+      "../13-FAQ卡点/FAQ与卡点排查.md"
+    ],
+    "source_ids": [
+      "SRC-055",
+      "SRC-058",
+      "SRC-059",
+      "SRC-060",
+      "SRC-061",
+      "SRC-062",
+      "SRC-063",
+      "SRC-078",
+      "SRC-082",
+      "SRC-083"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "v1.1 已补吉贝尔、红月、结局分支与区域收集；v1.4 补 8bit 隐藏区域、Millionaire’s Bane 门和通关后扫尾线索。房间坐标与隐藏 Boss 机制仍需实机复核。",
+    "aliases": [
+      "终焉之间",
+      "Hall of Termination"
+    ]
+  },
+  {
+    "id": "region-den-of-behemoths",
+    "name_zh": "巨兽之巢",
+    "name_en": "Den of Behemoths",
+    "order": 16,
+    "type": "late_dungeon",
+    "summary": "幽静花园第二红月漩涡后的后期巨兽区域；包含 Harrier 忍者赛跑、Accelerator Shard、大型怪物房间、存档房与 Valefar Boss 战，战后衔接冰墓。",
+    "entry_from": [
+      "终焉之间斩红月后返回幽静花园，完成花园第二红月事件，进入黑色漩涡（SRC-058/066）",
+      "Nintendo Life 路线：花园传送房出口向左上找马车夫越过缺口，爬上天花板出口，经左侧红月走廊斩月后进入漩涡（SRC-066）"
+    ],
+    "teleports": [
+      {
+        "name_zh": "巨兽之巢存档房",
+        "name_en": "Den of Behemoths Save Room",
+        "location": "大楼梯右侧出口附近；Nintendo Life 路线在进入 Valefar 前到达",
+        "status": "partial"
+      }
+    ],
+    "key_abilities": [
+      "ability-zangetsuto",
+      "ability-invert",
+      "ability-aegis-plate",
+      "ability-reflector-ray",
+      "ability-accelerator"
+    ],
+    "bosses": [
+      "boss-valefar"
+    ],
+    "important_items": [
+      "Accelerator Shard 加速水晶（Harrier 赛跑奖励）",
+      "Gold Bullet 金色子弹碎片（Valefar 掉落线索）",
+      "Gambler’s Ring",
+      "Millionaire’s Key",
+      "Capacity Up",
+      "Valkyrie Tiara",
+      "HP/MP Max Up",
+      "Cashmere Equipment/R",
+      "Accelerator Shard 加速水晶",
+      "Aegis Plate 神盾胸甲",
+      "Valefar 战利品",
+      "Gold Bullet",
+      "Millionaire’s Key 百万富翁钥匙（译名待核）"
+    ],
+    "related_pages": [
+      "../02-主线流程/18-巨兽之巢.md",
+      "../05-Boss索引/Boss索引.md",
+      "../03-关键能力/关键能力与解锁路线.md",
+      "../04-地图与收集/地图宝箱总览.md",
+      "../13-FAQ卡点/FAQ与卡点排查.md"
+    ],
+    "source_ids": [
+      "SRC-004",
+      "SRC-006",
+      "SRC-009",
+      "SRC-010",
+      "SRC-013",
+      "SRC-049",
+      "SRC-058",
+      "SRC-064",
+      "SRC-065",
+      "SRC-066",
+      "SRC-067",
+      "SRC-068",
+      "SRC-082"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "v1.2 已补 Harrier 赛跑与 Valefar；v1.4 补 GameFAQs 摘要中的 Millionaire’s Key 隐藏钥匙路线，具体房间和中文正式名待核。",
+    "aliases": [
+      "巨兽巢穴",
+      "Den of Behemoths"
+    ]
+  },
+  {
+    "id": "region-glacial-tomb",
+    "name_zh": "冰墓/永久冰棺",
+    "name_en": "Glacial Tomb",
+    "order": 17,
+    "type": "final_area",
+    "summary": "巨兽之巢战后进入的终局冰原区域。前段收集水晶铠甲、负重戒指、战马钥匙与 Fragarach；击败 Gremory 取得 Dimension Shift，穿过封闭通道后在最终存档房挑战 Dominique，随后无缝进入 Bael 最终战。",
+    "entry_from": [
+      "巨兽之巢 Valefar 战后向左/右下路线继续推进，进入冰墓方向（SRC-069/070）",
+      "Nintendo Life 路线：冰墓前段经书架、stained glass 传送房、竖井与存档房，先到 Gremory Boss 房（SRC-069）"
+    ],
+    "teleports": [
+      {
+        "name_zh": "冰墓 stained glass 传送房",
+        "name_en": "Glacial Tomb Portal Room",
+        "location": "冰墓前段竖井/书架附近；可返回阿文特村补给",
+        "status": "partial"
+      },
+      {
+        "name_zh": "Gremory 战前存档房",
+        "name_en": "Gremory Save Room",
+        "location": "Gremory Boss 房附近；GameFAQs 路线在进入 Boss 门前记录存档点",
+        "status": "partial"
+      },
+      {
+        "name_zh": "终局 Boss 前存档房",
+        "name_en": "Final Save Room",
+        "location": "Dimension Shift 通道后、Dominique/Bael Boss 门右侧/右下附近",
+        "status": "partial"
+      }
+    ],
+    "key_abilities": [
+      "ability-dimension-shift",
+      "ability-reflector-ray",
+      "ability-invert",
+      "ability-double-jump",
+      "ability-accelerator"
+    ],
+    "bosses": [
+      "boss-gremory",
+      "boss-dominique",
+      "boss-bael",
+      "boss-od"
+    ],
+    "important_items": [
+      "Crescent Stroke 新月斩技巧（书架，译名待核）",
+      "Crystal Armor 水晶铠甲",
+      "Weighted Ring 负重戒指",
+      "Warhorse’s Key 战马钥匙",
+      "Fragarach 弗拉加拉赫（译名待核）",
+      "MP Max Up / Capacity Up",
+      "Dimension Shift 次元转移碎片",
+      "终局连战补给与通关存档",
+      "OD 隐藏 Boss 战房间"
+    ],
+    "related_pages": [
+      "../02-主线流程/19-冰墓与终局.md",
+      "../02-主线流程/18-巨兽之巢.md",
+      "../05-Boss索引/Boss索引.md",
+      "../03-关键能力/关键能力与解锁路线.md",
+      "../04-地图与收集/地图宝箱总览.md",
+      "../13-FAQ卡点/FAQ与卡点排查.md"
+    ],
+    "source_ids": [
+      "SRC-004",
+      "SRC-006",
+      "SRC-008",
+      "SRC-010",
+      "SRC-013",
+      "SRC-069",
+      "SRC-070",
+      "SRC-071",
+      "SRC-072",
+      "SRC-073",
+      "SRC-074",
+      "SRC-075",
+      "SRC-076",
+      "SRC-077",
+      "SRC-082"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "v1.3 已补冰墓前段与终局连战；v1.4 明确 OD 战斗触发于冰墓传送房左侧房间，OD 平时位于里弗人工意识图书馆。"
+  },
+  {
+    "id": "region-oriental-sorcery-lab",
+    "name_zh": "东方实验室（东方巫术实验室）",
+    "name_en": "Oriental Sorcery Lab",
+    "aliases": [
+      "Oriental Sorcery Lab",
+      "东方巫术实验室",
+      "东方实验室"
+    ],
+    "order": 14,
+    "type": "dungeon",
+    "summary": "取得 Invert 后，先回双龙塔拿 Aegis Plate，再经城堡入口铁处女/尖刺走廊进入；区域内穿过红色传送门与忍者长廊，第二次击败斩月并取得斩月刀，为终焉之间红月分支做准备。",
+    "entry_from": [
+      "地狱炎窟战后经禁忌地下水道返回双龙塔，在右塔/Valac 房间深处使用 Invert 取得 Aegis Plate。",
+      "返回城堡入口首个大型竖向房间，使用 Invert 上到高处，用 Craftwork 移动铁处女，装备 Aegis Plate 通过尖刺走廊。",
+      "穿过入口上层倒置/尖刺路段后取得 Crow Hat 线索，从区域东侧或东北侧门进入东方实验室；具体门向以游戏内地图为准。"
+    ],
+    "teleports": [
+      {
+        "name_zh": "东方实验室 stained glass 传送房",
+        "name_en": "Stained Glass Portal Room",
+        "location": "区域中段传送门大厅附近，具体房间以游戏内地图为准",
+        "status": "partial"
+      },
+      {
+        "name_zh": "斩月二战前存档房",
+        "name_en": "Save Room before Zangetsu",
+        "location": "斩月 Boss 房门外/附近",
+        "status": "partial"
+      }
+    ],
+    "key_abilities": [
+      "ability-invert",
+      "ability-aegis-plate",
+      "ability-craftwork",
+      "ability-reflector-ray",
+      "ability-carpenters-key",
+      "ability-zangetsuto"
+    ],
+    "bosses": [
+      "boss-zangetsu-2",
+      "boss-master-carpenter"
+    ],
+    "important_items": [
+      "Aegis Plate",
+      "Crow Hat（城堡入口衔接路线）",
+      "Kitsune Mask",
+      "Ramen/R",
+      "Crimsonite Equipment/R",
+      "Ofuda Talisman",
+      "Manju",
+      "MP Max Up",
+      "Carpenter's Key",
+      "Zangetsuto"
+    ],
+    "related_pages": [
+      "../02-主线流程/16-东方实验室.md",
+      "../02-主线流程/08-双龙塔.md",
+      "../02-主线流程/05-城堡入口.md",
+      "../03-关键能力/关键能力与解锁路线.md",
+      "../05-Boss索引/Boss索引.md",
+      "../07-武器装备/武器装备总览.md",
+      "../09-支线任务/支线任务总览.md",
+      "../13-FAQ卡点/FAQ与卡点排查.md"
+    ],
+    "source_ids": [
+      "SRC-049",
+      "SRC-051",
+      "SRC-052",
+      "SRC-053",
+      "SRC-054",
+      "SRC-055",
+      "SRC-056",
+      "SRC-058"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "v1.0 已补入口衔接、红色传送门、主要宝箱/隐藏房、斩月二战与斩月刀；房间坐标、中文正式名、传送门配对和随机材料池仍需地图/实机复核。"
+  }
+]

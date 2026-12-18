@@ -30,7 +30,7 @@ module.exports = pages => {
       ['雷电头环','Thunder Circlet','头环 ×1、绿宝石 ×1','Circlet ×1 + Emerald ×1','DEF +5、INT +3、MND +1、雷抗 +10','DEF +5, INT +3, MND +1, Thunder +10']
     ]]
   )
-  pages.push(['weapons','武器配方','Weapon recipes',[
+  pages.push(['weapons','武器图鉴','Weapon archive',[
     ['初期直剑','Early swords','交给村庄的约翰内斯炼成，无需配方书。米涅瓦号的 006 同时掉铁和青铜。到城堡入口后，012 还会直接掉长剑（8%）。','Craft these with Johannes in Arvantville without a recipe book. Hunt 006 aboard the galleon for both Iron and Bronze. At the Entrance, 012 can drop a finished Long Sword (8%).',[
       ['短剑','Short Sword','青铜 ×2','Bronze ×2','ATK 12','ATK 12'],
       ['长剑','Long Sword','铁 ×3、青铜 ×2','Iron ×3 + Bronze ×2','ATK 18','ATK 18']

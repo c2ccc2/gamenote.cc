@@ -1,0 +1,2251 @@
+[
+  {
+    "recipe_id": "food-rice-ball",
+    "dish_name": "饭团",
+    "name_en": "Rice Ball",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 37",
+    "recovery_alt": "HP 30（SRC-119）",
+    "first_bonus": "最大 HP +10、CON +2",
+    "ingredients": [
+      "米 x1",
+      "岩盐 x1"
+    ],
+    "unlock_condition": "烹饪制作；部分食谱/食材需随进度解锁，具体食谱书位置待核",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "150G",
+    "notes": "StrategyWiki 与 GameFAQs 恢复量口径不同，保留冲突。",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-116",
+      "SRC-119",
+      "SRC-106",
+      "SRC-129"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "15G"
+  },
+  {
+    "recipe_id": "food-uni-rice-bowl",
+    "dish_name": "海胆盖饭",
+    "name_en": "Uni Rice Bowl",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 300",
+    "recovery_alt": "HP 375（SRC-119）",
+    "first_bonus": "最大 HP +30、INT +2",
+    "ingredients": [
+      "米 x3",
+      "海胆 x2",
+      "酱油 x1"
+    ],
+    "unlock_condition": "烹饪制作；部分食谱/食材需随进度解锁，具体食谱书位置待核",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "1,200G",
+    "notes": "恢复量来源冲突。",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-116",
+      "SRC-119",
+      "SRC-106",
+      "SRC-129"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "120G"
+  },
+  {
+    "recipe_id": "food-apple-risotto",
+    "dish_name": "苹果烩饭",
+    "name_en": "Apple Risotto",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 295",
+    "recovery_alt": "HP 320（SRC-119）",
+    "first_bonus": "最大 HP +40",
+    "ingredients": [
+      "苹果 x3",
+      "米 x3",
+      "岩盐 x1",
+      "黑胡椒 x1"
+    ],
+    "unlock_condition": "烹饪制作；部分食谱/食材需随进度解锁，具体食谱书位置待核",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "1,180G",
+    "notes": "恢复量来源冲突。",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-116",
+      "SRC-119",
+      "SRC-106",
+      "SRC-129"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "118G"
+  },
+  {
+    "recipe_id": "food-egg-on-rice",
+    "dish_name": "鸡蛋盖饭",
+    "name_en": "Egg on Rice",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 95",
+    "recovery_alt": "",
+    "first_bonus": "最大 HP +20、MND +1",
+    "ingredients": [
+      "鸡蛋 x1",
+      "米 x1",
+      "酱油 x1"
+    ],
+    "unlock_condition": "烹饪制作；部分食谱/食材需随进度解锁，具体食谱书位置待核",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "380G",
+    "notes": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-106",
+      "SRC-129"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "38G"
+  },
+  {
+    "recipe_id": "food-omurice",
+    "dish_name": "蛋包饭",
+    "name_en": "Omurice",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 195",
+    "recovery_alt": "",
+    "first_bonus": "最大 HP +20、INT +1、MND +2",
+    "ingredients": [
+      "鸡蛋 x2",
+      "米 x1",
+      "番茄 x1",
+      "清汤 x1"
+    ],
+    "unlock_condition": "烹饪制作；部分食谱/食材需随进度解锁，具体食谱书位置待核",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "780G",
+    "notes": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-106",
+      "SRC-129"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "78G"
+  },
+  {
+    "recipe_id": "food-chicken-casserole",
+    "dish_name": "鸡肉焗饭",
+    "name_en": "Chicken Casserole",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 195",
+    "recovery_alt": "HP 170（SRC-119）",
+    "first_bonus": "最大 HP +15、STR +1、MND +1",
+    "ingredients": [
+      "白酱 x1",
+      "G-Bone 牛排 x1",
+      "米 x1",
+      "奶酪 x1"
+    ],
+    "unlock_condition": "烹饪制作；部分食谱/食材需随进度解锁，具体食谱书位置待核",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "780G",
+    "notes": "G-Bone 牛排为英文素材名，中文正式名待核。",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-116",
+      "SRC-119",
+      "SRC-106",
+      "SRC-129"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "78G"
+  },
+  {
+    "recipe_id": "food-curry-rice",
+    "dish_name": "咖喱饭",
+    "name_en": "Curry & Rice",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 150",
+    "recovery_alt": "HP 200（SRC-119）",
+    "first_bonus": "最大 HP +40",
+    "ingredients": [
+      "咖喱酱 x1",
+      "米 x1"
+    ],
+    "unlock_condition": "Curry Dish/R 咖喱料理食谱；制作一次后部分成品会进入 Dominique 商店（SRC-106/SRC-126）",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "600G",
+    "notes": "恢复量来源冲突。",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-116",
+      "SRC-119",
+      "SRC-106",
+      "SRC-129",
+      "SRC-125"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "60G",
+    "recipe_book": "Curry Dish/R 咖喱料理食谱"
+  },
+  {
+    "recipe_id": "food-beef-curry",
+    "dish_name": "牛肉咖喱",
+    "name_en": "Beef Curry",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 975",
+    "recovery_alt": "HP 337（SRC-119）",
+    "first_bonus": "最大 HP +50、STR +8",
+    "ingredients": [
+      "咖喱酱 x1",
+      "米 x1",
+      "飞牛牛肉 x2"
+    ],
+    "unlock_condition": "Curry Dish/R 咖喱料理食谱；制作一次后部分成品会进入 Dominique 商店（SRC-106/SRC-126）",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "3,900G",
+    "notes": "两来源差异极大，需实机确认恢复量/版本口径。",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-116",
+      "SRC-119",
+      "SRC-106",
+      "SRC-129",
+      "SRC-125"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "390G",
+    "recipe_book": "Curry Dish/R 咖喱料理食谱"
+  },
+  {
+    "recipe_id": "food-pork-curry",
+    "dish_name": "猪肉咖喱",
+    "name_en": "Pork Curry",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 225",
+    "recovery_alt": "HP 237（SRC-119）",
+    "first_bonus": "最大 HP +50、CON +8",
+    "ingredients": [
+      "咖喱酱 x1",
+      "米 x1",
+      "羽猪肉 x1"
+    ],
+    "unlock_condition": "Curry Dish/R 咖喱料理食谱；制作一次后部分成品会进入 Dominique 商店（SRC-106/SRC-126）",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "900G",
+    "notes": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-116",
+      "SRC-119",
+      "SRC-106",
+      "SRC-129",
+      "SRC-125"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "90G",
+    "recipe_book": "Curry Dish/R 咖喱料理食谱"
+  },
+  {
+    "recipe_id": "food-chicken-curry",
+    "dish_name": "鸡肉咖喱",
+    "name_en": "Chicken Curry",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 275",
+    "recovery_alt": "HP 287（SRC-119）",
+    "first_bonus": "最大 HP +50、MND +8",
+    "ingredients": [
+      "咖喱酱 x1",
+      "米 x1",
+      "G-Bone 牛排 x3"
+    ],
+    "unlock_condition": "Curry Dish/R 咖喱料理食谱；制作一次后部分成品会进入 Dominique 商店（SRC-106/SRC-126）",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "1,100G",
+    "notes": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-116",
+      "SRC-119",
+      "SRC-106",
+      "SRC-129",
+      "SRC-125"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "110G",
+    "recipe_book": "Curry Dish/R 咖喱料理食谱"
+  },
+  {
+    "recipe_id": "food-seafood-curry",
+    "dish_name": "海鲜咖喱",
+    "name_en": "Seafood Curry",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 362",
+    "recovery_alt": "HP 337（SRC-119）",
+    "first_bonus": "最大 HP +50、INT +8",
+    "ingredients": [
+      "咖喱酱 x1",
+      "米 x1",
+      "弗内乌斯鱼片 x1"
+    ],
+    "unlock_condition": "烹饪制作；部分食谱/食材需随进度解锁，具体食谱书位置待核",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "待核",
+    "notes": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-116",
+      "SRC-119"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "待核"
+  },
+  {
+    "recipe_id": "food-macaroni-gratin",
+    "dish_name": "通心粉焗烤",
+    "name_en": "Macaroni Gratin",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 220",
+    "recovery_alt": "",
+    "first_bonus": "最大 MP +15",
+    "ingredients": [
+      "白酱 x1",
+      "莫科韭葱 x1",
+      "意面 x2",
+      "奶酪 x1"
+    ],
+    "unlock_condition": "Pasta/R 意面食谱；制作一次后部分成品会进入 Dominique 商店（SRC-106/SRC-126）",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "880G",
+    "notes": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-106",
+      "SRC-129",
+      "SRC-125"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "88G",
+    "recipe_book": "Pasta/R 意面食谱"
+  },
+  {
+    "recipe_id": "food-classic-spaghetti",
+    "dish_name": "经典意面",
+    "name_en": "Classic Spaghetti",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 295",
+    "recovery_alt": "HP 195（SRC-119）",
+    "first_bonus": "最大 MP +10",
+    "ingredients": [
+      "番茄 x1",
+      "意面 x1",
+      "莫科韭葱 x1",
+      "清汤 x1"
+    ],
+    "unlock_condition": "Pasta/R 意面食谱；制作一次后部分成品会进入 Dominique 商店（SRC-106/SRC-126）",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "1,180G",
+    "notes": "恢复量来源冲突。",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-116",
+      "SRC-119",
+      "SRC-106",
+      "SRC-129",
+      "SRC-125"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "118G",
+    "recipe_book": "Pasta/R 意面食谱"
+  },
+  {
+    "recipe_id": "food-pasta-carbonara",
+    "dish_name": "奶油培根意面",
+    "name_en": "Pasta Carbonara",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 245",
+    "recovery_alt": "",
+    "first_bonus": "最大 MP +20",
+    "ingredients": [
+      "意面 x1",
+      "浓奶油 x1",
+      "龙蛋 x1",
+      "岩盐 x1"
+    ],
+    "unlock_condition": "Pasta/R 意面食谱；制作一次后部分成品会进入 Dominique 商店（SRC-106/SRC-126）",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "980G",
+    "notes": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-106",
+      "SRC-129",
+      "SRC-125"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "98G",
+    "recipe_book": "Pasta/R 意面食谱"
+  },
+  {
+    "recipe_id": "food-pasta-vongole",
+    "dish_name": "蛤蜊意面",
+    "name_en": "Pasta Vongole",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 320",
+    "recovery_alt": "HP 295（SRC-119）",
+    "first_bonus": "最大 MP +20、INT +1、经验获取 +2.00%",
+    "ingredients": [
+      "意面 x4",
+      "蛤蜊酱 x1",
+      "妖精叶 x3"
+    ],
+    "unlock_condition": "Pasta/R 意面食谱；制作一次后部分成品会进入 Dominique 商店（SRC-106/SRC-126）",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "1,280G",
+    "notes": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-116",
+      "SRC-119",
+      "SRC-106",
+      "SRC-129",
+      "SRC-125"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "128G",
+    "recipe_book": "Pasta/R 意面食谱"
+  },
+  {
+    "recipe_id": "food-sea-urchin-pasta",
+    "dish_name": "海胆意面",
+    "name_en": "Sea Urchin Pasta",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 370",
+    "recovery_alt": "",
+    "first_bonus": "最大 MP +15、INT +2",
+    "ingredients": [
+      "意面 x3",
+      "海胆 x2",
+      "白酱 x1",
+      "鸡蛋 x1"
+    ],
+    "unlock_condition": "Pasta/R 意面食谱；制作一次后部分成品会进入 Dominique 商店（SRC-106/SRC-126）",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "1,480G",
+    "notes": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-106",
+      "SRC-129",
+      "SRC-125"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "148G",
+    "recipe_book": "Pasta/R 意面食谱"
+  },
+  {
+    "recipe_id": "food-berry-spaghetti",
+    "dish_name": "浆果意面",
+    "name_en": "Berry Spaghetti",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 545",
+    "recovery_alt": "",
+    "first_bonus": "最大 MP +15、LCK +1",
+    "ingredients": [
+      "意面 x3",
+      "草莓 x2",
+      "浓奶油 x4"
+    ],
+    "unlock_condition": "烹饪制作；部分食谱/食材需随进度解锁，具体食谱书位置待核",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "2,180G",
+    "notes": "甜点意面。",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-106",
+      "SRC-129"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "218G"
+  },
+  {
+    "recipe_id": "food-shiruko-spaghetti",
+    "dish_name": "红豆汁意面",
+    "name_en": "Shiruko Spaghetti",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 525",
+    "recovery_alt": "",
+    "first_bonus": "最大 MP +15、LCK +1",
+    "ingredients": [
+      "意面 x3",
+      "红豆沙 x2",
+      "浓奶油 x4"
+    ],
+    "unlock_condition": "烹饪制作；部分食谱/食材需随进度解锁，具体食谱书位置待核",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "2,100G",
+    "notes": "日文甜品风味，中文正式名待核。",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-106",
+      "SRC-129"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "210G"
+  },
+  {
+    "recipe_id": "food-salt-ramen",
+    "dish_name": "盐味拉面",
+    "name_en": "Salt Ramen",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 420",
+    "recovery_alt": "HP 245（SRC-119）",
+    "first_bonus": "最大 MP +20、INT +2、MND +2",
+    "ingredients": [
+      "中式面条 x1",
+      "盐汤 x1",
+      "龙蛋 x1",
+      "落叶 x1"
+    ],
+    "unlock_condition": "Ramen/R 拉面食谱；制作一次后部分成品会进入 Dominique 商店（SRC-106/SRC-126）",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "1,680G",
+    "notes": "恢复量来源冲突。",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-116",
+      "SRC-119",
+      "SRC-106",
+      "SRC-129",
+      "SRC-125"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "168G",
+    "recipe_book": "Ramen/R 拉面食谱"
+  },
+  {
+    "recipe_id": "food-soy-ramen",
+    "dish_name": "酱油拉面",
+    "name_en": "Soy Ramen",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 295",
+    "recovery_alt": "",
+    "first_bonus": "最大 MP +20、CON +4、MND +4",
+    "ingredients": [
+      "中式面条 x1",
+      "酱油汤 x1",
+      "羽猪肉 x2",
+      "落叶 x1"
+    ],
+    "unlock_condition": "Ramen/R 拉面食谱；制作一次后部分成品会进入 Dominique 商店（SRC-106/SRC-126）",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "待核",
+    "notes": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-125"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "待核",
+    "recipe_book": "Ramen/R 拉面食谱"
+  },
+  {
+    "recipe_id": "food-tonkotsu-ramen",
+    "dish_name": "豚骨拉面",
+    "name_en": "Tonkotsu Ramen",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 250",
+    "recovery_alt": "",
+    "first_bonus": "最大 MP +20、CON +5、经验获取 +3.00%",
+    "ingredients": [
+      "中式面条 x1",
+      "豚骨汤 x1",
+      "羽猪肉 x1",
+      "莫科韭葱 x1"
+    ],
+    "unlock_condition": "Ramen/R 拉面食谱；制作一次后部分成品会进入 Dominique 商店（SRC-106/SRC-126）",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "待核",
+    "notes": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-125"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "待核",
+    "recipe_book": "Ramen/R 拉面食谱"
+  },
+  {
+    "recipe_id": "food-miso-ramen",
+    "dish_name": "味噌拉面",
+    "name_en": "Miso Ramen",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 295",
+    "recovery_alt": "",
+    "first_bonus": "最大 MP +20、STR +3、MND +3、经验获取 +3.00%",
+    "ingredients": [
+      "中式面条 x1",
+      "味噌汤 x1",
+      "黄油 x2",
+      "玉米 x5"
+    ],
+    "unlock_condition": "Ramen/R 拉面食谱；制作一次后部分成品会进入 Dominique 商店（SRC-106/SRC-126）",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "待核",
+    "notes": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-125"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "待核",
+    "recipe_book": "Ramen/R 拉面食谱"
+  },
+  {
+    "recipe_id": "food-corn-chowder",
+    "dish_name": "玉米浓汤",
+    "name_en": "Corn Chowder",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 112",
+    "recovery_alt": "HP 80（SRC-119）",
+    "first_bonus": "CON +1",
+    "ingredients": [
+      "玉米 x1",
+      "牛奶 x1",
+      "面包 x1",
+      "土豆 x1"
+    ],
+    "unlock_condition": "烹饪制作；部分食谱/食材需随进度解锁，具体食谱书位置待核",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "待核",
+    "notes": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-116",
+      "SRC-119"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "待核"
+  },
+  {
+    "recipe_id": "food-steak",
+    "dish_name": "牛排",
+    "name_en": "Steak",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 570",
+    "recovery_alt": "HP 495（SRC-119）",
+    "first_bonus": "STR +5",
+    "ingredients": [
+      "兽牛肉 x2",
+      "岩盐 x1",
+      "黑胡椒 x1",
+      "黄油 x1"
+    ],
+    "unlock_condition": "烹饪制作；部分食谱/食材需随进度解锁，具体食谱书位置待核",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "待核",
+    "notes": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-116",
+      "SRC-119"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "待核"
+  },
+  {
+    "recipe_id": "food-exquisite-steak",
+    "dish_name": "极品牛排",
+    "name_en": "Exquisite Steak",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 870",
+    "recovery_alt": "HP 700（SRC-119）",
+    "first_bonus": "STR +10",
+    "ingredients": [
+      "飞牛牛肉 x2",
+      "岩盐 x1",
+      "黑胡椒 x1",
+      "黄油 x1"
+    ],
+    "unlock_condition": "Supreme/Ultimate Dish/R 高阶料理食谱（具体对应待核）；制作一次后部分成品会进入 Dominique 商店（SRC-106/SRC-126）",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "待核",
+    "notes": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-116",
+      "SRC-119",
+      "SRC-125"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "待核",
+    "recipe_book": "Supreme/Ultimate Dish/R 高阶料理食谱（具体对应待核）"
+  },
+  {
+    "recipe_id": "food-sukiyaki",
+    "dish_name": "寿喜烧",
+    "name_en": "Sukiyaki",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 420",
+    "recovery_alt": "HP 375（SRC-119）",
+    "first_bonus": "STR +1、MND +3",
+    "ingredients": [
+      "G-Bone 牛排 x4",
+      "莫科韭葱 x4",
+      "酱油 x2",
+      "糖 x2"
+    ],
+    "unlock_condition": "Supreme/Ultimate Dish/R 高阶料理食谱（具体对应待核）；制作一次后部分成品会进入 Dominique 商店（SRC-106/SRC-126）",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "待核",
+    "notes": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-116",
+      "SRC-119",
+      "SRC-125"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "待核",
+    "recipe_book": "Supreme/Ultimate Dish/R 高阶料理食谱（具体对应待核）"
+  },
+  {
+    "recipe_id": "food-chicken-saute",
+    "dish_name": "香煎鸡肉",
+    "name_en": "Chicken Sauté",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 200",
+    "recovery_alt": "",
+    "first_bonus": "STR +2、MND +2、经验获取 +1.00%",
+    "ingredients": [
+      "G-Bone 牛排 x2",
+      "岩盐 x1",
+      "黑胡椒 x2",
+      "黄油 x2"
+    ],
+    "unlock_condition": "烹饪制作；部分食谱/食材需随进度解锁，具体食谱书位置待核",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "待核",
+    "notes": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "待核"
+  },
+  {
+    "recipe_id": "food-garlic-chicken",
+    "dish_name": "蒜香鸡肉",
+    "name_en": "Garlic Chicken",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 200",
+    "recovery_alt": "",
+    "first_bonus": "STR +2、MND +2",
+    "ingredients": [
+      "G-Bone 牛排 x2",
+      "大蒜 x2",
+      "岩盐 x2",
+      "黑胡椒 x2"
+    ],
+    "unlock_condition": "烹饪制作；部分食谱/食材需随进度解锁，具体食谱书位置待核",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "待核",
+    "notes": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "待核"
+  },
+  {
+    "recipe_id": "food-pork-cutlet",
+    "dish_name": "炸猪排",
+    "name_en": "Pork Cutlet",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 270",
+    "recovery_alt": "HP 300（SRC-119）",
+    "first_bonus": "STR +1、CON +4",
+    "ingredients": [
+      "羽猪肉 x2",
+      "鸡蛋 x2",
+      "面粉 x1",
+      "莫科油 x1"
+    ],
+    "unlock_condition": "烹饪制作；部分食谱/食材需随进度解锁，具体食谱书位置待核",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "待核",
+    "notes": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-116",
+      "SRC-119"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "待核"
+  },
+  {
+    "recipe_id": "food-miso-cutlet",
+    "dish_name": "味噌炸猪排",
+    "name_en": "Miso Cutlet",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 370",
+    "recovery_alt": "",
+    "first_bonus": "STR +1、CON +4",
+    "ingredients": [
+      "羽猪肉 x2",
+      "龙蛋 x1",
+      "味噌 x2",
+      "莫科油 x1"
+    ],
+    "unlock_condition": "烹饪制作；部分食谱/食材需随进度解锁，具体食谱书位置待核",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "待核",
+    "notes": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "待核"
+  },
+  {
+    "recipe_id": "food-ginger-pork",
+    "dish_name": "姜汁猪肉",
+    "name_en": "Ginger Pork",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 225",
+    "recovery_alt": "",
+    "first_bonus": "STR +1、CON +4",
+    "ingredients": [
+      "羽猪肉 x2",
+      "姜 x1",
+      "酱油 x1",
+      "莫科油 x1"
+    ],
+    "unlock_condition": "烹饪制作；部分食谱/食材需随进度解锁，具体食谱书位置待核",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "待核",
+    "notes": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "待核"
+  },
+  {
+    "recipe_id": "food-meat-hot-pot",
+    "dish_name": "肉类火锅",
+    "name_en": "Meat Hot Pot",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 495",
+    "recovery_alt": "",
+    "first_bonus": "STR +5、CON +5、MND +5",
+    "ingredients": [
+      "G-Bone 牛排 x1",
+      "飞牛牛肉 x1",
+      "羽猪肉 x1",
+      "酱油 x1"
+    ],
+    "unlock_condition": "烹饪制作；部分食谱/食材需随进度解锁，具体食谱书位置待核",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "待核",
+    "notes": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "待核"
+  },
+  {
+    "recipe_id": "food-fried-potatoes",
+    "dish_name": "炸土豆",
+    "name_en": "Fried Potatoes",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 80",
+    "recovery_alt": "HP 75（SRC-119）",
+    "first_bonus": "CON +1",
+    "ingredients": [
+      "土豆 x1",
+      "岩盐 x1",
+      "面粉 x1",
+      "莫科油 x1"
+    ],
+    "unlock_condition": "烹饪制作；部分食谱/食材需随进度解锁，具体食谱书位置待核",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "待核",
+    "notes": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-116",
+      "SRC-119"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "待核"
+  },
+  {
+    "recipe_id": "food-pizza",
+    "dish_name": "披萨",
+    "name_en": "Pizza",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 370",
+    "recovery_alt": "HP 395（SRC-119）",
+    "first_bonus": "CON +3",
+    "ingredients": [
+      "披萨面团 x4",
+      "奶酪 x2"
+    ],
+    "unlock_condition": "烹饪制作；部分食谱/食材需随进度解锁，具体食谱书位置待核",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "待核",
+    "notes": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-116",
+      "SRC-119"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "待核"
+  },
+  {
+    "recipe_id": "food-fried-fish",
+    "dish_name": "炸鱼",
+    "name_en": "Fried Fish",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 320",
+    "recovery_alt": "HP 100（SRC-119）",
+    "first_bonus": "INT +2",
+    "ingredients": [
+      "龙蛋 x1",
+      "弗内乌斯鱼片 x1",
+      "面粉 x1",
+      "莫科油 x1"
+    ],
+    "unlock_condition": "Fish Dish/R 鱼料理食谱；制作一次后部分成品会进入 Dominique 商店（SRC-106/SRC-126）",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "1,280G",
+    "notes": "两来源差异极大，需实机确认。",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-116",
+      "SRC-119",
+      "SRC-106",
+      "SRC-129",
+      "SRC-125"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "128G",
+    "recipe_book": "Fish Dish/R 鱼料理食谱"
+  },
+  {
+    "recipe_id": "food-fish-and-chips",
+    "dish_name": "炸鱼薯条",
+    "name_en": "Fish & Chips",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 395",
+    "recovery_alt": "",
+    "first_bonus": "INT +3",
+    "ingredients": [
+      "炸鱼 x1",
+      "炸土豆 x3"
+    ],
+    "unlock_condition": "Fish Dish/R 鱼料理食谱；制作一次后部分成品会进入 Dominique 商店（SRC-106/SRC-126）",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "1,580G",
+    "notes": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-106",
+      "SRC-129",
+      "SRC-125"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "158G",
+    "recipe_book": "Fish Dish/R 鱼料理食谱"
+  },
+  {
+    "recipe_id": "food-simmered-forneus",
+    "dish_name": "炖弗内乌斯鱼",
+    "name_en": "Simmered Forneus",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 270",
+    "recovery_alt": "",
+    "first_bonus": "INT +5",
+    "ingredients": [
+      "弗内乌斯鱼片 x1",
+      "酱油 x1",
+      "糖 x1"
+    ],
+    "unlock_condition": "Fish Dish/R 鱼料理食谱；制作一次后部分成品会进入 Dominique 商店（SRC-106/SRC-126）",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "1,080G",
+    "notes": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-106",
+      "SRC-129",
+      "SRC-125"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "108G",
+    "recipe_book": "Fish Dish/R 鱼料理食谱"
+  },
+  {
+    "recipe_id": "food-forneus-meuniere",
+    "dish_name": "黄油煎弗内乌斯鱼",
+    "name_en": "Forneus Meunière",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 295",
+    "recovery_alt": "",
+    "first_bonus": "INT +4",
+    "ingredients": [
+      "面粉 x1",
+      "弗内乌斯鱼片 x1",
+      "岩盐 x1",
+      "黑胡椒 x1"
+    ],
+    "unlock_condition": "Fish Dish/R 鱼料理食谱；制作一次后部分成品会进入 Dominique 商店（SRC-106/SRC-126）",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "1,280G",
+    "notes": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-106",
+      "SRC-129",
+      "SRC-125"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "128G",
+    "recipe_book": "Fish Dish/R 鱼料理食谱"
+  },
+  {
+    "recipe_id": "food-forneus-in-garlic",
+    "dish_name": "蒜香弗内乌斯鱼",
+    "name_en": "Forneus in Garlic",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 320",
+    "recovery_alt": "",
+    "first_bonus": "CON +1、INT +2、经验获取 +1.00%",
+    "ingredients": [
+      "大蒜 x1",
+      "黄油 x1",
+      "弗内乌斯鱼片 x1",
+      "面粉 x1"
+    ],
+    "unlock_condition": "Fish Dish/R 鱼料理食谱；制作一次后部分成品会进入 Dominique 商店（SRC-106/SRC-126）",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "1,280G",
+    "notes": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-106",
+      "SRC-129",
+      "SRC-125"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "128G",
+    "recipe_book": "Fish Dish/R 鱼料理食谱"
+  },
+  {
+    "recipe_id": "food-fish-hot-pot",
+    "dish_name": "鱼火锅",
+    "name_en": "Fish Hot Pot",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 495",
+    "recovery_alt": "",
+    "first_bonus": "INT +5、MP 快速回复 +1.0/秒",
+    "ingredients": [
+      "弗内乌斯鱼片 x1",
+      "水生鱼片 x1",
+      "清汤 x1",
+      "酱油 x1"
+    ],
+    "unlock_condition": "Fish Dish/R 鱼料理食谱；制作一次后部分成品会进入 Dominique 商店（SRC-106/SRC-126）",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "1,980G",
+    "notes": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-106",
+      "SRC-129",
+      "SRC-125"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "198G",
+    "recipe_book": "Fish Dish/R 鱼料理食谱"
+  },
+  {
+    "recipe_id": "food-flan",
+    "dish_name": "布丁",
+    "name_en": "Flan",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 200",
+    "recovery_alt": "HP 45（SRC-119）",
+    "first_bonus": "LCK +1",
+    "ingredients": [
+      "龙蛋 x1",
+      "兽奶 x1",
+      "糖 x1"
+    ],
+    "unlock_condition": "烹饪制作；部分食谱/食材需随进度解锁，具体食谱书位置待核",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "待核",
+    "notes": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-116",
+      "SRC-119"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "待核"
+  },
+  {
+    "recipe_id": "food-manju",
+    "dish_name": "日式馒头/包子",
+    "name_en": "Manju",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 125",
+    "recovery_alt": "HP 25（SRC-119）",
+    "first_bonus": "LCK +1",
+    "ingredients": [
+      "红豆沙 x1",
+      "面粉 x1",
+      "小苏打 x1",
+      "糖 x1"
+    ],
+    "unlock_condition": "烹饪制作；部分食谱/食材需随进度解锁，具体食谱书位置待核",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "待核",
+    "notes": "中文正式名待核。",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-116",
+      "SRC-119"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "待核"
+  },
+  {
+    "recipe_id": "food-apple-pie",
+    "dish_name": "苹果派",
+    "name_en": "Apple Pie",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 320",
+    "recovery_alt": "HP 370（SRC-119）",
+    "first_bonus": "INT +1、LCK +1",
+    "ingredients": [
+      "苹果 x2",
+      "糖 x1",
+      "肉桂 x3",
+      "派皮 x2"
+    ],
+    "unlock_condition": "烹饪制作；部分食谱/食材需随进度解锁，具体食谱书位置待核",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "待核",
+    "notes": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-116",
+      "SRC-119"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "待核"
+  },
+  {
+    "recipe_id": "food-lemon-cream-pie",
+    "dish_name": "柠檬奶油派",
+    "name_en": "Lemon Cream Pie",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 370",
+    "recovery_alt": "",
+    "first_bonus": "INT +1、LCK +1",
+    "ingredients": [
+      "柠檬 x2",
+      "糖 x1",
+      "龙蛋 x1",
+      "派皮 x2"
+    ],
+    "unlock_condition": "烹饪制作；部分食谱/食材需随进度解锁，具体食谱书位置待核",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "待核",
+    "notes": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "待核"
+  },
+  {
+    "recipe_id": "food-strawberry-pie",
+    "dish_name": "草莓派",
+    "name_en": "Strawberry Pie",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 420",
+    "recovery_alt": "HP 395（SRC-119）",
+    "first_bonus": "INT +1、LCK +3",
+    "ingredients": [
+      "草莓 x2",
+      "糖 x1",
+      "浓奶油 x2",
+      "派皮 x2"
+    ],
+    "unlock_condition": "烹饪制作；部分食谱/食材需随进度解锁，具体食谱书位置待核",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "待核",
+    "notes": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-116",
+      "SRC-119"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "待核"
+  },
+  {
+    "recipe_id": "food-strawberry-crepe",
+    "dish_name": "草莓可丽饼",
+    "name_en": "Strawberry Crepe",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 370",
+    "recovery_alt": "",
+    "first_bonus": "INT +1、LCK +2",
+    "ingredients": [
+      "草莓 x4",
+      "浓奶油 x1",
+      "可丽饼皮 x1"
+    ],
+    "unlock_condition": "烹饪制作；部分食谱/食材需随进度解锁，具体食谱书位置待核",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "待核",
+    "notes": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "待核"
+  },
+  {
+    "recipe_id": "food-chocolate-crepe",
+    "dish_name": "巧克力可丽饼",
+    "name_en": "Chocolate Crepe",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 245",
+    "recovery_alt": "",
+    "first_bonus": "LCK +2",
+    "ingredients": [
+      "可可 x1",
+      "浓奶油 x1",
+      "可丽饼皮 x1"
+    ],
+    "unlock_condition": "烹饪制作；部分食谱/食材需随进度解锁，具体食谱书位置待核",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "待核",
+    "notes": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "待核"
+  },
+  {
+    "recipe_id": "food-cookies",
+    "dish_name": "饼干",
+    "name_en": "Cookies",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 100",
+    "recovery_alt": "HP 30（SRC-119）",
+    "first_bonus": "LCK +1",
+    "ingredients": [
+      "黄油 x1",
+      "糖 x1",
+      "鸡蛋 x1",
+      "面粉 x1"
+    ],
+    "unlock_condition": "Cookies/R 饼干食谱；制作一次后部分成品会进入 Dominique 商店（SRC-106/SRC-126）",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "待核",
+    "notes": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-116",
+      "SRC-119",
+      "SRC-125"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "待核",
+    "recipe_book": "Cookies/R 饼干食谱"
+  },
+  {
+    "recipe_id": "food-chocolate-cookies",
+    "dish_name": "巧克力饼干",
+    "name_en": "Chocolate Cookies",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 150",
+    "recovery_alt": "",
+    "first_bonus": "LCK +1",
+    "ingredients": [
+      "可可 x1",
+      "饼干 x1",
+      "小苏打 x1"
+    ],
+    "unlock_condition": "Cookies/R 饼干食谱（推断，待核）；制作一次后部分成品会进入 Dominique 商店（SRC-106/SRC-126）",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "600G",
+    "notes": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-106",
+      "SRC-129",
+      "SRC-125"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "60G",
+    "recipe_book": "Cookies/R 饼干食谱（推断，待核）"
+  },
+  {
+    "recipe_id": "food-cinnamon-cookies",
+    "dish_name": "肉桂饼干",
+    "name_en": "Cinnamon Cookies",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 125",
+    "recovery_alt": "",
+    "first_bonus": "LCK +1",
+    "ingredients": [
+      "肉桂 x1",
+      "饼干 x1",
+      "小苏打 x1"
+    ],
+    "unlock_condition": "Cookies/R 饼干食谱（推断，待核）；制作一次后部分成品会进入 Dominique 商店（SRC-106/SRC-126）",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "500G",
+    "notes": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-106",
+      "SRC-129",
+      "SRC-125"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "50G",
+    "recipe_book": "Cookies/R 饼干食谱（推断，待核）"
+  },
+  {
+    "recipe_id": "food-sponge-cake",
+    "dish_name": "海绵蛋糕",
+    "name_en": "Sponge Cake",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 145",
+    "recovery_alt": "HP 70（SRC-119）",
+    "first_bonus": "LCK +1",
+    "ingredients": [
+      "鸡蛋 x1",
+      "面粉 x1",
+      "糖 x1",
+      "兽奶 x1"
+    ],
+    "unlock_condition": "Cake/R 蛋糕食谱；制作一次后部分成品会进入 Dominique 商店（SRC-106/SRC-126）",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "580G",
+    "notes": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-116",
+      "SRC-119",
+      "SRC-106",
+      "SRC-129",
+      "SRC-125"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "58G",
+    "recipe_book": "Cake/R 蛋糕食谱"
+  },
+  {
+    "recipe_id": "food-chiffon-cake",
+    "dish_name": "戚风蛋糕",
+    "name_en": "Chiffon Cake",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 170",
+    "recovery_alt": "",
+    "first_bonus": "LCK +2",
+    "ingredients": [
+      "龙蛋 x1",
+      "面粉 x1",
+      "糖 x1",
+      "莫科油 x1"
+    ],
+    "unlock_condition": "Cake/R 蛋糕食谱；制作一次后部分成品会进入 Dominique 商店（SRC-106/SRC-126）",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "880G",
+    "notes": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-106",
+      "SRC-129",
+      "SRC-125"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "88G",
+    "recipe_book": "Cake/R 蛋糕食谱"
+  },
+  {
+    "recipe_id": "food-cheesecake",
+    "dish_name": "芝士蛋糕",
+    "name_en": "Cheesecake",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 220",
+    "recovery_alt": "HP 145（SRC-119）",
+    "first_bonus": "LCK +2",
+    "ingredients": [
+      "奶酪 x1",
+      "浓奶油 x1",
+      "柠檬 x1",
+      "饼干 x1"
+    ],
+    "unlock_condition": "Cake/R 蛋糕食谱；制作一次后部分成品会进入 Dominique 商店（SRC-106/SRC-126）",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "880G",
+    "notes": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-116",
+      "SRC-119",
+      "SRC-106",
+      "SRC-129",
+      "SRC-125"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "88G",
+    "recipe_book": "Cake/R 蛋糕食谱"
+  },
+  {
+    "recipe_id": "food-chocolate-cake",
+    "dish_name": "巧克力蛋糕",
+    "name_en": "Chocolate Cake",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 245",
+    "recovery_alt": "HP 145（SRC-119）",
+    "first_bonus": "LCK +2",
+    "ingredients": [
+      "可可 x1",
+      "浓奶油 x1",
+      "黄油 x1",
+      "龙蛋 x1"
+    ],
+    "unlock_condition": "Cake/R 蛋糕食谱；制作一次后部分成品会进入 Dominique 商店（SRC-106/SRC-126）",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "980G",
+    "notes": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-116",
+      "SRC-119",
+      "SRC-106",
+      "SRC-129",
+      "SRC-125"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "98G",
+    "recipe_book": "Cake/R 蛋糕食谱"
+  },
+  {
+    "recipe_id": "food-strawberry-cake",
+    "dish_name": "草莓蛋糕",
+    "name_en": "Strawberry Cake",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 220",
+    "recovery_alt": "HP 170（SRC-119）",
+    "first_bonus": "INT +1、LCK +1",
+    "ingredients": [
+      "草莓 x1",
+      "浓奶油 x1",
+      "海绵蛋糕 x1"
+    ],
+    "unlock_condition": "Cake/R 蛋糕食谱；制作一次后部分成品会进入 Dominique 商店（SRC-106/SRC-126）",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "880G",
+    "notes": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-116",
+      "SRC-119",
+      "SRC-106",
+      "SRC-129",
+      "SRC-125"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "88G",
+    "recipe_book": "Cake/R 蛋糕食谱"
+  },
+  {
+    "recipe_id": "food-scrambled-eggs",
+    "dish_name": "炒蛋",
+    "name_en": "Scrambled Eggs",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 125",
+    "recovery_alt": "HP 57（SRC-119）",
+    "first_bonus": "MND +1",
+    "ingredients": [
+      "龙蛋 x1",
+      "莫科油 x1",
+      "黄油 x1"
+    ],
+    "unlock_condition": "烹饪制作；部分食谱/食材需随进度解锁，具体食谱书位置待核",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "500G",
+    "notes": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-116",
+      "SRC-119",
+      "SRC-106",
+      "SRC-129"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "50G"
+  },
+  {
+    "recipe_id": "food-rolled-omelette",
+    "dish_name": "厚蛋烧",
+    "name_en": "Rolled Omelette",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 75",
+    "recovery_alt": "",
+    "first_bonus": "MND +2",
+    "ingredients": [
+      "鸡蛋 x2",
+      "糖 x1"
+    ],
+    "unlock_condition": "烹饪制作；部分食谱/食材需随进度解锁，具体食谱书位置待核",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "300G",
+    "notes": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-106",
+      "SRC-129"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "30G"
+  },
+  {
+    "recipe_id": "food-fried-egg",
+    "dish_name": "煎蛋",
+    "name_en": "Fried Egg",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 45",
+    "recovery_alt": "",
+    "first_bonus": "MND +1",
+    "ingredients": [
+      "鸡蛋 x1",
+      "莫科油 x1",
+      "岩盐 x1"
+    ],
+    "unlock_condition": "烹饪制作；部分食谱/食材需随进度解锁，具体食谱书位置待核",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "180G",
+    "notes": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-106",
+      "SRC-129"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "18G"
+  },
+  {
+    "recipe_id": "food-egg-souffle",
+    "dish_name": "舒芙蕾蛋",
+    "name_en": "Egg Soufflé",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 170",
+    "recovery_alt": "",
+    "first_bonus": "MND +3",
+    "ingredients": [
+      "龙蛋 x1",
+      "浓奶油 x1",
+      "糖 x1",
+      "黄油 x1"
+    ],
+    "unlock_condition": "烹饪制作；部分食谱/食材需随进度解锁，具体食谱书位置待核",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "待核",
+    "notes": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "待核"
+  },
+  {
+    "recipe_id": "food-apple-juice",
+    "dish_name": "苹果汁",
+    "name_en": "Apple Juice",
+    "category": "料理/饮品/甜点",
+    "recovery": "MP 90",
+    "recovery_alt": "",
+    "first_bonus": "MP 快速回复 +1.0/秒",
+    "ingredients": [
+      "苹果 x2"
+    ],
+    "unlock_condition": "Drink/R 饮品食谱；制作一次后部分成品会进入 Dominique 商店（SRC-106/SRC-126）",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "300G",
+    "notes": "饮品恢复 MP。",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-106",
+      "SRC-129",
+      "SRC-125"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "30G",
+    "recipe_book": "Drink/R 饮品食谱"
+  },
+  {
+    "recipe_id": "food-strawberry-au-lait",
+    "dish_name": "草莓牛奶",
+    "name_en": "Strawberry Au Lait",
+    "category": "料理/饮品/甜点",
+    "recovery": "MP 150",
+    "recovery_alt": "",
+    "first_bonus": "MP 快速回复 +1.0/秒",
+    "ingredients": [
+      "草莓 x1",
+      "兽奶 x1"
+    ],
+    "unlock_condition": "Drink/R 饮品食谱；制作一次后部分成品会进入 Dominique 商店（SRC-106/SRC-126）",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "500G",
+    "notes": "饮品恢复 MP。",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-106",
+      "SRC-129",
+      "SRC-125"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "50G",
+    "recipe_book": "Drink/R 饮品食谱"
+  },
+  {
+    "recipe_id": "food-lemonade",
+    "dish_name": "柠檬水",
+    "name_en": "Lemonade",
+    "category": "料理/饮品/甜点",
+    "recovery": "MP 120",
+    "recovery_alt": "",
+    "first_bonus": "MP 快速回复 +1.0/秒",
+    "ingredients": [
+      "柠檬 x1",
+      "苏打水 x1",
+      "糖 x1"
+    ],
+    "unlock_condition": "Drink/R 饮品食谱；制作一次后部分成品会进入 Dominique 商店（SRC-106/SRC-126）",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "400G（SRC-123）；500G（SRC-129 摘要，冲突）",
+    "notes": "饮品恢复 MP。",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-106",
+      "SRC-129",
+      "SRC-125"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "40G/50G 待核",
+    "recipe_book": "Drink/R 饮品食谱"
+  },
+  {
+    "recipe_id": "food-smoothie",
+    "dish_name": "果昔",
+    "name_en": "Smoothie",
+    "category": "料理/饮品/甜点",
+    "recovery": "MP 210",
+    "recovery_alt": "",
+    "first_bonus": "MND +1、MP 快速回复 +1.0/秒",
+    "ingredients": [
+      "草莓 x1",
+      "苹果 x1",
+      "兽奶 x1",
+      "糖 x1"
+    ],
+    "unlock_condition": "Drink/R 饮品食谱；制作一次后部分成品会进入 Dominique 商店（SRC-106/SRC-126）",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "700G",
+    "notes": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-106",
+      "SRC-129",
+      "SRC-125"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "70G",
+    "recipe_book": "Drink/R 饮品食谱"
+  },
+  {
+    "recipe_id": "food-fruit-juice",
+    "dish_name": "果汁",
+    "name_en": "Fruit Juice",
+    "category": "料理/饮品/甜点",
+    "recovery": "MP 150",
+    "recovery_alt": "",
+    "first_bonus": "MND +1、MP 快速回复 +1.0/秒",
+    "ingredients": [
+      "苹果 x1",
+      "草莓 x1",
+      "柠檬 x1",
+      "糖 x1"
+    ],
+    "unlock_condition": "Drink/R 饮品食谱（推断，待核）；制作一次后部分成品会进入 Dominique 商店（SRC-106/SRC-126）",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "待核",
+    "notes": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-125"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "待核",
+    "recipe_book": "Drink/R 饮品食谱（推断，待核）"
+  },
+  {
+    "recipe_id": "food-nectar",
+    "dish_name": "神酒/花蜜",
+    "name_en": "Nectar",
+    "category": "料理/饮品/甜点",
+    "recovery": "MP 全恢复",
+    "recovery_alt": "MP 744（SRC-119）",
+    "first_bonus": "最大 MP +30、INT +1、MND +1、MP 快速回复 +2.0/秒",
+    "ingredients": [
+      "神露 x1",
+      "兽奶 x1",
+      "黄油 x1",
+      "面粉 x1"
+    ],
+    "unlock_condition": "烹饪制作；部分食谱/食材需随进度解锁，具体食谱书位置待核",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "待核",
+    "notes": "中文正式名与“神露”素材名待核。",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118",
+      "SRC-116",
+      "SRC-119"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "待核"
+  },
+  {
+    "recipe_id": "food-dark-matter",
+    "dish_name": "暗物质",
+    "name_en": "Dark Matter",
+    "category": "料理/饮品/甜点",
+    "recovery": "无恢复；食用后中毒",
+    "recovery_alt": "",
+    "first_bonus": "无首次永久加成",
+    "ingredients": [
+      "鼠尾 x1",
+      "蛙眼 x1",
+      "魔女之泪 x1",
+      "落叶 x1"
+    ],
+    "unlock_condition": "烹饪制作；部分食谱/食材需随进度解锁，具体食谱书位置待核",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "待核",
+    "notes": "StrategyWiki 注明食用会造成中毒；也可作为炼金素材。",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "待核"
+  },
+  {
+    "recipe_id": "food-macaroni-cheese",
+    "dish_name": "芝士通心粉",
+    "name_en": "Macaroni & Cheese",
+    "category": "料理/饮品/甜点",
+    "recovery": "HP 270",
+    "recovery_alt": "",
+    "first_bonus": "最大 MP +15",
+    "ingredients": [
+      "白酱 x1",
+      "莫科韭葱 x1",
+      "意面 x3",
+      "奶酪 x1"
+    ],
+    "unlock_condition": "烹饪制作；部分食谱/食材需随进度解锁，具体食谱书位置待核",
+    "cook_location": "阿文特村 Johannes 烹饪/炼金菜单（具体设施待核）",
+    "repeatable": true,
+    "price_buy": "待核",
+    "notes": "",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-121",
+      "SRC-118"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "price_sell": "待核"
+  }
+]

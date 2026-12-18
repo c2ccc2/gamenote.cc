@@ -1,0 +1,200 @@
+[
+  {
+    "id": "recipe-book-ramen",
+    "name_zh": "拉面食谱",
+    "name_en": "Ramen/R",
+    "category": "料理食谱书",
+    "region": "东方巫术实验室",
+    "location": "红色传送门房间/孤立小角落的绿色宝箱；中文攻略称“东方实验室中央”。",
+    "access_requirement": "按主线进度获取；部分需 Invert/Reflector Ray 等后期能力",
+    "related_dishes": "酱油拉面、盐味拉面、豚骨拉面、味噌拉面等拉面类",
+    "unlock_note": "食谱书为绿色宝箱/世界拾取；制作对应料理一次后，部分成品会进入 Dominique 商店。",
+    "source_ids": [
+      "SRC-125",
+      "SRC-127"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "位置与中文区域名需结合 `chests.json`/区域页和游戏内地图复核。"
+  },
+  {
+    "id": "recipe-book-curry",
+    "name_zh": "咖喱料理食谱",
+    "name_en": "Curry Dish/R",
+    "category": "料理食谱书",
+    "region": "禁忌地下水道",
+    "location": "大瀑布左上区域；通常需 Invert 倒置能力到达高处/隐藏平台。",
+    "access_requirement": "按主线进度获取；部分需 Invert/Reflector Ray 等后期能力",
+    "related_dishes": "咖喱饭、牛肉咖喱、猪肉咖喱、鸡肉咖喱、海鲜咖喱、咖喱酱",
+    "unlock_note": "食谱书为绿色宝箱/世界拾取；制作对应料理一次后，部分成品会进入 Dominique 商店。",
+    "source_ids": [
+      "SRC-125",
+      "SRC-124"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "位置与中文区域名需结合 `chests.json`/区域页和游戏内地图复核。"
+  },
+  {
+    "id": "recipe-book-pasta",
+    "name_zh": "意面食谱",
+    "name_en": "Pasta Dish/R",
+    "category": "料理食谱书",
+    "region": "双龙塔",
+    "location": "左侧塔 exterior/下层平台，需 Invert 或高跳/二段跳路线到达绿色宝箱。",
+    "access_requirement": "按主线进度获取；部分需 Invert/Reflector Ray 等后期能力",
+    "related_dishes": "通心粉焗烤、经典意面、奶油培根意面、蛤蜊意面、海胆意面等",
+    "unlock_note": "食谱书为绿色宝箱/世界拾取；制作对应料理一次后，部分成品会进入 Dominique 商店。",
+    "source_ids": [
+      "SRC-125",
+      "SRC-124"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "位置与中文区域名需结合 `chests.json`/区域页和游戏内地图复核。"
+  },
+  {
+    "id": "recipe-book-meat",
+    "name_zh": "肉料理食谱",
+    "name_en": "Meat Dish/R",
+    "category": "料理食谱书",
+    "region": "城堡入口",
+    "location": "第二个大型纵向房间，需 Invert 到达左上隐藏房间/宝箱。",
+    "access_requirement": "按主线进度获取；部分需 Invert/Reflector Ray 等后期能力",
+    "related_dishes": "牛排、极品牛排、寿喜烧、肉类火锅、鸡肉/猪肉料理等（具体对应以游戏内食谱为准）",
+    "unlock_note": "食谱书为绿色宝箱/世界拾取；制作对应料理一次后，部分成品会进入 Dominique 商店。",
+    "source_ids": [
+      "SRC-125",
+      "SRC-127"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "位置与中文区域名需结合 `chests.json`/区域页和游戏内地图复核。"
+  },
+  {
+    "id": "recipe-book-fish",
+    "name_zh": "鱼料理食谱",
+    "name_en": "Fish Dish/R",
+    "category": "料理食谱书",
+    "region": "禁忌地下水道",
+    "location": "右侧大房间平台下方，使用 Invert 到天花板隐藏区域取绿色宝箱。",
+    "access_requirement": "按主线进度获取；部分需 Invert/Reflector Ray 等后期能力",
+    "related_dishes": "炸鱼、炸鱼薯条、炖弗内乌斯鱼、黄油煎鱼、蒜香鱼、鱼火锅",
+    "unlock_note": "食谱书为绿色宝箱/世界拾取；制作对应料理一次后，部分成品会进入 Dominique 商店。",
+    "source_ids": [
+      "SRC-125",
+      "SRC-124"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "位置与中文区域名需结合 `chests.json`/区域页和游戏内地图复核。"
+  },
+  {
+    "id": "recipe-book-sweets",
+    "name_zh": "甜点食谱",
+    "name_en": "Sweets/R",
+    "category": "料理食谱书",
+    "region": "双龙塔",
+    "location": "左侧塔上部，经金色平台向左路径尽头的绿色宝箱。",
+    "access_requirement": "按主线进度获取；部分需 Invert/Reflector Ray 等后期能力",
+    "related_dishes": "饼干、蛋糕、派、可丽饼等甜点（具体对应以游戏内食谱为准）",
+    "unlock_note": "食谱书为绿色宝箱/世界拾取；制作对应料理一次后，部分成品会进入 Dominique 商店。",
+    "source_ids": [
+      "SRC-125",
+      "SRC-127"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "位置与中文区域名需结合 `chests.json`/区域页和游戏内地图复核。"
+  },
+  {
+    "id": "recipe-book-cookies",
+    "name_zh": "饼干食谱",
+    "name_en": "Cookies/R",
+    "category": "料理食谱书",
+    "region": "里弗人工意识",
+    "location": "下层图书馆推动书架/滑入墙洞后的绿色宝箱；部分路线需 Reflector Ray 相关探索。",
+    "access_requirement": "按主线进度获取；部分需 Invert/Reflector Ray 等后期能力",
+    "related_dishes": "饼干、巧克力饼干、肉桂饼干",
+    "unlock_note": "食谱书为绿色宝箱/世界拾取；制作对应料理一次后，部分成品会进入 Dominique 商店。",
+    "source_ids": [
+      "SRC-125",
+      "SRC-124"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "位置与中文区域名需结合 `chests.json`/区域页和游戏内地图复核。"
+  },
+  {
+    "id": "recipe-book-cake",
+    "name_zh": "蛋糕食谱",
+    "name_en": "Cake/R",
+    "category": "料理食谱书",
+    "region": "狄恩斯赫特大教堂",
+    "location": "大钟砸开下方瓦砾/通路后，右侧房间绿色宝箱。",
+    "access_requirement": "按主线进度获取；部分需 Invert/Reflector Ray 等后期能力",
+    "related_dishes": "海绵蛋糕、戚风蛋糕、芝士蛋糕、巧克力蛋糕、草莓蛋糕",
+    "unlock_note": "食谱书为绿色宝箱/世界拾取；制作对应料理一次后，部分成品会进入 Dominique 商店。",
+    "source_ids": [
+      "SRC-125",
+      "SRC-123"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "位置与中文区域名需结合 `chests.json`/区域页和游戏内地图复核。"
+  },
+  {
+    "id": "recipe-book-drink",
+    "name_zh": "饮品食谱",
+    "name_en": "Drink/R",
+    "category": "料理食谱书",
+    "region": "里弗人工意识",
+    "location": "上层区域，需 Reflector Ray 到达 OD 图书馆附近高处/第二房间绿色宝箱。",
+    "access_requirement": "按主线进度获取；部分需 Invert/Reflector Ray 等后期能力",
+    "related_dishes": "苹果汁、草莓牛奶、柠檬水、果昔、果汁等",
+    "unlock_note": "食谱书为绿色宝箱/世界拾取；制作对应料理一次后，部分成品会进入 Dominique 商店。",
+    "source_ids": [
+      "SRC-125",
+      "SRC-123"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "位置与中文区域名需结合 `chests.json`/区域页和游戏内地图复核。"
+  },
+  {
+    "id": "recipe-book-ultimate",
+    "name_zh": "究极料理食谱",
+    "name_en": "Ultimate Dish/R",
+    "category": "料理食谱书",
+    "region": "禁忌地下水道",
+    "location": "GameFAQs Key Items 记为禁忌地下水道宝箱；中文攻略称“下水道中央最下方”，靠近巨大恶魔猫房间。",
+    "access_requirement": "按主线进度获取；部分需 Invert/Reflector Ray 等后期能力",
+    "related_dishes": "高阶料理；苏西后期寿喜烧/极品牛排任务可能需要，具体对应待核",
+    "unlock_note": "食谱书为绿色宝箱/世界拾取；制作对应料理一次后，部分成品会进入 Dominique 商店。",
+    "source_ids": [
+      "SRC-125",
+      "SRC-127"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "位置与中文区域名需结合 `chests.json`/区域页和游戏内地图复核。"
+  },
+  {
+    "id": "recipe-book-supreme",
+    "name_zh": "至高料理食谱",
+    "name_en": "Supreme Dish/R",
+    "category": "料理食谱书",
+    "region": "地狱炎窟/禁忌地下水道衔接区",
+    "location": "来源冲突：GameFAQs Key Items 记为 Inferno Cave 宝箱；问答/中文攻略称地狱炎窟后水道隐藏区可破坏墙后。需实机或地图复核。",
+    "access_requirement": "按主线进度获取；部分需 Invert/Reflector Ray 等后期能力",
+    "related_dishes": "高阶料理；苏西后期寿喜烧/极品牛排任务可能需要，具体对应待核",
+    "unlock_note": "食谱书为绿色宝箱/世界拾取；制作对应料理一次后，部分成品会进入 Dominique 商店。",
+    "source_ids": [
+      "SRC-125",
+      "SRC-127"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "位置与中文区域名需结合 `chests.json`/区域页和游戏内地图复核。"
+  }
+]

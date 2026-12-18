@@ -1,0 +1,3502 @@
+[
+  {
+    "id": "shard-cerulean-splash",
+    "name_zh": "蔚蓝飞溅（暂译）",
+    "name_en": "Cerulean Splash",
+    "aliases": [],
+    "category": "红色碎片（Conjure）",
+    "slot": "红色攻击碎片槽",
+    "effect": "发射弹跳水球攻击敌人。",
+    "mana_cost": "15",
+    "rank_effect": "延长持续时间并因此增加距离。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Seama（多足席马）",
+    "location": "密涅瓦号帆船",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-009",
+      "SRC-013",
+      "SRC-087",
+      "SRC-088",
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "开局早期碎片；中文正式名以游戏内图鉴为准。",
+    "ability_id": "ability-cerulean-splash"
+  },
+  {
+    "id": "shard-gale-crawler",
+    "name_zh": "疾风爬行者（暂译）",
+    "name_en": "Gale Crawler",
+    "aliases": [],
+    "category": "红色碎片（Conjure）",
+    "slot": "红色攻击碎片槽",
+    "effect": "制造沿地面传播的冲击波撕裂敌人。",
+    "mana_cost": "22",
+    "rank_effect": "扩大覆盖范围。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Aello（飞鸟阿伊洛）",
+    "location": "密涅瓦号帆船上层甲板",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-087",
+      "SRC-088",
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "shard-thrashing-tentacle",
+    "name_zh": "挥舞触手",
+    "name_en": "Thrashing Tentacle",
+    "aliases": [],
+    "category": "红色碎片（Conjure）",
+    "slot": "红色攻击碎片槽",
+    "effect": "用 Vepar 的触手攻击敌人。",
+    "mana_cost": "80",
+    "rank_effect": "增加同时发射的投射物数量。",
+    "source_type": "Boss 掉落",
+    "source_enemy": "Vepar（威沛/海妖）",
+    "location": "密涅瓦号帆船 Boss 房",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md",
+      "../02-主线流程/03-密涅瓦号帆船.md",
+      "../05-Boss索引/Boss索引.md"
+    ],
+    "source_ids": [
+      "SRC-014",
+      "SRC-087",
+      "SRC-088",
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "GameFAQs 开局页摘要称 100% 掉落；正式掉落率仍需实机复核。"
+  },
+  {
+    "id": "shard-blood-steal",
+    "name_zh": "鲜血钢铁/血钢",
+    "name_en": "Blood Steal",
+    "aliases": [],
+    "category": "红色碎片（Conjure）",
+    "slot": "红色攻击碎片槽",
+    "effect": "从附近敌人或血液地形吸收血液以恢复 HP。",
+    "mana_cost": "80",
+    "rank_effect": "提高回复量。",
+    "source_type": "Boss 掉落",
+    "source_enemy": "Bloodless（无血）",
+    "location": "狄恩斯赫特大教堂右上无血 Boss 房",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md",
+      "../02-主线流程/07-狄恩斯赫特大教堂.md",
+      "../02-主线流程/12-禁忌地下水道.md",
+      "../05-Boss索引/Boss索引.md"
+    ],
+    "source_ids": [
+      "SRC-033",
+      "SRC-034",
+      "SRC-035",
+      "SRC-036",
+      "SRC-087",
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "早期资料曾把位置误写为水道；多源指向大教堂。中文正式名待核。",
+    "ability_id": "ability-blood-steel"
+  },
+  {
+    "id": "shard-summon-rat",
+    "name_zh": "召唤巨鼠（暂译）",
+    "name_en": "Summon Rat",
+    "aliases": [],
+    "category": "红色碎片（Conjure）",
+    "slot": "红色攻击碎片槽",
+    "effect": "召唤巨鼠攻击敌人。",
+    "mana_cost": "25",
+    "rank_effect": "延长持续时间。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Giant Rat（巨型老鼠）",
+    "location": "阿文特村",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-087",
+      "SRC-088",
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "shard-summon-ghost",
+    "name_zh": "召唤幽灵（暂译）",
+    "name_en": "Summon Ghost",
+    "aliases": [],
+    "category": "红色碎片（Conjure）",
+    "slot": "红色攻击碎片槽",
+    "effect": "召唤幽灵追击敌人。",
+    "mana_cost": "30",
+    "rank_effect": "延长持续时间。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Ghost（幽灵）",
+    "location": "密涅瓦号帆船、城堡入口",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-087",
+      "SRC-088",
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "shard-summon-bat",
+    "name_zh": "召唤蝙蝠（暂译）",
+    "name_en": "Summon Bat",
+    "aliases": [],
+    "category": "红色碎片（Conjure）",
+    "slot": "红色攻击碎片槽",
+    "effect": "召唤蝙蝠攻击敌人。",
+    "mana_cost": "40",
+    "rank_effect": "增加同时发射的投射物数量。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Bat / Giant Bat",
+    "location": "城堡入口、幽静花园",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-087",
+      "SRC-088",
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "shard-head-flail",
+    "name_zh": "头颅链锤（暂译）",
+    "name_en": "Head Flail",
+    "aliases": [],
+    "category": "红色碎片（Conjure）",
+    "slot": "红色攻击碎片槽",
+    "effect": "用 Dullahammer 的头颅作为链锤攻击。",
+    "mana_cost": "25",
+    "rank_effect": "扩大覆盖范围。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Dullahammer（无头骑士/杜拉罕默）",
+    "location": "密涅瓦号帆船",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-087",
+      "SRC-088",
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "shard-summon-buer",
+    "name_zh": "召唤布耶尔（暂译）",
+    "name_en": "Summon Buer",
+    "aliases": [],
+    "category": "红色碎片（Conjure）",
+    "slot": "红色攻击碎片槽",
+    "effect": "召唤狮形恶魔布耶尔攻击敌人。",
+    "mana_cost": "40",
+    "rank_effect": "延长持续时间。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Buer / Buer Armor",
+    "location": "幽静花园、狄恩斯赫特大教堂、禁忌地下水道",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-087",
+      "SRC-088",
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "shard-summon-shovel-armor",
+    "name_zh": "召唤铲甲骑士（暂译）",
+    "name_en": "Summon Shovel Armor",
+    "aliases": [],
+    "category": "红色碎片（Conjure）",
+    "slot": "红色攻击碎片槽",
+    "effect": "召唤持铲骑士攻击敌人。",
+    "mana_cost": "35",
+    "rank_effect": "延长持续时间。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Shovel Armor",
+    "location": "禁忌地下水道",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-087",
+      "SRC-088",
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "shard-summon-gieremund",
+    "name_zh": "召唤吉雷蒙德（暂译）",
+    "name_en": "Summon Gieremund",
+    "aliases": [],
+    "category": "红色碎片（Conjure）",
+    "slot": "红色攻击碎片槽",
+    "effect": "召唤恶魔猎犬攻击敌人。",
+    "mana_cost": "28",
+    "rank_effect": "延长持续时间。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Gieremund",
+    "location": "城堡入口、狄恩斯赫特大教堂",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-087",
+      "SRC-088",
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "shard-summon-water-leaper",
+    "name_zh": "召唤水跃者（暂译）",
+    "name_en": "Summon Water Leaper",
+    "aliases": [],
+    "category": "红色碎片（Conjure）",
+    "slot": "红色攻击碎片槽",
+    "effect": "召唤两栖恶魔攻击敌人。",
+    "mana_cost": "40",
+    "rank_effect": "扩大覆盖范围。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Water Leaper（水跃者）",
+    "location": "禁忌地下水道、隐藏沙漠",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-087",
+      "SRC-088",
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "shard-welcome-company",
+    "name_zh": "欢迎伙伴（暂译）",
+    "name_en": "Welcome Company",
+    "aliases": [],
+    "category": "红色碎片（Conjure）",
+    "slot": "红色攻击碎片槽",
+    "effect": "召唤画像/灵体环绕并攻击附近敌人；部分攻略记录可破坏特定地板或物件。",
+    "mana_cost": "40",
+    "rank_effect": "待核（IGN 摘要未给出 Rank 效果）。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Poltergeist（吵闹鬼）",
+    "location": "密涅瓦号帆船、狄恩斯赫特大教堂、里弗人工意识、双龙之塔",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md",
+      "../02-主线流程/07-狄恩斯赫特大教堂.md"
+    ],
+    "source_ids": [
+      "SRC-019",
+      "SRC-020",
+      "SRC-021",
+      "SRC-088",
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "中文正式名、消耗和破坏判定需游戏内核对。",
+    "ability_id": "ability-welcome-company"
+  },
+  {
+    "id": "shard-summon-hellhound",
+    "name_zh": "召唤地狱犬（暂译）",
+    "name_en": "Summon Hellhound",
+    "aliases": [],
+    "category": "红色碎片（Conjure）",
+    "slot": "红色攻击碎片槽",
+    "effect": "召唤地狱犬进行大范围攻击；GameFAQs 摘要称后期清场伤害较高。",
+    "mana_cost": "200",
+    "rank_effect": "待核。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Hellhound（地狱犬）",
+    "location": "地狱炎窟",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-086",
+      "SRC-088",
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "shard-draconic-rage",
+    "name_zh": "龙怒（暂译）",
+    "name_en": "Draconic Rage",
+    "aliases": [],
+    "category": "红色碎片（Conjure）",
+    "slot": "红色攻击碎片槽",
+    "effect": "用龙爪撕裂敌人。",
+    "mana_cost": "120",
+    "rank_effect": "待核（StrategyWiki 碎片表未列 Rank 效果）",
+    "source_type": "来源待补",
+    "source_enemy": "待补",
+    "location": "待补",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "StrategyWiki 仅提供 MP 与效果；敌人、区域和掉落率待补。"
+  },
+  {
+    "id": "shard-summon-simian",
+    "name_zh": "召唤猿猴（暂译）",
+    "name_en": "Summon Simian",
+    "aliases": [],
+    "category": "红色碎片（Conjure）",
+    "slot": "红色攻击碎片槽",
+    "effect": "召唤猿形恶魔攻击敌人。",
+    "mana_cost": "28",
+    "rank_effect": "待核（StrategyWiki 碎片表未列 Rank 效果）",
+    "source_type": "来源待补",
+    "source_enemy": "待补",
+    "location": "待补",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "StrategyWiki 仅提供 MP 与效果；敌人、区域和掉落率待补。"
+  },
+  {
+    "id": "shard-summon-insect",
+    "name_zh": "召唤昆虫（暂译）",
+    "name_en": "Summon Insect",
+    "aliases": [],
+    "category": "红色碎片（Conjure）",
+    "slot": "红色攻击碎片槽",
+    "effect": "召唤向前斜向攻击的昆虫。",
+    "mana_cost": "30",
+    "rank_effect": "待核（StrategyWiki 碎片表未列 Rank 效果）",
+    "source_type": "来源待补",
+    "source_enemy": "待补",
+    "location": "待补",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "StrategyWiki 仅提供 MP 与效果；敌人、区域和掉落率待补。"
+  },
+  {
+    "id": "shard-summon-chair",
+    "name_zh": "召唤椅子（暂译）",
+    "name_en": "Summon Chair",
+    "aliases": [],
+    "category": "红色碎片（Conjure）",
+    "slot": "红色攻击碎片槽",
+    "effect": "召唤一把椅子并放下。",
+    "mana_cost": "20",
+    "rank_effect": "待核（StrategyWiki 碎片表未列 Rank 效果）",
+    "source_type": "来源待补",
+    "source_enemy": "待补",
+    "location": "待补",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "效果文本含玩笑式描述；具体攻击判定与来源待核。"
+  },
+  {
+    "id": "shard-summon-tracer",
+    "name_zh": "召唤伏袭者（暂译）",
+    "name_en": "Summon Tracer",
+    "aliases": [],
+    "category": "红色碎片（Conjure）",
+    "slot": "红色攻击碎片槽",
+    "effect": "召唤潜伏在地形下方的恶魔。",
+    "mana_cost": "50",
+    "rank_effect": "待核（StrategyWiki 碎片表未列 Rank 效果）",
+    "source_type": "来源待补",
+    "source_enemy": "待补",
+    "location": "待补",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "StrategyWiki 仅提供 MP 与效果；敌人、区域和掉落率待补。"
+  },
+  {
+    "id": "shard-shuriken",
+    "name_zh": "手里剑",
+    "name_en": "Shuriken",
+    "aliases": [],
+    "category": "红色碎片（Conjure）",
+    "slot": "红色攻击碎片槽",
+    "effect": "使用隐藏投掷武器攻击敌人。",
+    "mana_cost": "40",
+    "rank_effect": "待核（StrategyWiki 碎片表未列 Rank 效果）",
+    "source_type": "敌人掉落",
+    "source_enemy": "Ninja（忍者）",
+    "location": "东方实验室",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-090",
+      "SRC-088"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "GamersHeroes 列于 Oriental Sorcery Lab；中文正式名与掉落率待核。"
+  },
+  {
+    "id": "shard-throw-spear",
+    "name_zh": "投掷长矛（暂译）",
+    "name_en": "Throw Spear",
+    "aliases": [],
+    "category": "红色碎片（Conjure）",
+    "slot": "红色攻击碎片槽",
+    "effect": "向敌人投掷长矛。",
+    "mana_cost": "60",
+    "rank_effect": "待核（StrategyWiki 碎片表未列 Rank 效果）",
+    "source_type": "敌人掉落",
+    "source_enemy": "Zepar（泽帕）",
+    "location": "地狱炎窟、隐藏沙漠",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-090",
+      "SRC-088"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "GamersHeroes 列出两个区域；具体房间与掉落率待核。"
+  },
+  {
+    "id": "shard-flytrap",
+    "name_zh": "捕蝇草陷阱（暂译）",
+    "name_en": "Flytrap",
+    "aliases": [],
+    "category": "红色碎片（Conjure）",
+    "slot": "红色攻击碎片槽",
+    "effect": "在地面放置莫科根捕蝇草。",
+    "mana_cost": "20",
+    "rank_effect": "待核（StrategyWiki 碎片表未列 Rank 效果）",
+    "source_type": "敌人掉落",
+    "source_enemy": "Maco Root（莫科根）",
+    "location": "幽静花园",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-090",
+      "SRC-088"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "GamersHeroes 另在 Gieremund 条目下重复列出 Flytrap，城堡入口/大教堂说法需交叉核验。"
+  },
+  {
+    "id": "shard-throwing-axe",
+    "name_zh": "投掷斧（暂译）",
+    "name_en": "Throwing Axe",
+    "aliases": [],
+    "category": "红色碎片（Conjure）",
+    "slot": "红色攻击碎片槽",
+    "effect": "投掷旋转斧攻击敌人。",
+    "mana_cost": "50",
+    "rank_effect": "待核（StrategyWiki 碎片表未列 Rank 效果）",
+    "source_type": "来源待补",
+    "source_enemy": "待补",
+    "location": "待补",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "StrategyWiki 仅提供 MP 与效果；敌人、区域和掉落率待补。"
+  },
+  {
+    "id": "shard-axe-strike",
+    "name_zh": "巨斧重击（暂译）",
+    "name_en": "Axe Strike",
+    "aliases": [],
+    "category": "红色碎片（Conjure）",
+    "slot": "红色攻击碎片槽",
+    "effect": "生成巨斧并造成沉重打击。",
+    "mana_cost": "120",
+    "rank_effect": "待核（StrategyWiki 碎片表未列 Rank 效果）",
+    "source_type": "敌人掉落",
+    "source_enemy": "G Axe Outsider（攻略页拼写，待核）",
+    "location": "冰墓",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-090",
+      "SRC-088"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "GamersHeroes 拼写为 G Axe Outsider；正式怪物名与房间待核。"
+  },
+  {
+    "id": "shard-death-cry",
+    "name_zh": "死亡哭喊（暂译）",
+    "name_en": "Death Cry",
+    "aliases": [],
+    "category": "红色碎片（Conjure）",
+    "slot": "红色攻击碎片槽",
+    "effect": "以冰冷且具伤害的哭喊波及周围敌人。",
+    "mana_cost": "99",
+    "rank_effect": "待核（StrategyWiki 碎片表未列 Rank 效果）",
+    "source_type": "敌人掉落",
+    "source_enemy": "Cyhyraeth（西赫拉丝）",
+    "location": "城堡入口、幽静花园、狄恩斯赫特大教堂",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-090",
+      "SRC-088"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "GamersHeroes 列出三个区域；具体掉落房间待核。"
+  },
+  {
+    "id": "shard-upbeat-heat",
+    "name_zh": "节奏烈焰（暂译）",
+    "name_en": "Upbeat Heat",
+    "aliases": [],
+    "category": "红色碎片（Conjure）",
+    "slot": "红色攻击碎片槽",
+    "effect": "向敌人发射节奏性火焰冲击波。",
+    "mana_cost": "50",
+    "rank_effect": "待核（StrategyWiki 碎片表未列 Rank 效果）",
+    "source_type": "敌人掉落",
+    "source_enemy": "Tamako-Death（玉子死亡，拼写待核）",
+    "location": "里弗人工意识、终焉之间",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-090",
+      "SRC-088"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "GamersHeroes 拼写与中文怪物名待核。"
+  },
+  {
+    "id": "shard-toxic-storm",
+    "name_zh": "毒风暴（暂译）",
+    "name_en": "Toxic Storm",
+    "aliases": [],
+    "category": "红色碎片（Conjure）",
+    "slot": "红色攻击碎片槽",
+    "effect": "在面前卷起有毒旋风。",
+    "mana_cost": "40",
+    "rank_effect": "待核（StrategyWiki 碎片表未列 Rank 效果）",
+    "source_type": "来源待补",
+    "source_enemy": "待补",
+    "location": "待补",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "StrategyWiki 仅提供 MP 与效果；敌人、区域和掉落率待补。"
+  },
+  {
+    "id": "shard-jackpot",
+    "name_zh": "头奖（暂译）",
+    "name_en": "Jackpot",
+    "aliases": [],
+    "category": "红色碎片（Conjure）",
+    "slot": "红色攻击碎片槽",
+    "effect": "使用老虎机决定攻击性质。",
+    "mana_cost": "77",
+    "rank_effect": "待核（StrategyWiki 碎片表未列 Rank 效果）",
+    "source_type": "来源待补",
+    "source_enemy": "待补",
+    "location": "待补",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "StrategyWiki 仅提供 MP 与效果；疑似与隐藏 Boss/金币机制相关，来源需回页核验，不直接写成 Boss 掉落。"
+  },
+  {
+    "id": "shard-riga-storaema",
+    "name_zh": "里加·斯托雷玛（暂译）",
+    "name_en": "Riga Storæma",
+    "aliases": [
+      "Riga Storaema"
+    ],
+    "category": "红色碎片（Conjure）",
+    "slot": "红色攻击碎片槽",
+    "effect": "召唤火焰柱。",
+    "mana_cost": "30",
+    "rank_effect": "待核（StrategyWiki 碎片表未列 Rank 效果）",
+    "source_type": "敌人掉落",
+    "source_enemy": "Nyabon（尼亚邦）",
+    "location": "城堡入口、狄恩斯赫特大教堂",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-090",
+      "SRC-088"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "GamersHeroes 拼写为 Riga Storaema；正式拼写与中文译名待核。"
+  },
+  {
+    "id": "shard-va-ischa",
+    "name_zh": "瓦·伊施卡（暂译）",
+    "name_en": "Va Ischa",
+    "aliases": [],
+    "category": "红色碎片（Conjure）",
+    "slot": "红色攻击碎片槽",
+    "effect": "向敌人投掷锋利冰屑。",
+    "mana_cost": "40",
+    "rank_effect": "待核（StrategyWiki 碎片表未列 Rank 效果）",
+    "source_type": "来源待补",
+    "source_enemy": "待补",
+    "location": "待补",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "StrategyWiki 仅提供 MP 与效果；敌人、区域和掉落率待补。"
+  },
+  {
+    "id": "shard-va-schia",
+    "name_zh": "瓦·斯基亚（暂译）",
+    "name_en": "Va Schia",
+    "aliases": [],
+    "category": "红色碎片（Conjure）",
+    "slot": "红色攻击碎片槽",
+    "effect": "召唤冰块砸向敌人。",
+    "mana_cost": "40",
+    "rank_effect": "待核（StrategyWiki 碎片表未列 Rank 效果）",
+    "source_type": "来源待补",
+    "source_enemy": "待补",
+    "location": "待补",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "StrategyWiki 仅提供 MP 与效果；敌人、区域和掉落率待补。"
+  },
+  {
+    "id": "shard-teps-salrenda",
+    "name_zh": "泰普斯·萨尔伦达（暂译）",
+    "name_en": "Teps Salrenda",
+    "aliases": [
+      "Teps Salredna"
+    ],
+    "category": "红色碎片（Conjure）",
+    "slot": "红色攻击碎片槽",
+    "effect": "以无情闪电弹幕打击周围敌人。",
+    "mana_cost": "90",
+    "rank_effect": "待核（StrategyWiki 碎片表未列 Rank 效果）",
+    "source_type": "敌人掉落",
+    "source_enemy": "Gieremund（吉雷蒙德）",
+    "location": "城堡入口、狄恩斯赫特大教堂",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-090",
+      "SRC-088"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "GamersHeroes 拼写为 Teps Salredna；正式拼写待核。"
+  },
+  {
+    "id": "shard-tis-raiff",
+    "name_zh": "提斯·雷夫（暂译）",
+    "name_en": "Tis Raiff",
+    "aliases": [
+      "Tis Raff"
+    ],
+    "category": "红色碎片（Conjure）",
+    "slot": "红色攻击碎片槽",
+    "effect": "释放圣光射线。",
+    "mana_cost": "60",
+    "rank_effect": "待核（StrategyWiki 碎片表未列 Rank 效果）",
+    "source_type": "敌人掉落",
+    "source_enemy": "Vul Sha（乌尔沙）",
+    "location": "隐藏沙漠",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-090",
+      "SRC-088"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "GamersHeroes 拼写为 Tis Raff；正式拼写待核。"
+  },
+  {
+    "id": "shard-summon-8bit-zombie",
+    "name_zh": "召唤 8 位僵尸（暂译）",
+    "name_en": "Summon 8-bit Zombie",
+    "aliases": [],
+    "category": "红色碎片（Conjure）",
+    "slot": "红色攻击碎片槽",
+    "effect": "召唤 8 位僵尸攻击敌人。",
+    "mana_cost": "48",
+    "rank_effect": "待核（StrategyWiki 碎片表未列 Rank 效果）",
+    "source_type": "特殊区域掉落（待核）",
+    "source_enemy": "待补",
+    "location": "8bit 相关区域/模式（具体入口待核）",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "StrategyWiki 列入基础碎片表；是否来自 8bit 世界、DLC 或模式奖励需实机/游戏内图鉴复核。"
+  },
+  {
+    "id": "shard-summon-8bit-ghost",
+    "name_zh": "召唤 8 位幽灵（暂译）",
+    "name_en": "Summon 8-bit Ghost",
+    "aliases": [],
+    "category": "红色碎片（Conjure）",
+    "slot": "红色攻击碎片槽",
+    "effect": "召唤 8 位幽灵攻击敌人。",
+    "mana_cost": "48",
+    "rank_effect": "待核（StrategyWiki 碎片表未列 Rank 效果）",
+    "source_type": "特殊区域掉落（待核）",
+    "source_enemy": "待补",
+    "location": "8bit 相关区域/模式（具体入口待核）",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "StrategyWiki 列入基础碎片表；是否来自 8bit 世界、DLC 或模式奖励需实机/游戏内图鉴复核。"
+  },
+  {
+    "id": "shard-8bit-flame",
+    "name_zh": "8 位火焰（暂译）",
+    "name_en": "8-bit Flame",
+    "aliases": [],
+    "category": "红色碎片（Conjure）",
+    "slot": "红色攻击碎片槽",
+    "effect": "生成 8 位火焰柱。",
+    "mana_cost": "128",
+    "rank_effect": "待核（StrategyWiki 碎片表未列 Rank 效果）",
+    "source_type": "特殊区域掉落（待核）",
+    "source_enemy": "待补",
+    "location": "8bit 相关区域/模式（具体入口待核）",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "StrategyWiki 列入基础碎片表；获取来源与版本口径待核。"
+  },
+  {
+    "id": "shard-craftwork",
+    "name_zh": "工艺作品",
+    "name_en": "Craftwork",
+    "aliases": [],
+    "category": "蓝色碎片（Manipulative）",
+    "slot": "蓝色持续/操控碎片槽",
+    "effect": "抓住并推动/搬运特定大型物体，用于移开马车石柱、石像等机关。",
+    "mana_cost": "2/s",
+    "rank_effect": "提升攻击能力。",
+    "source_type": "Boss 掉落",
+    "source_enemy": "Craftwork（工艺作品）",
+    "location": "狄恩斯赫特大教堂 Boss 房",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md",
+      "../02-主线流程/07-狄恩斯赫特大教堂.md",
+      "../03-关键能力/关键能力与解锁路线.md"
+    ],
+    "source_ids": [
+      "SRC-004",
+      "SRC-010",
+      "SRC-013",
+      "SRC-087",
+      "SRC-088",
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "也是主线探索碎片；东方实验室 Iron Maiden 等机关用途需复核。",
+    "ability_id": "ability-craftwork"
+  },
+  {
+    "id": "shard-accelerator",
+    "name_zh": "加速水晶",
+    "name_en": "Accelerator",
+    "aliases": [],
+    "category": "蓝色碎片（Manipulative）",
+    "slot": "蓝色持续/操控碎片槽",
+    "effect": "消耗 MP 进入高速奔跑状态，适合跑图、赛跑和补探索率。",
+    "mana_cost": "5/s",
+    "rank_effect": "待核。",
+    "source_type": "Boss/赛跑奖励",
+    "source_enemy": "Harrier（蓝色忍者）",
+    "location": "巨兽之巢 Harrier 赛跑房间",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md",
+      "../02-主线流程/18-巨兽之巢.md"
+    ],
+    "source_ids": [
+      "SRC-006",
+      "SRC-009",
+      "SRC-013",
+      "SRC-064",
+      "SRC-065",
+      "SRC-067",
+      "SRC-068",
+      "SRC-087",
+      "SRC-088",
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "可离开房间重复挑战；Grade/Rank 升级与 MP 消耗需游戏内核对。",
+    "ability_id": "ability-accelerator"
+  },
+  {
+    "id": "shard-standstill",
+    "name_zh": "静止水晶/时间静止",
+    "name_en": "Standstill",
+    "aliases": [],
+    "category": "蓝色碎片（Manipulative）",
+    "slot": "蓝色持续/操控碎片槽",
+    "effect": "展开使时间停止的领域，可辅助挑战 Kunekune 与 OD 战。",
+    "mana_cost": "60/s",
+    "rank_effect": "StrategyWiki 标注无 Rank 加成。",
+    "source_type": "Boss 掉落",
+    "source_enemy": "Orlok Dracule / O.D.",
+    "location": "冰墓传送房左侧 OD Boss 房（通关后）",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md",
+      "../02-主线流程/20-通关后与OD.md",
+      "../05-Boss索引/Boss索引.md"
+    ],
+    "source_ids": [
+      "SRC-006",
+      "SRC-004",
+      "SRC-075",
+      "SRC-076",
+      "SRC-082",
+      "SRC-085",
+      "SRC-087",
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "英文碎片名常见为 Standstill；中文正式名以游戏内为准。",
+    "ability_id": "ability-time-stop"
+  },
+  {
+    "id": "shard-beast-guardian",
+    "name_zh": "野兽守卫（暂译）",
+    "name_en": "Beast Guardian",
+    "aliases": [],
+    "category": "蓝色碎片（Manipulative）",
+    "slot": "蓝色持续/操控碎片槽",
+    "effect": "召唤狼人守卫正面攻击。",
+    "mana_cost": "30/s",
+    "rank_effect": "扩大防御范围。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Wolfman（狼人）",
+    "location": "双龙之塔",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-087",
+      "SRC-088",
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "shard-feral-claws",
+    "name_zh": "野性利爪（暂译）",
+    "name_en": "Feral Claws",
+    "aliases": [],
+    "category": "蓝色碎片（Manipulative）",
+    "slot": "蓝色持续/操控碎片槽",
+    "effect": "用锋利狼爪攻击。",
+    "mana_cost": "20/s",
+    "rank_effect": "待核。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Silver Wolfman（银色狼人）",
+    "location": "巨兽之巢",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-087",
+      "SRC-088",
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "shard-shadow-tracer",
+    "name_zh": "暗影追踪/影子追踪",
+    "name_en": "Shadow Tracer",
+    "aliases": [],
+    "category": "蓝色碎片（Manipulative）",
+    "slot": "蓝色持续/操控碎片槽",
+    "effect": "制造影子分身协助行动或战斗。",
+    "mana_cost": "10/s",
+    "rank_effect": "增加影子分身数量。",
+    "source_type": "Boss 掉落",
+    "source_enemy": "Doppelganger（分身）",
+    "location": "秘密巫术实验室 Boss 房",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md",
+      "../02-主线流程/14-秘密巫术实验室.md"
+    ],
+    "source_ids": [
+      "SRC-036",
+      "SRC-042",
+      "SRC-043",
+      "SRC-044",
+      "SRC-045",
+      "SRC-087",
+      "SRC-088",
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "中文正式名和具体机制需游戏内核对。",
+    "ability_id": "ability-shadow-tracer"
+  },
+  {
+    "id": "shard-bunnymorphosis",
+    "name_zh": "兔化变身（暂译）",
+    "name_en": "Bunnymorphosis",
+    "aliases": [],
+    "category": "蓝色碎片（Manipulative）",
+    "slot": "蓝色持续/操控碎片槽",
+    "effect": "变身为 Lili 形态，可能获得更多动作。",
+    "mana_cost": "5/s",
+    "rank_effect": "增加可执行动作。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Lili（恶魔莉莉）",
+    "location": "邪恶之桥",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-087",
+      "SRC-088",
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "shard-healing",
+    "name_zh": "治疗（暂译）",
+    "name_en": "Healing",
+    "aliases": [],
+    "category": "蓝色碎片（Manipulative）",
+    "slot": "蓝色持续/操控碎片槽",
+    "effect": "激活期间持续恢复 HP。",
+    "mana_cost": "30/s",
+    "rank_effect": "加快回复速度。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Sidhe（妖精赛尼）",
+    "location": "地下巫术实验室等区域（具体位置待核）",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md",
+      "../14-资料来源/资料来源与核验记录.md"
+    ],
+    "source_ids": [
+      "SRC-087",
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "游民星空系统页提到地下实验室 46 号怪掉落回复碎片，需与怪物图鉴核对。"
+  },
+  {
+    "id": "shard-sacred-shade",
+    "name_zh": "神圣影域（暂译）",
+    "name_en": "Sacred Shade",
+    "aliases": [],
+    "category": "蓝色碎片（Manipulative）",
+    "slot": "蓝色持续/操控碎片槽",
+    "effect": "激活期间暂时提升角色属性。",
+    "mana_cost": "30/s",
+    "rank_effect": "待核（StrategyWiki 碎片表未列 Rank 效果）",
+    "source_type": "来源待补",
+    "source_enemy": "待补",
+    "location": "待补",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "StrategyWiki 仅提供 MP 与效果；敌人、区域和掉落率待补。"
+  },
+  {
+    "id": "shard-flame-cannon",
+    "name_zh": "火焰大炮（暂译）",
+    "name_en": "Flame Cannon",
+    "aliases": [],
+    "category": "紫色碎片（Directional）",
+    "slot": "紫色定向投射碎片槽",
+    "effect": "向指定方向发射火球。",
+    "mana_cost": "18",
+    "rank_effect": "待核。",
+    "source_type": "敌人掉落/早期必掉线索",
+    "source_enemy": "Cannon Morte / Giant Cannon",
+    "location": "密涅瓦号帆船；GameFAQs 摘要称早期关键 Cannon Morte 为 100% 掉落",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md",
+      "../02-主线流程/03-密涅瓦号帆船.md"
+    ],
+    "source_ids": [
+      "SRC-087",
+      "SRC-088",
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "开局可用于击碎左侧炮墙；普通敌人掉落率与关键敌人 100% 掉落需区分。"
+  },
+  {
+    "id": "shard-reflector-ray",
+    "name_zh": "反射器射线",
+    "name_en": "Reflector Ray",
+    "aliases": [],
+    "category": "紫色碎片（Directional）",
+    "slot": "紫色定向投射碎片槽",
+    "effect": "发射可在墙面/镜面反射的光线，用于穿越狭缝和到达高处。",
+    "mana_cost": "10",
+    "rank_effect": "增加射程。",
+    "source_type": "Boss 掉落",
+    "source_enemy": "Bathin（巴钦/巴辛）",
+    "location": "地下巫术实验室 Bathin Boss 房",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md",
+      "../02-主线流程/11-地下巫术实验室.md",
+      "../03-关键能力/关键能力与解锁路线.md"
+    ],
+    "source_ids": [
+      "SRC-027",
+      "SRC-029",
+      "SRC-030",
+      "SRC-087",
+      "SRC-088",
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "具体反射次数、可穿过材质和操作键位以游戏内说明为准。",
+    "ability_id": "ability-reflector-ray"
+  },
+  {
+    "id": "shard-aqua-stream",
+    "name_zh": "水流",
+    "name_en": "Aqua Stream",
+    "aliases": [],
+    "category": "紫色碎片（Directional）",
+    "slot": "紫色定向投射碎片槽",
+    "effect": "向指定方向喷水推进，可在水中移动；水下使用不耗 MP。",
+    "mana_cost": "50/s",
+    "rank_effect": "扩大覆盖范围。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Deeseama（迪塞玛/德塞玛）",
+    "location": "禁忌地下水道水域",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md",
+      "../02-主线流程/12-禁忌地下水道.md",
+      "../02-主线流程/13-隐藏沙漠.md"
+    ],
+    "source_ids": [
+      "SRC-031",
+      "SRC-032",
+      "SRC-037",
+      "SRC-087",
+      "SRC-088",
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "GameFAQs 合集摘要记录约 10% 掉落率，概率不得写成官方固定值。",
+    "ability_id": "ability-aqua-stream"
+  },
+  {
+    "id": "shard-dimension-shift",
+    "name_zh": "次元转移",
+    "name_en": "Dimension Shift",
+    "aliases": [],
+    "category": "紫色碎片（Directional）",
+    "slot": "紫色定向投射碎片槽",
+    "effect": "向指定方向短距传送，可穿过特定狭缝或封闭地形。",
+    "mana_cost": "15",
+    "rank_effect": "延长传送时无敌时间。",
+    "source_type": "Boss 掉落",
+    "source_enemy": "Gremory（格莫瑞）",
+    "location": "冰墓 Gremory Boss 房",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md",
+      "../02-主线流程/19-冰墓与终局.md"
+    ],
+    "source_ids": [
+      "SRC-069",
+      "SRC-070",
+      "SRC-071",
+      "SRC-074",
+      "SRC-087",
+      "SRC-088",
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "MP 消耗、可穿越对象和操作键位需碎片页/实机补全。",
+    "ability_id": "ability-dimension-shift"
+  },
+  {
+    "id": "shard-inferno-breath",
+    "name_zh": "地狱吐息（暂译）",
+    "name_en": "Inferno Breath",
+    "aliases": [],
+    "category": "紫色碎片（Directional）",
+    "slot": "紫色定向投射碎片槽",
+    "effect": "向指定方向喷出火焰。",
+    "mana_cost": "50/s",
+    "rank_effect": "扩大覆盖范围。",
+    "source_type": "Boss 掉落线索",
+    "source_enemy": "Valac（华列克/瓦拉克）",
+    "location": "双龙之塔 Valac Boss 房",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md",
+      "../02-主线流程/08-双龙塔.md",
+      "../05-Boss索引/Boss索引.md"
+    ],
+    "source_ids": [
+      "SRC-087",
+      "SRC-088",
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "Boss 掉落与战后银溴化物宝箱需分开记录。"
+  },
+  {
+    "id": "shard-hammer-knuckle",
+    "name_zh": "锤拳/锤子指关节",
+    "name_en": "Hammer Knuckle",
+    "aliases": [],
+    "category": "紫色碎片（Directional）",
+    "slot": "紫色定向投射碎片槽",
+    "effect": "向指定方向挥出巨大拳套攻击。",
+    "mana_cost": "50",
+    "rank_effect": "扩大覆盖范围。",
+    "source_type": "Boss 掉落",
+    "source_enemy": "Glutton Train（暴食火车）",
+    "location": "邪恶之桥列车 Boss 房",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md",
+      "../02-主线流程/10-邪恶之桥.md"
+    ],
+    "source_ids": [
+      "SRC-026",
+      "SRC-027",
+      "SRC-028",
+      "SRC-087",
+      "SRC-088",
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "中文译名可能为锤子指关节、锤拳或锤指，以游戏内图鉴为准。",
+    "ability_id": "ability-hammer-knuckle"
+  },
+  {
+    "id": "shard-gold-bullet",
+    "name_zh": "金色子弹",
+    "name_en": "Gold Bullet",
+    "aliases": [],
+    "category": "紫色碎片（Directional）",
+    "slot": "紫色定向投射碎片槽",
+    "effect": "将总金币的 1% 武器化并向指定方向投掷。",
+    "mana_cost": "10",
+    "rank_effect": "待核。",
+    "source_type": "Boss 掉落",
+    "source_enemy": "Valefar（华利弗/瓦列弗）",
+    "location": "巨兽之巢 Valefar Boss 房",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md",
+      "../02-主线流程/18-巨兽之巢.md"
+    ],
+    "source_ids": [
+      "SRC-065",
+      "SRC-088",
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "金币消耗比例与伤害公式需游戏内/实机复核。"
+  },
+  {
+    "id": "shard-release-toad",
+    "name_zh": "释放蟾蜍（暂译）",
+    "name_en": "Release Toad",
+    "aliases": [],
+    "category": "紫色碎片（Directional）",
+    "slot": "紫色定向投射碎片槽",
+    "effect": "向指定方向释放蟾蜍。",
+    "mana_cost": "25",
+    "rank_effect": "待核。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Toad / Giant Toad",
+    "location": "幽静花园、里弗人工意识、禁忌地下水道",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-088",
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "shard-teps-oceus",
+    "name_zh": "泰普斯·奥修斯（暂译）",
+    "name_en": "Teps Oceus",
+    "aliases": [],
+    "category": "紫色碎片（Directional）",
+    "slot": "紫色定向投射碎片槽",
+    "effect": "释放追踪闪电攻击敌人。",
+    "mana_cost": "50",
+    "rank_effect": "增加追踪数量。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Celaeno（飞鸟赛拉伊诺）",
+    "location": "双龙之塔、邪恶之桥",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-086",
+      "SRC-088",
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "shard-true-arrow",
+    "name_zh": "真箭（暂译）",
+    "name_en": "True Arrow",
+    "aliases": [],
+    "category": "紫色碎片（Directional）",
+    "slot": "紫色定向投射碎片槽",
+    "effect": "向指定方向射出箭矢。",
+    "mana_cost": "30",
+    "rank_effect": "待核。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Barbatos（巴巴妥司）",
+    "location": "幽静花园",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-088",
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "shard-acid-jet",
+    "name_zh": "酸液喷射（暂译）",
+    "name_en": "Acid Jet",
+    "aliases": [],
+    "category": "紫色碎片（Directional）",
+    "slot": "紫色定向投射碎片槽",
+    "effect": "向指定方向喷射强酸。",
+    "mana_cost": "80/s",
+    "rank_effect": "待核。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Ordog（奥多格）",
+    "location": "幽静花园、狄恩斯赫特大教堂",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-088",
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "shard-petra-ray",
+    "name_zh": "石化射线（暂译）",
+    "name_en": "Petra Ray",
+    "aliases": [],
+    "category": "紫色碎片（Directional）",
+    "slot": "紫色定向投射碎片槽",
+    "effect": "发射可使敌人石化的射线。",
+    "mana_cost": "50/s",
+    "rank_effect": "待核。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Gargoyle（石像鬼）",
+    "location": "狄恩斯赫特大教堂",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-088",
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "shard-bolide-blast",
+    "name_zh": "陨石爆击（暂译）",
+    "name_en": "Bolide Blast",
+    "aliases": [],
+    "category": "紫色碎片（Directional）",
+    "slot": "紫色定向投射碎片槽",
+    "effect": "在指定方向引发爆炸。",
+    "mana_cost": "40",
+    "rank_effect": "扩大覆盖范围。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Bomber Morte（爆弹莫特）",
+    "location": "地下巫术实验室",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-086",
+      "SRC-088",
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "shard-ruinous-rood",
+    "name_zh": "毁灭十字（暂译）",
+    "name_en": "Ruinous Rood",
+    "aliases": [],
+    "category": "紫色碎片（Directional）",
+    "slot": "紫色定向投射碎片槽",
+    "effect": "投掷如回旋镖般返回的旋转刃。",
+    "mana_cost": "60",
+    "rank_effect": "扩大覆盖范围。",
+    "source_type": "隐藏 Boss 掉落线索",
+    "source_enemy": "Revenant（亡灵/复仇之魂）",
+    "location": "幽静花园马车夫区域桥左侧隐藏 Boss 门（线索）",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md",
+      "../02-主线流程/20-通关后与OD.md",
+      "../05-Boss索引/Boss索引.md"
+    ],
+    "source_ids": [
+      "SRC-082",
+      "SRC-088",
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "Revenant 位置、掉落排版和中文正式名仍需复核。"
+  },
+  {
+    "id": "shard-summon-plume-parma",
+    "name_zh": "召唤羽猪（暂译）",
+    "name_en": "Summon Plume Parma",
+    "aliases": [
+      "Pluma Parma"
+    ],
+    "category": "紫色碎片（Directional）",
+    "slot": "紫色定向碎片槽",
+    "effect": "召唤猪形恶魔攻击敌人。",
+    "mana_cost": "29",
+    "rank_effect": "待核（StrategyWiki 碎片表未列 Rank 效果）",
+    "source_type": "敌人掉落",
+    "source_enemy": "Pluma Parma（羽猪，拼写待核）",
+    "location": "幽静花园",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-090",
+      "SRC-088"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "GamersHeroes 将敌人名写作 Pluma Parma；碎片名与敌人名拼写差异待核。"
+  },
+  {
+    "id": "shard-bone-toss",
+    "name_zh": "掷骨（暂译）",
+    "name_en": "Bone Toss",
+    "aliases": [
+      "Boss Toss"
+    ],
+    "category": "紫色碎片（Directional）",
+    "slot": "紫色定向碎片槽",
+    "effect": "向指定方向投掷骨头。",
+    "mana_cost": "25",
+    "rank_effect": "待核（StrategyWiki 碎片表未列 Rank 效果）",
+    "source_type": "敌人掉落",
+    "source_enemy": "Bone Morte（骨头莫特）",
+    "location": "城堡入口、幽静花园",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-090",
+      "SRC-088"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "GamersHeroes 条目名写作 Boss Toss；StrategyWiki 名称为 Bone Toss，需以游戏内图鉴为准。"
+  },
+  {
+    "id": "shard-chaser-arrow",
+    "name_zh": "追踪箭（暂译）",
+    "name_en": "Chaser Arrow",
+    "aliases": [],
+    "category": "紫色碎片（Directional）",
+    "slot": "紫色定向碎片槽",
+    "effect": "射出追踪敌人的箭。",
+    "mana_cost": "30",
+    "rank_effect": "待核（StrategyWiki 碎片表未列 Rank 效果）",
+    "source_type": "来源待补",
+    "source_enemy": "待补",
+    "location": "待补",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "StrategyWiki 仅提供 MP 与效果；敌人、区域和掉落率待补。"
+  },
+  {
+    "id": "shard-directional-shield",
+    "name_zh": "定向护盾（暂译）",
+    "name_en": "Directional Shield",
+    "aliases": [],
+    "category": "紫色碎片（Directional）",
+    "slot": "紫色定向碎片槽",
+    "effect": "召唤可朝向任意方向的护盾。",
+    "mana_cost": "50/s",
+    "rank_effect": "待核（StrategyWiki 碎片表未列 Rank 效果）",
+    "source_type": "来源待补",
+    "source_enemy": "待补",
+    "location": "待补",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "StrategyWiki 仅提供 MP 与效果；敌人、区域和掉落率待补。"
+  },
+  {
+    "id": "shard-lethargy",
+    "name_zh": "迟滞光束（暂译）",
+    "name_en": "Lethargy",
+    "aliases": [],
+    "category": "紫色碎片（Directional）",
+    "slot": "紫色定向碎片槽",
+    "effect": "发射减慢敌人移动的光束。",
+    "mana_cost": "30/s",
+    "rank_effect": "待核（StrategyWiki 碎片表未列 Rank 效果）",
+    "source_type": "敌人掉落",
+    "source_enemy": "Amy（艾米）",
+    "location": "隐藏沙漠",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-090",
+      "SRC-088"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "GamersHeroes 列出隐藏沙漠；具体房间与掉落率待核。"
+  },
+  {
+    "id": "shard-void-ray",
+    "name_zh": "虚空射线（暂译）",
+    "name_en": "Void Ray",
+    "aliases": [],
+    "category": "紫色碎片（Directional）",
+    "slot": "紫色定向碎片槽",
+    "effect": "向指定方向释放暗能量冲击。",
+    "mana_cost": "50/s",
+    "rank_effect": "待核（StrategyWiki 碎片表未列 Rank 效果）",
+    "source_type": "敌人掉落",
+    "source_enemy": "Abyssal Guardian（深渊守卫）",
+    "location": "里弗人工意识、巨兽之巢",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-090",
+      "SRC-088"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "GamersHeroes 列出两个区域；具体房间与掉落率待核。"
+  },
+  {
+    "id": "shard-petra-breath",
+    "name_zh": "石化吐息（暂译）",
+    "name_en": "Petra Breath",
+    "aliases": [],
+    "category": "紫色碎片（Directional）",
+    "slot": "紫色定向碎片槽",
+    "effect": "释放可造成石化的气体。",
+    "mana_cost": "40/s",
+    "rank_effect": "待核（StrategyWiki 碎片表未列 Rank 效果）",
+    "source_type": "敌人掉落",
+    "source_enemy": "Haagenti（哈艮地）",
+    "location": "东方实验室",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-090",
+      "SRC-088"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "GamersHeroes 列出东方实验室；与 Petra Ray 的区别和掉落来源需复核。"
+  },
+  {
+    "id": "shard-venom-mist",
+    "name_zh": "毒雾（暂译）",
+    "name_en": "Venom Mist",
+    "aliases": [],
+    "category": "紫色碎片（Directional）",
+    "slot": "紫色定向碎片槽",
+    "effect": "向指定方向释放有毒雾气。",
+    "mana_cost": "30/s",
+    "rank_effect": "待核（StrategyWiki 碎片表未列 Rank 效果）",
+    "source_type": "来源待补",
+    "source_enemy": "待补",
+    "location": "待补",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "StrategyWiki 仅提供 MP 与效果；敌人、区域和掉落率待补。"
+  },
+  {
+    "id": "shard-circular-ripper",
+    "name_zh": "回旋裂轮（暂译）",
+    "name_en": "Circular Ripper",
+    "aliases": [],
+    "category": "紫色碎片（Directional）",
+    "slot": "紫色定向碎片槽",
+    "effect": "挥动锋利旋转圆盘。",
+    "mana_cost": "60",
+    "rank_effect": "待核（StrategyWiki 碎片表未列 Rank 效果）",
+    "source_type": "来源待补",
+    "source_enemy": "待补",
+    "location": "待补",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "StrategyWiki 仅提供 MP 与效果；敌人、区域和掉落率待补。"
+  },
+  {
+    "id": "shard-flying-dagger",
+    "name_zh": "飞匕首（暂译）",
+    "name_en": "Flying Dagger",
+    "aliases": [],
+    "category": "紫色碎片（Directional）",
+    "slot": "紫色定向碎片槽",
+    "effect": "向敌人投掷匕首。",
+    "mana_cost": "40",
+    "rank_effect": "待核（StrategyWiki 碎片表未列 Rank 效果）",
+    "source_type": "敌人掉落",
+    "source_enemy": "Assassin（刺客）",
+    "location": "邪恶之桥",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-090",
+      "SRC-088"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "GamersHeroes 列出邪恶之桥；具体房间与掉落率待核。"
+  },
+  {
+    "id": "shard-tornado-slicer",
+    "name_zh": "龙卷斩（暂译）",
+    "name_en": "Tornado Slicer",
+    "aliases": [],
+    "category": "紫色碎片（Directional）",
+    "slot": "紫色定向碎片槽",
+    "effect": "向指定方向释放龙卷风。",
+    "mana_cost": "40/s",
+    "rank_effect": "待核（StrategyWiki 碎片表未列 Rank 效果）",
+    "source_type": "敌人掉落",
+    "source_enemy": "Kamikaze（神风/自爆怪，名称待核）",
+    "location": "东方实验室",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-090",
+      "SRC-088"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "GamersHeroes 列出东方实验室；怪物正式名待核。"
+  },
+  {
+    "id": "shard-flamethrower",
+    "name_zh": "喷火器（暂译）",
+    "name_en": "Flamethrower",
+    "aliases": [],
+    "category": "紫色碎片（Directional）",
+    "slot": "紫色定向碎片槽",
+    "effect": "向指定方向喷射火焰。",
+    "mana_cost": "50",
+    "rank_effect": "待核（StrategyWiki 碎片表未列 Rank 效果）",
+    "source_type": "来源待补",
+    "source_enemy": "待补",
+    "location": "待补",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "StrategyWiki 仅提供 MP 与效果；敌人、区域和掉落率待补。"
+  },
+  {
+    "id": "shard-chisel-barrage",
+    "name_zh": "凿击连射（暂译）",
+    "name_en": "Chisel Barrage",
+    "aliases": [],
+    "category": "紫色碎片（Directional）",
+    "slot": "紫色定向碎片槽",
+    "effect": "连续发射凿子攻击。",
+    "mana_cost": "50/s",
+    "rank_effect": "待核（StrategyWiki 碎片表未列 Rank 效果）",
+    "source_type": "来源待补",
+    "source_enemy": "待补",
+    "location": "待补",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "StrategyWiki 仅提供 MP 与效果；疑似与木匠相关隐藏 Boss 机制有关，需回页核验，不直接写成掉落。"
+  },
+  {
+    "id": "shard-riga-dohin",
+    "name_zh": "里加·多欣（暂译）",
+    "name_en": "Riga Dohin",
+    "aliases": [],
+    "category": "紫色碎片（Directional）",
+    "slot": "紫色定向碎片槽",
+    "effect": "制造焚烧力场。",
+    "mana_cost": "40",
+    "rank_effect": "待核（StrategyWiki 碎片表未列 Rank 效果）",
+    "source_type": "来源待补",
+    "source_enemy": "待补",
+    "location": "待补",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "StrategyWiki 仅提供 MP 与效果；敌人、区域和掉落率待补。"
+  },
+  {
+    "id": "shard-tis-roza-in",
+    "name_zh": "提斯·罗赞（暂译）",
+    "name_en": "Tis Rozaïn",
+    "aliases": [],
+    "category": "紫色碎片（Directional）",
+    "slot": "紫色定向碎片槽",
+    "effect": "向指定方向释放圣光能量。",
+    "mana_cost": "40/s",
+    "rank_effect": "待核（StrategyWiki 碎片表未列 Rank 效果）",
+    "source_type": "来源待补",
+    "source_enemy": "待补",
+    "location": "待补",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "StrategyWiki 仅提供 MP 与效果；敌人、区域和掉落率待补。"
+  },
+  {
+    "id": "shard-fald-ciu",
+    "name_zh": "法尔德·丘（暂译）",
+    "name_en": "Fald Ciu",
+    "aliases": [
+      "Fal Cio"
+    ],
+    "category": "紫色碎片（Directional）",
+    "slot": "紫色定向碎片槽",
+    "effect": "发射聚焦暗能量球。",
+    "mana_cost": "44",
+    "rank_effect": "待核（StrategyWiki 碎片表未列 Rank 效果）",
+    "source_type": "敌人掉落",
+    "source_enemy": "Demon Lord（恶魔领主）",
+    "location": "冰墓",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-090",
+      "SRC-088"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "GamersHeroes 拼写为 Fal Cio；正式拼写与怪物名待核。"
+  },
+  {
+    "id": "shard-fald-taiab",
+    "name_zh": "法尔德·泰亚布（暂译）",
+    "name_en": "Fald Taiab",
+    "aliases": [],
+    "category": "紫色碎片（Directional）",
+    "slot": "紫色定向碎片槽",
+    "effect": "制造暗能力场。",
+    "mana_cost": "50/s",
+    "rank_effect": "待核（StrategyWiki 碎片表未列 Rank 效果）",
+    "source_type": "来源待补",
+    "source_enemy": "待补",
+    "location": "待补",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "StrategyWiki 仅提供 MP 与效果；敌人、区域和掉落率待补。"
+  },
+  {
+    "id": "shard-8bit-fire-ball",
+    "name_zh": "8 位火球（暂译）",
+    "name_en": "8-bit Fire Ball",
+    "aliases": [],
+    "category": "紫色碎片（Directional）",
+    "slot": "紫色定向碎片槽",
+    "effect": "向指定方向投掷 8 位火球。",
+    "mana_cost": "32",
+    "rank_effect": "待核（StrategyWiki 碎片表未列 Rank 效果）",
+    "source_type": "特殊区域掉落（待核）",
+    "source_enemy": "待补",
+    "location": "8bit 相关区域/模式（具体入口待核）",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "StrategyWiki 列入基础碎片表；获取来源与版本口径待核。"
+  },
+  {
+    "id": "shard-half-genie-fireball",
+    "name_zh": "半精灵火球（暂译）",
+    "name_en": "Half-Genie Fireball",
+    "aliases": [],
+    "category": "紫色碎片（Directional）",
+    "slot": "紫色定向碎片槽",
+    "effect": "释放强力的 Sequin Land 魔法。",
+    "mana_cost": "40",
+    "rank_effect": "待核（StrategyWiki 碎片表未列 Rank 效果）",
+    "source_type": "联动/特殊获取（待核）",
+    "source_enemy": "待补",
+    "location": "联动或额外内容来源待核",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "StrategyWiki 描述提到 Sequin Land；可能为联动/额外内容，不能直接归入本体普通掉落。"
+  },
+  {
+    "id": "shard-resist-strike",
+    "name_zh": "打击抗性（暂译）",
+    "name_en": "Resist Strike",
+    "aliases": [],
+    "category": "黄色碎片（Passive）",
+    "slot": "黄色被动碎片槽",
+    "effect": "提高对打击攻击的抗性。",
+    "mana_cost": "无 MP",
+    "rank_effect": "偶尔无效化打击伤害。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Puppy / Rocky",
+    "location": "邪恶之桥、地下巫术实验室",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-087",
+      "SRC-088",
+      "SRC-090",
+      "SRC-094",
+      "SRC-095",
+      "SRC-096"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "",
+    "rank9_transforms_to_skill": true,
+    "transformation_id": "transform-resist-strike",
+    "sale_value_g": "300G"
+  },
+  {
+    "id": "shard-resist-fire",
+    "name_zh": "火焰抗性（暂译）",
+    "name_en": "Resist Fire",
+    "aliases": [],
+    "category": "黄色碎片（Passive）",
+    "slot": "黄色被动碎片槽",
+    "effect": "提高对火焰伤害的抗性。",
+    "mana_cost": "无 MP",
+    "rank_effect": "偶尔无效化火焰伤害。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Fire Elemental（火元素）",
+    "location": "地狱炎窟等火元素区域（具体位置待核）",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-087",
+      "SRC-090",
+      "SRC-094",
+      "SRC-095",
+      "SRC-096"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "",
+    "rank9_transforms_to_skill": true,
+    "transformation_id": "transform-resist-fire",
+    "sale_value_g": "300G"
+  },
+  {
+    "id": "shard-resist-ice",
+    "name_zh": "冰霜抗性（暂译）",
+    "name_en": "Resist Ice",
+    "aliases": [],
+    "category": "黄色碎片（Passive）",
+    "slot": "黄色被动碎片槽",
+    "effect": "提高对冰霜伤害的抗性。",
+    "mana_cost": "无 MP",
+    "rank_effect": "偶尔无效化冰霜伤害。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Ice Elemental（冰元素）",
+    "location": "冰墓等冰元素区域（具体位置待核）",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-087",
+      "SRC-090",
+      "SRC-094",
+      "SRC-095",
+      "SRC-096"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "",
+    "rank9_transforms_to_skill": true,
+    "transformation_id": "transform-resist-ice",
+    "sale_value_g": "300G"
+  },
+  {
+    "id": "shard-resist-thunder",
+    "name_zh": "雷电抗性（暂译）",
+    "name_en": "Resist Thunder",
+    "aliases": [],
+    "category": "黄色碎片（Passive）",
+    "slot": "黄色被动碎片槽",
+    "effect": "提高对雷电伤害的抗性。",
+    "mana_cost": "无 MP",
+    "rank_effect": "偶尔无效化雷电伤害。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Thunder Elemental（雷元素）",
+    "location": "里弗人工意识",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-087",
+      "SRC-088",
+      "SRC-090",
+      "SRC-094",
+      "SRC-095",
+      "SRC-096"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "",
+    "rank9_transforms_to_skill": true,
+    "transformation_id": "transform-resist-thunder",
+    "sale_value_g": "300G"
+  },
+  {
+    "id": "shard-resist-light",
+    "name_zh": "光属性抗性（暂译）",
+    "name_en": "Resist Light",
+    "aliases": [],
+    "category": "黄色碎片（Passive）",
+    "slot": "黄色被动碎片槽",
+    "effect": "提高对光属性伤害的抗性。",
+    "mana_cost": "无 MP",
+    "rank_effect": "偶尔无效化光伤害。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Light Elemental（光元素）",
+    "location": "狄恩斯赫特大教堂",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-087",
+      "SRC-088",
+      "SRC-090",
+      "SRC-094",
+      "SRC-095",
+      "SRC-096"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "",
+    "rank9_transforms_to_skill": true,
+    "transformation_id": "transform-resist-light",
+    "sale_value_g": "300G"
+  },
+  {
+    "id": "shard-resist-darkness",
+    "name_zh": "暗属性抗性（暂译）",
+    "name_en": "Resist Darkness",
+    "aliases": [],
+    "category": "黄色碎片（Passive）",
+    "slot": "黄色被动碎片槽",
+    "effect": "提高对暗属性伤害的抗性。",
+    "mana_cost": "无 MP",
+    "rank_effect": "偶尔无效化暗伤害。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Dark Elemental（暗元素）",
+    "location": "秘密巫术实验室等区域（具体位置待核）",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-087",
+      "SRC-090",
+      "SRC-094",
+      "SRC-095",
+      "SRC-096"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "",
+    "rank9_transforms_to_skill": true,
+    "transformation_id": "transform-resist-darkness",
+    "sale_value_g": "300G"
+  },
+  {
+    "id": "shard-resist-poison",
+    "name_zh": "中毒抗性（暂译）",
+    "name_en": "Resist Poison",
+    "aliases": [],
+    "category": "黄色碎片（Passive）",
+    "slot": "黄色被动碎片槽",
+    "effect": "提高对中毒的抗性。",
+    "mana_cost": "无 MP",
+    "rank_effect": "偶尔无效化中毒。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Poison Toad（毒蟾蜍）",
+    "location": "双龙之塔、隐藏沙漠、地下巫术实验室",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-087",
+      "SRC-088",
+      "SRC-090",
+      "SRC-094",
+      "SRC-095",
+      "SRC-096"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "",
+    "rank9_transforms_to_skill": true,
+    "transformation_id": "transform-resist-poison",
+    "sale_value_g": "500G"
+  },
+  {
+    "id": "shard-resist-curses",
+    "name_zh": "诅咒抗性",
+    "name_en": "Resist Curses",
+    "aliases": [],
+    "category": "黄色碎片（Passive）",
+    "slot": "黄色被动碎片槽",
+    "effect": "提高对诅咒的抗性。",
+    "mana_cost": "无 MP",
+    "rank_effect": "偶尔无效化诅咒。",
+    "source_type": "隐藏敌人掉落",
+    "source_enemy": "Kunekune（水银扭扭怪）",
+    "location": "邪恶之桥列车座位隐藏恶魔",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md",
+      "../02-主线流程/10-邪恶之桥.md",
+      "../02-主线流程/20-通关后与OD.md"
+    ],
+    "source_ids": [
+      "SRC-081",
+      "SRC-085",
+      "SRC-087",
+      "SRC-090",
+      "SRC-094",
+      "SRC-095",
+      "SRC-096"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "GameRevolution 称击败 Kunekune 后获得；中文正式名与碎片类别需核对。",
+    "rank9_transforms_to_skill": true,
+    "transformation_id": "transform-resist-curses",
+    "sale_value_g": "500G"
+  },
+  {
+    "id": "shard-resist-petrification",
+    "name_zh": "石化抗性（暂译）",
+    "name_en": "Resist Petrification",
+    "aliases": [],
+    "category": "黄色碎片（Passive）",
+    "slot": "黄色被动碎片槽",
+    "effect": "提高对石化的抗性。",
+    "mana_cost": "无 MP",
+    "rank_effect": "偶尔无效化石化。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Malediction（诅咒头颅/石化怪，名称待核）",
+    "location": "待补具体区域",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-087",
+      "SRC-090",
+      "SRC-094",
+      "SRC-095",
+      "SRC-096"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "",
+    "rank9_transforms_to_skill": true,
+    "transformation_id": "transform-resist-petrification",
+    "sale_value_g": "500G"
+  },
+  {
+    "id": "shard-detectives-eye",
+    "name_zh": "侦探之眼（暂译）",
+    "name_en": "Detective's Eye",
+    "aliases": [],
+    "category": "黄色碎片（Passive）",
+    "slot": "黄色被动碎片槽",
+    "effect": "使隐藏墙壁可见；Rank 9 时可自动收集范围内物品。",
+    "mana_cost": "无 MP",
+    "rank_effect": "Rank 9 解锁范围内自动拾取。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Seeker（探索者/监视怪，名称待核）",
+    "location": "禁忌地下水道",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-087",
+      "SRC-088",
+      "SRC-090",
+      "SRC-094",
+      "SRC-095",
+      "SRC-096"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "游民星空系统页提到 66 号怪碎片可探测墙壁，需与怪物编号和中文名核对。",
+    "rank9_transforms_to_skill": true,
+    "transformation_id": "transform-detectives-eye",
+    "sale_value_g": "500G"
+  },
+  {
+    "id": "shard-sword-expertise",
+    "name_zh": "剑专精（暂译）",
+    "name_en": "Sword Expertise",
+    "aliases": [],
+    "category": "黄色碎片（Passive）",
+    "slot": "黄色被动碎片槽",
+    "effect": "提升单手剑与棍棒伤害。",
+    "mana_cost": "无 MP",
+    "rank_effect": "加快单手剑/棍棒攻击。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Sabnock（狮头侯爵斯伯纳克）",
+    "location": "城堡入口、幽静花园",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-087",
+      "SRC-088",
+      "SRC-090",
+      "SRC-094",
+      "SRC-095",
+      "SRC-096"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "",
+    "rank9_transforms_to_skill": true,
+    "transformation_id": "transform-sword-expertise",
+    "sale_value_g": "500G"
+  },
+  {
+    "id": "shard-whip-expertise",
+    "name_zh": "鞭专精（暂译）",
+    "name_en": "Whip Expertise",
+    "aliases": [],
+    "category": "黄色碎片（Passive）",
+    "slot": "黄色被动碎片槽",
+    "effect": "提升鞭类武器伤害。",
+    "mana_cost": "无 MP",
+    "rank_effect": "加快鞭攻击。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Lamashtu（魔女拉玛什图）",
+    "location": "秘密巫术实验室",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-087",
+      "SRC-088",
+      "SRC-090",
+      "SRC-094",
+      "SRC-095",
+      "SRC-096"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "",
+    "rank9_transforms_to_skill": true,
+    "transformation_id": "transform-whip-expertise",
+    "sale_value_g": "500G"
+  },
+  {
+    "id": "shard-alchemic-bounty",
+    "name_zh": "炼金丰收（暂译）",
+    "name_en": "Alchemic Bounty",
+    "aliases": [],
+    "category": "黄色碎片（Passive）",
+    "slot": "黄色被动碎片槽",
+    "effect": "炼金制作时偶尔增加产出物品数量。",
+    "mana_cost": "无 MP",
+    "rank_effect": "提高额外产出概率/数量。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Zagan（扎甘）",
+    "location": "双龙之塔、隐藏沙漠、地下巫术实验室",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-087",
+      "SRC-088",
+      "SRC-090",
+      "SRC-094",
+      "SRC-095",
+      "SRC-096"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "游民星空称双 9 层级可一次产出 5 个；具体概率和数量以游戏内为准。",
+    "rank9_transforms_to_skill": true,
+    "transformation_id": "transform-alchemic-bounty",
+    "sale_value_g": "500G"
+  },
+  {
+    "id": "shard-pickpocket",
+    "name_zh": "偷窃（暂译）",
+    "name_en": "Pickpocket",
+    "aliases": [],
+    "category": "黄色碎片（Passive）",
+    "slot": "黄色被动碎片槽",
+    "effect": "攻击敌人时偶尔偷取物品。",
+    "mana_cost": "无 MP",
+    "rank_effect": "偶尔偷取金币。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Gusion（古辛）",
+    "location": "里弗人工意识、地下巫术实验室、东方实验室",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-088",
+      "SRC-090",
+      "SRC-094",
+      "SRC-095",
+      "SRC-096"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "",
+    "rank9_transforms_to_skill": true,
+    "transformation_id": "transform-pickpocket",
+    "sale_value_g": "500G"
+  },
+  {
+    "id": "shard-optimizer",
+    "name_zh": "优化器（暂译）",
+    "name_en": "Optimizer",
+    "aliases": [],
+    "category": "黄色碎片（Passive）",
+    "slot": "黄色被动碎片槽",
+    "effect": "提升武器攻击速度。",
+    "mana_cost": "无 MP",
+    "rank_effect": "提升武器伤害。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Ocypete（飞鸟俄克皮特）",
+    "location": "狄恩斯赫特大教堂",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-088",
+      "SRC-090",
+      "SRC-094",
+      "SRC-095",
+      "SRC-096"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "",
+    "rank9_transforms_to_skill": true,
+    "transformation_id": "transform-optimizer",
+    "sale_value_g": "1000G"
+  },
+  {
+    "id": "shard-augment-str",
+    "name_zh": "力量强化（暂译）",
+    "name_en": "Augment STR",
+    "aliases": [],
+    "category": "黄色碎片（Passive）",
+    "slot": "黄色被动碎片槽",
+    "effect": "提升 STR（力量）。",
+    "mana_cost": "无 MP",
+    "rank_effect": "加快攻击速度。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Gaap（伽普）",
+    "location": "东方实验室",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-088",
+      "SRC-090",
+      "SRC-094",
+      "SRC-095",
+      "SRC-096"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "GamersHeroes 列出东方实验室；具体掉落率待核。",
+    "rank9_transforms_to_skill": true,
+    "transformation_id": "transform-augment-str",
+    "sale_value_g": "300G"
+  },
+  {
+    "id": "shard-augment-con",
+    "name_zh": "体质强化（暂译）",
+    "name_en": "Augment CON",
+    "aliases": [],
+    "category": "黄色碎片（Passive）",
+    "slot": "黄色被动碎片槽",
+    "effect": "提升 CON（体质）。",
+    "mana_cost": "无 MP",
+    "rank_effect": "提高最大 HP。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Allocer（阿洛塞）",
+    "location": "隐藏沙漠",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-088",
+      "SRC-090",
+      "SRC-094",
+      "SRC-095",
+      "SRC-096"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "GamersHeroes 列出隐藏沙漠；具体掉落率待核。",
+    "rank9_transforms_to_skill": true,
+    "transformation_id": "transform-augment-con",
+    "sale_value_g": "300G"
+  },
+  {
+    "id": "shard-augment-int",
+    "name_zh": "智力强化（暂译）",
+    "name_en": "Augment INT",
+    "aliases": [],
+    "category": "黄色碎片（Passive）",
+    "slot": "黄色被动碎片槽",
+    "effect": "提升 INT（智力）。",
+    "mana_cost": "无 MP",
+    "rank_effect": "加快施法速度。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Demon（恶魔）",
+    "location": "城堡入口、狄恩斯赫特大教堂、里弗人工意识",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-088",
+      "SRC-090",
+      "SRC-094",
+      "SRC-095",
+      "SRC-096"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "GamersHeroes 列出多个区域；具体怪物形态与掉落率待核。",
+    "rank9_transforms_to_skill": true,
+    "transformation_id": "transform-augment-int",
+    "sale_value_g": "300G"
+  },
+  {
+    "id": "shard-augment-mnd",
+    "name_zh": "精神强化（暂译）",
+    "name_en": "Augment MND",
+    "aliases": [],
+    "category": "黄色碎片（Passive）",
+    "slot": "黄色被动碎片槽",
+    "effect": "提升 MND（精神）。",
+    "mana_cost": "无 MP",
+    "rank_effect": "提高最大 MP。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Titania（泰坦妮亚）",
+    "location": "里弗人工意识、终焉之间",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-088",
+      "SRC-090",
+      "SRC-094",
+      "SRC-095",
+      "SRC-096"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "GamersHeroes 列出两个区域；具体掉落率待核。",
+    "rank9_transforms_to_skill": true,
+    "transformation_id": "transform-augment-mnd",
+    "sale_value_g": "300G"
+  },
+  {
+    "id": "shard-augment-lck",
+    "name_zh": "幸运强化（暂译）",
+    "name_en": "Augment LCK",
+    "aliases": [],
+    "category": "黄色碎片（Passive）",
+    "slot": "黄色被动碎片槽",
+    "effect": "提升 LCK（幸运）。",
+    "mana_cost": "无 MP",
+    "rank_effect": "提高暴击率。",
+    "source_type": "来源待补",
+    "source_enemy": "Deathtrap（死亡陷阱，SRC-087/SRC-094）",
+    "location": "待补",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-090",
+      "SRC-094",
+      "SRC-095",
+      "SRC-096"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "StrategyWiki 仅提供效果；敌人、区域和掉落率待补。",
+    "rank9_transforms_to_skill": true,
+    "transformation_id": "transform-augment-lck",
+    "sale_value_g": "500G"
+  },
+  {
+    "id": "shard-augment-gold",
+    "name_zh": "金币强化（暂译）",
+    "name_en": "Augment Gold",
+    "aliases": [],
+    "category": "黄色碎片（Passive）",
+    "slot": "黄色被动碎片槽",
+    "effect": "使更高价值的金钱道具更常出现。",
+    "mana_cost": "无 MP",
+    "rank_effect": "使敌人掉落金币。",
+    "source_type": "来源待补",
+    "source_enemy": "炼金合成（SRC-094）",
+    "location": "待补",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-090",
+      "SRC-094",
+      "SRC-095",
+      "SRC-096"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "StrategyWiki 仅提供效果；敌人、区域和掉落率待补。",
+    "rank9_transforms_to_skill": true,
+    "transformation_id": "transform-augment-gold",
+    "sale_value_g": "300G",
+    "crafting_ingredients": "炼金合成：Augment Luck + Gold ×1（SRC-094）"
+  },
+  {
+    "id": "shard-kick-expertise",
+    "name_zh": "踢技专精（暂译）",
+    "name_en": "Kick Expertise",
+    "aliases": [],
+    "category": "黄色碎片（Passive）",
+    "slot": "黄色被动碎片槽",
+    "effect": "提升鞋类武器伤害。",
+    "mana_cost": "无 MP",
+    "rank_effect": "加快踢击攻击。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Gamigin（加米基）",
+    "location": "狄恩斯赫特大教堂、终焉之间",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-088",
+      "SRC-090",
+      "SRC-094",
+      "SRC-095",
+      "SRC-096"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "GamersHeroes 列出两个区域；具体掉落率待核。",
+    "rank9_transforms_to_skill": true,
+    "transformation_id": "transform-kick-expertise",
+    "sale_value_g": "500G"
+  },
+  {
+    "id": "shard-dagger-expertise",
+    "name_zh": "匕首专精（暂译）",
+    "name_en": "Dagger Expertise",
+    "aliases": [],
+    "category": "黄色碎片（Passive）",
+    "slot": "黄色被动碎片槽",
+    "effect": "提升匕首与细剑伤害。",
+    "mana_cost": "无 MP",
+    "rank_effect": "加快匕首/刺剑攻击。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Killer Braber（杀手布拉伯，拼写待核）",
+    "location": "狄恩斯赫特大教堂",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-088",
+      "SRC-090",
+      "SRC-094",
+      "SRC-095",
+      "SRC-096"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "GamersHeroes 怪物名拼写待核。",
+    "rank9_transforms_to_skill": true,
+    "transformation_id": "transform-dagger-expertise",
+    "sale_value_g": "500G"
+  },
+  {
+    "id": "shard-spear-expertise",
+    "name_zh": "长枪专精（暂译）",
+    "name_en": "Spear Expertise",
+    "aliases": [],
+    "category": "黄色碎片（Passive）",
+    "slot": "黄色被动碎片槽",
+    "effect": "提升长枪伤害。",
+    "mana_cost": "无 MP",
+    "rank_effect": "加快长枪攻击。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Lance Armor（长枪铠甲）",
+    "location": "狄恩斯赫特大教堂、里弗人工意识",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-088",
+      "SRC-090",
+      "SRC-094",
+      "SRC-095",
+      "SRC-096"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "GamersHeroes 列出两个区域；具体掉落率待核。",
+    "rank9_transforms_to_skill": true,
+    "transformation_id": "transform-spear-expertise",
+    "sale_value_g": "500G"
+  },
+  {
+    "id": "shard-firearm-expertise",
+    "name_zh": "火器专精（暂译）",
+    "name_en": "Firearm Expertise",
+    "aliases": [],
+    "category": "黄色碎片（Passive）",
+    "slot": "黄色被动碎片槽",
+    "effect": "提升火器伤害。",
+    "mana_cost": "无 MP",
+    "rank_effect": "加快火器攻击。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Carriage Morte（马车莫特）",
+    "location": "里弗人工意识、邪恶之桥",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-088",
+      "SRC-090",
+      "SRC-094",
+      "SRC-095",
+      "SRC-096"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "GamersHeroes 列出两个区域；具体掉落率待核。",
+    "rank9_transforms_to_skill": true,
+    "transformation_id": "transform-firearm-expertise",
+    "sale_value_g": "500G"
+  },
+  {
+    "id": "shard-greatsword-expertise",
+    "name_zh": "大剑专精（暂译）",
+    "name_en": "Greatsword Expertise",
+    "aliases": [],
+    "category": "黄色碎片（Passive）",
+    "slot": "黄色被动碎片槽",
+    "effect": "提升双手剑伤害。",
+    "mana_cost": "无 MP",
+    "rank_effect": "加快双手剑攻击。",
+    "source_type": "来源待补",
+    "source_enemy": "炼金合成（SRC-094）",
+    "location": "待补",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-090",
+      "SRC-094",
+      "SRC-095",
+      "SRC-096"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "StrategyWiki 仅提供效果；敌人、区域和掉落率待补。",
+    "rank9_transforms_to_skill": true,
+    "transformation_id": "transform-greatsword-expertise",
+    "sale_value_g": "500G",
+    "crafting_ingredients": "炼金合成：Sword Expertise + Greatsword ×1（SRC-094）"
+  },
+  {
+    "id": "shard-katana-expertise",
+    "name_zh": "武士刀专精（暂译）",
+    "name_en": "Katana Expertise",
+    "aliases": [],
+    "category": "黄色碎片（Passive）",
+    "slot": "黄色被动碎片槽",
+    "effect": "提升武士刀伤害。",
+    "mana_cost": "无 MP",
+    "rank_effect": "加快武士刀攻击。",
+    "source_type": "来源待补",
+    "source_enemy": "炼金合成（SRC-094）",
+    "location": "待补",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-090",
+      "SRC-094",
+      "SRC-095",
+      "SRC-096"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "StrategyWiki 仅提供效果；敌人、区域和掉落率待补。",
+    "rank9_transforms_to_skill": true,
+    "transformation_id": "transform-katana-expertise",
+    "sale_value_g": "500G",
+    "crafting_ingredients": "炼金合成：Sword Expertise + Dull Blade ×1（SRC-094）"
+  },
+  {
+    "id": "shard-resist-slash",
+    "name_zh": "斩击抗性（暂译）",
+    "name_en": "Resist Slash",
+    "aliases": [],
+    "category": "黄色碎片（Passive）",
+    "slot": "黄色被动碎片槽",
+    "effect": "提升对斩击攻击的抗性。",
+    "mana_cost": "无 MP",
+    "rank_effect": "偶尔无效化斩击伤害。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Scylla（斯库拉）",
+    "location": "禁忌地下水道",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-088",
+      "SRC-090",
+      "SRC-094",
+      "SRC-095",
+      "SRC-096"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "GamersHeroes 列出禁忌地下水道；具体掉落率待核。",
+    "rank9_transforms_to_skill": true,
+    "transformation_id": "transform-resist-slash",
+    "sale_value_g": "300G"
+  },
+  {
+    "id": "shard-resist-thrust",
+    "name_zh": "突刺抗性（暂译）",
+    "name_en": "Resist Thrust",
+    "aliases": [],
+    "category": "黄色碎片（Passive）",
+    "slot": "黄色被动碎片槽",
+    "effect": "提升对突刺攻击的抗性。",
+    "mana_cost": "无 MP",
+    "rank_effect": "偶尔无效化突刺伤害。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Living Fossil（活化石）",
+    "location": "隐藏沙漠",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-088",
+      "SRC-090",
+      "SRC-094",
+      "SRC-095",
+      "SRC-096"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "GamersHeroes 列出隐藏沙漠；具体掉落率待核。",
+    "rank9_transforms_to_skill": true,
+    "transformation_id": "transform-resist-thrust",
+    "sale_value_g": "300G"
+  },
+  {
+    "id": "shard-resist-magic",
+    "name_zh": "魔法抗性（暂译）",
+    "name_en": "Resist Magic",
+    "aliases": [],
+    "category": "黄色碎片（Passive）",
+    "slot": "黄色被动碎片槽",
+    "effect": "提升对魔法伤害的抗性。",
+    "mana_cost": "无 MP",
+    "rank_effect": "偶尔无效化魔法伤害。",
+    "source_type": "来源待补",
+    "source_enemy": "炼金合成（SRC-094/SRC-095）",
+    "location": "待补",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-090",
+      "SRC-094",
+      "SRC-095",
+      "SRC-096"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "StrategyWiki 仅提供效果；敌人、区域和掉落率待补。",
+    "rank9_transforms_to_skill": true,
+    "transformation_id": "transform-resist-magic",
+    "sale_value_g": "500G",
+    "crafting_ingredients": "炼金合成：Resist Ice + Resist Fire + Resist Thunder + Fiend Heart ×1（SRC-094）"
+  },
+  {
+    "id": "shard-money-is-power",
+    "name_zh": "金钱即力量（暂译）",
+    "name_en": "Money Is Power",
+    "aliases": [],
+    "category": "黄色碎片（Passive）",
+    "slot": "黄色被动碎片槽",
+    "effect": "根据财富比例提升属性。",
+    "mana_cost": "无 MP",
+    "rank_effect": "提高道具出售价格。",
+    "source_type": "来源待补",
+    "source_enemy": "Mimic（模仿怪，SRC-087/SRC-095）",
+    "location": "待补",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-090",
+      "SRC-094",
+      "SRC-095",
+      "SRC-096"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "StrategyWiki 仅提供效果；敌人、区域、金币阈值和数值待补。",
+    "rank9_transforms_to_skill": true,
+    "transformation_id": "transform-money-is-power",
+    "sale_value_g": "500G"
+  },
+  {
+    "id": "shard-red-remembrance",
+    "name_zh": "红色追忆（暂译）",
+    "name_en": "Red Remembrance",
+    "aliases": [],
+    "category": "黄色碎片（Passive）",
+    "slot": "黄色被动碎片槽",
+    "effect": "HP 越低，属性越高。",
+    "mana_cost": "无 MP",
+    "rank_effect": "影响更多参数。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Blood Bug（血虫）",
+    "location": "地狱炎窟",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-088",
+      "SRC-090",
+      "SRC-094",
+      "SRC-095",
+      "SRC-096"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "GamersHeroes 列出地狱炎窟；具体触发阈值与数值待核。",
+    "rank9_transforms_to_skill": true,
+    "transformation_id": "transform-red-remembrance",
+    "sale_value_g": "500G"
+  },
+  {
+    "id": "shard-words-of-wisdom",
+    "name_zh": "智慧之言（暂译）",
+    "name_en": "Words of Wisdom",
+    "aliases": [
+      "Word Of Wisdom"
+    ],
+    "category": "黄色碎片（Passive）",
+    "slot": "黄色被动碎片槽",
+    "effect": "降低 MP 消耗。",
+    "mana_cost": "无 MP",
+    "rank_effect": "偶尔 0 MP 消耗。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Poison Toad（毒蟾蜍）",
+    "location": "狄恩斯赫特大教堂、终焉之间",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-088",
+      "SRC-090",
+      "SRC-094",
+      "SRC-095",
+      "SRC-096"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "GamersHeroes 条目名写作 Word Of Wisdom；正式名称待核。",
+    "rank9_transforms_to_skill": true,
+    "transformation_id": "transform-words-of-wisdom",
+    "sale_value_g": "500G"
+  },
+  {
+    "id": "shard-regenerate",
+    "name_zh": "再生（暂译）",
+    "name_en": "Regenerate",
+    "aliases": [],
+    "category": "黄色碎片（Passive）",
+    "slot": "黄色被动碎片槽",
+    "effect": "周期性恢复 HP。",
+    "mana_cost": "无 MP",
+    "rank_effect": "加快回复速度。",
+    "source_type": "来源待补",
+    "source_enemy": "炼金合成（SRC-094/SRC-095）",
+    "location": "待补",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-090",
+      "SRC-094",
+      "SRC-095",
+      "SRC-096"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "StrategyWiki 仅提供效果；敌人、区域、回复量和间隔待补。",
+    "rank9_transforms_to_skill": true,
+    "transformation_id": "transform-regenerate",
+    "sale_value_g": "500G",
+    "crafting_ingredients": "炼金合成：Healing + High Potion + Faerie Wing ×1 + Demon Tail ×1（SRC-094）"
+  },
+  {
+    "id": "shard-amphibian-speed",
+    "name_zh": "两栖速度（暂译）",
+    "name_en": "Amphibian Speed",
+    "aliases": [],
+    "category": "黄色碎片（Passive）",
+    "slot": "黄色被动碎片槽",
+    "effect": "提升水下移动速度。",
+    "mana_cost": "无 MP",
+    "rank_effect": "水下逐渐恢复 HP。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Glashtyn（格拉什廷）",
+    "location": "禁忌地下水道",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-088",
+      "SRC-090",
+      "SRC-094",
+      "SRC-095",
+      "SRC-096"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "GamersHeroes 列出禁忌地下水道；具体掉落率待核。",
+    "rank9_transforms_to_skill": true,
+    "transformation_id": "transform-amphibian-speed",
+    "sale_value_g": "500G"
+  },
+  {
+    "id": "shard-drain",
+    "name_zh": "吸血汲取（暂译）",
+    "name_en": "Drain",
+    "aliases": [],
+    "category": "黄色碎片（Passive）",
+    "slot": "黄色被动碎片槽",
+    "effect": "攻击敌人时偶尔吸收 HP。",
+    "mana_cost": "无 MP",
+    "rank_effect": "提高回复率。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Marbas（马巴斯）",
+    "location": "巨兽之巢",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-088",
+      "SRC-090",
+      "SRC-094",
+      "SRC-095",
+      "SRC-096"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "GamersHeroes 列出巨兽之巢；触发概率与回复量待核。",
+    "rank9_transforms_to_skill": true,
+    "transformation_id": "transform-drain",
+    "sale_value_g": "500G"
+  },
+  {
+    "id": "shard-familiar-silver-knight",
+    "name_zh": "使魔：银骑士",
+    "name_en": "Familiar: Silver Knight",
+    "aliases": [],
+    "category": "绿色碎片（Familiar）",
+    "slot": "绿色使魔碎片槽",
+    "effect": "召唤银骑士协助战斗。",
+    "mana_cost": "无 MP",
+    "rank_effect": "使魔强化后更强。",
+    "source_type": "隐藏绿箱/碎片罐",
+    "source_enemy": "Silver Knight（银骑士）",
+    "location": "城堡各处绿色碎片罐；IGN 摘要另提 Craftwork 侧室线索",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md",
+      "../02-主线流程/07-狄恩斯赫特大教堂.md"
+    ],
+    "source_ids": [
+      "SRC-087",
+      "SRC-090",
+      "SRC-091"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "获取位置存在“各地绿罐”和“Craftwork 侧室”两种表述，需地图/实机核对。"
+  },
+  {
+    "id": "shard-familiar-carabosse",
+    "name_zh": "使魔：卡拉波斯",
+    "name_en": "Familiar: Carabosse",
+    "aliases": [],
+    "category": "绿色碎片（Familiar）",
+    "slot": "绿色使魔碎片槽",
+    "effect": "召唤卡拉波斯协助战斗。",
+    "mana_cost": "无 MP",
+    "rank_effect": "使魔强化后更强。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Carabosse（妖精卡拉波斯）",
+    "location": "幽静花园",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-087",
+      "SRC-088",
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "shard-familiar-buer",
+    "name_zh": "使魔：布耶尔",
+    "name_en": "Familiar: Buer",
+    "aliases": [],
+    "category": "绿色碎片（Familiar）",
+    "slot": "绿色使魔碎片槽",
+    "effect": "召唤布耶尔协助战斗。",
+    "mana_cost": "无 MP",
+    "rank_effect": "使魔强化后更强。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Triwheel Buer / Giant Buer",
+    "location": "多区域（具体掉落点待补）",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-087",
+      "SRC-088",
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "shard-familiar-bloodbringer",
+    "name_zh": "使魔：血使者",
+    "name_en": "Familiar: Bloodbringer",
+    "aliases": [],
+    "category": "绿色碎片（Familiar）",
+    "slot": "绿色使魔碎片槽",
+    "effect": "召唤血使者/魔剑协助战斗。",
+    "mana_cost": "无 MP",
+    "rank_effect": "使魔强化后更强。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Bloodbringer（血使者）",
+    "location": "城堡入口、狄恩斯赫特大教堂、终焉之间",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-087",
+      "SRC-088",
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "游民星空称最早可在工艺品 Boss 门口获得血液使者，需与怪物掉落表核对。"
+  },
+  {
+    "id": "shard-familiar-dantalion",
+    "name_zh": "使魔：但他林",
+    "name_en": "Familiar: Dantalion",
+    "aliases": [],
+    "category": "绿色碎片（Familiar）",
+    "slot": "绿色使魔碎片槽",
+    "effect": "召唤但他林协助战斗。",
+    "mana_cost": "无 MP",
+    "rank_effect": "使魔强化后更强。",
+    "source_type": "敌人掉落",
+    "source_enemy": "Dantalion（但他林）",
+    "location": "里弗人工意识",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-087",
+      "SRC-088",
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "shard-familiar-dullahammer-head",
+    "name_zh": "使魔：杜拉罕默头颅（暂译）",
+    "name_en": "Familiar: Dullahammer Head",
+    "aliases": [],
+    "category": "绿色碎片（Familiar）",
+    "slot": "绿色使魔碎片槽",
+    "effect": "召唤杜拉罕默头颅协助战斗。",
+    "mana_cost": "无 MP",
+    "rank_effect": "待核（StrategyWiki 碎片表未列 Rank 效果）",
+    "source_type": "敌人掉落",
+    "source_enemy": "Dullahammer Head（杜拉罕默头颅）",
+    "location": "密涅瓦号帆船、双龙之塔",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-090",
+      "SRC-088"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "StrategyWiki 描述中写作 Dulla Head；使魔独立等级与成长规则待补。"
+  },
+  {
+    "id": "shard-familiar-archer",
+    "name_zh": "使魔：弓箭手（暂译）",
+    "name_en": "Familiar: Archer",
+    "aliases": [],
+    "category": "绿色碎片（Familiar）",
+    "slot": "绿色使魔碎片槽",
+    "effect": "从远处保护君主并攻击威胁。",
+    "mana_cost": "无 MP",
+    "rank_effect": "待核（StrategyWiki 碎片表未列 Rank 效果）",
+    "source_type": "来源待补",
+    "source_enemy": "待补",
+    "location": "待补",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "StrategyWiki 仅提供使魔效果；获取敌人、区域和解锁条件待补。"
+  },
+  {
+    "id": "shard-shortcut",
+    "name_zh": "快捷栏",
+    "name_en": "Shortcut",
+    "aliases": [],
+    "category": "白色/技能碎片（Skill）",
+    "slot": "技能/常驻碎片槽",
+    "effect": "允许快速切换自定义配装/快捷状态。",
+    "mana_cost": "无 MP",
+    "rank_effect": "解锁更多配装槽。",
+    "source_type": "技能碎片/多来源",
+    "source_enemy": "Various（多种来源）",
+    "location": "待补具体获取清单",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-087",
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "shard-double-jump",
+    "name_zh": "二段跳",
+    "name_en": "Double Jump",
+    "aliases": [],
+    "category": "白色/技能碎片（Skill）",
+    "slot": "技能/常驻碎片槽",
+    "effect": "空中再次跳跃，解锁高处平台和大量返回路线。",
+    "mana_cost": "无 MP",
+    "rank_effect": "二段跳瞬间提供无敌。",
+    "source_type": "Boss 掉落",
+    "source_enemy": "Andrealphus（安德雷斐斯）",
+    "location": "里弗人工意识 Boss 房",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md",
+      "../02-主线流程/09-里弗人工意识.md",
+      "../03-关键能力/关键能力与解锁路线.md"
+    ],
+    "source_ids": [
+      "SRC-023",
+      "SRC-025",
+      "SRC-026",
+      "SRC-087",
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "",
+    "ability_id": "ability-double-jump"
+  },
+  {
+    "id": "shard-deep-sinker",
+    "name_zh": "深潜者/深潜",
+    "name_en": "Deep Sinker",
+    "aliases": [],
+    "category": "白色/技能碎片（Skill）",
+    "slot": "技能/常驻碎片槽",
+    "effect": "在水中下沉并探索水下区域，可开启水下宝箱。",
+    "mana_cost": "无 MP",
+    "rank_effect": "提升水下属性/移动能力。",
+    "source_type": "Boss 战后拾取",
+    "source_enemy": "Alfred（阿尔弗雷德）战后封印房间",
+    "location": "隐藏沙漠电梯下层蓝色魔法阵消失后的房间",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md",
+      "../02-主线流程/13-隐藏沙漠.md",
+      "../02-主线流程/12-禁忌地下水道.md"
+    ],
+    "source_ids": [
+      "SRC-031",
+      "SRC-038",
+      "SRC-040",
+      "SRC-041",
+      "SRC-047",
+      "SRC-087",
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "",
+    "ability_id": "ability-deep-sinker"
+  },
+  {
+    "id": "shard-invert",
+    "name_zh": "反转/重力反转",
+    "name_en": "Invert",
+    "aliases": [],
+    "category": "白色/技能碎片（Skill）",
+    "slot": "技能/常驻碎片槽",
+    "effect": "反转自身重力，使天花板成为可站立/通行面。",
+    "mana_cost": "无 MP",
+    "rank_effect": "反转后短暂无敌。",
+    "source_type": "Boss 掉落",
+    "source_enemy": "Orobas（欧若博司）",
+    "location": "地狱炎窟 Boss 房",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md",
+      "../02-主线流程/15-地狱炎窟.md",
+      "../03-关键能力/关键能力与解锁路线.md"
+    ],
+    "source_ids": [
+      "SRC-043",
+      "SRC-048",
+      "SRC-049",
+      "SRC-050",
+      "SRC-051",
+      "SRC-052",
+      "SRC-087",
+      "SRC-090"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "",
+    "ability_id": "ability-invert"
+  },
+  {
+    "id": "shard-high-jump",
+    "name_zh": "高跳",
+    "name_en": "High Jump",
+    "aliases": [],
+    "category": "白色/技能碎片（Skill）",
+    "slot": "技能/常驻碎片槽",
+    "effect": "跳得比普通跳跃更高。",
+    "mana_cost": "无 MP",
+    "rank_effect": "待核。",
+    "source_type": "技能碎片/来源待补",
+    "source_enemy": "待补",
+    "location": "待补具体获取位置",
+    "prerequisites": [],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-090"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "StrategyWiki 技能表列出该碎片；当前批次未取得可靠掉落来源，不写入主线路线。"
+  }
+]

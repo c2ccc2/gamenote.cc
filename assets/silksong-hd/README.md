@@ -1,15 +1,15 @@
 # 丝之歌 · 法洛姆高清底图（离线归档）
 
 > 由 `scripterswar.com/silksong/map` 的公开底图资源镜像而来，完全离线可用。
-> 双击 `index.html` 进目录页，或直接开 `地图.html`。
+> 双击 `index.html` 进目录页，或直接开 `interactive-map.html`。
 
 ## 一、这里有什么
 
 ```
 丝之歌地图-高清底图/
 ├─ index.html                        ← 入口页（目录 + 用法）
-├─ 地图.html                          ← 【主】离线交互地图：瓦片 + POI + 筛选 + 搜索 + 进度
-├─ 看图器.html                        ← 整图 PNG 看图器（拖拽/缩放）
+├─ interactive-map.html                          ← 【主】离线交互地图：瓦片 + POI + 筛选 + 搜索 + 进度
+├─ viewer.html                        ← 整图 PNG 看图器（拖拽/缩放）
 ├─ serve.py                           ← 可选：起一个本地静态服务
 ├─ 整图/
 │  └─ Silksong Map by RainingChain and IdoManti Zoom 25.png
@@ -18,7 +18,7 @@
 │  ├─ ss_v4/                          实拍截图主底图，3624 张 webp
 │  └─ ss_sketch_v2/                   游戏内「素描图」层，85 张 webp
 ├─ icons/                            83 个图标（48×48 png，从站点图标表裁切）
-├─ map-data.js                        数据 + 瓦片清单（给 地图.html 用，双击即可打开）
+├─ map-data.js                        数据 + 瓦片清单（给 interactive-map.html 用，双击即可打开）
 ├─ tiles.json                         瓦片索引 3709 条（供自建离线地图服务）
 ├─ silksong_map_data_current.json     原始地图数据（1419 个 POI）
 └─ tools/                            脚本与站点原件
@@ -120,14 +120,14 @@ Whispering Vaults、Moss Grotto、The Marrow… 全部对上），说明映射�
 
 ## 六、怎么用
 
-1. **交互地图**：双击 `地图.html`
+1. **交互地图**：双击 `interactive-map.html`
    - 底图瓦片 + 1419 个 POI 叠加，可切「实拍截图 / 游戏内素描」两层
    - 左栏按 9 个分组 / 35 个分类勾选显示，右上显示每个分类的收集进度
    - 搜索框支持名称、分类、flag（游戏内存档标记）
    - 点标记弹详情：分类、uid、flag、wiki 链接，可勾「已获取」——**进度存在本机浏览器**
    - 「导出进度 / 导入进度」可以备份成 JSON
    - 区域名、区域框可以单独开关；低倍缩放时同格标记会聚成数字圆，点一下放大
-2. **看整图**：双击 `看图器.html`，滚轮缩放、拖拽平移、方向键移动、`0` 键适应窗口
+2. **看整图**：双击 `viewer.html`，滚轮缩放、拖拽平移、方向键移动、`0` 键适应窗口
 3. **自建地图服务**：用 `tiles/ss_v4/` + `tiles.json` 喂给任何瓦片服务器
    （注意第三节的 `n` 命名规则），数据用 `silksong_map_data_current.json`
 4. **本机起服务**（可选，交互地图双击也能用）：

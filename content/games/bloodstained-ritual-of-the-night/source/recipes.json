@@ -1,0 +1,335 @@
+[
+  {
+    "recipe_id": "recipe-potion",
+    "result_name": "生命药水",
+    "result_type": "补给/消耗品",
+    "result_quantity": "1",
+    "materials": "小蛛网 x1、半融骨 x1",
+    "unlock_condition": "初始/早期炼金",
+    "craft_location": "炼金台/据点炼金（具体位置待核）",
+    "success_rate": "待核",
+    "notes": "基础生命药水；材料为日文 wiki 口径，需游戏内复核。",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-122"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "recipe_id": "recipe-ether",
+    "result_name": "以太",
+    "result_type": "补给/消耗品",
+    "result_quantity": "1",
+    "materials": "鼠尾 x1、怪鸟之泪 x1",
+    "unlock_condition": "初始/早期炼金",
+    "craft_location": "炼金台/据点炼金（具体位置待核）",
+    "success_rate": "待核",
+    "notes": "基础以太；材料为日文 wiki 口径，需游戏内复核。",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-122"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "recipe_id": "recipe-high-potion",
+    "result_name": "高级生命药水",
+    "result_type": "补给/消耗品",
+    "result_quantity": "1",
+    "materials": "生命药水 x4",
+    "unlock_condition": "制作一次后解锁/商店线索",
+    "craft_location": "炼金台/据点炼金（具体位置待核）",
+    "success_rate": "待核",
+    "notes": "高级生命药水由基础药水合成。",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-118",
+      "SRC-122"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "recipe_id": "recipe-high-ether",
+    "result_name": "高级以太",
+    "result_type": "补给/消耗品",
+    "result_quantity": "1",
+    "materials": "以太 x4",
+    "unlock_condition": "制作一次后解锁/商店线索",
+    "craft_location": "炼金台/据点炼金（具体位置待核）",
+    "success_rate": "待核",
+    "notes": "高级以太由基础以太合成。",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-118",
+      "SRC-122"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "recipe_id": "recipe-ex-potion",
+    "result_name": "终极生命药水",
+    "result_type": "补给/消耗品",
+    "result_quantity": "1",
+    "materials": "高级生命药水 x4、万能药 x3",
+    "unlock_condition": "后期炼金",
+    "craft_location": "炼金台/据点炼金（具体位置待核）",
+    "success_rate": "待核",
+    "notes": "终极生命药水；日文 wiki 材料口径。",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-118",
+      "SRC-122"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "recipe_id": "recipe-ex-ether",
+    "result_name": "终极以太",
+    "result_type": "补给/消耗品",
+    "result_quantity": "1",
+    "materials": "高级以太 x4、万能药 x3",
+    "unlock_condition": "后期炼金",
+    "craft_location": "炼金台/据点炼金（具体位置待核）",
+    "success_rate": "待核",
+    "notes": "终极以太；日文 wiki 材料口径。",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-118",
+      "SRC-122"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "recipe_id": "recipe-holy-water",
+    "result_name": "圣水",
+    "result_type": "补给/消耗品",
+    "result_quantity": "1",
+    "materials": "怪鸟之泪 x1、岩盐 x5",
+    "unlock_condition": "早期炼金",
+    "craft_location": "炼金台/据点炼金（具体位置待核）",
+    "success_rate": "待核",
+    "notes": "圣水；日文 wiki 材料口径。",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-118",
+      "SRC-122"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "recipe_id": "recipe-mithridate",
+    "result_name": "解毒剂",
+    "result_type": "补给/消耗品",
+    "result_quantity": "1",
+    "materials": "怪鸟之泪 x1、蛙眼 x1",
+    "unlock_condition": "早期炼金",
+    "craft_location": "炼金台/据点炼金（具体位置待核）",
+    "success_rate": "待核",
+    "notes": "解毒剂；日文 wiki 材料口径。",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-118",
+      "SRC-122"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "recipe_id": "recipe-stonethaw",
+    "result_name": "石化解除药",
+    "result_type": "补给/消耗品",
+    "result_quantity": "1",
+    "materials": "怪鸟之泪 x1、半融骨 x1",
+    "unlock_condition": "早期炼金",
+    "craft_location": "炼金台/据点炼金（具体位置待核）",
+    "success_rate": "待核",
+    "notes": "石化解除药；日文 wiki 材料口径。",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-118",
+      "SRC-122"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "recipe_id": "recipe-panacea",
+    "result_name": "万能药",
+    "result_type": "补给/消耗品",
+    "result_quantity": "1",
+    "materials": "圣水 x1、解毒剂 x1、石化解除药 x1",
+    "unlock_condition": "中期炼金",
+    "craft_location": "炼金台/据点炼金（具体位置待核）",
+    "success_rate": "待核",
+    "notes": "万能药；日文 wiki 材料口径。",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-118",
+      "SRC-122"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "recipe_id": "recipe-poison",
+    "result_name": "毒药",
+    "result_type": "补给/消耗品",
+    "result_quantity": "1",
+    "materials": "怪鸟之泪 x1、蜂毒针 x1",
+    "unlock_condition": "中期炼金",
+    "craft_location": "炼金台/据点炼金（具体位置待核）",
+    "success_rate": "待核",
+    "notes": "毒药会使自身中毒；也是毒系碎片强化材料线索。",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-118",
+      "SRC-122"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "recipe_id": "recipe-faerie-medicine",
+    "result_name": "妖精伤药",
+    "result_type": "补给/消耗品",
+    "result_quantity": "1",
+    "materials": "妖精草 x1、草药 x1",
+    "unlock_condition": "使魔线炼金",
+    "craft_location": "炼金台/据点炼金（具体位置待核）",
+    "success_rate": "待核",
+    "notes": "使魔消耗品配方。",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-118",
+      "SRC-116"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "recipe_id": "recipe-faerie-elixir",
+    "result_name": "妖精秘药",
+    "result_type": "补给/消耗品",
+    "result_quantity": "1",
+    "materials": "妖精伤药 x3、妖精草 x1",
+    "unlock_condition": "使魔线炼金",
+    "craft_location": "炼金台/据点炼金（具体位置待核）",
+    "success_rate": "待核",
+    "notes": "使魔消耗品配方。",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-118",
+      "SRC-116"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "recipe_id": "recipe-faerie-allheal",
+    "result_name": "妖精灵药",
+    "result_type": "补给/消耗品",
+    "result_quantity": "1",
+    "materials": "妖精秘药 x3、高级妖精草 x1",
+    "unlock_condition": "使魔线炼金",
+    "craft_location": "炼金台/据点炼金（具体位置待核）",
+    "success_rate": "待核",
+    "notes": "使魔消耗品配方。",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-118",
+      "SRC-116"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "recipe_id": "recipe-faerie-panacea",
+    "result_name": "妖精万能药",
+    "result_type": "补给/消耗品",
+    "result_quantity": "1",
+    "materials": "妖精伤药 x1、妖精秘药 x1、妖精草 x1",
+    "unlock_condition": "使魔线炼金",
+    "craft_location": "炼金台/据点炼金（具体位置待核）",
+    "success_rate": "待核",
+    "notes": "使魔异常解除配方。",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-118",
+      "SRC-116"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "recipe_id": "recipe-gunpowder",
+    "result_name": "火药 x3",
+    "result_type": "补给/消耗品",
+    "result_quantity": "3",
+    "materials": "硫磺 x1、木炭 x1",
+    "unlock_condition": "早期炼金",
+    "craft_location": "炼金台/据点炼金（具体位置待核）",
+    "success_rate": "待核",
+    "notes": "火器弹药/制作材料线索；数量待核。",
+    "related_pages": [
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-118"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17"
+  }
+]

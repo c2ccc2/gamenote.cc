@@ -1,0 +1,1293 @@
+[
+  {
+    "id": "faq-001",
+    "question": "开局密涅瓦号先拿什么？",
+    "category": "新手开局",
+    "answer": "开场右侧绿色宝箱可拿小刀与功夫鞋，装备其中一把武器后继续推进；首战 Seama 后获得 Cerulean Splash 碎片。船上的紫色灯笼可破坏获取掉落或 MP，别忘了开宝箱和破墙拿 HP Max Up。",
+    "related_region_ids": [
+      "region-galleon-minerva"
+    ],
+    "related_ability_ids": [
+      "ability-cerulean-splash"
+    ],
+    "source_ids": [
+      "SRC-009",
+      "SRC-013"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "宝箱内容可能随机，具体道具以游戏内为准。"
+  },
+  {
+    "id": "faq-002",
+    "question": "阿文特村的 NPC 分别有什么用？",
+    "category": "村庄枢纽",
+    "answer": "Dominique 负责商店、出售药水装备并在制作后补货；Johannes 负责炼金制作、料理、碎片强化与分解；Lindsay 提供赏金/击杀任务；Abigail 为纪念任务；Farmer 负责种子与作物；Susie 为料理任务；相机用于主线拍照流程。",
+    "related_region_ids": [
+      "region-arvantville"
+    ],
+    "related_ability_ids": [
+      "ability-village-key",
+      "ability-identification-photo"
+    ],
+    "source_ids": [
+      "SRC-009",
+      "SRC-013"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "NPC 中文译名和任务名需以游戏内文本核对。"
+  },
+  {
+    "id": "faq-003",
+    "question": "村庄钥匙在哪里拿？",
+    "category": "主线卡点",
+    "answer": "抵达阿文特村并完成初期对话、建立据点后，与 Dominique 的商店流程对话可获得村庄钥匙；用它打开村庄上方右侧门，进入城堡方向。",
+    "related_region_ids": [
+      "region-arvantville"
+    ],
+    "related_ability_ids": [
+      "ability-village-key"
+    ],
+    "source_ids": [
+      "SRC-013",
+      "SRC-009"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "IGN 搜索摘要与 Ludo 均指向 Dominique；正式对话顺序待游戏内复核。"
+  },
+  {
+    "id": "faq-004",
+    "question": "斩月第一次在哪里打？打完去哪？",
+    "category": "主线 Boss",
+    "answer": "早期斩月位于城堡入口上层路线，是进入城堡后较早的剧情 Boss；击败后继续向幽静花园、狄恩司赫特大教堂方向推进。",
+    "related_region_ids": [
+      "region-entrance",
+      "region-garden-of-silence"
+    ],
+    "related_ability_ids": [],
+    "source_ids": [
+      "SRC-004",
+      "SRC-010",
+      "SRC-013"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "早期斩月与东方实验室二战、斩月刀获取必须分开记录。"
+  },
+  {
+    "id": "faq-005",
+    "question": "工艺作品碎片有什么用？",
+    "category": "关键能力",
+    "answer": "击败狄恩司赫特大教堂的 Craftwork 后获得工艺作品碎片，可搬运大型物体；最典型用途是在幽静花园移开马车前方石像，让马车路线继续推进。",
+    "related_region_ids": [
+      "region-dian-cecht-cathedral",
+      "region-garden-of-silence"
+    ],
+    "related_ability_ids": [
+      "ability-craftwork"
+    ],
+    "source_ids": [
+      "SRC-010",
+      "SRC-013"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "其他机关用途需在地图页逐项核验。"
+  },
+  {
+    "id": "faq-006",
+    "question": "二段跳在哪里获得？",
+    "category": "关键能力",
+    "answer": "推进到里弗人工意识，击败 Boss Andrealphus 后获得二段跳；之后可返回双龙塔、教堂和早期区域探索高处路线。",
+    "related_region_ids": [
+      "region-livre-ex-machina",
+      "region-towers-of-twin-dragons"
+    ],
+    "related_ability_ids": [
+      "ability-double-jump"
+    ],
+    "source_ids": [
+      "SRC-010",
+      "SRC-013"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "具体 Boss 房位置和碎片正式名待补。"
+  },
+  {
+    "id": "faq-007",
+    "question": "列车通行证怎么拿？",
+    "category": "主线卡点",
+    "answer": "完整链条是：二段跳返回双龙塔击败 Valac，战后沿斜坡下到金色宝箱取得 Silver Bromide；回阿文特村交给 Dominique，在商店最左侧相机处拍照取得 Identification；再到里弗人工意识 OD 房间交付照片，由 OD 制作 Passplate，之后从幽静花园右侧进入邪恶之桥/列车。",
+    "related_region_ids": [
+      "region-towers-of-twin-dragons",
+      "region-arvantville",
+      "region-livre-ex-machina",
+      "region-bridge-of-evil"
+    ],
+    "related_ability_ids": [
+      "ability-silver-bromide",
+      "ability-identification-photo",
+      "ability-passplate"
+    ],
+    "source_ids": [
+      "SRC-024",
+      "SRC-025",
+      "SRC-026",
+      "SRC-028"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "银溴化物在 Valac 战后金箱中，不是 Boss 直接掉落；IGN/GameFAQs 部分内容来自搜索摘要，正式发布前需游戏内复核。"
+  },
+  {
+    "id": "faq-008",
+    "question": "邪恶之桥火车上的隐藏恶魔怎么出现？",
+    "category": "隐藏敌人",
+    "answer": "返回邪恶之桥火车区域，坐在车座上持续望向窗外，约 70-100 秒后隐藏恶魔会出现。该敌人档案号为 044，建议击败 OD 获得时间静止后再挑战，避免被定身。",
+    "related_region_ids": [
+      "region-bridge-of-evil"
+    ],
+    "related_ability_ids": [
+      "ability-time-stop"
+    ],
+    "source_ids": [
+      "SRC-006"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "游民星空页面为主要来源；敌人正式名称和机制需图鉴页核验。"
+  },
+  {
+    "id": "faq-009",
+    "question": "无血在哪里？掉落什么？",
+    "category": "主线 Boss",
+    "answer": "无血 Bloodless 位于狄恩司赫特大教堂右上区域，需先击败 Bathin 取得 Reflector Ray，再经镜面/高处路线进入；房间内掀开窗帘触发。击败后获得 Blood Steal/Blood Steel，战后右侧绿箱可拿 Red Umbrella。随后回城堡入口血池使用血钢抽干血池，才进入禁忌地下水道。游侠目录虽把无血章节放在“禁忌地下水道”页，但多源正文均指向大教堂 Boss 房。",
+    "related_region_ids": [
+      "region-dian-cecht-cathedral",
+      "region-forbidden-underground-waterway",
+      "region-entrance"
+    ],
+    "related_ability_ids": [
+      "ability-reflector-ray",
+      "ability-blood-steel"
+    ],
+    "source_ids": [
+      "SRC-033",
+      "SRC-034",
+      "SRC-035",
+      "SRC-036"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "位置已由 IGN、Nintendo Life、GameFAQs 与游侠正文交叉收敛；正式中文名称和数值仍需游戏内复核。"
+  },
+  {
+    "id": "faq-010",
+    "question": "反转能力在哪里获得？有什么用？",
+    "category": "关键能力",
+    "answer": "Invert 反转能力在地狱炎窟击败 Orobas 后获得，可按“下 → 上 → 跳跃”激活，反转重力与上下空间。典型用途是回收地狱炎窟倒置宝箱、到双龙塔 Valac 房间深处拿 Aegis Plate，并进入城堡入口尖刺走廊与东方实验室路线。",
+    "related_region_ids": [
+      "region-hellfire-cavern",
+      "region-towers-of-twin-dragons",
+      "region-oriental-sorcery-lab"
+    ],
+    "related_ability_ids": [
+      "ability-invert",
+      "ability-aegis-plate"
+    ],
+    "source_ids": [
+      "SRC-010",
+      "SRC-013",
+      "SRC-043",
+      "SRC-048",
+      "SRC-049",
+      "SRC-051"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "GameFAQs 碎片表标注 Orobas 100% 掉落 Invert；按键提示以游戏内为准。"
+  },
+  {
+    "id": "faq-011",
+    "question": "埃癸斯胸甲在哪里拿？",
+    "category": "关键装备",
+    "answer": "在双龙塔 Valac 房间最深处，使用反转能力落到有尖刺和宝箱的位置，宝箱中可取得 Aegis Plate。该装备可帮助通过尖刺陷阱，后续东方实验室路段也有用。",
+    "related_region_ids": [
+      "region-towers-of-twin-dragons"
+    ],
+    "related_ability_ids": [
+      "ability-invert",
+      "ability-aegis-plate"
+    ],
+    "source_ids": [
+      "SRC-010",
+      "SRC-013"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "中文译名、装备槽位和具体防御效果待游戏内核对。"
+  },
+  {
+    "id": "faq-012",
+    "question": "斩月刀怎么获得？",
+    "category": "关键武器",
+    "answer": "取得反转能力后进入东方实验室，第二次击败斩月后获得斩月刀。它是终焉之间和幽静花园斩击红月、进入真结局路线的关键武器。",
+    "related_region_ids": [
+      "region-oriental-sorcery-lab",
+      "region-hall-of-termination",
+      "region-garden-of-silence"
+    ],
+    "related_ability_ids": [
+      "ability-zangetsuto"
+    ],
+    "source_ids": [
+      "SRC-010",
+      "SRC-013"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "需确认斩月刀是否可正常装备、是否有专属招式。"
+  },
+  {
+    "id": "faq-013",
+    "question": "终焉之间吉贝尔怎么打才能进真结局？",
+    "category": "结局卡点",
+    "answer": "不要直接击杀吉贝尔。将其 HP 削弱到背景月亮变红后，使用斩月刀的跳跃普通攻击斩击红月；日文 Wiki 记录阈值约为 HP 600 以下，具体以游戏内为准。随后到幽静花园可见红月的位置再次斩月，进入巨兽之巢。",
+    "related_region_ids": [
+      "region-hall-of-termination",
+      "region-garden-of-silence",
+      "region-den-of-behemoths"
+    ],
+    "related_ability_ids": [
+      "ability-zangetsuto"
+    ],
+    "source_ids": [
+      "SRC-010",
+      "SRC-008",
+      "SRC-013"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "不同来源对操作细节和 HP 阈值表述不完全一致，需实机或官方攻略复核。"
+  },
+  {
+    "id": "faq-014",
+    "question": "巨兽之巢的忍者赛跑奖励是什么？怎么赢？",
+    "category": "隐藏挑战",
+    "answer": "巨兽之巢赛道的蓝色忍者 Harrier 不会攻击，赛跑越过绊线后开始。推荐装备 Aegis Plate 抵消尖刺伤害、Reflector Ray 通过镜面路段，并用 Invert 或 High Jump 处理高处；可选 Speed Belt 与俯冲踢。获胜后获得 Accelerator Shard，可离开房间重复挑战以提升 Grade/Rank。",
+    "related_region_ids": [
+      "region-den-of-behemoths"
+    ],
+    "related_ability_ids": [
+      "ability-accelerator",
+      "ability-aegis-plate",
+      "ability-reflector-ray",
+      "ability-invert"
+    ],
+    "source_ids": [
+      "SRC-006",
+      "SRC-009",
+      "SRC-013",
+      "SRC-064",
+      "SRC-065",
+      "SRC-067",
+      "SRC-068"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "游民星空称忍者获胜后自爆并掉落加速水晶；GameFAQs 称可重复刷 8 次至 Grade 9。"
+  },
+  {
+    "id": "faq-015",
+    "question": "OD 隐藏 Boss 怎么触发？",
+    "category": "隐藏 Boss",
+    "answer": "通关并保存带星星标识的通关存档后，继续探索使地图探索率达到 99% 以上；回图书馆找 OD 借走《征服之卷》，再传送到冰墓最终 Boss 房间，即可触发 OD 战。击败后获得 #127 恶魔档案与静止水晶碎片，返回图书馆可借所有书。",
+    "related_region_ids": [
+      "region-glacial-tomb",
+      "region-livre-ex-machina"
+    ],
+    "related_ability_ids": [
+      "ability-time-stop"
+    ],
+    "source_ids": [
+      "SRC-006",
+      "SRC-004"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "99% 探索率、书名和奖励名称需多源复核；游侠页还记录了一种对话前攻击的邪派打法，正式攻略应优先写正常打法。"
+  },
+  {
+    "id": "faq-016",
+    "question": "8 位、16 位、32 位武器怎么制作？",
+    "category": "武器养成",
+    "answer": "在宝箱、隐藏位置或村庄女 NPC 处获取 8/16/32 位 BIT 硬币或货币，找村庄男 NPC 合成对应专属武器；8 位武器可由 8 位硬币制作，16 位武器需 16 位货币升级，32 位终极武器还需 32 位金币与 8bit 噩梦等道具。",
+    "related_region_ids": [
+      "region-arvantville",
+      "region-hall-of-termination"
+    ],
+    "related_ability_ids": [],
+    "source_ids": [
+      "SRC-006",
+      "SRC-013"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-16",
+    "notes": "游民星空与 Steam 指南摘要均提到 BIT 武器和 8bit 区域；具体材料、NPC 与升级链需武器页核验。"
+  },
+  {
+    "id": "faq-017",
+    "question": "8bit 隐藏区域怎么进？",
+    "category": "隐藏区域",
+    "answer": "终焉之间存档/传送房上方存在可破坏天花板，继续进入有可破墙的房间，与房间内肖像互动可传送到 8bit 风格隐藏区域；区域 Boss 掉落 16 bit Nightmare，用于高级 BIT 武器制作。",
+    "related_region_ids": [
+      "region-hall-of-termination"
+    ],
+    "related_ability_ids": [],
+    "source_ids": [
+      "SRC-013",
+      "SRC-006"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-16",
+    "notes": "当前来自 Steam 社区指南缓存摘要，正式采集应回到 Steam 原始指南或实机核验。"
+  },
+  {
+    "id": "faq-018",
+    "question": "后期跑图为什么推荐加速水晶？",
+    "category": "养成建议",
+    "answer": "Accelerator Shard 可显著提高移动速度，适合巨兽之巢之后的回图、收集、刷材料和补地图探索率；它与次元转移、高跳、水下速度、侦探之眼等能力组合，可提升 100% 地图探索效率。",
+    "related_region_ids": [
+      "region-den-of-behemoths",
+      "region-glacial-tomb"
+    ],
+    "related_ability_ids": [
+      "ability-accelerator",
+      "ability-dimension-shift"
+    ],
+    "source_ids": [
+      "SRC-009",
+      "SRC-013"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "具体移动速度数值和碎片等级效果待补。"
+  },
+  {
+    "id": "faq-019",
+    "question": "Valac 怎么打？银溴化物在哪？",
+    "category": "主线 Boss",
+    "answer": "Valac 位于双龙塔外侧走道，建议二段跳返回并激活电梯/传送房后挑战。一阶段注意双头撕咬、舌头抽打和喷火，喷火时找两股火焰之间的安全缝；红眼蓄力后双头合拢撞击，可蹲下躲避。击败后沿斜坡下到金色宝箱拿银溴化物，不要把它当成 Boss 直接掉落。",
+    "related_region_ids": [
+      "region-towers-of-twin-dragons"
+    ],
+    "related_ability_ids": [
+      "ability-double-jump",
+      "ability-silver-bromide"
+    ],
+    "source_ids": [
+      "SRC-024",
+      "SRC-025",
+      "SRC-026",
+      "SRC-028"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "IGN 摘要记录弱穿刺/冰/光，抗性与免疫属性需以游戏内图鉴为准。"
+  },
+  {
+    "id": "faq-020",
+    "question": "邪恶之桥列车倒计时失败怎么办？",
+    "category": "主线卡点",
+    "answer": "登车后约 5 分钟内需要穿过车厢到达暴食火车 Boss 房；倒计时只影响 Boss 前的车厢推进，失败后读取存档重新登车即可。战后仍可重新进入列车补宝箱、子弹容量提升、Honebami 和隐藏恶魔线索，不必担心永久错过。",
+    "related_region_ids": [
+      "region-bridge-of-evil"
+    ],
+    "related_ability_ids": [
+      "ability-passplate",
+      "ability-hammer-knuckle"
+    ],
+    "source_ids": [
+      "SRC-025",
+      "SRC-026",
+      "SRC-027"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "具体倒计时长度以游戏内版本为准；列车隐藏恶魔 Kunekune 建议后期再挑战。"
+  },
+  {
+    "id": "faq-021",
+    "question": "Andrealphus 打完后去哪？",
+    "category": "主线 Boss",
+    "answer": "击败里弗人工意识的 Andrealphus 后获得二段跳；先跳上 Boss 房右上平台拿 Feather Crown，再返回双龙塔，用二段跳进入此前无法到达的高层、电梯和 Valac 路线。",
+    "related_region_ids": [
+      "region-livre-ex-machina",
+      "region-towers-of-twin-dragons"
+    ],
+    "related_ability_ids": [
+      "ability-double-jump"
+    ],
+    "source_ids": [
+      "SRC-023",
+      "SRC-025",
+      "SRC-026"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "Feather Crown 位于战后右上绿箱，容易漏拿。"
+  },
+  {
+    "id": "faq-022",
+    "question": "Bathin 怎么打？反射器射线在哪里？",
+    "category": "主线 Boss",
+    "answer": "Bathin 位于地下巫术实验室深层 Boss 房，约 Lv.22。重点躲避绿色网格高速冲刺、后拉冲刺拳、尾光束、定时炸弹和蜷缩尖刺；保持 Welcome Company 与高攻速武器输出，炸弹阶段绕后，光束阶段利用镜子遮挡。击败后 100% 获得 Reflector Ray。",
+    "related_region_ids": [
+      "region-underground-sorcery-lab"
+    ],
+    "related_ability_ids": [
+      "ability-reflector-ray"
+    ],
+    "source_ids": [
+      "SRC-027",
+      "SRC-029",
+      "SRC-030"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "GameFAQs 记录 HP 2400、EXP 2181；属性弱点以游戏内图鉴为准。"
+  },
+  {
+    "id": "faq-023",
+    "question": "无血在哪里？血钢有什么用？",
+    "category": "主线 Boss",
+    "answer": "先在地下巫术实验室击败 Bathin 拿 Reflector Ray，返回狄恩司赫特大教堂右上，经反射镜/高处路线找到无血。击败后获得 Blood Steal/Blood Steel；回到城堡入口血池使用它抽干血液，露出通往禁忌地下水道的入口。战后右侧绿箱还有 Red Umbrella。",
+    "related_region_ids": [
+      "region-dian-cecht-cathedral",
+      "region-entrance",
+      "region-forbidden-underground-waterway"
+    ],
+    "related_ability_ids": [
+      "ability-reflector-ray",
+      "ability-blood-steel"
+    ],
+    "source_ids": [
+      "SRC-033",
+      "SRC-034",
+      "SRC-035"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "不要把“禁忌地下水道”章节名当成无血 Boss 房位置。"
+  },
+  {
+    "id": "faq-024",
+    "question": "禁忌地下水道怎么进？水流碎片怎么刷？",
+    "category": "主线卡点",
+    "answer": "击败无血取得 Blood Steal 后，到城堡入口血池使用血钢抽干血池，从底部下落进入水道。沿路线到 Deeseama 水洞，反复进出房间击杀水中的 Deeseama，直到掉落 Aqua Stream；之后可激活右侧传送房并潜游穿过尖刺水域前往隐藏沙漠。",
+    "related_region_ids": [
+      "region-forbidden-underground-waterway"
+    ],
+    "related_ability_ids": [
+      "ability-blood-steel",
+      "ability-aqua-stream"
+    ],
+    "source_ids": [
+      "SRC-031",
+      "SRC-032",
+      "SRC-037"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "GameFAQs 合集摘要记录约 10% 掉落率，IGN 只说明需反复刷取；不要把概率当官方固定值。"
+  },
+  {
+    "id": "faq-025",
+    "question": "Aqua Stream 为什么不能开宝箱？水下宝箱怎么办？",
+    "category": "关键能力",
+    "answer": "Aqua Stream 是水下推进用定向碎片，在水中向移动方向的反方向喷射水流；使用期间不能开启宝箱，也不建议依赖它拾取所有水下物品。先用水流推进主线到隐藏沙漠，击败 Alfred 后取得 Deep Sinker，再返回水道即可在水下步行、开宝箱并使用其他碎片。",
+    "related_region_ids": [
+      "region-forbidden-underground-waterway",
+      "region-hidden-desert"
+    ],
+    "related_ability_ids": [
+      "ability-aqua-stream",
+      "ability-deep-sinker"
+    ],
+    "source_ids": [
+      "SRC-031",
+      "SRC-032",
+      "SRC-037"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "Deep Sinker 后还可通过 Reflector Ray 穿过水道狭缝，进入秘密巫术实验室方向。"
+  },
+  {
+    "id": "faq-026",
+    "question": "Alfred 在哪里？Deep Sinker 怎么拿？",
+    "category": "主线 Boss",
+    "answer": "从禁忌地下水道后段尖刺水路进入隐藏沙漠，经流沙、传送房和存档房后乘电梯到顶层，进入圆形环形 Boss 房击败 Alfred。战后返回电梯下一层，原本阻挡的蓝色魔法阵消失，进入房间取得 Deep Sinker。",
+    "related_region_ids": [
+      "region-hidden-desert"
+    ],
+    "related_ability_ids": [
+      "ability-deep-sinker",
+      "ability-aqua-stream"
+    ],
+    "source_ids": [
+      "SRC-031",
+      "SRC-038",
+      "SRC-040",
+      "SRC-041",
+      "SRC-047"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "Alfred 约 Lv.35、HP 3500 为攻略摘要数值；诅咒会减半 HP/MP 上限。"
+  },
+  {
+    "id": "faq-027",
+    "question": "秘密巫术实验室怎么进？",
+    "category": "主线路线",
+    "answer": "先在隐藏沙漠击败 Alfred 取得 Deep Sinker，再传送回禁忌地下水道，前往 Deeseama 水洞/传送房左下深水区域；用 Deep Sinker 水下移动，并用 Reflector Ray 穿过狭缝，继续向左即可进入秘密巫术实验室。",
+    "related_region_ids": [
+      "region-forbidden-underground-waterway",
+      "region-secret-sorcery-lab"
+    ],
+    "related_ability_ids": [
+      "ability-deep-sinker",
+      "ability-reflector-ray"
+    ],
+    "source_ids": [
+      "SRC-031",
+      "SRC-010",
+      "SRC-043"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "秘密实验室不是从隐藏沙漠 Boss 房直接进入。"
+  },
+  {
+    "id": "faq-028",
+    "question": "Doppelganger 怎么打？掉落什么？",
+    "category": "Boss 打法",
+    "answer": "Doppelganger 是复制米丽亚姆的太刀 Boss，核心是保持绕后、跳跃躲避冲刺斩、跳踢、火焰吐息和召唤龙；不要被堵在墙角。击败后获得 Shadow Tracer，无伤可拿 Doppelganger Medal 线索。",
+    "related_region_ids": [
+      "region-secret-sorcery-lab"
+    ],
+    "related_ability_ids": [
+      "ability-shadow-tracer"
+    ],
+    "source_ids": [
+      "SRC-042",
+      "SRC-043",
+      "SRC-044",
+      "SRC-045",
+      "SRC-036"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "等级/HP 与掉落率来自攻略摘要，正式数值以游戏内为准。"
+  },
+  {
+    "id": "faq-029",
+    "question": "隐藏沙漠有哪些容易漏的收集？",
+    "category": "地图收集",
+    "answer": "重点包括流沙顶部 Reflector Ray 隐藏房的 Potent Ammunition/R 配方与 HP Max Up、Zepar 房间沙中隐藏宝箱的 Traveler’s Hat、破墙 MP Max Up，以及 Reflector 壁龛中的 Weighted Ring；另有多个蓝箱奖励需进图核对。",
+    "related_region_ids": [
+      "region-hidden-desert"
+    ],
+    "related_ability_ids": [
+      "ability-reflector-ray",
+      "ability-deep-sinker"
+    ],
+    "source_ids": [
+      "SRC-038",
+      "SRC-041"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "部分蓝箱材料随机，未确认奖励的记录保持 draft。"
+  },
+  {
+    "id": "faq-030",
+    "question": "秘密巫术实验室战后有什么收集？",
+    "category": "地图收集",
+    "answer": "击败 Doppelganger 后从 Boss 房左侧离开，上行穿过尖刺墙房间可拿 Spiked Breastplate；返回最大断头台房间，在公牛雕像右侧破墙拿 Cutpurse’s Ring；另有材料蓝箱和 500G 蓝箱线索，随后可通往地狱炎窟。",
+    "related_region_ids": [
+      "region-secret-sorcery-lab"
+    ],
+    "related_ability_ids": [
+      "ability-shadow-tracer"
+    ],
+    "source_ids": [
+      "SRC-042",
+      "SRC-043",
+      "SRC-044",
+      "SRC-045"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "500G 与材料箱的具体房间对应关系需用地图复核。"
+  },
+  {
+    "id": "faq-031",
+    "question": "地狱炎窟怎么去？",
+    "category": "主线流程",
+    "answer": "从秘密巫术实验室战后右侧/下方出口继续前进，经猫恶魔、Macaron 与大型竖向房间进入熔岩洞窟；区域内有熔岩平台、存档房、书架和传送房，Boss 为 Orobas。",
+    "related_region_ids": [
+      "region-hellfire-cavern",
+      "region-secret-sorcery-lab"
+    ],
+    "related_ability_ids": [
+      "ability-shadow-tracer",
+      "ability-reflector-ray"
+    ],
+    "source_ids": [
+      "SRC-043",
+      "SRC-049",
+      "SRC-050"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "秘密实验室不是直接传送至地狱炎窟，需走完战后出口路线。"
+  },
+  {
+    "id": "faq-032",
+    "question": "Orobas 怎么打？掉落什么？",
+    "category": "Boss 战",
+    "answer": "Orobas 会倒置房间、喷紫色火焰流、跳扑并在半血后发射光束；建议用打击属性或火/雷/光输出，贴近绕背，在火焰流间隙移动。击败后获得 Invert 反转碎片，并有 Rodeo Star 成就线索。",
+    "related_region_ids": [
+      "region-hellfire-cavern"
+    ],
+    "related_ability_ids": [
+      "ability-invert"
+    ],
+    "source_ids": [
+      "SRC-043",
+      "SRC-048",
+      "SRC-049",
+      "SRC-052"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "等级/HP/抗性数值仍需游戏内图鉴复核。"
+  },
+  {
+    "id": "faq-033",
+    "question": "Invert 怎么激活？",
+    "category": "关键能力",
+    "answer": "取得 Invert 后，按“下方向 → 上方向 → 跳跃”激活重力反转；可在地面或空中使用，再次激活可恢复正常方向。倒置后小地图左右可能与屏幕方向相反。",
+    "related_region_ids": [
+      "region-hellfire-cavern"
+    ],
+    "related_ability_ids": [
+      "ability-invert"
+    ],
+    "source_ids": [
+      "SRC-048",
+      "SRC-051",
+      "SRC-052"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "主机按键与游戏内提示需截图核对。"
+  },
+  {
+    "id": "faq-034",
+    "question": "地狱炎窟有哪些易漏收集？",
+    "category": "地图收集",
+    "answer": "战前可拿 Silk/Bixbite、Lethality Ring、Risk Ring；战后用 Invert 可拿 Ultimate Ammunition/R、Flame Scarf、Curry Powder/Bixbite、Lohengrin、Silk/Diamond 和 Egg Soufflé。",
+    "related_region_ids": [
+      "region-hellfire-cavern"
+    ],
+    "related_ability_ids": [
+      "ability-invert",
+      "ability-reflector-ray"
+    ],
+    "source_ids": [
+      "SRC-049",
+      "SRC-050",
+      "SRC-051"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "部分材料可能随机，房间编号需地图复核。"
+  },
+  {
+    "id": "faq-035",
+    "question": "拿到 Invert 后先去哪？",
+    "category": "主线流程",
+    "answer": "可先回地狱炎窟回收倒置宝箱，再经禁忌地下水道返回双龙塔 Valac 房间深处拿 Aegis Plate；随后回城堡入口用 Craftwork 移动铁处女、装备 Aegis Plate 通过尖刺走廊，进入东方实验室挑战斩月二战。",
+    "related_region_ids": [
+      "region-hellfire-cavern",
+      "region-towers-of-twin-dragons",
+      "region-entrance",
+      "region-oriental-sorcery-lab"
+    ],
+    "related_ability_ids": [
+      "ability-invert",
+      "ability-aegis-plate",
+      "ability-craftwork",
+      "ability-zangetsuto"
+    ],
+    "source_ids": [
+      "SRC-049",
+      "SRC-051",
+      "SRC-052"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "东方实验室区域页将在下一版细化。"
+  },
+  {
+    "id": "faq-036",
+    "question": "东方实验室怎么去？",
+    "category": "主线流程",
+    "answer": "先取得 Invert，回双龙塔右塔底部倒置拿到 Aegis Plate；再回城堡入口首个大房间，用 Invert 上到高处，以 Craftwork 移动铁处女，装备 Aegis Plate 通过尖刺走廊，从上层门进入东方实验室。",
+    "related_region_ids": [
+      "region-towers-of-twin-dragons",
+      "region-entrance",
+      "region-oriental-sorcery-lab"
+    ],
+    "related_ability_ids": [
+      "ability-invert",
+      "ability-aegis-plate",
+      "ability-craftwork"
+    ],
+    "source_ids": [
+      "SRC-053",
+      "SRC-055",
+      "SRC-056",
+      "SRC-058"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "具体门向以游戏内地图为准。"
+  },
+  {
+    "id": "faq-037",
+    "question": "斩月二战多少级？怎么打？",
+    "category": "Boss 打法",
+    "answer": "GameFAQs 摘要记录斩月二战 Lv45、HP5963、EXP4516；战斗分普通、火、雷、冰四阶段。推荐开局 Invert 到天花板，用毒武器维持中毒，保守闪避钩索、火柱、雷击和冰爆，只在安全窗口攻击；击败后走近对话取得斩月刀。",
+    "related_region_ids": [
+      "region-oriental-sorcery-lab"
+    ],
+    "related_ability_ids": [
+      "ability-invert",
+      "ability-zangetsuto"
+    ],
+    "source_ids": [
+      "SRC-053",
+      "SRC-055",
+      "SRC-057"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "数值与抗性需游戏内复核；不要直接套用第一次斩月的招式表。"
+  },
+  {
+    "id": "faq-038",
+    "question": "斩月刀怎么拿？有什么用？",
+    "category": "关键道具",
+    "answer": "在东方实验室击败第二次斩月后，走近斩月对话即可取得 Zangetsuto。它是终焉之间斩击红月、揭露 Gremory 的关键武器，也用于幽静花园的红月传送门和真结局路线。",
+    "related_region_ids": [
+      "region-oriental-sorcery-lab",
+      "region-hall-of-termination",
+      "region-garden-of-silence"
+    ],
+    "related_ability_ids": [
+      "ability-zangetsuto"
+    ],
+    "source_ids": [
+      "SRC-053",
+      "SRC-055",
+      "SRC-058"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "红月战斗细节待终焉之间页细化。"
+  },
+  {
+    "id": "faq-039",
+    "question": "东方实验室红色传送门怎么解谜？",
+    "category": "地图机关",
+    "answer": "红色拱门成对传送，从拱门不同侧进入可能到达不同位置。可先从最左侧拱门进入 Kitsune Mask 隐藏房，再尝试左侧、地面和第三拱门右侧等方向逐层上行；部分高位拱门需要 Invert 从天花板侧进入。",
+    "related_region_ids": [
+      "region-oriental-sorcery-lab"
+    ],
+    "related_ability_ids": [
+      "ability-invert"
+    ],
+    "source_ids": [
+      "SRC-049",
+      "SRC-054",
+      "SRC-056"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "传送门配对和房间坐标需地图/实机复核。"
+  },
+  {
+    "id": "faq-040",
+    "question": "东方实验室有哪些易漏收集和后期返回？",
+    "category": "地图收集",
+    "answer": "首访可拿 2000G、Kitsune Mask、Ramen/R、Crimsonite Equipment/R、Soy Sauce/Miso、Hair Apparent VIII、Ofuda Talisman、Manju、书架文本和 MP Max Up 破墙。后期取得 Dimension Shift 后可回第一大房间桥下拿 Talisman Scarf；木匠钥匙可开传送房上方隐藏 Boss 门；Benjamin 最终段也需要 Dimension Shift。",
+    "related_region_ids": [
+      "region-oriental-sorcery-lab"
+    ],
+    "related_ability_ids": [
+      "ability-reflector-ray",
+      "ability-invert",
+      "ability-dimension-shift",
+      "ability-carpenters-key"
+    ],
+    "source_ids": [
+      "SRC-049",
+      "SRC-054",
+      "SRC-056"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "Hair Apparent 编号存在 VIII/II 摘要冲突；Benjamin 最终交付物需复核。"
+  },
+  {
+    "id": "faq-041",
+    "question": "终焉之间怎么去？最早能进吗？",
+    "category": "主线流程",
+    "answer": "取得 Reflector Ray 后，可经里弗人工意识上层/反射镜路线提前进入终焉之间；但如果还没有斩月刀就击杀吉贝尔，会进入早期坏结局。真结局路线建议先完成东方实验室斩月二战，取得斩月刀后再返回。",
+    "related_region_ids": [
+      "region-hall-of-termination",
+      "region-livre-ex-machina",
+      "region-oriental-sorcery-lab"
+    ],
+    "related_ability_ids": [
+      "ability-reflector-ray",
+      "ability-zangetsuto"
+    ],
+    "source_ids": [
+      "SRC-058",
+      "SRC-059",
+      "SRC-061"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "早期入口的具体房间和 Abyssal Guardian 衔接需实机/地图复核。"
+  },
+  {
+    "id": "faq-042",
+    "question": "吉贝尔多少级？红月什么时候出现？",
+    "category": "Boss 战斗",
+    "answer": "GameFAQs 摘要记录吉贝尔 Lv25、HP2800、EXP2486，暗属性弱点 -25，雷抗 50，诅咒/石化免疫。战斗后期背景月亮变红；红月阈值存在“约 10% HP”和“约 500 HP”两种二手说法，应以游戏内演出为准。",
+    "related_region_ids": [
+      "region-hall-of-termination"
+    ],
+    "related_ability_ids": [
+      "ability-zangetsuto"
+    ],
+    "source_ids": [
+      "SRC-059",
+      "SRC-060",
+      "SRC-008"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "HP 阈值和抗性需游戏内图鉴或完整攻略复核。"
+  },
+  {
+    "id": "faq-043",
+    "question": "斩月刀怎么斩红月？为什么斩了没反应？",
+    "category": "结局分支",
+    "answer": "先把吉贝尔削弱到红月出现，不要将其击杀；装备斩月刀后跳跃斩击背景红月。若普通跳跃距离不足，GameFAQs 摘要提示可装备 Invert 倒置接近后斩击。斩月成功后会触发 Gremory 现身剧情，随后还要回幽静花园斩第二处红月。",
+    "related_region_ids": [
+      "region-hall-of-termination",
+      "region-garden-of-silence"
+    ],
+    "related_ability_ids": [
+      "ability-zangetsuto",
+      "ability-invert"
+    ],
+    "source_ids": [
+      "SRC-055",
+      "SRC-058",
+      "SRC-059",
+      "SRC-060"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "跳跃斩击与 Invert 接近两种操作摘要并存，需实机确认是否为必需步骤。"
+  },
+  {
+    "id": "faq-044",
+    "question": "直接杀死吉贝尔会怎样？有几个结局？",
+    "category": "结局分支",
+    "answer": "未取得斩月刀时击杀吉贝尔会进入早期坏结局 The End/Just A Flicker，表现为 Game Over；取得斩月刀后仍击杀吉贝尔而不斩红月，会进入 Usurper 坏结局/成就线索。斩红月后再完成幽静花园、巨兽之巢、冰墓路线才是 Dethroned 真结局。",
+    "related_region_ids": [
+      "region-hall-of-termination",
+      "region-garden-of-silence",
+      "region-den-of-behemoths",
+      "region-glacial-tomb"
+    ],
+    "related_ability_ids": [
+      "ability-zangetsuto",
+      "ability-dimension-shift"
+    ],
+    "source_ids": [
+      "SRC-058",
+      "SRC-060",
+      "SRC-061",
+      "SRC-062",
+      "SRC-063"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "结局英文名称、成就/奖杯对应和解锁顺序需平台成就页复核。"
+  },
+  {
+    "id": "faq-045",
+    "question": "幽静花园的红月在哪里？巨兽之巢怎么进？",
+    "category": "主线流程",
+    "answer": "吉贝尔红月事件后，传送至幽静花园，从花园传送房出口向左进入大房间，再走左上角出口到书架小房，从左侧门进入红月房。装备斩月刀斩击红月，出现黑色漩涡/传送门后按上进入巨兽之巢。",
+    "related_region_ids": [
+      "region-garden-of-silence",
+      "region-den-of-behemoths"
+    ],
+    "related_ability_ids": [
+      "ability-zangetsuto"
+    ],
+    "source_ids": [
+      "SRC-058",
+      "SRC-059",
+      "SRC-060",
+      "SRC-062"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "房间方向和漩涡交互按键以游戏内版本为准。"
+  },
+  {
+    "id": "faq-046",
+    "question": "巨兽之巢怎么进？",
+    "category": "主线流程",
+    "answer": "完成终焉之间吉贝尔红月事件后返回幽静花园，在花园红月房用斩月刀斩第二处红月，出现黑色漩涡后进入巨兽之巢。Nintendo Life 路线还会经过花园马车夫、缺口、天花板出口和左侧红月走廊；不同攻略对花园内房间描述略有差异，以游戏内地图为准。",
+    "related_region_ids": [
+      "region-garden-of-silence",
+      "region-den-of-behemoths"
+    ],
+    "related_ability_ids": [
+      "ability-zangetsuto"
+    ],
+    "source_ids": [
+      "SRC-058",
+      "SRC-064",
+      "SRC-066"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "花园内具体房间连接和马车夫路线需地图/实机复核。"
+  },
+  {
+    "id": "faq-047",
+    "question": "Valefar 怎么打？",
+    "category": "Boss 战斗",
+    "answer": "推荐装备 Aegis Plate 并在开战瞬间 Invert 到天花板，站在黄色尖刺上攻击 Valefar 头部。重点躲避筹码中央砸合、双手砸击、地面扫手和弹跳金币；二阶段吸金后攻击会更快。击败后获得 Gold Bullet 碎片，并有 All Bets Are Off 成就与无伤奖章线索。",
+    "related_region_ids": [
+      "region-den-of-behemoths"
+    ],
+    "related_ability_ids": [
+      "ability-aegis-plate",
+      "ability-invert"
+    ],
+    "source_ids": [
+      "SRC-064",
+      "SRC-065",
+      "SRC-066"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "Lv40/HP3000/EXP4009 为 GameFAQs 摘要；招式阶段和抗性需游戏内图鉴复核。"
+  },
+  {
+    "id": "faq-048",
+    "question": "巨兽之巢有哪些易漏收集？",
+    "category": "地图收集",
+    "answer": "前段可拿 Gambler’s Ring、Millionaire’s Key、MP/HP Max Up、1000G、Capacity Up；Harrier 赛跑奖励 Accelerator Shard；Valefar 战前有 2000G 红箱和 Valkyrie Tiara，战后左侧房间有 HP Max Up；物品清单还列有 Cashmere Equipment/R。",
+    "related_region_ids": [
+      "region-den-of-behemoths"
+    ],
+    "related_ability_ids": [
+      "ability-invert",
+      "ability-accelerator"
+    ],
+    "source_ids": [
+      "SRC-064",
+      "SRC-065",
+      "SRC-066"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "部分蓝箱内容和精确房间坐标仍待地图核对。"
+  },
+  {
+    "id": "faq-049",
+    "question": "Valefar 吸金币回血怎么处理？零金币能跳过二阶段吗？",
+    "category": "Boss 战斗",
+    "answer": "Valefar 会吸收玩家金币回复 HP，身上金币越少回复越少；GameFAQs 摘要称余额为 0 时无法吸收，可跳过吸金阶段，且击败后金币会返还。Balance Update #1 后，摘要称其回复上限降至 9999；具体版本规则需按当前游戏版本核对。",
+    "related_region_ids": [
+      "region-den-of-behemoths"
+    ],
+    "related_ability_ids": [],
+    "source_ids": [
+      "SRC-064",
+      "SRC-065"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "“HP 归零后吸金”与“约 30% HP 触发”两种二手表述并存，不合并为固定阈值。"
+  },
+  {
+    "id": "faq-050",
+    "question": "冰墓怎么进？前段有哪些必拿物品？",
+    "category": "主线流程",
+    "answer": "击败巨兽之巢 Valefar 后继续向冰墓方向推进。冰墓前段可在书架学 Crescent Stroke，激活传送房；拿 Crystal Armor、MP Max Up、Weighted Ring、Warhorse’s Key，并用 Reflector Ray 取 Fragarach。Gremory 战前有存档房，建议先补给。",
+    "related_region_ids": [
+      "region-glacial-tomb",
+      "region-den-of-behemoths"
+    ],
+    "related_ability_ids": [
+      "ability-reflector-ray",
+      "ability-invert"
+    ],
+    "source_ids": [
+      "SRC-069",
+      "SRC-070"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "房间顺序与中文正式名需地图/实机复核。"
+  },
+  {
+    "id": "faq-051",
+    "question": "Gremory 怎么打？Dimension Shift 在哪里拿？",
+    "category": "Boss 战斗",
+    "answer": "Gremory 位于冰墓深层 Boss 房，GameFAQs 摘要记录 Lv44、HP6666、EXP4444，弱光，斩月刀可稳定暴击。重点躲避地面手、追踪符咒、黄色/红色镰刀、巨型剪刀和满月旋转激光；旋转激光可用 Invert 到天花板规避。击败后 100% 获得 Dimension Shift。",
+    "related_region_ids": [
+      "region-glacial-tomb"
+    ],
+    "related_ability_ids": [
+      "ability-dimension-shift",
+      "ability-invert",
+      "ability-zangetsuto"
+    ],
+    "source_ids": [
+      "SRC-069",
+      "SRC-070",
+      "SRC-071",
+      "SRC-074"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "毒属性有效性在不同摘要中存在冲突；Gremory Medal 与 Moonscraper 成就线索需成就页核对。"
+  },
+  {
+    "id": "faq-052",
+    "question": "Dominique 怎么打？为什么打完还要立刻打 Bael？",
+    "category": "Boss 战斗",
+    "answer": "Dominique 是终局连战第一阶段，GameFAQs 摘要记录 Lv42、HP4989、EXP4212，弱暗。注意长发鞭击、地面火焰圈、冰柱、紫色肘击、双面激光和召唤龙；使用快速武器绕背输出。击败她后没有存档或商店窗口，会立即进入 Bael 战，因此战前要补满药、食物和装备耐久。",
+    "related_region_ids": [
+      "region-glacial-tomb"
+    ],
+    "related_ability_ids": [
+      "ability-dimension-shift",
+      "ability-invert"
+    ],
+    "source_ids": [
+      "SRC-069",
+      "SRC-070",
+      "SRC-071",
+      "SRC-072",
+      "SRC-073"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "Dominique 无传统碎片掉落；低血量招式数量和阶段阈值需实机复核。"
+  },
+  {
+    "id": "faq-053",
+    "question": "Bael 三个头怎么打？要只打 Dominique 所在的头吗？",
+    "category": "Boss 战斗",
+    "answer": "Bael 由红色人头、绿色蜥蜴/蛙头和猫头组成，会旋转并释放火雨、绿色电波、激光、气泡、尖舌和熔岩。利用紫色/粉色平台、二段跳和 Invert 躲避熔岩与低位光束，用中距离武器或空中范围攻击输出。关于伤害目标存在来源冲突：GameWith 称三头共享 HP，游侠称应攻击 Dominique 所在头、其他头会复活；正式打法建议以实机和游戏内血量表现为准。",
+    "related_region_ids": [
+      "region-glacial-tomb"
+    ],
+    "related_ability_ids": [
+      "ability-invert",
+      "ability-double-jump",
+      "ability-dimension-shift"
+    ],
+    "source_ids": [
+      "SRC-069",
+      "SRC-072",
+      "SRC-073",
+      "SRC-074"
+    ],
+    "verified": "conflict",
+    "updated_at": "2026-12-17",
+    "notes": "Bael 固定 HP 也有冲突：Gamer Walkthroughs 称三头各约 8000 HP，游侠提示 HP 会变化、固定数值参考有限。"
+  },
+  {
+    "id": "faq-054",
+    "question": "终局连战失败后怎么办？通关后还能做什么？",
+    "category": "结局与通关后",
+    "answer": "Dominique 与 Bael 之间没有存档点，失败后通常需要从 Dominique 战重新开始；战前应在最终存档房保存、补满回复药和食物。击败 Bael 后进入真结局演出，随后可读取带星星标识的通关存档，继续补地图探索率、OD 隐藏 Boss、BIT 武器、支线和碎片收集，也可开启 New Game+。",
+    "related_region_ids": [
+      "region-glacial-tomb",
+      "region-livre-ex-machina"
+    ],
+    "related_ability_ids": [
+      "ability-dimension-shift",
+      "ability-time-stop"
+    ],
+    "source_ids": [
+      "SRC-069",
+      "SRC-072",
+      "SRC-073"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "通关存档覆盖规则、New Game+ 继承和 OD 触发条件需在通关后专题页继续核对。"
+  },
+  {
+    "id": "faq-055",
+    "question": "通关后先做什么？",
+    "category": "通关后",
+    "answer": "先保留带星星标识的通关存档，不要覆盖通关前存档。随后可按“地图探索率补全 → 回图书馆借《征服之卷》打 OD → 火车 Kunekune → BIT 武器/8bit 地牢 → 其他隐藏 Boss → New Game+”的顺序推进；OD、Kunekune 和 BIT 武器都属于后期收集，不必在首次主线中硬卡。",
+    "related_region_ids": [
+      "region-glacial-tomb",
+      "region-livre-ex-machina",
+      "region-bridge-of-evil",
+      "region-hall-of-termination"
+    ],
+    "related_ability_ids": [
+      "ability-time-stop",
+      "ability-dimension-shift",
+      "ability-accelerator"
+    ],
+    "source_ids": [
+      "SRC-075",
+      "SRC-077",
+      "SRC-082",
+      "SRC-083"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "顺序为攻略整理建议，不是强制顺序；玩家可按装备和碎片强度调整。"
+  },
+  {
+    "id": "faq-056",
+    "question": "OD 隐藏 Boss 怎么触发？打不过怎么办？",
+    "category": "隐藏 Boss",
+    "answer": "击败 Bael 后保存通关存档，将地图探索率提升到主流攻略要求的 99% 以上，回里弗人工意识图书馆找 OD 借《征服之卷》，再传送冰墓，进入传送房左侧小房间触发 OD 战。OD 战建议准备定向护盾、快速武器或远程武器、足量回复药和食物；P1 重点躲避 Standstill 冰碎片、火柱和火球墙，P2 烟雾化后注意高速抓取。击败后获得静止水晶碎片与 #127 恶魔档案，返回图书馆可借阅多本书。",
+    "related_region_ids": [
+      "region-glacial-tomb",
+      "region-livre-ex-machina"
+    ],
+    "related_ability_ids": [
+      "ability-time-stop"
+    ],
+    "source_ids": [
+      "SRC-075",
+      "SRC-076",
+      "SRC-077",
+      "SRC-082",
+      "SRC-083"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "99% 门槛有玩家报告 98%/99.8% 可触发，可能与版本、地图统计或 bug 有关；OD 等级/HP 来自搜索摘要，需实机复核。"
+  },
+  {
+    "id": "faq-057",
+    "question": "火车隐藏恶魔 Kunekune 在哪里？怎么打？",
+    "category": "隐藏敌人",
+    "answer": "通关后重新进入邪恶之桥列车，在第二节/有月光的乘客车厢找座位坐下并望向窗外；等待约 70–100 秒后 Kunekune 会从远处接近并发动诅咒攻击。不同上车方向的等待时间可能约为 90 秒或 150 秒。安全打法包括用 Invert 到车顶/高处攻击、用静止水晶暂停时间，或保持背对/侧对避免直视诅咒；击败后可获得 Resist Curses 类黄色碎片和 #044 恶魔档案线索。",
+    "related_region_ids": [
+      "region-bridge-of-evil"
+    ],
+    "related_ability_ids": [
+      "ability-time-stop",
+      "ability-invert"
+    ],
+    "source_ids": [
+      "SRC-080",
+      "SRC-081",
+      "SRC-085"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "等待秒数和碎片中文名来自不同攻略/玩家摘要，正式页面需标注版本差异。"
+  },
+  {
+    "id": "faq-058",
+    "question": "8/16/32 位 BIT 武器和 8bit 噩梦怎么获取？",
+    "category": "武器养成",
+    "answer": "BIT 硬币可从地图宝箱、隐藏位置或阿文特村商店获得；携带硬币找村庄男 NPC 合成对应 BIT 武器。8 位武器只需 8 位硬币；16 位武器需在 8 位武器基础上消耗 16 位硬币；32 位武器还需 32 位硬币和 8-bit Nightmare 道具。8-bit Nightmare 可在终焉之间 8bit 肖像隐藏房/着魔书架进入 8bit 世界，击败最终 Boss 后刷新；Boss Rush 首次通关 Course 1/Course 2 也分别奖励 16/32 位硬币。",
+    "related_region_ids": [
+      "region-arvantville",
+      "region-hall-of-termination"
+    ],
+    "related_ability_ids": [],
+    "source_ids": [
+      "SRC-078",
+      "SRC-083",
+      "SRC-084"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "游侠称 8bit 噩梦由隐藏房箱子刷新；GameFAQs 玩家帖称苏西任务也可能奖励，需交叉核对。"
+  },
+  {
+    "id": "faq-059",
+    "question": "New Game+ 解锁后继承什么？",
+    "category": "模式与周目",
+    "answer": "取得真结局/好结局后，回到标题画面读取通关存档即可选择 New Game+。主流攻略记录可继承等级、装备、金钱、地图进度、已解锁配方、发型外观、大部分非剧情碎片和升级；不继承剧情推进道具与钥匙、剧情碎片（如二段跳、Craftwork、Reflector Ray、Aqua Stream、Dimension Shift、Double Jump、Invert、Deep Sinker、High Jump）、斩月刀、Aegis Plate、Waystone、牛羽、OD 图书馆书籍和任务进度。New Game+ 同时解锁 Hard 难度；Nightmare 需击败 Hard。",
+    "related_region_ids": [],
+    "related_ability_ids": [],
+    "source_ids": [
+      "SRC-079"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "Neoseeker 摘要与 Twinfinite/GameSpot 口径基本一致；具体按键、版本差异和任务重置规则需以当前版本为准。"
+  },
+  {
+    "id": "faq-060",
+    "question": "通关后还有哪些隐藏 Boss 和特殊收集？",
+    "category": "通关后",
+    "answer": "除 OD 外，通关后可扫尾：邪恶之桥列车的 Kunekune、终焉之间 8bit 隐藏区域的 8-bit Nightmare、幽静花园需战马钥匙的 Revenant、终焉之间需百万富翁钥匙的 Millionaire’s Bane，以及东方实验室的 Master Carpenter。另可补全地图探索率、恶魔档案、碎片 Grade/Rank、支线任务、BIT 武器、Boss Rush 和 New Game+。",
+    "related_region_ids": [
+      "region-glacial-tomb",
+      "region-bridge-of-evil",
+      "region-hall-of-termination",
+      "region-garden-of-silence",
+      "region-oriental-sorcery-lab"
+    ],
+    "related_ability_ids": [
+      "ability-time-stop",
+      "ability-dimension-shift",
+      "ability-accelerator"
+    ],
+    "source_ids": [
+      "SRC-082",
+      "SRC-078",
+      "SRC-080"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "三个新增隐藏 Boss 目前只有 GameFAQs 搜索摘要，正式上线前需逐个补可抓取来源或实机核验。"
+  }
+]

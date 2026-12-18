@@ -1,0 +1,969 @@
+[
+  {
+    "id": "step-01-galleon-minerva",
+    "order": 1,
+    "stage_name": "密涅瓦号帆船",
+    "region_ids": [
+      "region-galleon-minerva"
+    ],
+    "goal": "完成开场教学，击败海妖/Seama 并抵达阿文特村。",
+    "key_actions": [
+      "拾取开场绿色宝箱中的小刀与功夫鞋，装备武器并完成教学。",
+      "击败开场 Seama，获得 Cerulean Splash 碎片并解锁碎片使用。",
+      "沿 Galleon Hold 推进，破坏紫色灯笼，收集药水、乡村连衣裙、HP Max Up。",
+      "在甲板断桅、下层船舱、第一/第二存档点之间拿生锈戒指、外套、发带、短管鸟铳、船地图、短剑、大剑、鞭子等。",
+      "击败 Cannon Morte 获得 Flame Cannon，点燃大炮炸开捷径墙；不要漏看发带右侧和大炮区域的 MP Max Up。",
+      "在第二存档点保存后进入船尾 Boss 房，击败 Vepar。",
+      "剧情后抵达阿文特村。"
+    ],
+    "boss_ids": [
+      "boss-vepar"
+    ],
+    "ability_ids": [
+      "ability-cerulean-splash"
+    ],
+    "item_ids": [
+      "chest-galleon-001",
+      "chest-galleon-002",
+      "chest-galleon-003",
+      "chest-galleon-004",
+      "chest-galleon-005",
+      "chest-galleon-006",
+      "chest-galleon-007",
+      "chest-galleon-008",
+      "chest-galleon-009",
+      "chest-galleon-010",
+      "chest-galleon-011",
+      "chest-galleon-012",
+      "chest-galleon-013",
+      "hidden-galleon-001",
+      "hidden-galleon-002",
+      "hidden-galleon-003"
+    ],
+    "checkpoint": "阿文特村",
+    "tips": [
+      "船上资源有限，优先拿 HP/MP 上限和回复道具。",
+      "蓝宝箱会随时间补充，普通绿/棕宝箱通常一次性；不要漏看可破墙。",
+      "Vepar 召唤的 Seama 要优先清理，水流扫射时跳跃躲避。"
+    ],
+    "source_ids": [
+      "SRC-009",
+      "SRC-013",
+      "SRC-014",
+      "SRC-015",
+      "SRC-016"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "step-02-arvantville",
+    "order": 2,
+    "stage_name": "阿文特村据点",
+    "region_ids": [
+      "region-arvantville"
+    ],
+    "goal": "建立村庄据点，认识 NPC，取得村庄钥匙并进入城堡。",
+    "key_actions": [
+      "进入阿文特村后击败初始 Morte、Giant Rat、Bone Morte，建立据点。",
+      "在据点左侧高台开启宝箱取得 Waystone/回城石。",
+      "到 Dominique 商店买卖药水和装备；离开商店后获得 Village Key。",
+      "查看商店最左侧相机与肖像，得知需要 Silver Bromide 才能拍照，先记录为后期主线道具。",
+      "与 Johannes 对话，了解 Craft、Prepare、Enhance Shard、Dismantle 等炼金功能，并制作初期装备/消耗品。",
+      "到右侧楼梯平台找 Lindsay 接取首个讨伐任务：消灭 5 只 Morte，奖励 3 枚戒指线索。",
+      "与 Abigail、Farmer、Susie 等 NPC 对话，接取纪念、种植、料理相关任务线索。",
+      "用 Village Key 打开村庄右上房门，取得 Bullet Capacity Up、精灵耳朵、Baselard、8-bit Coin 等村庄右侧收集。",
+      "在村庄右侧尽头拉动吊桥机关，可选择放下吊桥进入 Entrance，或跳下城堡地基进入禁忌地下水道方向。"
+    ],
+    "boss_ids": [],
+    "ability_ids": [
+      "ability-village-key",
+      "ability-waystone"
+    ],
+    "item_ids": [
+      "chest-arvantville-001",
+      "chest-arvantville-002",
+      "chest-arvantville-003",
+      "chest-arvantville-004",
+      "chest-arvantville-005",
+      "hidden-arvantville-001",
+      "quest-lindsay-first-mortes",
+      "quest-abigail-coat-memory",
+      "quest-farmer-seeds",
+      "quest-susie-cooking"
+    ],
+    "checkpoint": "阿文特村 Dominique 商店/据点",
+    "tips": [
+      "前期不要忽略支线任务，戒指、食材和材料能改善开荒。",
+      "炼金制作后 Dominique 商店会补货；不要把常用碎片随意卖给商店。",
+      "村庄右侧的 8-bit Coin 是后期合成材料，早期先收藏。",
+      "首次到村庄右侧尽头时，禁忌地下水道多为后续能力路线，主线优先放下吊桥进入城堡入口。"
+    ],
+    "source_ids": [
+      "SRC-009",
+      "SRC-013",
+      "SRC-015",
+      "SRC-016"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "step-03-entrance-garden",
+    "order": 3,
+    "stage_name": "城堡入口与幽静花园（斩月战前）",
+    "region_ids": [
+      "region-entrance",
+      "region-garden-of-silence"
+    ],
+    "goal": "进入城堡，先探索入口与幽静花园，激活传送房并击败第一次斩月。",
+    "key_actions": [
+      "从阿文特村右上房门/吊桥路线进入城堡入口，沿黑暗走廊击败蝙蝠与 Sabnock。",
+      "在入口左侧平台拿皮革胸甲，继续探索喷泉、书架、吊灯与上层房间。",
+      "进入幽静花园，清理 Moco Weed、Plume Parma、Barbatos 等敌人，可刷 True Arrow 碎片线索。",
+      "沿花园平台向左上出口进入侧房，拿晨星锤；再返回花园上层拿 HP Max Up。",
+      "回到入口，激活 stained glass 传送房，在破损楼梯上方拿高级治疗道具配方并保存。",
+      "进入 Boss 房击败第一次斩月：一阶段注意防御架势与飞刀，二阶段刀身起火后继续绕背。",
+      "战后拿 Waystone、HP Max Up、子弹容量提升；可把 Waystone 交给 Benjamin 换 1000G 与经验。",
+      "在斩月战后房间左侧书架学 Eleventh Hour，并打破左侧墙拿 Ulfberht Sword。"
+    ],
+    "boss_ids": [
+      "boss-zangetsu"
+    ],
+    "ability_ids": [],
+    "item_ids": [
+      "chest-entrance-001",
+      "chest-entrance-002",
+      "chest-entrance-003",
+      "chest-entrance-004",
+      "chest-entrance-005",
+      "chest-entrance-006",
+      "chest-garden-001",
+      "chest-garden-002",
+      "hidden-entrance-001",
+      "hidden-garden-001"
+    ],
+    "checkpoint": "入口 stained glass 传送房/斩月战前存档点",
+    "tips": [
+      "入口与花园是环形连接，不要以为花园必须在斩月后才去；先拿花园物品再回入口打 Boss 是多源攻略路线。",
+      "斩月正面防御时不要硬打，跳跃绕背更稳；二阶段火焰攻击范围更大，留药水。",
+      "花园马车石柱和铁处女早期无法移动，不要硬卡，先去大教堂拿 Craftwork。",
+      "Benjamin 支线需要 Waystone；若已在入口宝箱拿到，可直接交付。"
+    ],
+    "source_ids": [
+      "SRC-018",
+      "SRC-020",
+      "SRC-021",
+      "SRC-010"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "step-04-cathedral-craftwork",
+    "order": 4,
+    "stage_name": "狄恩司赫特大教堂与花园马车",
+    "region_ids": [
+      "region-dian-cecht-cathedral",
+      "region-garden-of-silence"
+    ],
+    "goal": "击败 Craftwork，获得工艺作品碎片，返回花园移动铁处女和马车石柱，打开通往双龙塔的路线。",
+    "key_actions": [
+      "斩月战后从入口左侧通道进入狄恩司赫特大教堂，击杀 Killer Barber 并在书架学 Critical Swing。",
+      "在左下存档房保存后向上探索，破坏白色星盘雕像获得 Shortcut 技能碎片，破墙拿 MP Max Up。",
+      "清理 Poltergeist 可刷 Welcome Company 碎片；注意 Cyhyraeth 的诅咒会降低 HP/MP 上限。",
+      "经教堂上层与入口连接房间返回，拿 HP Max Up 和第二个 Shortcut，再回教堂右侧解锁 stained glass 传送房。",
+      "在传送房附近拿舞蹈面具、子弹容量提升；可找 Todd 更换外观。",
+      "在 Boss 前大厅拿 Hair Apparent (Braid)，右下存档后进入 Craftwork Boss 房。",
+      "击败 Craftwork，获得 Craftwork 碎片；战后拿 HP Max Up、Unicorn Ring、Crusader's Armor 与 Silver Knight Familiar 线索。",
+      "返回幽静花园，用 Craftwork 推动铁处女并踩其顶部拿 Beast Beret；再移动马车前石柱，与车夫对话乘车到右侧。",
+      "在花园右侧拿 HP Max Up、Kung Fu Vest、500G、Faerie Healing Item/R、MP Max Up 与 500G 隐藏房、子弹容量提升。",
+      "激活花园右侧传送房，继续向右下存档房，从右上出口进入双龙之塔方向。"
+    ],
+    "boss_ids": [
+      "boss-craftwork"
+    ],
+    "ability_ids": [
+      "ability-craftwork"
+    ],
+    "item_ids": [
+      "chest-cathedral-001",
+      "chest-cathedral-002",
+      "chest-cathedral-003",
+      "chest-cathedral-004",
+      "chest-cathedral-005",
+      "chest-cathedral-006",
+      "chest-cathedral-007",
+      "chest-garden-003",
+      "chest-garden-004",
+      "chest-garden-005",
+      "chest-garden-006",
+      "hidden-cathedral-001",
+      "hidden-cathedral-002",
+      "hidden-garden-002"
+    ],
+    "checkpoint": "花园右侧 stained glass 传送房/双龙塔入口前存档点",
+    "tips": [
+      "Craftwork 战可装备 Welcome Company 画像碎片持续输出；观察投掷、弹指、前冲和跳跃抓取前摇。",
+      "战后若 Boss 投掷的石像仍残留，可尝试作为右上房间踏板；该技巧需实机验证。",
+      "马车右侧的旋转亭屋顶跳跃较精确，拿不到可标记后用二段跳/加速能力返回。",
+      "教堂后期反射器射线、反转、铃铛和隐藏地板路线不要在早期硬解，先推进主线。"
+    ],
+    "source_ids": [
+      "SRC-019",
+      "SRC-020",
+      "SRC-021",
+      "SRC-022",
+      "SRC-010"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "step-05-twin-dragons-livre",
+    "order": 5,
+    "stage_name": "双龙之塔与里弗人工意识（二段跳）",
+    "region_ids": [
+      "region-towers-of-twin-dragons",
+      "region-livre-ex-machina"
+    ],
+    "goal": "从花园马车路线进入双龙塔，先经塔内路线到里弗人工意识击败 Andrealphus，取得二段跳；再返回双龙塔高层推进到 Valac。",
+    "key_actions": [
+      "从幽静花园右侧进入双龙之塔，沿外侧斜坡、齿轮和下落平台推进，拿 Hair Apparent IV、Sunglasses、Flying Edge 等。",
+      "进入塔内清理 Poltergeist，拿 Hyperventilator、Partisan，经 Gebel/Alfred 剧情房间和存档房，从左下出口进入里弗人工意识。",
+      "在里弗人工意识用 Craftwork/魔法移动书架，拿 Cookies/R、Crow Mask、HP Max Up、Waystone，激活 stained glass 传送房并找到 OD。",
+      "OD 房间可借一本属性书；继续向下到存档房，进入 Andrealphus Boss 房。",
+      "击败 Andrealphus 获得 Double Jump 二段跳；战后右上绿箱拿 Feather Crown。",
+      "返回双龙塔，用二段跳进入此前无法到达的高层，拿 Special Ammunition/R、Invisible Blade、Riding Habit、MP Max Up 等。",
+      "激活塔内传送房和电梯捷径，沿齿轮、尖刺、坠落平台推进到外侧 Boss 房，击败 Valac。",
+      "战后沿斜坡下到金箱拿 Silver Bromide；不要直接离开塔底。"
+    ],
+    "boss_ids": [
+      "boss-andrealphus",
+      "boss-valac"
+    ],
+    "ability_ids": [
+      "ability-double-jump",
+      "ability-silver-bromide"
+    ],
+    "item_ids": [
+      "chest-livre-001",
+      "chest-livre-002",
+      "chest-livre-003",
+      "chest-livre-004",
+      "chest-towers-001",
+      "chest-towers-002",
+      "chest-towers-003",
+      "chest-towers-004",
+      "chest-towers-005",
+      "chest-towers-006",
+      "chest-towers-007",
+      "chest-towers-008",
+      "chest-towers-009",
+      "chest-towers-010",
+      "chest-towers-011",
+      "chest-towers-012",
+      "chest-towers-013",
+      "hidden-livre-001",
+      "hidden-livre-002",
+      "hidden-towers-001",
+      "hidden-towers-002",
+      "hidden-towers-003"
+    ],
+    "checkpoint": "双龙塔 stained glass 传送房/Valac 战前存档房",
+    "tips": [
+      "首次到双龙塔不必硬打 Valac；塔内左下路线通向里弗人工意识，先拿二段跳。",
+      "Andrealphus 战后右上羽毛皇冠需要二段跳，别漏。",
+      "Valac 战始终留在双头之间，喷火时找安全缝，红眼撞击时蹲下。",
+      "Valac 掉落的是流程推进；银溴化物在战后金箱，不在 Boss 掉落列表。"
+    ],
+    "source_ids": [
+      "SRC-019",
+      "SRC-023",
+      "SRC-024",
+      "SRC-025",
+      "SRC-026",
+      "SRC-028"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "step-06-train-pass",
+    "order": 6,
+    "stage_name": "银溴化物、拍照、通行证与邪恶之桥",
+    "region_ids": [
+      "region-towers-of-twin-dragons",
+      "region-arvantville",
+      "region-livre-ex-machina",
+      "region-bridge-of-evil"
+    ],
+    "goal": "把银溴化物交给 Dominique 拍照，再到 OD 处取得 Passplate，进入邪恶之桥并击败暴食火车。",
+    "key_actions": [
+      "从 Valac 战后金箱取得 Silver Bromide，使用传送房或 Waystone 返回阿文特村。",
+      "在 Dominique 商店最左侧相机处交付银溴化物，剧情后获得 Identification 照片。",
+      "传送至里弗人工意识，到 OD 房间交付照片，获得 Passplate 列车通行证。",
+      "传送至幽静花园，向右经过马车/大桥路线，从底部右侧出口进入邪恶之桥。",
+      "清理 Lili、Puppy、Cannon Morte 后在屏障前使用 Passplate；剧情后与斩月一同登上移动列车。",
+      "在约 5 分钟内穿过车厢：跳车顶、破天花板、斩月链条、子弹容量提升、红箱 2000G、拉杆、魔法门、Honebami。",
+      "进入 Boss 房击败 Glutton Train，获得 Hammer Knuckle 碎片；战后下车进入地下巫术实验室方向。"
+    ],
+    "boss_ids": [
+      "boss-glutton-train"
+    ],
+    "ability_ids": [
+      "ability-silver-bromide",
+      "ability-identification-photo",
+      "ability-passplate",
+      "ability-hammer-knuckle"
+    ],
+    "item_ids": [
+      "chest-bridge-001",
+      "chest-bridge-002",
+      "chest-bridge-003",
+      "chest-bridge-004",
+      "hidden-towers-004"
+    ],
+    "checkpoint": "邪恶之桥列车 Boss 前；列车战后通往地下巫术实验室",
+    "tips": [
+      "若屏障红灯不开，检查是否已在 Dominique 处拍照并从 OD 取得 Passplate。",
+      "列车倒计时只限制抵达 Boss 前的车厢；战后可重新进入补宝箱和地图率。",
+      "暴食火车弹幕时躲斩月身后，火焰跳跃，爪击贴地横扫时跳跃。",
+      "火车座椅 Kunekune 隐藏恶魔属于后期/通关后收集，不建议首次列车流程硬打。"
+    ],
+    "source_ids": [
+      "SRC-024",
+      "SRC-025",
+      "SRC-026",
+      "SRC-027",
+      "SRC-028",
+      "SRC-006"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "step-07-underground-sorcery-lab",
+    "order": 7,
+    "stage_name": "地下巫术实验室与 Bathin",
+    "region_ids": [
+      "region-underground-sorcery-lab"
+    ],
+    "goal": "从列车终点进入地下巫术实验室，击败 Bathin 取得 Reflector Ray，并激活通往大教堂的传送房。",
+    "key_actions": [
+      "列车终点战后向右使用 Passplate 前进，在书架学习 Assassinate 技巧，右上房间保存。",
+      "向下清理 Assassin/Buer，破墙拿 HP Max Up，底部左侧进入地下巫术实验室。",
+      "清理 Bomber Morte，经过 Dominique 剧情房间，注意毒蛙与自爆怪，在 Boss 前存档。",
+      "击败 Bathin：躲避绿色网格冲刺、冲刺拳、尾光束、定时炸弹、近身掌拳和尖刺爆发。",
+      "战后向左拿 HP Max Up，破坏脆弱地板进入隐藏房拿 MP Max Up 与 Skull Necklace。",
+      "上层走廊攻击伪装宝箱 Mimic，使用 Reflector Ray 穿过墙洞拿 Silver Power Ring。",
+      "在右上书架学习 Force Blast，进入 stained glass 传送房并传送至狄恩司赫特大教堂。"
+    ],
+    "boss_ids": [
+      "boss-bathin"
+    ],
+    "ability_ids": [
+      "ability-reflector-ray"
+    ],
+    "item_ids": [
+      "chest-lab-001",
+      "chest-lab-002",
+      "chest-lab-003",
+      "chest-lab-004",
+      "chest-lab-005",
+      "chest-lab-006",
+      "hidden-lab-001",
+      "hidden-lab-002"
+    ],
+    "checkpoint": "地下巫术实验室传送房/狄恩司赫特大教堂传送房",
+    "tips": [
+      "Bathin 的绿色路径和后拉蓄力是主要闪避信号；不要在炸弹和尾光束直线上停留。",
+      "反射器射线不仅用于 Boss 后墙洞，也会解锁大教堂无血路线。",
+      "实验室传送房可直接回大教堂，不必步行返回。"
+    ],
+    "source_ids": [
+      "SRC-027",
+      "SRC-029",
+      "SRC-030"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "step-08-forbidden-waterway",
+    "order": 8,
+    "stage_name": "无血、血钢与禁忌地下水道",
+    "region_ids": [
+      "region-dian-cecht-cathedral",
+      "region-forbidden-underground-waterway"
+    ],
+    "goal": "用 Reflector Ray 返回大教堂击败 Bloodless，取得 Blood Steal；抽干入口血池进入禁忌地下水道，刷 Deeseama 拿 Aqua Stream 并穿过尖刺水路前往隐藏沙漠。",
+    "key_actions": [
+      "从地下实验室传送至大教堂，使用 Reflector Ray 经镜面/高处路线进入右上无血房间，掀开窗帘触发 Boss。",
+      "击败 Bloodless，获得 Blood Steal；战后右侧绿箱拿 Red Umbrella。",
+      "返回城堡入口血池/喷泉，装备 Blood Steal 抽干血液，从底部下落进入禁忌地下水道。",
+      "沿水道清理 Axe Outsider、Bat、Archdemon、Water Leaper，在书架学习 Penetrate 并找到存档房。",
+      "在 Seeker 竖井刷 Detective’s Eye 线索，破墙拿 MP Max Up，继续到下方水洞。",
+      "反复击杀水中 Deeseama 直到获得 Aqua Stream；右侧出口可激活水道传送房。",
+      "使用 Aqua Stream 潜游，破坏右下隐藏墙拿 HP Max Up，穿过移动尖刺水域并拿 MP Max Up。",
+      "从水路出口进入隐藏沙漠；水下宝箱和左下深水路线需等 Alfred 战后取得 Deep Sinker 后返回。"
+    ],
+    "boss_ids": [
+      "boss-bloodless",
+      "boss-deeseama"
+    ],
+    "ability_ids": [
+      "ability-reflector-ray",
+      "ability-blood-steel",
+      "ability-aqua-stream"
+    ],
+    "item_ids": [
+      "chest-water-001",
+      "chest-water-002",
+      "chest-water-003",
+      "chest-water-004",
+      "chest-water-005",
+      "chest-water-006",
+      "chest-water-007",
+      "chest-water-008",
+      "hidden-water-001",
+      "hidden-water-002",
+      "hidden-water-003",
+      "quest-deeseama-speed-belt"
+    ],
+    "checkpoint": "禁忌地下水道 stained glass 传送房/隐藏沙漠入口",
+    "tips": [
+      "无血 Boss 房在大教堂，不在水道；游侠目录章节名容易误导。",
+      "Aqua Stream 是定向碎片，在水中向移动方向的反方向推进；使用时不能开宝箱。",
+      "Deeseama 可通过进出房间刷新；若任务要求讨伐，回村交付可能获得 Speed Belt 线索。",
+      "尖刺水路不要硬冲，观察移动规律并用 Aqua Stream 控制节奏。"
+    ],
+    "source_ids": [
+      "SRC-031",
+      "SRC-032",
+      "SRC-033",
+      "SRC-034",
+      "SRC-035",
+      "SRC-036",
+      "SRC-037"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "step-09-hidden-desert",
+    "order": 9,
+    "stage_name": "隐藏沙漠与 Alfred",
+    "region_ids": [
+      "region-hidden-desert"
+    ],
+    "goal": "从禁忌地下水道尖刺水路进入隐藏沙漠，击败 Alfred，取得 Deep Sinker，并补沙漠关键收集。",
+    "key_actions": [
+      "从禁忌地下水道后段尖刺水路进入隐藏沙漠，利用流沙和平台推进，激活传送房与存档房。",
+      "清理 Amy、Allocer、Vul’sha、Zepar、Living Fossil 等敌人，顺路拿 HP/MP Max Up、Capacity Up 和蓝箱。",
+      "乘电梯到顶层，在圆形环形 Boss 房击败 Alfred；注意毒/火/冰地面区域、诅咒追踪弹、减速球和冰柱。",
+      "战后返回电梯下一层，蓝色魔法阵消失后取得 Deep Sinker。",
+      "继续探索流沙隐藏房、Zepar 隐藏宝箱、破墙 MP Max Up 和 Reflector 壁龛 Weighted Ring。",
+      "传送回禁忌地下水道，为左下深水路线和秘密巫术实验室做准备。"
+    ],
+    "boss_ids": [
+      "boss-alfred"
+    ],
+    "ability_ids": [
+      "ability-aqua-stream",
+      "ability-reflector-ray",
+      "ability-deep-sinker"
+    ],
+    "item_ids": [
+      "chest-desert-001",
+      "chest-desert-002",
+      "chest-desert-003",
+      "chest-desert-004",
+      "chest-desert-005",
+      "chest-desert-006",
+      "chest-desert-007",
+      "chest-desert-008",
+      "chest-desert-009",
+      "chest-desert-010",
+      "chest-desert-011",
+      "chest-desert-012",
+      "chest-desert-013",
+      "chest-desert-014",
+      "chest-desert-015",
+      "chest-desert-016",
+      "hidden-desert-001",
+      "hidden-desert-002",
+      "hidden-desert-003",
+      "hidden-desert-004",
+      "hidden-desert-005"
+    ],
+    "checkpoint": "隐藏沙漠 stained glass 传送房/电梯前存档房",
+    "tips": [
+      "Alfred 战场地形环形，不要长时间站在毒、火、冰或减速区域；诅咒命中后优先解除或等待。",
+      "Deep Sinker 是战后电梯下层领取，不是 Alfred 本体掉落。",
+      "沙漠蓝箱材料可能随机，未确认奖励不要写成固定清单。"
+    ],
+    "source_ids": [
+      "SRC-031",
+      "SRC-038",
+      "SRC-039",
+      "SRC-040",
+      "SRC-041",
+      "SRC-046",
+      "SRC-047"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "step-10-secret-sorcery-lab",
+    "order": 10,
+    "stage_name": "秘密巫术实验室与 Doppelganger",
+    "region_ids": [
+      "region-secret-sorcery-lab"
+    ],
+    "goal": "返回禁忌地下水道左下深水路线，进入秘密巫术实验室，击败 Doppelganger 取得 Shadow Tracer，并推进至地狱炎窟。",
+    "key_actions": [
+      "从隐藏沙漠传送回禁忌地下水道，前往 Deeseama 水洞/传送房左下深水区域。",
+      "装备 Deep Sinker 在水下步行，使用 Reflector Ray 穿过狭缝，向左进入秘密巫术实验室。",
+      "观看 Dominique 与 Alfred 剧情后，经断头台、尖刺墙和传送房路线到达存档房。",
+      "击败 Doppelganger，获得 Shadow Tracer；无伤奖励线索为 Doppelganger Medal。",
+      "战后上行穿过尖刺墙拿 Spiked Breastplate，返回断头台大房间破墙拿 Cutpurse’s Ring，并收集材料/金币蓝箱。",
+      "从实验室左下/下方出口前往地狱炎窟，为 Orobas 与 Invert 做准备。"
+    ],
+    "boss_ids": [
+      "boss-doppelganger"
+    ],
+    "ability_ids": [
+      "ability-deep-sinker",
+      "ability-reflector-ray",
+      "ability-shadow-tracer"
+    ],
+    "item_ids": [
+      "chest-secret-001",
+      "chest-secret-002",
+      "chest-secret-003",
+      "chest-secret-004",
+      "chest-secret-005",
+      "chest-secret-006",
+      "chest-secret-007",
+      "chest-secret-008",
+      "hidden-secret-001"
+    ],
+    "checkpoint": "秘密巫术实验室传送房/Doppelganger 前存档房",
+    "tips": [
+      "秘密实验室入口在水道左下深水，不是隐藏沙漠 Boss 房直接连通。",
+      "Doppelganger 战优先绕后，火焰吐息和召唤龙时拉开距离；毒武器/毒碎片可作为持续伤害。",
+      "战后不要漏拿 Spiked Breastplate 与 Cutpurse’s Ring。"
+    ],
+    "source_ids": [
+      "SRC-010",
+      "SRC-031",
+      "SRC-042",
+      "SRC-043",
+      "SRC-044",
+      "SRC-045"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "step-11-inferno-cave",
+    "order": 11,
+    "stage_name": "地狱炎窟与 Orobas",
+    "region_ids": [
+      "region-hellfire-cavern"
+    ],
+    "goal": "从秘密巫术实验室进入地狱炎窟，穿过熔岩平台与陷阱房间，击败 Orobas 取得 Invert，并回收战后倒置收集。",
+    "key_actions": [
+      "从秘密巫术实验室战后右侧/下方出口进入地狱炎窟，先沿熔岩平台向右推进。",
+      "清理 Dragon、Hellhound、Volcano Morte、Fire Elemental、Blood Bug 等敌人，注意熔岩与 Deathtrap 拟态宝箱。",
+      "在传送房左侧路线收集 Silk/Bixbite、Lethality Ring、Risk Ring，并激活存档房与 stained glass 传送房。",
+      "从传送房右侧进入 Orobas Boss 房；利用打击/火/雷/光输出，躲避紫色火焰流、跳扑、倒置和光束。",
+      "击败 Orobas 取得 Invert；战后用 Invert 回收 Lohengrin、Silk/Diamond、Egg Soufflé、Flame Scarf、Ultimate Ammunition/R 等倒置收集。",
+      "从地狱炎窟出口返回禁忌地下水道方向，准备用 Invert 回双龙塔、城堡入口并前往东方实验室。"
+    ],
+    "boss_ids": [
+      "boss-orobas"
+    ],
+    "ability_ids": [
+      "ability-reflector-ray",
+      "ability-invert"
+    ],
+    "item_ids": [
+      "chest-inferno-001",
+      "chest-inferno-002",
+      "chest-inferno-003",
+      "chest-inferno-004",
+      "chest-inferno-005",
+      "chest-inferno-006",
+      "chest-inferno-007",
+      "chest-inferno-008",
+      "chest-inferno-009",
+      "chest-inferno-010",
+      "chest-inferno-011",
+      "chest-inferno-012",
+      "hidden-inferno-001",
+      "hidden-inferno-002",
+      "hidden-inferno-003",
+      "hidden-inferno-004"
+    ],
+    "checkpoint": "地狱炎窟存档房/传送房",
+    "tips": [
+      "Orobas 会倒置房间，但 Invert 要在击败后才获得；战前不要尝试用 Invert 解谜。",
+      "Deathtrap 附近有存档房，可顺手刷 Augment LCK 碎片，但掉落率不要写成固定值。",
+      "战后倒置房间方向会变化，小地图的左右与屏幕左右可能相反，优先按房间连接和地标判断。"
+    ],
+    "source_ids": [
+      "SRC-043",
+      "SRC-048",
+      "SRC-049",
+      "SRC-050",
+      "SRC-051",
+      "SRC-052"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "step-12-oriental-sorcery-lab",
+    "order": 12,
+    "stage_name": "双龙塔/城堡入口返回与东方实验室",
+    "region_ids": [
+      "region-towers-of-twin-dragons",
+      "region-entrance",
+      "region-oriental-sorcery-lab"
+    ],
+    "goal": "用 Invert 返回双龙塔取得 Aegis Plate，经城堡入口尖刺/铁处女路线进入东方实验室，穿过传送门与忍者长廊，击败斩月二战并取得斩月刀。",
+    "key_actions": [
+      "取得 Invert 后传送至双龙塔右塔底部，使用 Invert 落到尖刺与绿箱区域，取得 Aegis Plate。",
+      "返回城堡入口首个大型竖向房间，用 Invert 上到高处，使用 Craftwork 移动铁处女，装备 Aegis Plate 通过尖刺走廊。",
+      "在入口上层倒置路线取得 Crow Hat 线索，并从东侧/东北侧门进入东方实验室。",
+      "进入东方实验室后跳下首层大洞，先拿左下 2000G；在红色传送门大厅按不同方向进出拱门，取得 Kitsune Mask、Ramen/R、Crimsonite Equipment/R 等。",
+      "穿过忍者长廊、tripwire、雕像脸房间与存档房，利用 Invert/Reflector Ray 处理高处和缝隙，激活存档房。",
+      "从存档房左侧进入斩月二战；开局 Invert 到天花板，用毒武器维持中毒并保守闪避，击败后对话取得 Zangetsuto。",
+      "战后记录木匠钥匙隐藏 Boss 门、Benjamin 最终段和 Dimension Shift 后期返回收集，为终焉之间红月分支做准备。"
+    ],
+    "boss_ids": [
+      "boss-zangetsu-2"
+    ],
+    "ability_ids": [
+      "ability-invert",
+      "ability-aegis-plate",
+      "ability-craftwork",
+      "ability-reflector-ray",
+      "ability-carpenters-key",
+      "ability-zangetsuto"
+    ],
+    "item_ids": [
+      "chest-entrance-007",
+      "chest-oriental-001",
+      "chest-oriental-002",
+      "chest-oriental-003",
+      "chest-oriental-004",
+      "chest-oriental-005",
+      "chest-oriental-006",
+      "chest-oriental-007",
+      "chest-oriental-008",
+      "chest-oriental-009",
+      "chest-oriental-010",
+      "chest-oriental-011",
+      "chest-oriental-012",
+      "chest-oriental-013",
+      "hidden-oriental-001",
+      "hidden-oriental-002"
+    ],
+    "checkpoint": "东方实验室斩月二战前存档房/传送房",
+    "tips": [
+      "Aegis Plate 是通过尖刺走廊的重要防具；若未取得，可备足回复药硬闯，但风险较高。",
+      "红色传送门成对连接，从拱门不同侧进入可能到达不同位置；不要只按屏幕左右判断。",
+      "斩月二战建议毒武器、治疗碎片和防御装备；天花板打法以维持中毒和闪避为主，不要贪刀。",
+      "击败斩月后建议先备份存档，再去终焉之间尝试红月分支。"
+    ],
+    "source_ids": [
+      "SRC-049",
+      "SRC-051",
+      "SRC-052",
+      "SRC-053",
+      "SRC-054",
+      "SRC-055",
+      "SRC-056",
+      "SRC-058"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "step-13-hall-termination",
+    "order": 13,
+    "stage_name": "终焉之间、吉贝尔与红月分支",
+    "region_ids": [
+      "region-hall-of-termination",
+      "region-garden-of-silence"
+    ],
+    "goal": "在终焉之间削弱吉贝尔至红月出现，用斩月刀斩红月；随后回幽静花园斩第二红月并进入巨兽之巢。",
+    "key_actions": [
+      "从东方实验室传送房或其他传送点前往终焉之间；先激活区域传送房与存档房，确认斩月刀已装备。",
+      "沿终焉之间楼梯、吊灯和上层房间推进，顺路收集 Blutgang、Gram、Celeste's Key、HP/MP Max Up、Capacity Up、Legendary Equipment/R 等。",
+      "在 Fine Equipment/R 房间左侧破墙拿 Gauge Glasses；在 Gram 房间左侧破墙调查暗色光环书架，记录 8-bit Nightmare 隐藏入口。",
+      "进入吉贝尔 Boss 房，躲避抓取扑跃、冲刺斩、火球、雷场、冰锥、地狱犬和大型暗火球。",
+      "将吉贝尔削弱至背景月亮变红；不要直接击杀，装备斩月刀跳跃斩击红月，若距离不足可按攻略摘要用 Invert 接近。",
+      "斩月成功后观看 Gremory 现身、Alfred 带走 Liber Logaeth 与吉贝尔告别剧情；返回终焉之间传送房。",
+      "传送至幽静花园，从花园传送房出口向左进入大房间，再走左上角出口到书架小房，从左侧门进入红月房。",
+      "装备斩月刀斩击花园红月，出现黑色漩涡/传送门后按上进入巨兽之巢。"
+    ],
+    "boss_ids": [
+      "boss-gebel"
+    ],
+    "ability_ids": [
+      "ability-zangetsuto",
+      "ability-invert",
+      "ability-reflector-ray"
+    ],
+    "item_ids": [
+      "chest-hall-001",
+      "chest-hall-002",
+      "chest-hall-003",
+      "chest-hall-004",
+      "chest-hall-005",
+      "chest-hall-006",
+      "chest-hall-007",
+      "chest-hall-008",
+      "chest-hall-009",
+      "chest-hall-010",
+      "chest-hall-011",
+      "chest-hall-012",
+      "hidden-hall-001",
+      "hidden-hall-002"
+    ],
+    "checkpoint": "幽静花园红月传送门/巨兽之巢入口",
+    "tips": [
+      "没有斩月刀时可提前进入终焉之间，但击杀吉贝尔会进入早期坏结局；真结局路线建议先完成东方实验室。",
+      "红月出现后不要再把吉贝尔打死；若误杀，读取战前存档或按坏结局流程继续。",
+      "吉贝尔的 Teps Salrenda 雷击领域和施法硬直是远程输出窗口；召唤地狱犬时站房间两侧。",
+      "花园红月必须在吉贝尔红月事件完成后才会开启后续漩涡；若斩月无反应，先确认是否已完成终焉之间剧情。"
+    ],
+    "source_ids": [
+      "SRC-055",
+      "SRC-058",
+      "SRC-059",
+      "SRC-060",
+      "SRC-061",
+      "SRC-062",
+      "SRC-063"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "step-14-behemoths-glacial",
+    "order": 14,
+    "stage_name": "巨兽之巢与冰墓入口",
+    "region_ids": [
+      "region-den-of-behemoths",
+      "region-glacial-tomb"
+    ],
+    "goal": "从幽静花园第二红月漩涡进入巨兽之巢，完成 Harrier 赛跑、区域收集与 Valefar 战，战后抵达冰墓入口；Gremory/Dominique/Bael 终局连战见 step-15。",
+    "key_actions": [
+      "终焉之间斩红月后返回幽静花园，经花园红月房/马车夫路线斩第二红月，进入黑色漩涡。",
+      "进入巨兽之巢后先看 Alfred、Johannes 与斩月剧情，随后从左侧出口下落进入大型怪物房间。",
+      "沿右侧沼泽/黑龙房间推进，用 Invert 经天花板和落差路线到达大楼梯与存档房。",
+      "在赛道房间触发 Harrier 赛跑：装备 Aegis Plate、Reflector Ray，必要时用 Invert/High Jump 和俯冲踢，获胜取得 Accelerator Shard。",
+      "顺路收集 Gambler’s Ring、Millionaire’s Key、MP/HP Max Up、1000G、Capacity Up、Cashmere Equipment/R 等；破墙拿 Gambler’s Ring 与 Capacity Up。",
+      "Valefar 战前先拿 Boss 房左侧红箱 2000G 与高台 Valkyrie Tiara，再回到房间入口 Invert 到天花板。",
+      "装备 Aegis Plate 站在天花板尖刺上输出 Valefar 头部，躲避筹码、砸击、扫手和金币；注意吸金阶段与零金币打法。",
+      "击败 Valefar 取得 Gold Bullet 碎片，战后向左进入下一房间拿 HP Max Up，并继续向冰墓入口推进。",
+      "进入冰墓后的前段收集、Gremory、Dimension Shift、Dominique 与 Bael 终局连战见 step-15。"
+    ],
+    "boss_ids": [
+      "boss-valefar"
+    ],
+    "ability_ids": [
+      "ability-zangetsuto",
+      "ability-invert",
+      "ability-aegis-plate",
+      "ability-reflector-ray",
+      "ability-accelerator"
+    ],
+    "item_ids": [
+      "chest-den-001",
+      "chest-den-002",
+      "chest-den-003",
+      "chest-den-004",
+      "chest-den-005",
+      "chest-den-006",
+      "chest-den-007",
+      "chest-den-008",
+      "chest-den-009",
+      "chest-den-010",
+      "chest-den-011",
+      "chest-den-012",
+      "chest-den-013",
+      "chest-den-014",
+      "chest-den-015",
+      "hidden-den-001",
+      "hidden-den-002"
+    ],
+    "checkpoint": "巨兽之巢存档房；Valefar 战后通往冰墓入口",
+    "tips": [
+      "Harrier 赛跑是可选挑战，但 Accelerator Shard 对后期跑图价值很高；失败不会锁死，可离开房间重试。",
+      "Valefar 战推荐 Aegis Plate + Invert 天花板打法；身上金币越多，吸金回复越多，战前可考虑花掉或保持低余额。",
+      "巨兽之巢蓝箱较多，部分内容在搜索摘要中未列明；正式发布前需按地图/实机逐项核对。",
+      "不要在 Valefar 战后直接覆盖通关存档；冰墓终局连战与通关后 OD 内容仍需自由探索。"
+    ],
+    "source_ids": [
+      "SRC-009",
+      "SRC-010",
+      "SRC-013",
+      "SRC-004",
+      "SRC-058",
+      "SRC-064",
+      "SRC-065",
+      "SRC-066",
+      "SRC-067",
+      "SRC-068"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "step-15-glacial-tomb-final",
+    "order": 15,
+    "stage_name": "冰墓与终局连战（Gremory / Dominique / Bael）",
+    "region_ids": [
+      "region-glacial-tomb"
+    ],
+    "goal": "穿过冰墓前段取得关键收集，击败 Gremory 获得 Dimension Shift，经次元转移通道到达最终存档房，连续击败 Dominique 与 Bael 完成真结局。",
+    "key_actions": [
+      "从巨兽之巢战后路线进入冰墓，向右下竖井推进；在书架学习 Crescent Stroke，激活/使用冰墓传送房并返回村庄补给。",
+      "在传送房附近房间拿 Crystal Armor、MP Max Up，并破左上墙拿 Weighted Ring；继续向左经 G Axe Outsider、Gusion Cannon 房间拿 Warhorse’s Key。",
+      "用 Reflector Ray 穿过狭缝取得 Fragarach，清理 Seekers/Tracers 后到达 Gremory 战前存档房。",
+      "击败 Gremory：优先斩月刀暴击与 Welcome Company 持续输出，躲避地面手、追踪符咒、镰刀、剪刀和满月旋转激光；胜利后获得 Dimension Shift。",
+      "可返回阿文特村补充 HP/MP 药、食物和装备，再传送回冰墓；用 Dimension Shift 穿过封闭通道，破墙拿 Capacity Up，到达 Dominique/Bael 门前最终存档房。",
+      "先战 Dominique：躲避长发鞭击、火焰圈、冰柱、紫色肘击、双面激光和召唤龙；不要消耗过多回复药，因为战后立即进入 Bael。",
+      "紧接着战 Bael：应对三头旋转、火雨、绿色电波、猫头激光、熔岩和平台；利用紫色/粉色平台、二段跳与 Invert 规避，持续攻击 Dominique 所在头或最近头部。",
+      "击败 Bael 后观看 Johannes 与恶魔城消失的真结局演出；保存通关存档后再进行 OD、全收集和 New Game+。"
+    ],
+    "boss_ids": [
+      "boss-gremory",
+      "boss-dominique",
+      "boss-bael"
+    ],
+    "ability_ids": [
+      "ability-dimension-shift",
+      "ability-reflector-ray",
+      "ability-invert",
+      "ability-double-jump",
+      "ability-accelerator"
+    ],
+    "item_ids": [
+      "chest-glacial-001",
+      "chest-glacial-002",
+      "chest-glacial-003",
+      "chest-glacial-004",
+      "chest-glacial-005",
+      "chest-glacial-006",
+      "chest-glacial-007",
+      "chest-glacial-008",
+      "chest-glacial-009",
+      "chest-glacial-010",
+      "chest-glacial-011",
+      "chest-glacial-012",
+      "chest-glacial-013",
+      "chest-glacial-014",
+      "chest-glacial-015",
+      "chest-glacial-016",
+      "hidden-glacial-001",
+      "hidden-glacial-002",
+      "hidden-glacial-003"
+    ],
+    "checkpoint": "冰墓最终存档房；Dominique/Bael 门前",
+    "tips": [
+      "Dominique 与 Bael 之间没有存档或商店，失败会从 Dominique 重新开始；战前务必补满药、食物和耐久。",
+      "Gremory 战的旋转激光可用 Invert 到天花板规避；斩月刀稳定暴击，但不是强制武器。",
+      "Dimension Shift 是最后一个主线移动能力，取得后可返回旧区域补 Benjamin、宝箱和隐藏房。",
+      "Bael 三头 HP 与 Dominique 所在头的伤害规则存在来源冲突，正式攻略需以实机/游戏内图鉴为准。"
+    ],
+    "source_ids": [
+      "SRC-069",
+      "SRC-070",
+      "SRC-071",
+      "SRC-072",
+      "SRC-073",
+      "SRC-074"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "step-15-postgame-od",
+    "order": 16,
+    "stage_name": "通关后：OD、Kunekune、BIT 武器与全收集",
+    "region_ids": [
+      "region-glacial-tomb",
+      "region-livre-ex-machina",
+      "region-bridge-of-evil",
+      "region-hall-of-termination",
+      "region-garden-of-silence",
+      "region-den-of-behemoths",
+      "region-oriental-sorcery-lab"
+    ],
+    "goal": "完成 OD 隐藏 Boss、火车 Kunekune、BIT/8bit 武器、隐藏 Boss 扫尾、地图与图鉴补全，并按需进入 New Game+。",
+    "key_actions": [
+      "读取带星星标识的通关存档，保留通关前存档，不覆盖。",
+      "补地图探索率至主流攻略要求的 99% 以上，回里弗人工意识图书馆找 OD 借《征服之卷》。",
+      "传送冰墓，进入传送房左侧房间击败 OD，取得静止水晶碎片与 #127 恶魔档案。",
+      "返回图书馆借阅多本书，并可调查 OD 椅子上方天花板洞附近的绿箱线索。",
+      "重新进入邪恶之桥列车，在座位上望窗外等待 Kunekune；用 Invert、静止水晶或远程手段应对。",
+      "收集 BIT 硬币/货币，找阿文特村男 NPC 合成 8/16/32 位武器；进入终焉之间 8bit 隐藏区域获取 8-bit Nightmare。",
+      "使用战马钥匙、百万富翁钥匙等开启 Revenant、Millionaire’s Bane 等隐藏 Boss 路线。",
+      "用 Dimension Shift、Accelerator、Invert、Reflector Ray 等能力补宝箱、隐藏房、地图探索率、恶魔档案和碎片 Grade/Rank。",
+      "确认真结局存档后，可在标题画面选择 New Game+；剧情钥匙、剧情碎片和任务进度会重置。"
+    ],
+    "boss_ids": [
+      "boss-od",
+      "boss-8bit-nightmare",
+      "boss-revenant",
+      "boss-millionaires-bane",
+      "boss-master-carpenter"
+    ],
+    "ability_ids": [
+      "ability-time-stop",
+      "ability-accelerator",
+      "ability-dimension-shift",
+      "ability-invert",
+      "ability-reflector-ray"
+    ],
+    "item_ids": [
+      "chest-livre-005",
+      "chest-hall-013",
+      "hidden-livre-003",
+      "hidden-garden-003",
+      "hidden-hall-003"
+    ],
+    "checkpoint": "通关后自由探索 / 通关存档",
+    "tips": [
+      "OD 的 99% 探索率门槛存在玩家报告差异；正式攻略保留主流口径与版本差异。",
+      "Kunekune、BIT 武器和隐藏 Boss 均为后期收集，不建议在首次主线中硬卡。",
+      "New Game+ 会保留大部分非剧情养成，但剧情道具、剧情碎片和任务会重置，开启前先确认存档。"
+    ],
+    "source_ids": [
+      "SRC-006",
+      "SRC-004",
+      "SRC-013",
+      "SRC-075",
+      "SRC-076",
+      "SRC-077",
+      "SRC-078",
+      "SRC-079",
+      "SRC-080",
+      "SRC-081",
+      "SRC-082",
+      "SRC-083",
+      "SRC-084",
+      "SRC-085"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  }
+]

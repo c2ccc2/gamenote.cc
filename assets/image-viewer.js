@@ -17,3 +17,9 @@
   document.documentElement.classList.add('image-viewer-open');dialog.showModal();
  });
 })();
+
+// Load feedback only on the two pilot guides.
+if (document.querySelector('[data-guide-request]') || (/^\/(?:en\/)?games\/(?:salt-and-sanctuary|dragon-quest-builders-2)(?:\.html|\/|$)/.test(location.pathname)
+    && document.querySelector('.classic-language-switch'))) {
+  import('/assets/guide-feedback.js')
+}

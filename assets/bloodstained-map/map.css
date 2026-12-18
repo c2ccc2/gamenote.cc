@@ -1,0 +1,455 @@
+/* Bloodstained: Ritual of the Night interactive map — self-hosted on GAME NOTE. */
+body.bsmap-page {
+  margin: 0;
+  background: #f4f5fa;
+  color: #182344;
+  font: 16px/1.8 system-ui, "Noto Sans SC", sans-serif;
+}
+.bsmap-top {
+  position: sticky;
+  top: 0;
+  z-index: 900;
+  background: #241a33;
+  border-bottom: 3px solid #8860ac;
+}
+.bsmap-top-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 18px;
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 10px 16px;
+}
+.bsmap-top-inner .classic-crumb {
+  flex: 1 0 100%;
+  font-size: 0.82rem;
+  color: #b9a8d6;
+}
+.bsmap-top-inner .classic-crumb a {
+  color: #ddd0f2;
+  text-decoration: none;
+}
+.bsmap-top-inner .classic-crumb a:hover {
+  text-decoration: underline;
+}
+.bsmap-top-inner .classic-crumb span[aria-hidden] {
+  margin: 0 4px;
+  color: #8b78a8;
+}
+.bsmap-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #f2ecff;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+.bsmap-brand img {
+  width: 132px;
+  height: auto;
+  border-radius: 4px;
+  display: block;
+}
+.bsmap-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.bsmap-nav a {
+  padding: 6px 12px;
+  border: 1px solid #6b4f92;
+  border-radius: 6px;
+  background: #33254a;
+  color: #efe6ff;
+  text-decoration: none;
+  font-size: 0.88rem;
+}
+.bsmap-nav a:hover {
+  background: #44305f;
+  color: #fff;
+}
+.bsmap-nav a[hreflang] {
+  background: #8860ac;
+  border-color: #a884cd;
+  color: #fff;
+}
+
+.bsmap-stage {
+  display: flex;
+  align-items: stretch;
+  min-height: 100dvh;
+  background: #14101c;
+}
+.bsmap-panel {
+  flex: 0 0 clamp(260px, 24vw, 340px);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px;
+  background: #1d1729;
+  border-right: 1px solid #35294a;
+  color: #e9e2f6;
+  overflow-y: auto;
+  max-height: 100dvh;
+}
+.bsmap-panel-title {
+  margin: 6px 0 0;
+  font-size: 0.92rem;
+  letter-spacing: 0.06em;
+  color: #c3aae4;
+}
+.bsmap-search input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 9px 10px;
+  border: 1px solid #453764;
+  border-radius: 6px;
+  background: #120d1c;
+  color: #f0eaf9;
+  font-size: 0.92rem;
+}
+.bsmap-search input:focus {
+  outline: 2px solid #a884cd;
+  outline-offset: 1px;
+}
+.bsmap-results {
+  display: none;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  /* Without flex: 0 0 auto the list collapses to zero height inside the
+     height constrained panel, hiding the search hits. */
+  flex: 0 0 auto;
+  max-height: 240px;
+  overflow-y: auto;
+  border: 1px solid #3a2d52;
+  border-radius: 6px;
+  background: #120d1c;
+}
+.bsmap-results[data-open='true'] {
+  display: block;
+}
+.bsmap-results li + li {
+  border-top: 1px solid #2a2140;
+}
+.bsmap-results button {
+  display: block;
+  width: 100%;
+  padding: 7px 10px;
+  border: 0;
+  background: none;
+  color: #e4dbf3;
+  font-size: 0.87rem;
+  text-align: left;
+  cursor: pointer;
+}
+.bsmap-results button:hover,
+.bsmap-results button:focus-visible {
+  background: #2b2140;
+  color: #fff;
+}
+.bsmap-results small {
+  display: block;
+  color: #9d8cba;
+  font-size: 0.74rem;
+}
+.bsmap-more {
+  padding: 7px 10px;
+  color: #9d8cba;
+  font-size: 0.8rem;
+}
+.bsmap-status {
+  margin: 0;
+  flex: 0 0 auto;
+  font-size: 0.8rem;
+  color: #9d8cba;
+}
+.bsmap-actions {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+  flex: 0 0 auto;
+}
+.bsmap-actions button {
+  padding: 7px 4px;
+  border: 1px solid #4b3a6d;
+  border-radius: 6px;
+  background: #2a2040;
+  color: #e4dbf3;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+.bsmap-actions button:hover {
+  background: #3a2c58;
+  color: #fff;
+}
+.bsmap-layers {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  flex: 0 0 auto;
+}
+.bsmap-layer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 7px;
+  border-radius: 5px;
+  font-size: 0.86rem;
+  cursor: pointer;
+  user-select: none;
+}
+.bsmap-layer:hover {
+  background: #2a2140;
+}
+.bsmap-layer input {
+  margin: 0;
+  accent-color: #a884cd;
+}
+.bsmap-swatch {
+  flex: 0 0 11px;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.35);
+}
+.bsmap-layer-name {
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+.bsmap-count {
+  margin-left: auto;
+  font-size: 0.74rem;
+  color: #9d8cba;
+}
+.bsmap-areas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.bsmap-areas button {
+  padding: 5px 9px;
+  border: 1px solid #4b3a6d;
+  border-radius: 999px;
+  background: #241b38;
+  color: #d9ccec;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+.bsmap-areas button:hover {
+  background: #3a2c58;
+  color: #fff;
+}
+
+.bsmap-map {
+  position: relative;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.bsmap-canvas {
+  position: absolute;
+  inset: 0;
+  background: #0e0b15;
+}
+.bsmap-loading {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: #14101c;
+  color: #c3aae4;
+  font-size: 0.9rem;
+}
+.bsmap-loading[hidden] {
+  display: none;
+}
+
+.bsmap-dot-active {
+  stroke: #fff;
+  stroke-width: 3;
+  filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.85));
+}
+.bsmap-popup {
+  width: min(20rem, calc(100vw - 5rem));
+  max-height: min(22rem, 48dvh);
+  overflow-y: auto;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+/* The shared leaflet.css paints popups on a dark panel, so the text follows. */
+.bsmap-popup h3 {
+  margin: 0 0 2px;
+  padding-right: .9rem;
+  font-size: 1rem;
+  color: #f2ecff;
+}
+.bsmap-popup-en {
+  margin: 0 0 8px;
+  font-size: 0.82rem;
+  color: #b9a8d6;
+}
+.bsmap-popup dl {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: .25rem .75rem;
+  margin: 0 0 8px;
+  font-size: 0.82rem;
+}
+.bsmap-popup dt {
+  white-space: nowrap;
+  font-weight: 600;
+  color: #9d8cba;
+}
+.bsmap-popup dd {
+  margin: 0;
+  color: #e9e2f6;
+}
+.bsmap-popup p {
+  margin: 0 0 8px;
+}
+.bsmap-popup-link {
+  margin: 0;
+  font-size: 0.85rem;
+}
+.bsmap-popup a {
+  color: #cdb4f5;
+}
+
+/* Static, readable body copy under the map. */
+.bsmap-content {
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 28px 18px 60px;
+  background: #fff;
+}
+.bsmap-content h2 {
+  font-size: 1.25rem;
+  margin: 30px 0 10px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #e3dcef;
+}
+.bsmap-content h3 {
+  font-size: 1.02rem;
+  margin: 22px 0 8px;
+  color: #4b3a6d;
+}
+.bsmap-content p {
+  max-width: 78ch;
+}
+.bsmap-content table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+.bsmap-content th,
+.bsmap-content td {
+  padding: 7px 10px;
+  border-bottom: 1px solid #e3dcef;
+  text-align: left;
+  vertical-align: top;
+}
+.bsmap-content th {
+  background: #f4f0fa;
+  color: #4b3a6d;
+  white-space: nowrap;
+}
+.bsmap-content td.num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.bsmap-content .bsmap-table-wrap {
+  overflow-x: auto;
+  margin-top: 10px;
+}
+.bsmap-content a {
+  color: #66428d;
+}
+.bsmap-credit {
+  margin-top: 26px;
+  padding-top: 14px;
+  border-top: 1px solid #e3dcef;
+  font-size: 0.88rem;
+  color: #5b5570;
+}
+.bsmap-credit li {
+  margin-bottom: 4px;
+}
+
+@media (max-width: 860px) {
+  .bsmap-stage {
+    flex-direction: column;
+  }
+  .bsmap-panel {
+    flex: 0 0 auto;
+    max-height: none;
+    border-right: 0;
+    border-bottom: 1px solid #35294a;
+  }
+  .bsmap-map {
+    min-height: 62dvh;
+  }
+  .bsmap-brand img {
+    width: 96px;
+  }
+}
+
+/* Full-screen map, independently scrolling navigation, and two-column layers. */
+.bsmap-main { height: 100dvh; overflow: hidden; }
+.bsmap-stage { height: 100%; min-height: 0; }
+.bsmap-panel { box-sizing: border-box; flex-basis: clamp(280px, 30vw, 430px); padding: 16px; gap: 12px; }
+.bsmap-panel > * { flex-shrink: 0; }
+.bsmap-brand { flex-direction: column; align-items: center; font-size: clamp(1.1rem, 2vw, 1.55rem); }
+.bsmap-brand img { width: min(100%, 300px); height: auto; }
+.bsmap-brand span { text-align: center; }
+.bsmap-panel h1 { font-size: 1.15rem; margin: 0; color: #f2ecff; }
+.bsmap-nav { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; }
+.bsmap-nav a { text-align: center; }
+.bsmap-nav a[hreflang], .bsmap-nav a[href$="map-markers.html"] { grid-column: 1 / -1; }
+.bsmap-nav a:first-child { background: #8860ac; color: #fff; }
+.bsmap-layers { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 6px; }
+.bsmap-layer { border: 1px solid #453764; background: #2a2040; padding: 7px 6px; min-width: 0; }
+.bsmap-layer input { flex-shrink: 0; }
+.bsmap-count { white-space: nowrap; }
+.bsmap-nojs { position: absolute; inset: 0; display: grid; place-items: center; color: #e9e2f6; background: #14101c; margin: 0; }
+.bsmap-nojs a { color: #cdb4f5; }
+.bsmap-loading[hidden] { display: none; }
+.bsmap-content { box-sizing: border-box; }
+.bsmap-content h1 { color: #4b3a6d; }
+.bloodstained-shell .bsmap-content {
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  background: transparent;
+}
+.bloodstained-shell .bsmap-content h2 {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+@media(max-width:860px) {
+ .bsmap-stage { flex-direction: column; }
+ .bsmap-panel { flex: 0 0 40%; max-height: 40%; padding: 10px 12px; }
+ .bsmap-map { min-height: 0; flex: 1 1 auto; }
+ .bsmap-brand img { width: min(100%,180px); }
+}
+
+.bsmap-collectible {
+  margin: 24px 0;
+}
+.bsmap-collectible h3 {
+  margin: 0 0 7px;
+}
+.bsmap-collectible-body {
+  padding: 0;
+}
+.bsmap-collectible-body p, .bsmap-collectible-body ul {
+  margin: 6px 0;
+}
+.bsmap-collectible-body ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(min(100%,220px),1fr));
+  gap: 4px 20px;
+  padding-left: 20px;
+}

@@ -17,3 +17,27 @@
   border-color: #e1ded6;
   background: #f1f0ec;
 }
+.guide-feedback-open{display:flex;align-items:center;gap:5px;margin-right:8px;padding:6px 10px;border:1px solid #c3d4df;border-radius:8px;background:#edf5fa;color:#204f72;font:inherit;font-weight:700;cursor:pointer}
+.guide-feedback-open:hover{background:#dcebf4}
+#guide-feedback{box-sizing:border-box;position:fixed;inset:0;margin:auto;width:min(450px,94vw);max-height:92dvh;overflow:auto;padding:clamp(16px,4vw,26px);border:1px solid #bdcfd9;border-radius:14px;background:#fffefa;color:#192f43;font:15px/1.55 system-ui,sans-serif;box-shadow:0 16px 60px #10253540}
+#guide-feedback::backdrop{background:#10253988}
+#guide-feedback .gf-head,#guide-feedback .gf-info{display:flex;align-items:center;justify-content:space-between;gap:6px}
+#feedback-title{font-size:22px}
+#guide-feedback button{font:inherit;cursor:pointer;background:none;border:0;color:inherit}
+#guide-feedback button[type=button]{font-size:22px;padding:0 8px}
+#guide-feedback .gf-page{font-size:14px;color:#526677;margin:5px 0 16px;overflow-wrap:anywhere}
+#guide-feedback fieldset{padding:0;border:0;margin:0 0 15px;display:flex;flex-wrap:wrap;gap:6px}
+#guide-feedback legend,#guide-feedback form>label{display:block;font-weight:700;margin-bottom:6px;padding:0}
+#guide-feedback fieldset label{flex:auto;text-align:center;cursor:pointer;border-radius:6px;border:1px solid #c3d4df;padding:7px 4px;font-size:14px}
+#guide-feedback label:has(:checked){background:#21567d;border-color:#21567d;color:white}
+#guide-feedback label:focus-within{outline:2px solid #548db6;outline-offset:2px}
+#guide-feedback input[type=radio]{position:absolute;opacity:0;width:1px;height:1px}
+#guide-feedback textarea{display:block;box-sizing:border-box;width:100%;resize:vertical;padding:10px;border:1px solid #acbfce;border-radius:7px;font:inherit;color:inherit;background:white}
+#guide-feedback .gf-info{margin-top:5px;color:#506577;font-size:12px}
+#guide-feedback p{font-size:14px;color:#85402e;margin:12px 0}
+#guide-feedback button[type=submit]{width:100%;background:#21567d;color:white;font-weight:700;border-radius:7px;padding:10px}
+#guide-feedback button:disabled{opacity:.6}
+
+
+#guide-feedback #gf-contact{display:block;box-sizing:border-box;width:100%;padding:9px 10px;border:1px solid #acbfce;border-radius:7px;font:inherit;background:white;color:inherit}
+#guide-feedback .gf-info{margin-bottom:14px}

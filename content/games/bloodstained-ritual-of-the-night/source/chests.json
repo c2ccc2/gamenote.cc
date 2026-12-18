@@ -1,0 +1,3656 @@
+[
+  {
+    "id": "chest-galleon-001",
+    "region_id": "region-galleon-minerva",
+    "name_zh": "开局绿色宝箱：小刀与功夫鞋",
+    "name_en": "Green Chest: Knife and Kung Fu Shoes",
+    "location": "开场房间右侧，剧情结束后直接开启",
+    "coordinates": null,
+    "contents": [
+      "小刀 Knife",
+      "功夫鞋 Kung Fu Shoes"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "低",
+    "notes": "两件武器攻击力/范围/速度相近，小刀为刺击，功夫鞋为打击；开局必须开启。",
+    "source_ids": [
+      "SRC-009",
+      "SRC-013",
+      "SRC-014",
+      "SRC-015"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-galleon-002",
+    "region_id": "region-galleon-minerva",
+    "name_zh": "船舱左侧宝箱：药水",
+    "name_en": "Chest: Potion",
+    "location": "进入 Galleon Hold 后，绳网上方房间左侧",
+    "coordinates": null,
+    "contents": [
+      "药水 Potion"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "低",
+    "notes": "IGN/GameFAQs/Nintendo Life 均记录；具体数量以游戏内为准。",
+    "source_ids": [
+      "SRC-013",
+      "SRC-014",
+      "SRC-015"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-galleon-003",
+    "region_id": "region-galleon-minerva",
+    "name_zh": "断桅左侧绿色宝箱：乡村连衣裙",
+    "name_en": "Green Chest: Country Dress",
+    "location": "甲板断桅区域，荡到左侧上层平台后",
+    "coordinates": null,
+    "contents": [
+      "乡村连衣裙 Country Dress"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "早期重要防具；宝箱左侧破墙内还有 HP Max Up。",
+    "source_ids": [
+      "SRC-009",
+      "SRC-013",
+      "SRC-014",
+      "SRC-015",
+      "SRC-016"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-galleon-004",
+    "region_id": "region-galleon-minerva",
+    "name_zh": "度勒哈默尔守卫宝箱：生锈戒指",
+    "name_en": "Chest: Rusted Ring",
+    "location": "主甲板右侧，Dullahammer 守卫的宝箱",
+    "coordinates": null,
+    "contents": [
+      "生锈戒指 Rusted Ring"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "可用 Cerulean Splash 远程消耗，避免被链锤近身。",
+    "source_ids": [
+      "SRC-013",
+      "SRC-014",
+      "SRC-015",
+      "SRC-016"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-galleon-005",
+    "region_id": "region-galleon-minerva",
+    "name_zh": "下层左侧宝箱：药水",
+    "name_en": "Chest: Potion",
+    "location": "生锈戒指房间跳下后，西侧房间",
+    "coordinates": null,
+    "contents": [
+      "药水 Potion"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "低",
+    "notes": "与右侧滑铲通道分开，注意先拿左侧药水。",
+    "source_ids": [
+      "SRC-013",
+      "SRC-014",
+      "SRC-015"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-galleon-006",
+    "region_id": "region-galleon-minerva",
+    "name_zh": "滑铲通道绿色宝箱：外套",
+    "name_en": "Green Chest: Tunic",
+    "location": "下层右侧墙洞，滑铲通过后",
+    "coordinates": null,
+    "contents": [
+      "外套 Tunic"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "旁边书架可查看伤害类型说明。",
+    "source_ids": [
+      "SRC-013",
+      "SRC-014",
+      "SRC-015",
+      "SRC-016"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-galleon-007",
+    "region_id": "region-galleon-minerva",
+    "name_zh": "第一存档点下方绿色宝箱：发带",
+    "name_en": "Green Chest: Hairband",
+    "location": "第一存档点附近竖井最下层右侧",
+    "coordinates": null,
+    "contents": [
+      "发带 Hairband"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "宝箱右侧破墙通往隐藏房间，内含 1000G 与 MP Max Up。",
+    "source_ids": [
+      "SRC-013",
+      "SRC-014",
+      "SRC-015",
+      "SRC-016"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-galleon-008",
+    "region_id": "region-galleon-minerva",
+    "name_zh": "短管鸟铳与 SP 子弹",
+    "name_en": "Musketoon and SP Rounds x5",
+    "location": "第一存档点附近左侧房间，两个相邻宝箱",
+    "coordinates": null,
+    "contents": [
+      "短管鸟铳 Musketoon",
+      "SP 子弹 x5"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "首个远程武器；弹药有限，可作为应急手段。",
+    "source_ids": [
+      "SRC-013",
+      "SRC-014",
+      "SRC-015",
+      "SRC-016"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-galleon-009",
+    "region_id": "region-galleon-minerva",
+    "name_zh": "船的地图",
+    "name_en": "Galleon Map",
+    "location": "大炮默特堆叠平台下方，底层绿色宝箱",
+    "coordinates": null,
+    "contents": [
+      "密涅瓦号地图 Galleon Map"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "建议在进入 Boss 房前取得，便于核对漏房。",
+    "source_ids": [
+      "SRC-013",
+      "SRC-014",
+      "SRC-015",
+      "SRC-016"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-galleon-010",
+    "region_id": "region-galleon-minerva",
+    "name_zh": "短剑",
+    "name_en": "Short Sword",
+    "location": "船地图房间上层右侧平台",
+    "coordinates": null,
+    "contents": [
+      "短剑 Short Sword"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "可与初始小刀、功夫鞋、鸟铳比较后替换。",
+    "source_ids": [
+      "SRC-013",
+      "SRC-014",
+      "SRC-015",
+      "SRC-016"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-galleon-011",
+    "region_id": "region-galleon-minerva",
+    "name_zh": "破旧围巾",
+    "name_en": "Tattered Scarf",
+    "location": "第二存档点前竖井顶部右侧出口",
+    "coordinates": null,
+    "contents": [
+      "破旧围巾 Tattered Scarf"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "具体属性待游戏内核对。",
+    "source_ids": [
+      "SRC-013",
+      "SRC-014",
+      "SRC-015"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-galleon-012",
+    "region_id": "region-galleon-minerva",
+    "name_zh": "大剑",
+    "name_en": "Claymore",
+    "location": "靠近 Boss 房的竖井顶部绿色宝箱",
+    "coordinates": null,
+    "contents": [
+      "大剑 Claymore"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "Nintendo Life 称其为当时最强武器之一；攻速与范围需实机比较。",
+    "source_ids": [
+      "SRC-013",
+      "SRC-014",
+      "SRC-015",
+      "SRC-016"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-galleon-013",
+    "region_id": "region-galleon-minerva",
+    "name_zh": "鞭子",
+    "name_en": "Whip",
+    "location": "大炮捷径房间顶部，推动木箱垫脚后取得",
+    "coordinates": null,
+    "contents": [
+      "鞭子 Whip"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "先点燃大炮炸开左侧墙形成捷径，再推箱上台。",
+    "source_ids": [
+      "SRC-013",
+      "SRC-014",
+      "SRC-015"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-galleon-014",
+    "region_id": "region-galleon-minerva",
+    "name_zh": "甲板红箱 500G（两处）",
+    "name_en": "Red Chests: 500G x2",
+    "location": "返回甲板后，左侧高台与下层老鼠区域各一处",
+    "coordinates": null,
+    "contents": [
+      "金币 500G x2"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "Boss 房前可先拿；红箱内容可能随版本/随机机制变化，需实机核对。",
+    "source_ids": [
+      "SRC-013",
+      "SRC-014",
+      "SRC-015"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-arvantville-001",
+    "region_id": "region-arvantville",
+    "name_zh": "据点宝箱：回城石",
+    "name_en": "Chest: Waystone",
+    "location": "阿文特村据点剧情结束后，左侧高台",
+    "coordinates": null,
+    "contents": [
+      "回城石 Waystone"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "低",
+    "notes": "后期可用于快速返回据点；具体传送机制与消耗待核验。",
+    "source_ids": [
+      "SRC-013",
+      "SRC-015",
+      "SRC-016"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-arvantville-002",
+    "region_id": "region-arvantville",
+    "name_zh": "村庄右上屋顶：子弹容量提升",
+    "name_en": "Bullet Capacity Up",
+    "location": "用村庄钥匙开门后，击杀骨默特并跳到左上高台",
+    "coordinates": null,
+    "contents": [
+      "子弹容量提升 Bullet Capacity Up"
+    ],
+    "required_ability": [
+      "ability-village-key"
+    ],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "IGN 与游民均记录；位置在村庄右侧门后区域。",
+    "source_ids": [
+      "SRC-013",
+      "SRC-016"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-arvantville-003",
+    "region_id": "region-arvantville",
+    "name_zh": "塌陷屋顶绿色宝箱：精灵耳朵",
+    "name_en": "Green Chest: Elf Ears",
+    "location": "村庄右侧不稳定屋顶，站在绿色宝箱上方等待屋顶塌陷后开启",
+    "coordinates": null,
+    "contents": [
+      "精灵耳朵 Elf Ears"
+    ],
+    "required_ability": [
+      "ability-village-key"
+    ],
+    "required_item": [],
+    "miss_risk": "高",
+    "notes": "若塌陷前未开，可尝试装备武鞋类装备，在屋顶左侧向右起跳并使用空中下劈/特殊技；具体操作以游戏内为准。",
+    "source_ids": [
+      "SRC-013",
+      "SRC-016"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-arvantville-004",
+    "region_id": "region-arvantville",
+    "name_zh": "废屋宝箱：双刃短刀",
+    "name_en": "Chest: Baselard",
+    "location": "塌陷屋下方通路右侧废屋",
+    "coordinates": null,
+    "contents": [
+      "双刃短刀 Baselard"
+    ],
+    "required_ability": [
+      "ability-village-key"
+    ],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "旁边书架可学习 Surprise Gift 技巧。",
+    "source_ids": [
+      "SRC-013",
+      "SRC-016"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-arvantville-005",
+    "region_id": "region-arvantville",
+    "name_zh": "破墙隐藏绿色宝箱：8-bit 金币",
+    "name_en": "Green Chest: 8-Bit Coin",
+    "location": "双刃短刀房间返回左侧，下到砖墙处击破墙壁",
+    "coordinates": null,
+    "contents": [
+      "8-bit 金币 8-Bit Coin"
+    ],
+    "required_ability": [
+      "ability-village-key"
+    ],
+    "required_item": [],
+    "miss_risk": "高",
+    "notes": "后期 8/16/32 位武器合成材料线索；早期先收藏，不必立即使用。",
+    "source_ids": [
+      "SRC-013",
+      "SRC-016"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-entrance-001",
+    "region_id": "region-entrance",
+    "name_zh": "入口左侧平台绿色宝箱：皮革胸甲",
+    "name_en": "Green Chest: Leather Chestguard",
+    "location": "进入城堡入口后，击败 Sabnock 并沿左侧平台上行，再从右侧落下的房间",
+    "coordinates": null,
+    "contents": [
+      "皮革胸甲 Leather Chestguard"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "Nintendo Life 与 GameFAQs 均记录；房间左上出口早期可能需要更高机动性，可后续返回。",
+    "source_ids": [
+      "SRC-018",
+      "SRC-021"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-entrance-002",
+    "region_id": "region-entrance",
+    "name_zh": "吊灯平台红箱：500G",
+    "name_en": "Red Chest: 500G",
+    "location": "入口大房间右侧吊灯与平台路线，使用空中踢/武鞋技巧到达",
+    "coordinates": null,
+    "contents": [
+      "金币 500G"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "GameFAQs 记录该路线需要 Flashing Air Kick；早期跳不上可标记后返回。",
+    "source_ids": [
+      "SRC-021"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-entrance-003",
+    "region_id": "region-entrance",
+    "name_zh": "上层左侧绿色宝箱：短管鸟铳",
+    "name_en": "Green Chest: Blunderbuss",
+    "location": "入口上层楼梯右侧平台，左侧高处绿色宝箱",
+    "coordinates": null,
+    "contents": [
+      "短管鸟铳 Blunderbuss"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "Nintendo Life 与 GameFAQs 均记录；与密涅瓦号 Musketoon 不是同一武器，中文译名待游戏内核对。",
+    "source_ids": [
+      "SRC-018",
+      "SRC-021"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-entrance-004",
+    "region_id": "region-entrance",
+    "name_zh": "小房间绿色宝箱：致命靴",
+    "name_en": "Green Chest: Lethal Boots",
+    "location": "入口上层右侧小门后的小房间",
+    "coordinates": null,
+    "contents": [
+      "致命靴 Lethal Boots"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "适合早期武鞋/空中踢路线；具体属性待核验。",
+    "source_ids": [
+      "SRC-018",
+      "SRC-021"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-entrance-005",
+    "region_id": "region-entrance",
+    "name_zh": "斩月战后吊灯棕色宝箱：回城石",
+    "name_en": "Brown Chest: Waystone",
+    "location": "斩月 Boss 房左侧，跳上中央与左侧吊灯后",
+    "coordinates": null,
+    "contents": [
+      "回城石 Waystone"
+    ],
+    "required_ability": [
+      "boss-zangetsu"
+    ],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "战后路线；可交给入口 NPC Benjamin 换取 1000G 与经验。",
+    "source_ids": [
+      "SRC-018",
+      "SRC-020",
+      "SRC-021"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-entrance-006",
+    "region_id": "region-entrance",
+    "name_zh": "传送房附近绿色宝箱：高级治疗道具配方",
+    "name_en": "Green Chest: Fine Healing Item/R Recipe",
+    "location": "斩月战后返回入口， stained glass 传送房右侧、破损楼梯上方",
+    "coordinates": null,
+    "contents": [
+      "高级治疗道具配方 Fine Healing Item/R"
+    ],
+    "required_ability": [
+      "boss-zangetsu"
+    ],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "IGN 与 Nintendo Life 均记录；配方名称以游戏内炼金列表为准。",
+    "source_ids": [
+      "SRC-018",
+      "SRC-020"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-garden-001",
+    "region_id": "region-garden-of-silence",
+    "name_zh": "马车下方绿色宝箱：黑曜石装备/R",
+    "name_en": "Green Chest: Obsidian Equipment/R",
+    "location": "首次进入花园，马车/桥区域下方左侧",
+    "coordinates": null,
+    "contents": [
+      "黑曜石装备/R Obsidian Equipment/R"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "GameFAQs 物品表与 Nintendo Life 均记录；具体装备类型待核验。",
+    "source_ids": [
+      "SRC-018",
+      "SRC-021"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-garden-002",
+    "region_id": "region-garden-of-silence",
+    "name_zh": "花园左侧房间绿色宝箱：晨星锤",
+    "name_en": "Green Chest: Morgenstern",
+    "location": "首次花园路线，从上层左侧出口进入房间后最左侧",
+    "coordinates": null,
+    "contents": [
+      "晨星锤 Morgenstern"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "IGN/Nintendo Life/GameFAQs 均记录；与 True Arrow 等远程碎片搭配可降低开荒压力。",
+    "source_ids": [
+      "SRC-018",
+      "SRC-020",
+      "SRC-021"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-garden-003",
+    "region_id": "region-garden-of-silence",
+    "name_zh": "铁处女后方绿色宝箱：野兽贝雷帽",
+    "name_en": "Green Chest: Beast Beret",
+    "location": "Craftwork 取得后，马车区域下层右侧铁处女后方",
+    "coordinates": null,
+    "contents": [
+      "野兽贝雷帽 Beast Beret"
+    ],
+    "required_ability": [
+      "ability-craftwork"
+    ],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "用 Craftwork 抓住铁处女并推到右侧，踩其顶部越过墙；GameRevolution 记录 DEF 5、CON 1、STR 1 与斩击抗性线索。",
+    "source_ids": [
+      "SRC-019",
+      "SRC-020",
+      "SRC-021"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-garden-004",
+    "region_id": "region-garden-of-silence",
+    "name_zh": "马车右侧平台绿色宝箱：功夫背心",
+    "name_en": "Green Chest: Kung Fu Vest",
+    "location": "Craftwork 移开石柱并乘马车到右侧后，沿平台向左",
+    "coordinates": null,
+    "contents": [
+      "功夫背心 Kung Fu Vest"
+    ],
+    "required_ability": [
+      "ability-craftwork"
+    ],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "IGN 与 Nintendo Life 均记录；马车右侧还有 HP Max Up。",
+    "source_ids": [
+      "SRC-019",
+      "SRC-020"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-garden-005",
+    "region_id": "region-garden-of-silence",
+    "name_zh": "传送房上方红箱：500G",
+    "name_en": "Red Chest: 500G",
+    "location": "乘马车到花园右侧后，传送房上方房间",
+    "coordinates": null,
+    "contents": [
+      "金币 500G"
+    ],
+    "required_ability": [
+      "ability-craftwork"
+    ],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "IGN 与 GameFAQs 均记录。",
+    "source_ids": [
+      "SRC-019",
+      "SRC-020",
+      "SRC-021"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-garden-006",
+    "region_id": "region-garden-of-silence",
+    "name_zh": "旋转亭屋顶绿色宝箱：妖精治疗道具配方",
+    "name_en": "Green Chest: Faerie Healing Item/R Recipe",
+    "location": "花园右侧旋转亭/圆顶屋上层，跳跃到右侧平台",
+    "coordinates": null,
+    "contents": [
+      "妖精治疗道具配方 Faerie Healing Item/R"
+    ],
+    "required_ability": [
+      "ability-craftwork"
+    ],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "跳跃精度要求较高；可先标记，后续有二段跳/加速后再补。",
+    "source_ids": [
+      "SRC-019",
+      "SRC-020",
+      "SRC-021"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-cathedral-001",
+    "region_id": "region-dian-cecht-cathedral",
+    "name_zh": "教堂入口书架旁：暴击挥击技巧",
+    "name_en": "Bookcase: Critical Swing",
+    "location": "进入狄恩司赫特大教堂后，击杀杀人理发师并向左调查书架",
+    "coordinates": null,
+    "contents": [
+      "技巧：Critical Swing 暴击挥击"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "低",
+    "notes": "技巧名中文译法待游戏内核对。",
+    "source_ids": [
+      "SRC-019",
+      "SRC-020",
+      "SRC-021",
+      "SRC-022"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-cathedral-002",
+    "region_id": "region-dian-cecht-cathedral",
+    "name_zh": "教堂上层破墙：MP 上限提升",
+    "name_en": "Weak Wall: MP Max Up",
+    "location": "教堂上行路线，白色星盘雕像反方向右侧墙壁",
+    "coordinates": null,
+    "contents": [
+      "MP Max Up 魔力上限提升"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "IGN 与 Nintendo Life 均记录。",
+    "source_ids": [
+      "SRC-019",
+      "SRC-020"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-cathedral-003",
+    "region_id": "region-dian-cecht-cathedral",
+    "name_zh": "传送房附近绿色宝箱：舞蹈面具",
+    "name_en": "Green Chest: Dance Mask",
+    "location": "教堂传送房附近，破损楼梯上方左侧平台",
+    "coordinates": null,
+    "contents": [
+      "舞蹈面具 Dance Mask"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "IGN/Nintendo Life/GameFAQs 均记录；附近还有子弹容量提升。",
+    "source_ids": [
+      "SRC-019",
+      "SRC-020",
+      "SRC-021"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-cathedral-004",
+    "region_id": "region-dian-cecht-cathedral",
+    "name_zh": "Boss 前大厅绿色宝箱：发型显现（辫子）",
+    "name_en": "Green Chest: Hair Apparent (Braid)",
+    "location": "教堂中部宽阔区域下层中央",
+    "coordinates": null,
+    "contents": [
+      "Hair Apparent (Braid) 发型显现：辫子"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "右下角为存档房，右上为 Craftwork Boss 门；建议先拿宝箱并存档。",
+    "source_ids": [
+      "SRC-019",
+      "SRC-020",
+      "SRC-021"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-cathedral-005",
+    "region_id": "region-dian-cecht-cathedral",
+    "name_zh": "Craftwork 战后绿色宝箱：独角兽戒指",
+    "name_en": "Green Chest: Unicorn Ring",
+    "location": "Craftwork Boss 房右下出口房间",
+    "coordinates": null,
+    "contents": [
+      "独角兽戒指 Unicorn Ring",
+      "HP Max Up"
+    ],
+    "required_ability": [
+      "boss-craftwork"
+    ],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "Nintendo Life 与 GameFAQs 均记录战后右侧有 HP Max Up 和独角兽戒指。",
+    "source_ids": [
+      "SRC-019",
+      "SRC-021"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-cathedral-006",
+    "region_id": "region-dian-cecht-cathedral",
+    "name_zh": "Craftwork 战后右上绿色宝箱：十字军铠甲",
+    "name_en": "Green Chest: Crusader's Armor",
+    "location": "Craftwork Boss 房右上出口房间",
+    "coordinates": null,
+    "contents": [
+      "十字军铠甲 Crusader's Armor"
+    ],
+    "required_ability": [
+      "boss-craftwork"
+    ],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "旁边绿色球雕像破坏后可获得 Silver Knight Familiar 碎片线索。",
+    "source_ids": [
+      "SRC-019",
+      "SRC-021"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-cathedral-007",
+    "region_id": "region-dian-cecht-cathedral",
+    "name_zh": "教堂隐藏区绿色宝箱：圣诞帽",
+    "name_en": "Green Chest: Santa Hat",
+    "location": "教堂返回入口方向的纵向房间，下层中央地板可破坏后进入隐藏区",
+    "coordinates": null,
+    "contents": [
+      "圣诞帽 Santa Hat",
+      "Bullet Capacity Up"
+    ],
+    "required_ability": [
+      "ability-welcome-company"
+    ],
+    "required_item": [],
+    "miss_risk": "高",
+    "notes": "IGN 记录可用 Welcome Company 打碎地板；圣诞帽显著提升运气，适合刷碎片/掉落。",
+    "source_ids": [
+      "SRC-020",
+      "SRC-021"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-livre-001",
+    "region_id": "region-livre-ex-machina",
+    "name_zh": "书架机关旁绿箱：饼干/R",
+    "name_en": "Green Chest: Cookies/R",
+    "location": "里弗人工意识前段，移动书架靠斜坡后跳上书架滑入",
+    "coordinates": null,
+    "contents": [
+      "Cookies/R 饼干配方/料理线索"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "Nintendo Life Part 4 记录；书架可用 Craftwork 类移动机关操作，具体碎片/操作提示以游戏内为准。",
+    "source_ids": [
+      "SRC-023"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-livre-002",
+    "region_id": "region-livre-ex-machina",
+    "name_zh": "隐藏墙房间绿箱：乌鸦面具",
+    "name_en": "Green Chest: Crow Mask",
+    "location": "里弗人工意识书架大厅左侧隐藏墙后",
+    "coordinates": null,
+    "contents": [
+      "Crow Mask 乌鸦面具"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "Nintendo Life 记录左侧隐藏墙；建议攻击墙面确认。",
+    "source_ids": [
+      "SRC-023"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-livre-003",
+    "region_id": "region-livre-ex-machina",
+    "name_zh": "书架路线棕箱：回城石",
+    "name_en": "Brown Chest: Waystone",
+    "location": "OD 房间前的书架机关路线，击杀 Rul'sha 后",
+    "coordinates": null,
+    "contents": [
+      "Waystone 回城石"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "低",
+    "notes": "Nintendo Life Part 4 记录；可用于后续返回村庄。",
+    "source_ids": [
+      "SRC-023"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-livre-004",
+    "region_id": "region-livre-ex-machina",
+    "name_zh": "Andrealphus 战后右上绿箱：羽毛皇冠",
+    "name_en": "Green Chest: Feather Crown",
+    "location": "安德雷斐斯 Boss 房右上角，击败后用二段跳取得",
+    "coordinates": null,
+    "contents": [
+      "Feather Crown 羽毛皇冠"
+    ],
+    "required_ability": [
+      "ability-double-jump"
+    ],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "IGN 与 Nintendo Life 均记录；击败 Boss 后不要直接离开。",
+    "source_ids": [
+      "SRC-023",
+      "SRC-025"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-towers-001",
+    "region_id": "region-towers-of-twin-dragons",
+    "name_zh": "入口斜坡路线棕箱：新武器线索",
+    "name_en": "Brown Chest near Sloped Tower Path: Weapon clue",
+    "location": "双龙塔入口下落至 Wolfman 房间后右侧小走廊",
+    "coordinates": null,
+    "contents": [
+      "武器（具体名称待核）"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "Nintendo Life Part 3 记录；需回查游戏内物品名。",
+    "source_ids": [
+      "SRC-019"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-towers-002",
+    "region_id": "region-towers-of-twin-dragons",
+    "name_zh": "外侧平台绿箱：发型 IV 线索",
+    "name_en": "Green Chest: Hair Apparent IV",
+    "location": "双龙塔外侧平台向下路线左侧",
+    "coordinates": null,
+    "contents": [
+      "Hair Apparent IV 发型线索"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "Nintendo Life Part 3 记录；中文发型名待核。",
+    "source_ids": [
+      "SRC-019"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-towers-003",
+    "region_id": "region-towers-of-twin-dragons",
+    "name_zh": "齿轮平台绿箱：墨镜",
+    "name_en": "Green Chest: Sunglasses",
+    "location": "双龙塔齿轮上行路线右侧平台",
+    "coordinates": null,
+    "contents": [
+      "Sunglasses 墨镜"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "Nintendo Life Part 3 记录。",
+    "source_ids": [
+      "SRC-019"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-towers-004",
+    "region_id": "region-towers-of-twin-dragons",
+    "name_zh": "下层齿轮绿箱：飞刃剑",
+    "name_en": "Green Chest: Flying Edge",
+    "location": "双龙塔下落齿轮路线，左侧平台",
+    "coordinates": null,
+    "contents": [
+      "Flying Edge 飞刃剑/飞行边缘剑（译名待核）"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "Nintendo Life Part 3 与 Neoseeker 均记录；适合远程/空中输出。",
+    "source_ids": [
+      "SRC-019",
+      "SRC-026"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-towers-005",
+    "region_id": "region-towers-of-twin-dragons",
+    "name_zh": "塔内 Poltergeist 房绿箱：Hyperventilator",
+    "name_en": "Green Chest: Hyperventilator",
+    "location": "双龙塔塔内三段 Poltergeist 房间右侧",
+    "coordinates": null,
+    "contents": [
+      "Hyperventilator 道具/装备线索（译名待核）"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "低",
+    "notes": "Nintendo Life Part 3 记录。",
+    "source_ids": [
+      "SRC-019"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-towers-006",
+    "region_id": "region-towers-of-twin-dragons",
+    "name_zh": "塔内下一房间绿箱：Partisan",
+    "name_en": "Green Chest: Partisan",
+    "location": "Hyperventilator 房间右侧下一房间",
+    "coordinates": null,
+    "contents": [
+      "Partisan 长枪/戟类武器（译名待核）"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "低",
+    "notes": "Nintendo Life Part 3 记录。",
+    "source_ids": [
+      "SRC-019"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-towers-007",
+    "region_id": "region-towers-of-twin-dragons",
+    "name_zh": "二段跳返回：特殊弹药配方",
+    "name_en": "Green Chest: Special Ammunition/R",
+    "location": "二段跳返回双龙塔，Poltergeist 房右侧走廊",
+    "coordinates": null,
+    "contents": [
+      "Special Ammunition/R 特殊弹药配方"
+    ],
+    "required_ability": [
+      "ability-double-jump"
+    ],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "Nintendo Life Part 5 与 GameFAQs 均记录。",
+    "source_ids": [
+      "SRC-024",
+      "SRC-026"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-towers-008",
+    "region_id": "region-towers-of-twin-dragons",
+    "name_zh": "书架房蓝箱：100G",
+    "name_en": "Blue Chest: 100G",
+    "location": "电梯房间前书架房",
+    "coordinates": null,
+    "contents": [
+      "金币 100G"
+    ],
+    "required_ability": [
+      "ability-double-jump"
+    ],
+    "required_item": [],
+    "miss_risk": "低",
+    "notes": "Nintendo Life Part 5 记录。",
+    "source_ids": [
+      "SRC-024"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-towers-009",
+    "region_id": "region-towers-of-twin-dragons",
+    "name_zh": "Poltergeist 走廊蓝箱：祖母绿与蓝宝石",
+    "name_en": "Blue Chest: Emerald and Sapphire",
+    "location": "三段 Poltergeist 走廊右侧房间",
+    "coordinates": null,
+    "contents": [
+      "Emerald 祖母绿",
+      "Sapphire 蓝宝石"
+    ],
+    "required_ability": [
+      "ability-double-jump"
+    ],
+    "required_item": [],
+    "miss_risk": "低",
+    "notes": "Nintendo Life Part 5 记录；材料可用于炼金。",
+    "source_ids": [
+      "SRC-024"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-towers-010",
+    "region_id": "region-towers-of-twin-dragons",
+    "name_zh": "齿轮房棕箱：高级药水",
+    "name_en": "Brown Chest: High Potion",
+    "location": "隐藏墙 Invisible Blade 房间，左侧齿轮平台",
+    "coordinates": null,
+    "contents": [
+      "High Potion 高级药水"
+    ],
+    "required_ability": [
+      "ability-double-jump"
+    ],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "Nintendo Life Part 5 与 GameFAQs 均记录。",
+    "source_ids": [
+      "SRC-024",
+      "SRC-026"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-towers-011",
+    "region_id": "region-towers-of-twin-dragons",
+    "name_zh": "齿轮长跳路线宝箱：Sweets/R",
+    "name_en": "Chest: Sweets/R",
+    "location": "双龙塔齿轮与坠落平台长跳路线",
+    "coordinates": null,
+    "contents": [
+      "Sweets/R 甜点配方/料理线索"
+    ],
+    "required_ability": [
+      "ability-double-jump"
+    ],
+    "required_item": [],
+    "miss_risk": "高",
+    "notes": "GameFAQs 与 Neoseeker 记录；建议在坠落平台最高点附近延迟二段跳。",
+    "source_ids": [
+      "SRC-026"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-towers-012",
+    "region_id": "region-towers-of-twin-dragons",
+    "name_zh": "齿轮长跳终点宝箱：Carnot's Rebuke",
+    "name_en": "Chest: Carnot's Rebuke",
+    "location": "连续坠落平台与齿轮跳跃终点",
+    "coordinates": null,
+    "contents": [
+      "Carnot's Rebuke 大剑（译名待核）"
+    ],
+    "required_ability": [
+      "ability-double-jump"
+    ],
+    "required_item": [],
+    "miss_risk": "高",
+    "notes": "GameFAQs 记录为可蓄力蒸汽大剑；具体中文译名与操作需游戏内核对。",
+    "source_ids": [
+      "SRC-026"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-towers-013",
+    "region_id": "region-towers-of-twin-dragons",
+    "name_zh": "Valac 战后金箱：银溴化物",
+    "name_en": "Golden Chest: Silver Bromide",
+    "location": "Valac 战后沿斜坡下落到金箱",
+    "coordinates": null,
+    "contents": [
+      "Silver Bromide 银溴化物"
+    ],
+    "required_ability": [
+      "boss-valac"
+    ],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "Nintendo Life、IGN、GameFAQs、游侠均确认；用于 Dominique 拍照和 OD 通行证流程。旧版本曾有金箱已开启的 glitch 报告。",
+    "source_ids": [
+      "SRC-024",
+      "SRC-025",
+      "SRC-026",
+      "SRC-028"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-bridge-001",
+    "region_id": "region-bridge-of-evil",
+    "name_zh": "列车链桥左侧：子弹容量提升",
+    "name_en": "Capacity Up near Zangetsu Chain",
+    "location": "列车破损车顶，斩月抛出链条后向左二段跳",
+    "coordinates": null,
+    "contents": [
+      "Bullet Capacity Up 子弹容量提升"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "IGN、Nintendo Life、GameFAQs 均记录；掉落会由斩月链条重新提供平台。",
+    "source_ids": [
+      "SRC-025",
+      "SRC-027",
+      "SRC-026"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-bridge-002",
+    "region_id": "region-bridge-of-evil",
+    "name_zh": "列车车厢红箱：2000G",
+    "name_en": "Red Chest: 2000G",
+    "location": "列车中段下层车厢，拉杆旁",
+    "coordinates": null,
+    "contents": [
+      "金币 2000G"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "低",
+    "notes": "GameFAQs 记录红箱内为 2000G；开启后拉拉杆解锁回路。",
+    "source_ids": [
+      "SRC-026"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-bridge-003",
+    "region_id": "region-bridge-of-evil",
+    "name_zh": "列车上层绿箱：Honebami",
+    "name_en": "Green Chest: Honebami",
+    "location": "魔法门后车厢右上平台",
+    "coordinates": null,
+    "contents": [
+      "Honebami 骨咬/刀名待核（日本刀）"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "IGN、Nintendo Life、GameFAQs 均记录；可解锁新的刀技。",
+    "source_ids": [
+      "SRC-025",
+      "SRC-027",
+      "SRC-026"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-bridge-004",
+    "region_id": "region-bridge-of-evil",
+    "name_zh": "列车后楼梯房间破墙：HP Max Up",
+    "name_en": "Weak Wall after Train: HP Max Up",
+    "location": "暴食火车战后下车，垂直楼梯房间右侧破墙",
+    "coordinates": null,
+    "contents": [
+      "HP Max Up 生命上限提升"
+    ],
+    "required_ability": [
+      "boss-glutton-train"
+    ],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "GameFAQs 记录；之后通往地下巫术实验室。",
+    "source_ids": [
+      "SRC-026"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-lab-001",
+    "region_id": "region-underground-sorcery-lab",
+    "name_zh": "Boss 前多层房间蓝箱",
+    "name_en": "Blue Chest before Bathin",
+    "location": "进入实验室后、Dominique 对话房间左侧多层房间底层/坡道附近",
+    "coordinates": null,
+    "contents": [
+      "蓝箱奖励（摘要未明确，待实机/完整页核验）"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "GameFAQs 摘要记录该蓝箱，但未在抓取片段中给出具体奖励；不要臆造物品。",
+    "source_ids": [
+      "SRC-029"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-lab-002",
+    "region_id": "region-underground-sorcery-lab",
+    "name_zh": "Bathin 战后左侧 HP Max Up",
+    "name_en": "HP Max Up after Bathin",
+    "location": "击败 Bathin 后从 Boss 房向左，下层最左侧",
+    "coordinates": null,
+    "contents": [
+      "HP Max Up 生命上限提升"
+    ],
+    "required_ability": [
+      "ability-reflector-ray"
+    ],
+    "required_item": [],
+    "miss_risk": "低",
+    "notes": "Nintendo Life 与 GameFAQs 均记录；位于战后路线左侧。",
+    "source_ids": [
+      "SRC-027",
+      "SRC-029"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-lab-003",
+    "region_id": "region-underground-sorcery-lab",
+    "name_zh": "脆弱地板下隐藏房 MP Max Up",
+    "name_en": "MP Max Up in Secret Room",
+    "location": "Bathin 战后 HP Max Up 右侧，破坏下层脆弱地板后下落",
+    "coordinates": null,
+    "contents": [
+      "MP Max Up 魔力上限提升"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "与 chest-lab-004 同在隐藏房；可用 Welcome Company 或攻击破坏地板。",
+    "source_ids": [
+      "SRC-027",
+      "SRC-029"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-lab-004",
+    "region_id": "region-underground-sorcery-lab",
+    "name_zh": "隐藏房绿箱：骷髅项链",
+    "name_en": "Green Chest: Skull Necklace",
+    "location": "脆弱地板下方隐藏房内",
+    "coordinates": null,
+    "contents": [
+      "Skull Necklace 骷髅项链"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "Nintendo Life 与 GameFAQs 均记录；具体饰品效果待游戏内核对。",
+    "source_ids": [
+      "SRC-027",
+      "SRC-029"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-lab-005",
+    "region_id": "region-underground-sorcery-lab",
+    "name_zh": "墙洞另一侧绿箱：白银力量戒指",
+    "name_en": "Green Chest: Silver Power Ring",
+    "location": "实验室上层走廊墙洞另一侧，使用 Reflector Ray 射入并进入",
+    "coordinates": null,
+    "contents": [
+      "Silver Power Ring 白银力量戒指"
+    ],
+    "required_ability": [
+      "ability-reflector-ray"
+    ],
+    "required_item": [],
+    "miss_risk": "高",
+    "notes": "反射器射线的典型用途；射线可穿过狭缝并在墙面/镜面反射。",
+    "source_ids": [
+      "SRC-027",
+      "SRC-029"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-lab-006",
+    "region_id": "region-underground-sorcery-lab",
+    "name_zh": "走廊尽头伪装宝箱：Mimic",
+    "name_en": "Mimic Chest",
+    "location": "Bathin 战后上层走廊尽头棕色宝箱",
+    "coordinates": null,
+    "contents": [
+      "Mimic 宝箱怪（无固定普通宝箱奖励）"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "靠近后立即攻击；它不是普通奖励箱，击败后继续上行。",
+    "source_ids": [
+      "SRC-027",
+      "SRC-029"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-water-001",
+    "region_id": "region-forbidden-underground-waterway",
+    "name_zh": "Seeker 竖井左下破墙：MP Max Up",
+    "name_en": "MP Max Up behind Weak Wall",
+    "location": "Seeker 所在纵向竖井底部左侧高台破墙",
+    "coordinates": null,
+    "contents": [
+      "MP Max Up 魔力上限提升"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "GameFAQs 记录；该区域可刷 Seeker 获取 Detective’s Eye。",
+    "source_ids": [
+      "SRC-032",
+      "SRC-037"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-water-002",
+    "region_id": "region-forbidden-underground-waterway",
+    "name_zh": "竖井右上蓝箱：材料",
+    "name_en": "Blue Chest Materials",
+    "location": "Seeker 纵向房间上层右上出口附近",
+    "coordinates": null,
+    "contents": [
+      "材料/道具（摘要未列明，待核验）"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "低",
+    "notes": "GameFAQs 仅记录为蓝箱材料，具体物品待完整页或实机核对。",
+    "source_ids": [
+      "SRC-037"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-water-003",
+    "region_id": "region-forbidden-underground-waterway",
+    "name_zh": "Deeseama 水域右下隐藏墙：HP Max Up",
+    "name_en": "HP Max Up Secret Wall",
+    "location": "Deeseama 水域使用 Aqua Stream 到右下角，攻击墙壁进入隐藏房",
+    "coordinates": null,
+    "contents": [
+      "HP Max Up 生命上限提升"
+    ],
+    "required_ability": [
+      "ability-aqua-stream"
+    ],
+    "required_item": [],
+    "miss_risk": "高",
+    "notes": "IGN 与 GameFAQs 均记录；Aqua Stream 状态下不能开普通宝箱，但可破坏墙并拾取上限道具。",
+    "source_ids": [
+      "SRC-032",
+      "SRC-037"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-water-004",
+    "region_id": "region-forbidden-underground-waterway",
+    "name_zh": "缆车房间台下蓝箱：材料",
+    "name_en": "Blue Chest under Lift Ledge",
+    "location": "缆车/升降梯房间末端，折返到台下左侧开口",
+    "coordinates": null,
+    "contents": [
+      "材料/道具（摘要未列明，待核验）"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "与 Rose Ring 同房间；具体蓝箱内容待核。",
+    "source_ids": [
+      "SRC-032",
+      "SRC-037"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-water-005",
+    "region_id": "region-forbidden-underground-waterway",
+    "name_zh": "缆车房间绿箱：玫瑰戒指",
+    "name_en": "Green Chest: Rose Ring",
+    "location": "缆车房间末端台下左侧，蓝箱旁绿箱",
+    "coordinates": null,
+    "contents": [
+      "Rose Ring 玫瑰戒指"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "IGN 与 GameFAQs 均记录；饰品效果待游戏内核对。",
+    "source_ids": [
+      "SRC-032",
+      "SRC-037"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-water-006",
+    "region_id": "region-forbidden-underground-waterway",
+    "name_zh": "功夫靴高台破墙：暴击戒指",
+    "name_en": "Critical Ring behind Weak Wall",
+    "location": "缆车房间右侧下落路径，用功夫靴招式上到右上高台后破墙",
+    "coordinates": null,
+    "contents": [
+      "Critical Ring 暴击戒指"
+    ],
+    "required_ability": [],
+    "required_item": [
+      "功夫靴/踢技（Kung-Fu Boots technique）"
+    ],
+    "miss_risk": "高",
+    "notes": "IGN 与 GameFAQs 均记录；若早期无法上台，可后续能力返回。",
+    "source_ids": [
+      "SRC-032",
+      "SRC-037"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-water-007",
+    "region_id": "region-forbidden-underground-waterway",
+    "name_zh": "下层房间蓝箱：材料",
+    "name_en": "Lower Room Blue Chest",
+    "location": "水道中段下层房间，击败敌人后开启",
+    "coordinates": null,
+    "contents": [
+      "材料/道具（摘要未列明，待核验）"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "低",
+    "notes": "IGN 路线中多次出现蓝箱，具体奖励需按房间截图核对。",
+    "source_ids": [
+      "SRC-032"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-water-008",
+    "region_id": "region-forbidden-underground-waterway",
+    "name_zh": "移动尖刺水道右下 MP Max Up",
+    "name_en": "MP Max Up in Spike Water",
+    "location": "尖刺水域房间右下角，游泳穿过移动尖刺后拾取",
+    "coordinates": null,
+    "contents": [
+      "MP Max Up 魔力上限提升"
+    ],
+    "required_ability": [
+      "ability-aqua-stream"
+    ],
+    "required_item": [],
+    "miss_risk": "高",
+    "notes": "IGN 记录；注意尖刺伤害，建议先清理或观察移动规律。",
+    "source_ids": [
+      "SRC-032"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-desert-001",
+    "region_id": "region-hidden-desert",
+    "name_zh": "流沙下层房间右侧 HP Max Up 拾取点",
+    "name_en": null,
+    "location": "进入隐藏沙漠后流沙下沉房间右侧",
+    "coordinates": null,
+    "contents": [
+      "HP Max Up"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "低",
+    "notes": "GameFAQs 物品清单与 Neoseeker 路线均提到该上限道具。",
+    "source_ids": [
+      "SRC-038",
+      "SRC-041"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-desert-002",
+    "region_id": "region-hidden-desert",
+    "name_zh": "流沙房间上方蓝箱（奖励待核）",
+    "name_en": null,
+    "location": "流沙房间用 Reflector Ray 上到高处",
+    "coordinates": null,
+    "contents": [
+      "蓝箱奖励待核"
+    ],
+    "required_ability": [
+      "ability-reflector-ray"
+    ],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "需 Reflector Ray；具体材料随机或未完整抓取。",
+    "source_ids": [
+      "SRC-038",
+      "SRC-041"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-desert-003",
+    "region_id": "region-hidden-desert",
+    "name_zh": "假墙旁蓝箱（奖励待核）",
+    "name_en": null,
+    "location": "流沙房间左侧蓝箱，开启后攻击旁边假墙",
+    "coordinates": null,
+    "contents": [
+      "蓝箱奖励待核"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "旁边假墙另藏 Capacity Up，见 hidden-desert-001。",
+    "source_ids": [
+      "SRC-038",
+      "SRC-041"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-desert-004",
+    "region_id": "region-hidden-desert",
+    "name_zh": "中央高台蓝箱（奖励待核）",
+    "name_en": null,
+    "location": "中央平台跳跃至右侧高台",
+    "coordinates": null,
+    "contents": [
+      "蓝箱奖励待核"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "奖励未在搜索摘要中明确。",
+    "source_ids": [
+      "SRC-038",
+      "SRC-041"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-desert-005",
+    "region_id": "region-hidden-desert",
+    "name_zh": "沙中隐藏蓝箱（奖励待核）",
+    "name_en": null,
+    "location": "房间右侧沙流中下沉并按上",
+    "coordinates": null,
+    "contents": [
+      "蓝箱奖励待核"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "高",
+    "notes": "沙中隐藏宝箱，容易直接跑过。",
+    "source_ids": [
+      "SRC-038",
+      "SRC-041"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-desert-006",
+    "region_id": "region-hidden-desert",
+    "name_zh": "Alfred 战后返程蓝箱（奖励待核）",
+    "name_en": null,
+    "location": "电梯战后返回下层左侧房间",
+    "coordinates": null,
+    "contents": [
+      "蓝箱奖励待核"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "战后探索路线，具体奖励待核。",
+    "source_ids": [
+      "SRC-038",
+      "SRC-041"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-desert-007",
+    "region_id": "region-hidden-desert",
+    "name_zh": "战后上层 MP Max Up",
+    "name_en": null,
+    "location": "蓝箱后沿路线上行至顶部",
+    "coordinates": null,
+    "contents": [
+      "MP Max Up"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "低",
+    "notes": "GameFAQs 物品清单记录。",
+    "source_ids": [
+      "SRC-038",
+      "SRC-041"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-desert-008",
+    "region_id": "region-hidden-desert",
+    "name_zh": "返程房间蓝箱（奖励待核）",
+    "name_en": null,
+    "location": "离开 MP Max Up 房间后沿途房间",
+    "coordinates": null,
+    "contents": [
+      "蓝箱奖励待核"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "奖励未明确。",
+    "source_ids": [
+      "SRC-038",
+      "SRC-041"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-desert-009",
+    "region_id": "region-hidden-desert",
+    "name_zh": "左下房间蓝箱（奖励待核）",
+    "name_en": null,
+    "location": "返程路线左下房间",
+    "coordinates": null,
+    "contents": [
+      "蓝箱奖励待核"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "奖励未明确。",
+    "source_ids": [
+      "SRC-038",
+      "SRC-041"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-desert-010",
+    "region_id": "region-hidden-desert",
+    "name_zh": "沙顶隐藏房：Potent Ammunition/R",
+    "name_en": null,
+    "location": "沙流天花板隐藏房右侧宝箱",
+    "coordinates": null,
+    "contents": [
+      "Potent Ammunition/R 强化弹药配方（中文译名待核）"
+    ],
+    "required_ability": [
+      "ability-reflector-ray"
+    ],
+    "required_item": [],
+    "miss_risk": "高",
+    "notes": "需 Reflector Ray 射入沙洞并配合二段跳。",
+    "source_ids": [
+      "SRC-038",
+      "SRC-041"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-desert-011",
+    "region_id": "region-hidden-desert",
+    "name_zh": "沙顶隐藏房：HP Max Up",
+    "name_en": null,
+    "location": "沙顶隐藏房左侧",
+    "coordinates": null,
+    "contents": [
+      "HP Max Up"
+    ],
+    "required_ability": [
+      "ability-reflector-ray"
+    ],
+    "required_item": [],
+    "miss_risk": "高",
+    "notes": "与 Potent Ammunition/R 同房间。",
+    "source_ids": [
+      "SRC-038",
+      "SRC-041"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-desert-012",
+    "region_id": "region-hidden-desert",
+    "name_zh": "下层房间底部蓝箱（奖励待核）",
+    "name_en": null,
+    "location": "沙顶隐藏房返回后下层房间底部",
+    "coordinates": null,
+    "contents": [
+      "蓝箱奖励待核"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "奖励未明确。",
+    "source_ids": [
+      "SRC-038",
+      "SRC-041"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-desert-013",
+    "region_id": "region-hidden-desert",
+    "name_zh": "沙中隐藏蓝箱（奖励待核）",
+    "name_en": null,
+    "location": "进入房间后让身体沉入沙中并按上",
+    "coordinates": null,
+    "contents": [
+      "蓝箱奖励待核"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "高",
+    "notes": "与 chest-desert-005 同为沙中隐藏箱线索，具体房间需地图核对。",
+    "source_ids": [
+      "SRC-038",
+      "SRC-041"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-desert-014",
+    "region_id": "region-hidden-desert",
+    "name_zh": "Zepar 隐藏房：Traveler’s Hat",
+    "name_en": null,
+    "location": "破墙后 Zepar 房间，击杀后站在其位置按上开启隐藏箱",
+    "coordinates": null,
+    "contents": [
+      "Traveler’s Hat 旅人宽檐帽（STR+6 线索，译名待核）"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "高",
+    "notes": "GameFAQs 摘要记录；属性以游戏内为准。",
+    "source_ids": [
+      "SRC-038",
+      "SRC-041"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-desert-015",
+    "region_id": "region-hidden-desert",
+    "name_zh": "破墙 MP Max Up",
+    "name_en": null,
+    "location": "Traveler’s Hat 路线右侧墙壁破坏后",
+    "coordinates": null,
+    "contents": [
+      "MP Max Up"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "GameFAQs 物品清单记录。",
+    "source_ids": [
+      "SRC-038",
+      "SRC-041"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-desert-016",
+    "region_id": "region-hidden-desert",
+    "name_zh": "Reflector 壁龛：Weighted Ring",
+    "name_en": null,
+    "location": "下一房间用 Reflector Ray 挤入隐藏壁龛",
+    "coordinates": null,
+    "contents": [
+      "Weighted Ring 加权戒指（经验获取 +25% 线索）"
+    ],
+    "required_ability": [
+      "ability-reflector-ray"
+    ],
+    "required_item": [],
+    "miss_risk": "高",
+    "notes": "适合刷级时装备；具体效果以游戏内为准。",
+    "source_ids": [
+      "SRC-038",
+      "SRC-041"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-secret-001",
+    "region_id": "region-secret-sorcery-lab",
+    "name_zh": "第一大房间右上蓝箱：材料",
+    "name_en": null,
+    "location": "进入秘密实验室后第一大房间右上出口",
+    "coordinates": null,
+    "contents": [
+      "Mahogany 桃花心木",
+      "Crystal 水晶",
+      "Silk 丝绸"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "GameFAQs 物品表；材料可能随机。",
+    "source_ids": [
+      "SRC-042",
+      "SRC-043",
+      "SRC-044",
+      "SRC-045"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-secret-002",
+    "region_id": "region-secret-sorcery-lab",
+    "name_zh": "第一大房间中层左侧蓝箱：Crystal",
+    "name_en": null,
+    "location": "断头台房间中层左侧",
+    "coordinates": null,
+    "contents": [
+      "Crystal 水晶"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "GameFAQs 物品表 #2。",
+    "source_ids": [
+      "SRC-042",
+      "SRC-043",
+      "SRC-044",
+      "SRC-045"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-secret-003",
+    "region_id": "region-secret-sorcery-lab",
+    "name_zh": "尖刺墙房间绿箱：Spiked Breastplate",
+    "name_en": null,
+    "location": "Doppelganger 战后左侧上行，穿过尖刺墙障碍课程",
+    "coordinates": null,
+    "contents": [
+      "Spiked Breastplate 尖刺胸甲/刺甲（译名待核）"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "高",
+    "notes": "Nintendo Life 与 GameFAQs 均记录。",
+    "source_ids": [
+      "SRC-042",
+      "SRC-043",
+      "SRC-044",
+      "SRC-045"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-secret-004",
+    "region_id": "region-secret-sorcery-lab",
+    "name_zh": "最大断头台房间蓝箱：材料",
+    "name_en": null,
+    "location": "区域最大房间中层",
+    "coordinates": null,
+    "contents": [
+      "Mahogany 桃花心木",
+      "Crystal 水晶"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "GameFAQs 物品表 #5；与 500G 蓝箱可能为不同房间。",
+    "source_ids": [
+      "SRC-042",
+      "SRC-043",
+      "SRC-044",
+      "SRC-045"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-secret-005",
+    "region_id": "region-secret-sorcery-lab",
+    "name_zh": "公牛雕像旁破墙：Cutpurse’s Ring",
+    "name_en": null,
+    "location": "最大房间中层右侧公牛雕像面向的右墙",
+    "coordinates": null,
+    "contents": [
+      "Cutpurse’s Ring 盗贼戒指/扒手戒指（译名待核）"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "高",
+    "notes": "破墙奖励，见 hidden-secret-001。",
+    "source_ids": [
+      "SRC-042",
+      "SRC-043",
+      "SRC-044",
+      "SRC-045"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-secret-006",
+    "region_id": "region-secret-sorcery-lab",
+    "name_zh": "断头台房间下层蓝箱：500G",
+    "name_en": null,
+    "location": "断头台/摆动斧房间向下岔路",
+    "coordinates": null,
+    "contents": [
+      "500G"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "Nintendo Life 摘要记录；与 GameFAQs 材料箱对应关系待地图核对。",
+    "source_ids": [
+      "SRC-042",
+      "SRC-043",
+      "SRC-044",
+      "SRC-045"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-secret-007",
+    "region_id": "region-secret-sorcery-lab",
+    "name_zh": "存档房下方路线蓝箱：Crystal",
+    "name_en": null,
+    "location": "存档房向下约三个房间，从右侧进入",
+    "coordinates": null,
+    "contents": [
+      "Crystal 水晶"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "GameFAQs 物品表 #7；可能与猫恶魔房间为同一区域。",
+    "source_ids": [
+      "SRC-042",
+      "SRC-043",
+      "SRC-044",
+      "SRC-045"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-secret-008",
+    "region_id": "region-secret-sorcery-lab",
+    "name_zh": "Macaron/猫恶魔路线材料蓝箱",
+    "name_en": null,
+    "location": "大型竖向房间左侧 Macaron 房间附近",
+    "coordinates": null,
+    "contents": [
+      "Mahogany 桃花心木",
+      "Crystal 水晶"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "Neoseeker 摘要记录，具体房间需地图核对。",
+    "source_ids": [
+      "SRC-042",
+      "SRC-043",
+      "SRC-044",
+      "SRC-045"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-inferno-001",
+    "region_id": "region-hellfire-cavern",
+    "name_zh": "第一熔岩大房间右上蓝箱：Silk、Bixbite",
+    "name_en": null,
+    "location": "从秘密巫术实验室进入后的第一个熔岩大房间，右上高台；可爬右侧格栅，或取得 Invert 后倒置到达",
+    "coordinates": null,
+    "contents": [
+      "Silk 丝绸",
+      "Bixbite 红柱石/比克斯拜石（译名待核）"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "GameFAQs 物品表 #1；战前主要靠攀爬格栅。",
+    "source_ids": [
+      "SRC-043",
+      "SRC-049",
+      "SRC-050"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-inferno-002",
+    "region_id": "region-hellfire-cavern",
+    "name_zh": "龙与地狱犬长房间格栅下蓝箱：Silk、Bixbite",
+    "name_en": null,
+    "location": "传送房左侧长房间，从左侧格栅下落，用 Reflector Ray 或 Dimension Shift 避开熔岩",
+    "coordinates": null,
+    "contents": [
+      "Silk 丝绸",
+      "Bixbite 红柱石/比克斯拜石（译名待核）"
+    ],
+    "required_ability": [
+      "ability-reflector-ray"
+    ],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "GameFAQs 物品表 #2；Reflector Ray 可帮助越过熔岩。",
+    "source_ids": [
+      "SRC-048",
+      "SRC-049"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-inferno-003",
+    "region_id": "region-hellfire-cavern",
+    "name_zh": "传送房左侧 2x2 房间右上蓝箱：Silk",
+    "name_en": null,
+    "location": "传送房左侧 2x2 房间右上平台",
+    "coordinates": null,
+    "contents": [
+      "Silk 丝绸"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "低",
+    "notes": "GameFAQs 物品表 #3。",
+    "source_ids": [
+      "SRC-049"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-inferno-004",
+    "region_id": "region-hellfire-cavern",
+    "name_zh": "传送房左侧两格房间左上破墙：Lethality Ring",
+    "name_en": null,
+    "location": "传送房左侧两格房间左上角假墙",
+    "coordinates": null,
+    "contents": [
+      "Lethality Ring 致命戒指/致死戒指（译名待核）"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "高",
+    "notes": "GameFAQs 物品表 #4；同时见 hidden-inferno-001。",
+    "source_ids": [
+      "SRC-049",
+      "SRC-050",
+      "SRC-051"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-inferno-005",
+    "region_id": "region-hellfire-cavern",
+    "name_zh": "Risk Ring 隐藏房宝箱",
+    "name_en": null,
+    "location": "从 Lethality Ring 所在房间右下墙角破墙进入隐藏房",
+    "coordinates": null,
+    "contents": [
+      "Risk Ring 风险戒指（译名待核）"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "高",
+    "notes": "GameFAQs 物品表 #5；同时见 hidden-inferno-002。",
+    "source_ids": [
+      "SRC-049",
+      "SRC-050",
+      "SRC-051"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-inferno-006",
+    "region_id": "region-hellfire-cavern",
+    "name_zh": "传送房外书架：K/IC/1783 文本",
+    "name_en": null,
+    "location": "地狱炎窟传送房紧邻外侧书架",
+    "coordinates": null,
+    "contents": [
+      "K/IC/1783 文本线索"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "低",
+    "notes": "GameFAQs 物品表 #6；为书架文本而非普通宝箱。",
+    "source_ids": [
+      "SRC-049"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-inferno-007",
+    "region_id": "region-hellfire-cavern",
+    "name_zh": "传送房正上方隐藏区域：Ultimate Ammunition/R",
+    "name_en": null,
+    "location": "传送房正上方房间，使用 Invert 到达右上出口/隐藏区域",
+    "coordinates": null,
+    "contents": [
+      "Ultimate Ammunition/R 终极弹药/R 配方线索"
+    ],
+    "required_ability": [
+      "ability-invert"
+    ],
+    "required_item": [],
+    "miss_risk": "高",
+    "notes": "GameFAQs 战后 Invert 物品 #7；同时见 hidden-inferno-004。",
+    "source_ids": [
+      "SRC-049",
+      "SRC-051"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-inferno-008",
+    "region_id": "region-hellfire-cavern",
+    "name_zh": "第一熔岩大房间左上绿箱：Flame Scarf",
+    "name_en": null,
+    "location": "从秘密实验室进入的第一个熔岩大房间，Invert 到左上后用 Reflector Ray 进入小空间",
+    "coordinates": null,
+    "contents": [
+      "Flame Scarf 火焰围巾（译名待核）"
+    ],
+    "required_ability": [
+      "ability-invert",
+      "ability-reflector-ray"
+    ],
+    "required_item": [],
+    "miss_risk": "高",
+    "notes": "GameFAQs 战后 Invert 物品 #8；SuperSoluce 与 Vandal 均有线索。",
+    "source_ids": [
+      "SRC-049",
+      "SRC-050",
+      "SRC-051"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-inferno-009",
+    "region_id": "region-hellfire-cavern",
+    "name_zh": "存档房右侧房间蓝箱：Curry Powder、Bixbite",
+    "name_en": null,
+    "location": "击败 Orobas 后，存档房右侧紧邻房间",
+    "coordinates": null,
+    "contents": [
+      "Curry Powder 咖喱粉",
+      "Bixbite 红柱石/比克斯拜石（译名待核）"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "GameFAQs 战后 Invert 物品 #9；路线在 Boss 战后开放。",
+    "source_ids": [
+      "SRC-049"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-inferno-010",
+    "region_id": "region-hellfire-cavern",
+    "name_zh": "存档房右侧三格房间右上绿箱：Lohengrin",
+    "name_en": null,
+    "location": "击败 Orobas 后向右三格房间，右上缝隙；Invert 后挤入",
+    "coordinates": null,
+    "contents": [
+      "Lohengrin 罗恩格林（武器/装备名待核）"
+    ],
+    "required_ability": [
+      "ability-invert"
+    ],
+    "required_item": [],
+    "miss_risk": "高",
+    "notes": "GameFAQs 战后 Invert 物品 #10；法/西语攻略均记录。",
+    "source_ids": [
+      "SRC-049",
+      "SRC-050",
+      "SRC-051"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-inferno-011",
+    "region_id": "region-hellfire-cavern",
+    "name_zh": "Lohengrin 房间左下倒置蓝箱：Silk、Diamond",
+    "name_en": null,
+    "location": "从 Lohengrin 房间落到地面，向左使用 Invert 到达",
+    "coordinates": null,
+    "contents": [
+      "Silk 丝绸",
+      "Diamond 钻石"
+    ],
+    "required_ability": [
+      "ability-invert"
+    ],
+    "required_item": [],
+    "miss_risk": "高",
+    "notes": "GameFAQs 战后 Invert 物品 #11。",
+    "source_ids": [
+      "SRC-049"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-inferno-012",
+    "region_id": "region-hellfire-cavern",
+    "name_zh": "Egg Soufflé 隐藏房宝箱",
+    "name_en": null,
+    "location": "Lohengrin 房间右侧两格，破坏右墙进入隐藏房",
+    "coordinates": null,
+    "contents": [
+      "Egg Soufflé 鸡蛋舒芙蕾/蛋酥（译名待核）"
+    ],
+    "required_ability": [
+      "ability-invert"
+    ],
+    "required_item": [],
+    "miss_risk": "高",
+    "notes": "GameFAQs 战后 Invert 物品 #12；同时见 hidden-inferno-003。",
+    "source_ids": [
+      "SRC-049",
+      "SRC-050",
+      "SRC-051"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "chest-entrance-007",
+    "region_id": "region-entrance",
+    "name_zh": "城堡入口上层倒置路线绿箱：Crow Hat",
+    "name_en": "Crow Hat",
+    "location": "装备 Aegis Plate 通过尖刺走廊后，在西侧/上层倒置房间取得；随后从东侧或东北侧门进入东方实验室",
+    "coordinates": null,
+    "contents": [
+      "Crow Hat 乌鸦帽（译名待核）"
+    ],
+    "required_ability": [
+      "ability-invert",
+      "ability-craftwork"
+    ],
+    "required_item": [
+      "Aegis Plate"
+    ],
+    "miss_risk": "中",
+    "notes": "SRC-053/055/056；门向在不同攻略摘要中有西侧/东北侧差异，以游戏内地图为准。",
+    "source_ids": [
+      "SRC-053",
+      "SRC-055",
+      "SRC-056"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-oriental-001",
+    "region_id": "region-oriental-sorcery-lab",
+    "name_zh": "第一桥梁大房间左下红箱：2000G",
+    "name_en": "2000G Red Chest",
+    "location": "从城堡入口进入东方实验室后，跳下首层大洞，进入带桥梁的长房间左下角",
+    "coordinates": null,
+    "contents": [
+      "2000G"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "GameFAQs 物品表 #1；Chromodyne 清单与 SuperSoluce 路线一致。",
+    "source_ids": [
+      "SRC-049",
+      "SRC-054",
+      "SRC-056"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-oriental-002",
+    "region_id": "region-oriental-sorcery-lab",
+    "name_zh": "传送门大厅左下隐藏房：Kitsune Mask",
+    "name_en": "Kitsune Mask",
+    "location": "区域中部红色传送门大厅；从最左侧拱门传送后，破坏左侧墙进入隐藏房",
+    "coordinates": null,
+    "contents": [
+      "Kitsune Mask 狐面/狐狸面具（译名待核）"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "高",
+    "notes": "GameFAQs #2；与 hidden-oriental-001 对应。",
+    "source_ids": [
+      "SRC-049",
+      "SRC-054",
+      "SRC-056"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-oriental-003",
+    "region_id": "region-oriental-sorcery-lab",
+    "name_zh": "传送门大厅左侧门绿箱：Ramen/R",
+    "name_en": "Ramen/R",
+    "location": "传送门大厅中部左侧门洞房间",
+    "coordinates": null,
+    "contents": [
+      "Ramen/R 拉面配方/R（译名待核）"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "GameFAQs #3；SuperSoluce 记为拉面配方。",
+    "source_ids": [
+      "SRC-049",
+      "SRC-054",
+      "SRC-056"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-oriental-004",
+    "region_id": "region-oriental-sorcery-lab",
+    "name_zh": "传送门大厅左上门洞绿箱：Crimsonite Equipment/R",
+    "name_en": "Crimsonite Equipment/R",
+    "location": "用 Invert 从拱门东侧进入左上门洞，穿过下一房间后落到高房底部",
+    "coordinates": null,
+    "contents": [
+      "Crimsonite Equipment/R 深红石装备配方/R（译名待核）"
+    ],
+    "required_ability": [
+      "ability-invert"
+    ],
+    "required_item": [],
+    "miss_risk": "高",
+    "notes": "GameFAQs #4；具体材料中文正式名待核。",
+    "source_ids": [
+      "SRC-049",
+      "SRC-054",
+      "SRC-056"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-oriental-005",
+    "region_id": "region-oriental-sorcery-lab",
+    "name_zh": "传送房入口上方红箱：2000G",
+    "name_en": "2000G Red Chest",
+    "location": "通往 stained glass 传送房的门洞正上方",
+    "coordinates": null,
+    "contents": [
+      "2000G"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "GameFAQs #5。",
+    "source_ids": [
+      "SRC-049",
+      "SRC-054"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-oriental-006",
+    "region_id": "region-oriental-sorcery-lab",
+    "name_zh": "传送房旁三层挑战房右上蓝箱：Soy Sauce、Miso",
+    "name_en": "Soy Sauce, Miso",
+    "location": "传送房相连的三层狭长房间右上角，需 Reflector Ray 进入",
+    "coordinates": null,
+    "contents": [
+      "Soy Sauce 酱油",
+      "Miso 味噌"
+    ],
+    "required_ability": [
+      "ability-reflector-ray"
+    ],
+    "required_item": [],
+    "miss_risk": "高",
+    "notes": "GameFAQs #6。",
+    "source_ids": [
+      "SRC-049"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-oriental-007",
+    "region_id": "region-oriental-sorcery-lab",
+    "name_zh": "传送房旁大挑战房东北侧小房绿箱：Hair Apparent VIII",
+    "name_en": "Hair Apparent VIII",
+    "location": "大挑战房东北角落小门后的小区域，需 Reflector Ray 进入",
+    "coordinates": null,
+    "contents": [
+      "Hair Apparent VIII 发型外观 VIII（译名待核）"
+    ],
+    "required_ability": [
+      "ability-reflector-ray"
+    ],
+    "required_item": [],
+    "miss_risk": "高",
+    "notes": "SRC-049 记为 VIII；SRC-054 清单摘要作 Hair Apparent II，编号/版本差异待核。",
+    "source_ids": [
+      "SRC-049",
+      "SRC-054"
+    ],
+    "verified": "conflict",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-oriental-008",
+    "region_id": "region-oriental-sorcery-lab",
+    "name_zh": "存档房东南雕像脸高房右上蓝箱：Miso",
+    "name_en": "Miso",
+    "location": "存档房东南方带巨大雕像脸的高房，右上平台；首次跳踩雕像鼻子可触发 Manju",
+    "coordinates": null,
+    "contents": [
+      "Miso 味噌"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "GameFAQs #9；雕像鼻内 Manju 另见 chest-oriental-012。",
+    "source_ids": [
+      "SRC-049",
+      "SRC-054"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-oriental-009",
+    "region_id": "region-oriental-sorcery-lab",
+    "name_zh": "存档房东侧房间绿箱：Ofuda Talisman",
+    "name_en": "Ofuda Talisman",
+    "location": "存档房正东侧房间，向下、向右并从天花板洞爬入，最右侧",
+    "coordinates": null,
+    "contents": [
+      "Ofuda Talisman 御札护身符（译名待核）"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "GameFAQs #10；SRC-053 路线亦记录该绿箱。",
+    "source_ids": [
+      "SRC-049",
+      "SRC-053",
+      "SRC-054"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-oriental-010",
+    "region_id": "region-oriental-sorcery-lab",
+    "name_zh": "存档房北侧房间中层蓝箱：Soy Sauce",
+    "name_en": "Soy Sauce",
+    "location": "存档房外北侧房间中层",
+    "coordinates": null,
+    "contents": [
+      "Soy Sauce 酱油"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "GameFAQs #11。",
+    "source_ids": [
+      "SRC-049"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-oriental-011",
+    "region_id": "region-oriental-sorcery-lab",
+    "name_zh": "存档房外书架：Y/ID/1783 文本",
+    "name_en": "Bookcase Y/ID/1783",
+    "location": "存档房紧邻外侧书架",
+    "coordinates": null,
+    "contents": [
+      "Y/ID/1783 书架文本"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "低",
+    "notes": "GameFAQs #11 书架条目；与地狱炎窟书架文本编号体系相关，具体内容待核。",
+    "source_ids": [
+      "SRC-049",
+      "SRC-054"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-oriental-012",
+    "region_id": "region-oriental-sorcery-lab",
+    "name_zh": "匹诺曹雕像鼻内拾取：Manju",
+    "name_en": "Manju",
+    "location": "雕像脸房间，首次跳踩/攻击雕像鼻尖，破鼻后取得",
+    "coordinates": null,
+    "contents": [
+      "Manju 日式馒头/包子（译名待核）"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "SRC-054；按场景拾取物登记，不是普通宝箱。",
+    "source_ids": [
+      "SRC-054"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-oriental-013",
+    "region_id": "region-oriental-sorcery-lab",
+    "name_zh": "第一桥梁大房间桥下绿箱：Talisman Scarf",
+    "name_en": "Talisman Scarf",
+    "location": "从入口进入的第一大房间，向右到桥下；需 Dimension Shift 进入桥下空间",
+    "coordinates": null,
+    "contents": [
+      "Talisman Scarf 护身符围巾（译名待核）"
+    ],
+    "required_ability": [
+      "ability-dimension-shift"
+    ],
+    "required_item": [],
+    "miss_risk": "高",
+    "notes": "GameFAQs Dimension Shift 表；属于后期返回收集，不是首访必拿。",
+    "source_ids": [
+      "SRC-049"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-hall-001",
+    "region_id": "region-hall-of-termination",
+    "name_zh": "Fine Equipment/R 精细装备配方",
+    "name_en": "Fine Equipment/R",
+    "location": "返回上一房间右上出口，击败 Titania 与 Axe Outsider 后下到底层，右侧绿箱",
+    "coordinates": null,
+    "contents": [
+      "Fine Equipment/R 精细装备配方"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "低",
+    "notes": "终焉之间 v1.1 路线摘要；精确房间编号、门向和中文正式名需地图/实机复核。",
+    "source_ids": [
+      "SRC-059"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-hall-002",
+    "region_id": "region-hall-of-termination",
+    "name_zh": "Gauge Glasses 计量眼镜",
+    "name_en": "Gauge Glasses",
+    "location": "Fine Equipment/R 房间左侧破墙后的隐藏房绿箱",
+    "coordinates": null,
+    "contents": [
+      "Gauge Glasses 计量眼镜"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "低",
+    "notes": "终焉之间 v1.1 路线摘要；精确房间编号、门向和中文正式名需地图/实机复核。",
+    "source_ids": [
+      "SRC-059"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-hall-003",
+    "region_id": "region-hall-of-termination",
+    "name_zh": "Hair Apparent XI 发型线索",
+    "name_en": "Hair Apparent XI",
+    "location": "拉杆房间左上出口，调查书架后继续左上出口的绿箱",
+    "coordinates": null,
+    "contents": [
+      "Hair Apparent XI 发型线索"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "低",
+    "notes": "终焉之间 v1.1 路线摘要；精确房间编号、门向和中文正式名需地图/实机复核。",
+    "source_ids": [
+      "SRC-059"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-hall-004",
+    "region_id": "region-hall-of-termination",
+    "name_zh": "Gram 大剑",
+    "name_en": "Gram",
+    "location": "Gamigin 与 Bloodbringer 房间战利品",
+    "coordinates": null,
+    "contents": [
+      "Gram 大剑"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "低",
+    "notes": "终焉之间 v1.1 路线摘要；精确房间编号、门向和中文正式名需地图/实机复核。",
+    "source_ids": [
+      "SRC-059"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-hall-005",
+    "region_id": "region-hall-of-termination",
+    "name_zh": "Celeste's Key 道具（名称待核）",
+    "name_en": "Celeste's Key",
+    "location": "Gram 所在房间战利品；GameFAQs 摘要写作 Celeste's Keykey，正式名待核",
+    "coordinates": null,
+    "contents": [
+      "Celeste's Key 道具（名称待核）"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "低",
+    "notes": "终焉之间 v1.1 路线摘要；精确房间编号、门向和中文正式名需地图/实机复核。",
+    "source_ids": [
+      "SRC-059"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-hall-006",
+    "region_id": "region-hall-of-termination",
+    "name_zh": "2000G 红箱",
+    "name_en": "2000G",
+    "location": "Gamigin 与 Bloodbringer 房间红色宝箱",
+    "coordinates": null,
+    "contents": [
+      "2000G 红箱"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "低",
+    "notes": "终焉之间 v1.1 路线摘要；精确房间编号、门向和中文正式名需地图/实机复核。",
+    "source_ids": [
+      "SRC-059"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-hall-007",
+    "region_id": "region-hall-of-termination",
+    "name_zh": "MP Max Up 魔力上限提升",
+    "name_en": "MP Max Up",
+    "location": "Gram 所在房间战利品",
+    "coordinates": null,
+    "contents": [
+      "MP Max Up 魔力上限提升"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "低",
+    "notes": "终焉之间 v1.1 路线摘要；精确房间编号、门向和中文正式名需地图/实机复核。",
+    "source_ids": [
+      "SRC-059"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-hall-008",
+    "region_id": "region-hall-of-termination",
+    "name_zh": "HP Max Up 体力上限提升",
+    "name_en": "HP Max Up",
+    "location": "Gram 所在房间战利品",
+    "coordinates": null,
+    "contents": [
+      "HP Max Up 体力上限提升"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "低",
+    "notes": "终焉之间 v1.1 路线摘要；精确房间编号、门向和中文正式名需地图/实机复核。",
+    "source_ids": [
+      "SRC-059"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-hall-009",
+    "region_id": "region-hall-of-termination",
+    "name_zh": "Capacity Up 子弹容量提升",
+    "name_en": "Capacity Up",
+    "location": "楼梯房间中央楼梯破坏后跳下，左侧拾取",
+    "coordinates": null,
+    "contents": [
+      "Capacity Up 子弹容量提升"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "低",
+    "notes": "终焉之间 v1.1 路线摘要；精确房间编号、门向和中文正式名需地图/实机复核。",
+    "source_ids": [
+      "SRC-059"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-hall-010",
+    "region_id": "region-hall-of-termination",
+    "name_zh": "MP Max Up 魔力上限提升",
+    "name_en": "MP Max Up",
+    "location": "楼梯房间上层平台",
+    "coordinates": null,
+    "contents": [
+      "MP Max Up 魔力上限提升"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "低",
+    "notes": "终焉之间 v1.1 路线摘要；精确房间编号、门向和中文正式名需地图/实机复核。",
+    "source_ids": [
+      "SRC-059"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-hall-011",
+    "region_id": "region-hall-of-termination",
+    "name_zh": "Legendary Equipment/R 传说装备配方",
+    "name_en": "Legendary Equipment/R",
+    "location": "楼梯房顶层左上绿箱；可用 High Jump 或 Invert 到达",
+    "coordinates": null,
+    "contents": [
+      "Legendary Equipment/R 传说装备配方"
+    ],
+    "required_ability": [
+      "ability-invert"
+    ],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "终焉之间 v1.1 路线摘要；精确房间编号、门向和中文正式名需地图/实机复核。",
+    "source_ids": [
+      "SRC-059"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-hall-012",
+    "region_id": "region-hall-of-termination",
+    "name_zh": "Blutgang 武器",
+    "name_en": "Blutgang",
+    "location": "西北出口房间击败 Archdemon 后使用 Invert，在小平台绿箱取得",
+    "coordinates": null,
+    "contents": [
+      "Blutgang 武器"
+    ],
+    "required_ability": [
+      "ability-invert"
+    ],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "终焉之间 v1.1 路线摘要；精确房间编号、门向和中文正式名需地图/实机复核。",
+    "source_ids": [
+      "SRC-060"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-den-001",
+    "region_id": "region-den-of-behemoths",
+    "name_zh": "赌徒戒指 Gambler’s Ring",
+    "name_en": "Gambler's Ring",
+    "location": "漩涡进入后向东两屏，死路蓝箱附近攻击相邻墙壁进入隐藏房",
+    "coordinates": null,
+    "contents": [
+      "Gambler's Ring 赌徒戒指（中文译名待核）"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "高",
+    "notes": "GameFAQs 物品清单与路线摘要记录；与 hidden-den-001 对应。",
+    "source_ids": [
+      "SRC-064"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-den-002",
+    "region_id": "region-den-of-behemoths",
+    "name_zh": "漩涡东侧路线蓝箱（内容待核）",
+    "name_en": "Blue Chest near Vortex East Route",
+    "location": "漩涡进入后向东两屏的死路蓝箱，紧邻 Gambler’s Ring 破墙点",
+    "coordinates": null,
+    "contents": [
+      "蓝箱内容待核"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "GameFAQs 摘要只明确蓝箱位置，未列明奖励；需地图或实机核对。",
+    "source_ids": [
+      "SRC-064"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-den-003",
+    "region_id": "region-den-of-behemoths",
+    "name_zh": "百万富翁钥匙 Millionaire’s Key",
+    "name_en": "Millionaire's Key",
+    "location": "大型倒置房间天花板东侧宝箱",
+    "coordinates": null,
+    "contents": [
+      "Millionaire's Key 百万富翁钥匙（中文译名待核）"
+    ],
+    "required_ability": [
+      "ability-invert"
+    ],
+    "required_item": [],
+    "miss_risk": "中（GameFAQs 摘要路线较易漏，待核）",
+    "notes": "GameFAQs 路线建议用 Invert 或 High Jump 上天花板；具体钥匙用途待核。 SRC-082 摘要另描述为巨兽之巢传送房向左两格房间，跳落地板进入大桥房，立即 Invert 后向东找绿箱，再用 Invert 取回；该房间描述与“大型倒置房间天花板东侧宝箱”存在差异，需地图或实机核对。",
+    "source_ids": [
+      "SRC-064",
+      "SRC-082"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-den-004",
+    "region_id": "region-den-of-behemoths",
+    "name_zh": "MP Max Up",
+    "name_en": "MP Max Up",
+    "location": "大型倒置房间地面东侧死路",
+    "coordinates": null,
+    "contents": [
+      "MP Max Up 魔力上限提升"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "GameFAQs 物品清单与路线摘要记录。",
+    "source_ids": [
+      "SRC-064"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-den-005",
+    "region_id": "region-den-of-behemoths",
+    "name_zh": "HP Max Up",
+    "name_en": "HP Max Up",
+    "location": "大型倒置房间天花板西侧小平台",
+    "coordinates": null,
+    "contents": [
+      "HP Max Up 生命上限提升"
+    ],
+    "required_ability": [
+      "ability-invert"
+    ],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "GameFAQs 路线记录；需在天花板路线绕行。",
+    "source_ids": [
+      "SRC-064"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-den-006",
+    "region_id": "region-den-of-behemoths",
+    "name_zh": "1000G",
+    "name_en": "1000G",
+    "location": "大型房间天花板东侧蓝箱后，落到地面平台下方宝箱",
+    "coordinates": null,
+    "contents": [
+      "金币 1000G"
+    ],
+    "required_ability": [
+      "ability-invert"
+    ],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "GameFAQs 路线记录。",
+    "source_ids": [
+      "SRC-064"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-den-007",
+    "region_id": "region-den-of-behemoths",
+    "name_zh": "Capacity Up",
+    "name_en": "Capacity Up",
+    "location": "Giant Mortes 房间东侧小平台墙面，攻击墙壁显现",
+    "coordinates": null,
+    "contents": [
+      "Capacity Up 子弹容量提升"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "高",
+    "notes": "GameFAQs 明确为攻击墙面 reveals Capacity Up；与 hidden-den-002 对应。",
+    "source_ids": [
+      "SRC-064",
+      "SRC-065"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-den-008",
+    "region_id": "region-den-of-behemoths",
+    "name_zh": "Giant Cannon 壁龛蓝箱（内容待核）",
+    "name_en": "Blue Chest in Giant Cannon Alcove",
+    "location": "楼梯下行途中 Giant Cannon 守卫的小壁龛，从下方进入",
+    "coordinates": null,
+    "contents": [
+      "蓝箱内容待核"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "GameFAQs 摘要仅记录蓝箱位置。",
+    "source_ids": [
+      "SRC-064"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-den-009",
+    "region_id": "region-den-of-behemoths",
+    "name_zh": "楼梯房底层高台蓝箱（内容待核）",
+    "name_en": "Blue Chest on Lower Ledge",
+    "location": "Giant Cannon 房间继续到底层前，跳上高台",
+    "coordinates": null,
+    "contents": [
+      "蓝箱内容待核"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "GameFAQs 摘要仅记录蓝箱位置。",
+    "source_ids": [
+      "SRC-064"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-den-010",
+    "region_id": "region-den-of-behemoths",
+    "name_zh": "Accelerator Shard 加速水晶",
+    "name_en": "Accelerator Shard",
+    "location": "Harrier 赛跑房间终点奖励；获胜后 Harrier 放弃并掉落",
+    "coordinates": null,
+    "contents": [
+      "Accelerator Shard 加速水晶"
+    ],
+    "required_ability": [
+      "ability-aegis-plate",
+      "ability-reflector-ray"
+    ],
+    "required_item": [
+      "赢得 Harrier 赛跑"
+    ],
+    "miss_risk": "低",
+    "notes": "可重复挑战并刷 Grade/Rank；建议先装备 Aegis Plate 与 Reflector Ray。",
+    "source_ids": [
+      "SRC-064",
+      "SRC-065",
+      "SRC-067",
+      "SRC-068"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-den-011",
+    "region_id": "region-den-of-behemoths",
+    "name_zh": "1000G",
+    "name_en": "1000G",
+    "location": "存档房西南出口后沿地面向西的房间宝箱",
+    "coordinates": null,
+    "contents": [
+      "金币 1000G"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "GameFAQs 路线记录；附近有 Abyssal Guardian 与书架。",
+    "source_ids": [
+      "SRC-064"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-den-012",
+    "region_id": "region-den-of-behemoths",
+    "name_zh": "Valkyrie Tiara 女武神头冠（译名待核）",
+    "name_en": "Valkyrie Tiara",
+    "location": "Valefar Boss 房左侧高台，战前可跳上拾取",
+    "coordinates": null,
+    "contents": [
+      "Valkyrie Tiara 女武神头冠/头饰（译名待核）"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "Nintendo Life 记录；Steam 指南另提到 Boss 桌下有高运气 Valkyrie 装备，具体槽位需核对。",
+    "source_ids": [
+      "SRC-066"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-den-013",
+    "region_id": "region-den-of-behemoths",
+    "name_zh": "Valefar 战前红箱：2000G",
+    "name_en": "Red Chest: 2000G",
+    "location": "Valefar Boss 房向左两屏，进入 Boss 房前继续向左的红箱",
+    "coordinates": null,
+    "contents": [
+      "金币 2000G"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "Nintendo Life 记录；若准备用零金币打法，可自行权衡是否拾取。",
+    "source_ids": [
+      "SRC-066"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-den-014",
+    "region_id": "region-den-of-behemoths",
+    "name_zh": "Valefar 战后 HP Max Up",
+    "name_en": "HP Max Up after Valefar",
+    "location": "击败 Valefar 后向左进入大房间，向左走并用 High Jump 到天花板，右侧拾取",
+    "coordinates": null,
+    "contents": [
+      "HP Max Up 生命上限提升"
+    ],
+    "required_ability": [
+      "ability-invert"
+    ],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "GameFAQs Mac 摘要记录；High Jump 或 Invert 均可尝试。",
+    "source_ids": [
+      "SRC-065"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-den-015",
+    "region_id": "region-den-of-behemoths",
+    "name_zh": "Cashmere Equipment/R 羊绒装备配方（译名待核）",
+    "name_en": "Cashmere Equipment/R",
+    "location": "巨兽之巢物品清单末项；具体房间与开启条件待地图复核",
+    "coordinates": null,
+    "contents": [
+      "Cashmere Equipment/R 装备配方线索"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "GameFAQs 物品清单列出；未在摘要中给出精确房间。",
+    "source_ids": [
+      "SRC-064"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-glacial-001",
+    "region_id": "region-glacial-tomb",
+    "name_zh": "冰墓入口下层蓝箱",
+    "name_en": "冰墓入口下层蓝箱",
+    "location": "进入冰墓后向右，在首个房间下层拾取蓝箱；具体内容待核",
+    "coordinates": null,
+    "contents": [
+      "冰墓入口下层蓝箱"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "v1.3 依据 Nintendo Life/GameFAQs 搜索摘要整理；精确房间编号、宝箱颜色和内容需地图/实机复核。",
+    "source_ids": [
+      "SRC-070"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-glacial-002",
+    "region_id": "region-glacial-tomb",
+    "name_zh": "冰墓入口东北蓝箱",
+    "name_en": "冰墓入口东北蓝箱",
+    "location": "入口屏幕东北角第二个蓝箱；具体内容待核",
+    "coordinates": null,
+    "contents": [
+      "冰墓入口东北蓝箱"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "v1.3 依据 Nintendo Life/GameFAQs 搜索摘要整理；精确房间编号、宝箱颜色和内容需地图/实机复核。",
+    "source_ids": [
+      "SRC-070"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-glacial-003",
+    "region_id": "region-glacial-tomb",
+    "name_zh": "竖井下层蓝箱",
+    "name_en": "竖井下层蓝箱",
+    "location": "长蜿蜒竖井中，起始位置下一层的蓝箱；具体内容待核",
+    "coordinates": null,
+    "contents": [
+      "竖井下层蓝箱"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "v1.3 依据 Nintendo Life/GameFAQs 搜索摘要整理；精确房间编号、宝箱颜色和内容需地图/实机复核。",
+    "source_ids": [
+      "SRC-070"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-glacial-004",
+    "region_id": "region-glacial-tomb",
+    "name_zh": "Crystal Armor 水晶铠甲",
+    "name_en": "Crystal Armor 水晶铠甲",
+    "location": "传送房左侧并向下一个房间的绿箱",
+    "coordinates": null,
+    "contents": [
+      "Crystal Armor 水晶铠甲"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "v1.3 依据 Nintendo Life/GameFAQs 搜索摘要整理；精确房间编号、宝箱颜色和内容需地图/实机复核。",
+    "source_ids": [
+      "SRC-070"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-glacial-005",
+    "region_id": "region-glacial-tomb",
+    "name_zh": "MP Max Up",
+    "name_en": "MP Max Up",
+    "location": "Crystal Armor 同房间左侧地面拾取",
+    "coordinates": null,
+    "contents": [
+      "MP Max Up"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "v1.3 依据 Nintendo Life/GameFAQs 搜索摘要整理；精确房间编号、宝箱颜色和内容需地图/实机复核。",
+    "source_ids": [
+      "SRC-070"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-glacial-006",
+    "region_id": "region-glacial-tomb",
+    "name_zh": "Weighted Ring 负重戒指",
+    "name_en": "Weighted Ring 负重戒指",
+    "location": "Crystal Armor 房间左上角破墙隐藏点",
+    "coordinates": null,
+    "contents": [
+      "Weighted Ring 负重戒指"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "v1.3 依据 Nintendo Life/GameFAQs 搜索摘要整理；精确房间编号、宝箱颜色和内容需地图/实机复核。",
+    "source_ids": [
+      "SRC-070"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-glacial-007",
+    "region_id": "region-glacial-tomb",
+    "name_zh": "500G 蓝箱",
+    "name_en": "500G 蓝箱",
+    "location": "传送房向左三格、向下两格的高房间蓝箱；GameFAQs Vita 摘要记录 500G",
+    "coordinates": null,
+    "contents": [
+      "500G 蓝箱"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "v1.3 依据 Nintendo Life/GameFAQs 搜索摘要整理；精确房间编号、宝箱颜色和内容需地图/实机复核。",
+    "source_ids": [
+      "SRC-070"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-glacial-008",
+    "region_id": "region-glacial-tomb",
+    "name_zh": "Warhorse’s Key 战马钥匙",
+    "name_en": "Warhorse’s Key 战马钥匙",
+    "location": "三出口房间左上出口，Gusion Cannon 守卫的绿箱",
+    "coordinates": null,
+    "contents": [
+      "Warhorse’s Key 战马钥匙"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "v1.3 依据 Nintendo Life/GameFAQs 搜索摘要整理；精确房间编号、宝箱颜色和内容需地图/实机复核。",
+    "source_ids": [
+      "SRC-069"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-glacial-009",
+    "region_id": "region-glacial-tomb",
+    "name_zh": "食材/水晶蓝箱",
+    "name_en": "食材/水晶蓝箱",
+    "location": "三出口房间中间左出口；Nintendo Life 记为食材蓝箱，GameFAQs Vita 另记为 Crystal，需核对",
+    "coordinates": null,
+    "contents": [
+      "食材/水晶蓝箱"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "v1.3 依据 Nintendo Life/GameFAQs 搜索摘要整理；精确房间编号、宝箱颜色和内容需地图/实机复核。",
+    "source_ids": [
+      "SRC-069"
+    ],
+    "verified": "conflict",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-glacial-010",
+    "region_id": "region-glacial-tomb",
+    "name_zh": "Fragarach 弗拉加拉赫",
+    "name_en": "Fragarach 弗拉加拉赫",
+    "location": "Gremory 存档房左上方 2x2 房间，用 Reflector Ray 穿过狭缝取得",
+    "coordinates": null,
+    "contents": [
+      "Fragarach 弗拉加拉赫"
+    ],
+    "required_ability": [
+      "ability-reflector-ray"
+    ],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "v1.3 依据 Nintendo Life/GameFAQs 搜索摘要整理；精确房间编号、宝箱颜色和内容需地图/实机复核。",
+    "source_ids": [
+      "SRC-070"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-glacial-011",
+    "region_id": "region-glacial-tomb",
+    "name_zh": "Alexandrite 亚历山大石",
+    "name_en": "Alexandrite 亚历山大石",
+    "location": "Fragarach 同房间右下蓝箱；GameFAQs Vita 摘要记录",
+    "coordinates": null,
+    "contents": [
+      "Alexandrite 亚历山大石"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "v1.3 依据 Nintendo Life/GameFAQs 搜索摘要整理；精确房间编号、宝箱颜色和内容需地图/实机复核。",
+    "source_ids": [
+      "SRC-070"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-glacial-012",
+    "region_id": "region-glacial-tomb",
+    "name_zh": "Crystal 蓝箱",
+    "name_en": "Crystal 蓝箱",
+    "location": "Gremory 存档房外侧右侧房间蓝箱",
+    "coordinates": null,
+    "contents": [
+      "Crystal 蓝箱"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "v1.3 依据 Nintendo Life/GameFAQs 搜索摘要整理；精确房间编号、宝箱颜色和内容需地图/实机复核。",
+    "source_ids": [
+      "SRC-070"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-glacial-013",
+    "region_id": "region-glacial-tomb",
+    "name_zh": "MP Max Up",
+    "name_en": "MP Max Up",
+    "location": "Gremory Boss 房右侧相邻房间底部右墙破墙",
+    "coordinates": null,
+    "contents": [
+      "MP Max Up"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "v1.3 依据 Nintendo Life/GameFAQs 搜索摘要整理；精确房间编号、宝箱颜色和内容需地图/实机复核。",
+    "source_ids": [
+      "SRC-070"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-glacial-014",
+    "region_id": "region-glacial-tomb",
+    "name_zh": "Crystal / Alexandrite / Orichalcum 蓝箱",
+    "name_en": "Crystal / Alexandrite / Orichalcum 蓝箱",
+    "location": "Gremory Boss 房右侧并向下一个房间的蓝箱；具体随机/固定内容待核",
+    "coordinates": null,
+    "contents": [
+      "Crystal / Alexandrite / Orichalcum 蓝箱"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "v1.3 依据 Nintendo Life/GameFAQs 搜索摘要整理；精确房间编号、宝箱颜色和内容需地图/实机复核。",
+    "source_ids": [
+      "SRC-070"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-glacial-015",
+    "region_id": "region-glacial-tomb",
+    "name_zh": "Capacity Up",
+    "name_en": "Capacity Up",
+    "location": "取得 Dimension Shift 后，最终存档房外侧房间上行一层，破右侧墙",
+    "coordinates": null,
+    "contents": [
+      "Capacity Up"
+    ],
+    "required_ability": [
+      "ability-dimension-shift"
+    ],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "v1.3 依据 Nintendo Life/GameFAQs 搜索摘要整理；精确房间编号、宝箱颜色和内容需地图/实机复核。",
+    "source_ids": [
+      "SRC-070"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-glacial-016",
+    "region_id": "region-glacial-tomb",
+    "name_zh": "终局路线蓝箱",
+    "name_en": "终局路线蓝箱",
+    "location": "Gremory 战后返回存档房并向下推进途中的蓝箱；精确房间与内容待核",
+    "coordinates": null,
+    "contents": [
+      "终局路线蓝箱"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "v1.3 依据 Nintendo Life/GameFAQs 搜索摘要整理；精确房间编号、宝箱颜色和内容需地图/实机复核。",
+    "source_ids": [
+      "SRC-070"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-livre-005",
+    "region_id": "region-livre-ex-machina",
+    "name_zh": "OD 战后图书馆绿箱：眼镜/外观线索",
+    "name_en": "OD Glasses Chest (name pending)",
+    "location": "击败 OD 后返回里弗人工意识图书馆，使用 Invert 从 OD 椅子上方天花板洞落下，附近绿箱",
+    "coordinates": null,
+    "contents": [
+      "OD 眼镜/外观线索（具体名称待核）"
+    ],
+    "required_ability": [
+      "ability-invert"
+    ],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "GameFAQs Secret Bosses 摘要记录；是否为装备、外观或剧情道具需实机核对。",
+    "source_ids": [
+      "SRC-082"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "chest-hall-013",
+    "region_id": "region-hall-of-termination",
+    "name_zh": "8-bit Nightmare 道具箱",
+    "name_en": "8-bit Nightmare Chest",
+    "location": "终焉之间 8bit 肖像隐藏房/着魔书架旁；进入 8bit 世界击败最终 Boss 后箱子可再次刷新",
+    "coordinates": null,
+    "contents": [
+      "8-bit Nightmare（32 位 BIT 武器合成材料）"
+    ],
+    "required_ability": [],
+    "required_item": [],
+    "miss_risk": "中",
+    "notes": "游侠称箱子只刷 8bit 噩梦；GameFAQs 玩家攻略称苏西任务或首次通关 8bit 地牢也可获得，来源冲突待核。",
+    "source_ids": [
+      "SRC-078",
+      "SRC-082",
+      "SRC-083"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  }
+]

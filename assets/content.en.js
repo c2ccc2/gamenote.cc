@@ -2,6 +2,7 @@
 (()=>{
  const c=window.GAMENOTE_CONTENT;
  const games={
+  'bloodstained-ritual-of-the-night':['Bloodstained: Ritual of the Night','Explore the castle, collect shards to open new routes and uncover hidden rooms and the true ending.'],
   islets:['Islets','Travel between broken islands, find magnetic cores and reconnect the world.'],
   'ender-lilies':['ENDER LILIES','Explore a kingdom beneath the rain of death and purify blighted spirits.'],
   'an-jing-wei-guang':['Well Dweller','Area, boss, ability, collectible, quest and achievement directories are ready. Detailed guides remain under verification.'],
@@ -13,6 +14,7 @@
  };
  games['hollow-knight-silksong']=['Hollow Knight: Silksong','Follow all three Acts, look up early Wishes and bosses, and find equipment, maps and Shakra.'];
  c.games=c.games.map(g=>games[g.id]?({...g,...(['ender-lilies'].includes(g.id)?{guideUrl:g.guideUrl+'?lang=en'}:{}),titleZh:games[g.id][0],description:games[g.id][1],...(['islets','an-jing-wei-guang','the-first-berserker-khazan','phantom-blade-zero','salt-and-sanctuary','dragon-quest-builders-2','astlibra-revision','hollow-knight-silksong'].includes(g.id)?{guideUrl:'/en/games/'+g.slug+'/'}:{})}):g);
+ c.games=c.games.map(g=>g.id==='bloodstained-ritual-of-the-night'?{...g,guideUrl:'/en/games/'+g.slug+'.html'}:g);
  const notes={
   "adding-astlibra-revision-guide":["Organizing the Long Journey of ASTLIBRA Revision", "A new guide archive with clear entrances for story progress, return visits, collectibles and system references."],
   'why-organize-game-guides-again':['Why Organize Game Guides Again?','Finding an answer and finding the answer needed right now are two different things.'],

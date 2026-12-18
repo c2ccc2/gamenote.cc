@@ -1,0 +1,1472 @@
+[
+  {
+    "id": "boss-vepar",
+    "name_zh": "威沛/海妖（译名待核）",
+    "name_en": "Vepar",
+    "region": "region-galleon-minerva",
+    "order": 1,
+    "type": "开场主线 Boss",
+    "location": "密涅瓦号帆船最右侧 Boss 房",
+    "prerequisites": [
+      "完成开场船舰探索"
+    ],
+    "recommended_level": "开局首战，约 6 级为二手攻略线索，待实机复核",
+    "weaknesses": [
+      "待核验"
+    ],
+    "phases": [
+      {
+        "phase": 1,
+        "mechanics": [
+          "船首酸液弹",
+          "触手抽打",
+          "召唤 Seama"
+        ],
+        "attacks": [
+          "靠近船首张嘴吐出三枚抛物线酸液/墨汁弹",
+          "触手横向抽打",
+          "向空中抛出光球，落地后变成 Seama 小怪"
+        ],
+        "strategy": "在酸液弹间隙近身输出；触手挥击前拉开距离；召唤出的 Seama 优先快速清理，避免被围。"
+      },
+      {
+        "phase": 2,
+        "mechanics": [
+          "移动到船侧",
+          "扇形水流扫射"
+        ],
+        "attacks": [
+          "移动到船侧后发射从左到右或从右到左扫过的水流",
+          "继续使用酸液、触手和召唤小怪"
+        ],
+        "strategy": "水流扫过时跳跃躲避，落地后反击；不要长时间站在船侧低位。"
+      }
+    ],
+    "drops": [
+      "Thrashing Tentacle / 挥舞触手碎片（Nintendo Life 记录；中文正式名待核）"
+    ],
+    "rewards": [
+      "推进至阿文特村",
+      "剧情后解锁碎片使用/Shardbinder 相关流程"
+    ],
+    "related_pages": [
+      "../05-Boss索引/Boss索引.md",
+      "../05-Boss索引/Boss详情模板.md",
+      "../02-主线流程/03-密涅瓦号帆船.md"
+    ],
+    "source_ids": [
+      "SRC-013",
+      "SRC-014",
+      "SRC-015",
+      "SRC-009"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "GameFAQs 摘要记录 HP 600、XP 557；Ludo 将开场小怪 Seama 与 Boss Vepar 分开记录。中文正式名需以游戏内图鉴/Boss 名为准。"
+  },
+  {
+    "id": "boss-zangetsu",
+    "name_zh": "斩月（第一次）",
+    "name_en": "Zangetsu",
+    "region": "region-entrance",
+    "order": 2,
+    "type": "主线 Boss",
+    "location": "城堡入口上层 Boss 房；经幽静花园返回入口后进入",
+    "prerequisites": [
+      "从阿文特村进入城堡入口",
+      "推进入口与幽静花园路线并激活 stained glass 传送房"
+    ],
+    "recommended_level": "约 11-12（日文 Wiki 线索，待实机复核）",
+    "weaknesses": [
+      "待核验；快速近身、绕背输出为多源通用策略"
+    ],
+    "phases": [
+      {
+        "phase": 1,
+        "mechanics": [
+          "快速斩击",
+          "飞刀/投掷",
+          "防御架势"
+        ],
+        "attacks": [
+          "上斩、下斩与突刺前摇明显，橙色轨迹可提示方向",
+          "偶尔投掷匕首",
+          "嘲讽后进入防御姿态，正面攻击会被格挡并反击"
+        ],
+        "strategy": "不要在防御架势正面输出；跳跃绕到背后攻击，保持贴身并反复换位。"
+      },
+      {
+        "phase": 2,
+        "mechanics": [
+          "刀身点燃",
+          "攻击范围与伤害提升"
+        ],
+        "attacks": [
+          "原有斩击附加火焰效果",
+          "攻击速度与位移节奏仍快，范围和伤害提高"
+        ],
+        "strategy": "继续贴身绕背，预留药水与闪避空间；避免在狭长平台被连续斩击逼到边缘。"
+      }
+    ],
+    "drops": [
+      "无传统掉落；击败后推进剧情并开放教堂/花园后续路线"
+    ],
+    "rewards": [
+      "推进至狄恩司赫特大教堂路线",
+      "战后房间可拿 Waystone、HP Max Up、子弹容量提升等"
+    ],
+    "related_pages": [
+      "../05-Boss索引/Boss索引.md",
+      "../03-关键能力/关键能力与解锁路线.md",
+      "../02-主线流程/05-城堡入口.md"
+    ],
+    "source_ids": [
+      "SRC-018",
+      "SRC-020",
+      "SRC-021",
+      "SRC-010"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "早期斩月与东方实验室二战、斩月刀获取需分开记录；Nintendo Life 与日文 Wiki 均确认两阶段和绕背策略。"
+  },
+  {
+    "id": "boss-craftwork",
+    "name_zh": "工艺作品/工艺品（水晶巨手）",
+    "name_en": "Craftwork",
+    "region": "region-dian-cecht-cathedral",
+    "order": 3,
+    "type": "主线 Boss/能力 Boss",
+    "location": "狄恩司赫特大教堂中部存档房右上 Boss 房",
+    "prerequisites": [
+      "击败城堡入口第一次斩月",
+      "进入大教堂并推进到中部存档房"
+    ],
+    "recommended_level": "约 15（GameFAQs 数值线索）",
+    "weaknesses": [
+      "打击/钝击与暗属性抗性线索：GameFAQs 摘要记录 -50 Strike、-25 Dark；需游戏内复核"
+    ],
+    "phases": [
+      {
+        "phase": 1,
+        "mechanics": [
+          "投掷房间物体",
+          "弹指",
+          "前冲",
+          "跳跃抓取"
+        ],
+        "attacks": [
+          "抓起房间右侧物体投掷，最多使用两次",
+          "抬手蓄力后弹指，将玩家击退到房间另一侧",
+          "手指下压后向前冲刺，可跳越或上中央平台躲避",
+          "握拳起跳抓取，命中后会连续扫动造成多次伤害"
+        ],
+        "strategy": "观察手势提前跳跃绕后；利用房间中央高台躲避冲刺和抓取；近身快速输出，可配合 Welcome Company 画像碎片。"
+      },
+      {
+        "phase": 2,
+        "mechanics": [
+          "低血量连招"
+        ],
+        "attacks": [
+          "前冲与跳跃抓取可能连续衔接",
+          "投掷物次数有限，投完后该机制减少"
+        ],
+        "strategy": "不要被逼到墙角；保留闪避和回复药，优先处理冲刺与抓取。"
+      }
+    ],
+    "drops": [
+      "Craftwork 碎片（100%，GameFAQs 线索）",
+      "无伤击败可获得 Craftwork Medal 线索（待核验）"
+    ],
+    "rewards": [
+      "工艺作品碎片；可抓取/移动大型物体，用于花园铁处女、马车石柱和后续机关",
+      "战后房间可拿 HP Max Up、Unicorn Ring、Crusader's Armor 与 Silver Knight Familiar 线索"
+    ],
+    "related_pages": [
+      "../05-Boss索引/Boss索引.md",
+      "../03-关键能力/关键能力与解锁路线.md",
+      "../06-碎片图鉴/碎片图鉴总览.md",
+      "../02-主线流程/07-狄恩斯赫特大教堂.md"
+    ],
+    "source_ids": [
+      "SRC-019",
+      "SRC-020",
+      "SRC-021",
+      "SRC-010"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "日文 Wiki 提示尽量在 Boss 投完石像前将其击败，残留石像可作为战后右上房间的踏板；该技巧需实机验证。"
+  },
+  {
+    "id": "boss-andrealphus",
+    "name_zh": "安德雷斐斯",
+    "name_en": "Andrealphus",
+    "region": "region-livre-ex-machina",
+    "order": 4,
+    "type": "主线 Boss/能力 Boss",
+    "location": "里弗人工意识左上区域 Boss 房（流程线索）",
+    "prerequisites": [
+      "推进至里弗人工意识"
+    ],
+    "recommended_level": "约 17（GameFAQs 数值线索，待实机复核）",
+    "weaknesses": [
+      "打击/Strike 与电属性（IGN 摘要）；具体抗性需游戏内复核"
+    ],
+    "phases": [
+      {
+        "phase": 1,
+        "mechanics": [
+          "快速踢击",
+          "冲刺踢",
+          "风车/回旋踢",
+          "平台走位"
+        ],
+        "attacks": [
+          "快速前冲后直踢，命中会把米丽亚姆击退撞墙",
+          "助跑后弹簧踢/回旋踢",
+          "玩家跳跃后可能被空中或落地后的扫腿追击"
+        ],
+        "strategy": "不要长时间站在高处平台；地面保持移动，后跳/滑步躲开踢击后反击，可用 Welcome Company 持续输出。"
+      },
+      {
+        "phase": 2,
+        "mechanics": [
+          "半血后追踪弹幕",
+          "蓝色俯冲"
+        ],
+        "attacks": [
+          "跳到空中发射多枚绿色/蓝色追踪弹",
+          "在空中蓄力后带蓝色能量斜向俯冲"
+        ],
+        "strategy": "追踪弹靠横向移动和滑步规避；俯冲时向侧前方/身后闪避，落地硬直时输出。"
+      }
+    ],
+    "drops": [
+      "Double Jump 二段跳碎片（100%，GameFAQs/IGN/Nintendo Life 多源）"
+    ],
+    "rewards": [
+      "二段跳能力",
+      "解锁 Wing Clipper 成就线索（GameFAQs 摘要）",
+      "战后右上绿箱 Feather Crown 羽毛皇冠"
+    ],
+    "related_pages": [
+      "../05-Boss索引/Boss索引.md",
+      "../03-关键能力/关键能力与解锁路线.md"
+    ],
+    "source_ids": [
+      "SRC-023",
+      "SRC-025",
+      "SRC-026",
+      "SRC-004",
+      "SRC-010",
+      "SRC-013"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "GameFAQs 摘要记录 Lv.17、HP 1500、EXP 1674、Shard 100%；Boss 房在里弗人工意识左下区域，战后不要漏右上羽毛皇冠。"
+  },
+  {
+    "id": "boss-valac",
+    "name_zh": "华列克/瓦拉克（译名待核）",
+    "name_en": "Valac",
+    "region": "region-towers-of-twin-dragons",
+    "order": 5,
+    "type": "主线 Boss/剧情 Boss",
+    "location": "双龙之塔上层/齿轮尖刺房间后路线（待核验）",
+    "prerequisites": [
+      "取得二段跳并推进双龙塔路线"
+    ],
+    "recommended_level": "约 18–20（流程线索，待实机复核）",
+    "weaknesses": [
+      "穿刺/Thrust、冰、光（IGN 摘要）；打击/火/暗抗性，免疫毒/诅咒/石化（IGN 摘要，需复核）"
+    ],
+    "phases": [
+      {
+        "phase": 1,
+        "mechanics": [
+          "双头撕咬",
+          "舌头抽打",
+          "双头喷火",
+          "沿塔移动"
+        ],
+        "attacks": [
+          "一个龙头后仰后扑咬，随后另一头交替攻击",
+          "舌头横扫地面，需要跳跃躲避",
+          "两头轮流/同时喷火，火焰之间存在安全缝隙",
+          "Valac 会沿外侧塔道缓慢移动并压缩空间"
+        ],
+        "strategy": "始终留在两头之间的安全区，用 True Arrow、Welcome Company 或长武器在移动间隙输出；不要贪刀。"
+      },
+      {
+        "phase": 2,
+        "mechanics": [
+          "红眼双头撞击",
+          "低血量怒吼/压迫"
+        ],
+        "attacks": [
+          "双眼发红后两头合拢撞击，伤害极高",
+          "低血量时移动和攻击节奏更紧"
+        ],
+        "strategy": "红眼蓄力时在中央蹲下躲避撞击；喷火阶段用滑步/跳跃寻找缝隙，击败后沿斜坡下到金箱拿银溴化物。"
+      }
+    ],
+    "drops": [
+      "Inferno Breath 碎片线索（Gamer Walkthroughs 摘要；需与游戏内掉落表核对）",
+      "Silver Bromide 银溴化物位于战后金箱，而非 Boss 直接掉落"
+    ],
+    "rewards": [
+      "银溴化物，用于 Dominique 拍照",
+      "推进 OD 通行证与邪恶之桥路线",
+      "无伤可获得 Snake Charmer 成就线索（Steam 指南摘要）"
+    ],
+    "related_pages": [
+      "../05-Boss索引/Boss索引.md",
+      "../03-关键能力/关键能力与解锁路线.md"
+    ],
+    "source_ids": [
+      "SRC-024",
+      "SRC-025",
+      "SRC-026",
+      "SRC-028",
+      "SRC-004",
+      "SRC-010",
+      "SRC-013"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "IGN 推荐 Rhava Bural/Shovel、Riding Habit、Feather Crown、Critical Ring、Welcome Company、True Arrow、Silver Knight；战后金箱在塔底。"
+  },
+  {
+    "id": "boss-glutton-train",
+    "name_zh": "暴食火车/暴食列车",
+    "name_en": "Glutton Train",
+    "region": "region-bridge-of-evil",
+    "order": 6,
+    "type": "主线 Boss",
+    "location": "邪恶之桥列车末端 Boss 房；登车后有约 5 分钟限时",
+    "prerequisites": [
+      "取得 Passplate 列车通行证",
+      "从幽静花园右侧进入邪恶之桥",
+      "通过列车车厢路线到达 Boss 门"
+    ],
+    "recommended_level": "约 20（GameFAQs 数值线索，待实机复核）",
+    "weaknesses": [
+      "打击 -20、冰 -25（GameFAQs 摘要）；具体属性需复核"
+    ],
+    "phases": [
+      {
+        "phase": 1,
+        "mechanics": [
+          "子弹弹幕",
+          "地面火焰",
+          "机械爪扫击",
+          "斩月协同"
+        ],
+        "attacks": [
+          "发射弹幕，可躲在斩月身后或左侧废铁堆后",
+          "嘴部喷出沿地面蔓延的火焰，跳跃躲避；斩月冰属性攻击可能抵消",
+          "伸出爪子贴地横扫，跳跃躲避"
+        ],
+        "strategy": "保持 Welcome Company 输出，弹幕时躲到斩月身后；火焰和爪击前摇明显，不要站在地面直线上。"
+      },
+      {
+        "phase": 2,
+        "mechanics": [
+          "低血量处决演出"
+        ],
+        "attacks": [
+          "HP 较低时斩月用锁链缠住 Boss，要求玩家补刀"
+        ],
+        "strategy": "抓住锁链固定窗口近身输出；若输出不足也可依靠斩月持续造成伤害。"
+      }
+    ],
+    "drops": [
+      "Hammer Knuckle 锤子指关节/锤拳定向碎片（100%，GameFAQs/Nintendo Life）"
+    ],
+    "rewards": [
+      "推进至地下巫术实验室",
+      "无伤击败可获得 Glutton Train Medal 线索",
+      "解锁 Loco Motive 成就线索（GameFAQs 摘要）"
+    ],
+    "related_pages": [
+      "../05-Boss索引/Boss索引.md",
+      "../02-主线流程/10-邪恶之桥.md",
+      "../03-关键能力/关键能力与解锁路线.md"
+    ],
+    "source_ids": [
+      "SRC-025",
+      "SRC-026",
+      "SRC-027",
+      "SRC-028",
+      "SRC-004",
+      "SRC-013"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "GameFAQs 记录 Lv.20、HP 2200、EXP 1978；列车限时只影响到达 Boss 前的车厢，战后可重新进入补收集。"
+  },
+  {
+    "id": "boss-bathin",
+    "name_zh": "巴钦/巴辛（译名待核）",
+    "name_en": "Bathin",
+    "region": "region-underground-sorcery-lab",
+    "order": 7,
+    "type": "主线 Boss/能力 Boss",
+    "location": "地下巫术实验室左下/深层长横版 Boss 房",
+    "prerequisites": [
+      "击败暴食火车并进入地下巫术实验室",
+      "推进到 Dominique 对话后的存档房"
+    ],
+    "recommended_level": "约 22（GameFAQs 数值线索，待实机复核）",
+    "weaknesses": [
+      "冰 -25、暗 -25（GameFAQs 抗性表口径）",
+      "雷 +50、光 +25、诅咒 +50；石化免疫；斩/打/刺/火/毒约 0（需游戏内复核）"
+    ],
+    "phases": [
+      {
+        "phase": 1,
+        "mechanics": [
+          "高速冲刺拳",
+          "绿色网格路径冲刺",
+          "近身掌拳",
+          "尾光束",
+          "投掷定时炸弹",
+          "蜷缩尖刺"
+        ],
+        "attacks": [
+          "Falcon Punch：后拉蓄力后几乎横穿房间的冲刺拳，可跳上空中镜子躲避",
+          "Quick Attack：绿色光线标记路径后高速沿路径冲刺，找地面空隙蹲下或躲到角落",
+          "Palm Punch：贴身快速拳，仅在距离过近时使用",
+          "Tail Beam：尾巴发射持续扫动的光束，可躲到悬挂镜子后",
+          "Strip Mines：投掷一排定时炸弹，可跳到 Boss 身后或站在炸弹间隙/镜子上",
+          "Hedgehog：蜷缩后全身弹出尖刺，侧滑或跳开"
+        ],
+        "strategy": "保持 Welcome Company 与高攻速武器输出；先记绿色路径和冲刺前摇，落地硬直时反击；炸弹阶段绕后，光束阶段利用镜子遮挡。"
+      }
+    ],
+    "drops": [
+      "Reflector Ray 反射器射线碎片（100%，GameFAQs/Nintendo Life）",
+      "抗性/掉落表线索：Curse 抗性 50、Stone 抗性 100（表格口径，待核）"
+    ],
+    "rewards": [
+      "反射器射线：可沿光线移动、在墙面/镜面反射并穿过狭缝",
+      "解锁大教堂后期无血路线、实验室墙洞收集和多个早期区域返回点"
+    ],
+    "related_pages": [
+      "../05-Boss索引/Boss索引.md",
+      "../03-关键能力/关键能力与解锁路线.md",
+      "../02-主线流程/11-地下巫术实验室.md"
+    ],
+    "source_ids": [
+      "SRC-027",
+      "SRC-029",
+      "SRC-030"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "GameFAQs 记录 Lv.22、HP 2400、EXP 2181；IGN 推荐 Rhava Bural、Stinger、Invisible Blade、Assassin’s Vest、Feather Crown、Critical Ring、Welcome Company、True Arrow、Silver Knight。"
+  },
+  {
+    "id": "boss-bloodless",
+    "name_zh": "无血",
+    "name_en": "Bloodless",
+    "region": "region-dian-cecht-cathedral",
+    "order": 8,
+    "type": "主线 Boss/能力 Boss",
+    "location": "狄恩司赫特大教堂右上区域；需先取得 Reflector Ray 并经镜面/高处路线进入，房间内掀开窗帘触发",
+    "prerequisites": [
+      "击败 Bathin 取得 Reflector Ray",
+      "返回狄恩司赫特大教堂并通过反射镜/高处路线"
+    ],
+    "recommended_level": "约 30（GameFAQs 普通难度数值线索，待实机复核）",
+    "weaknesses": [
+      "斩击 -10、穿刺 -25、光 -25（GameFAQs 抗性表口径）",
+      "打击 +25、暗 +25；诅咒/石化免疫（需游戏内复核）"
+    ],
+    "phases": [
+      {
+        "phase": 1,
+        "mechanics": [
+          "雨伞斩击",
+          " Scarlet Thrust 血波",
+          "Scarlet Cyclone 血涡",
+          "Scarlet Kite 追踪伞",
+          "近身伞击"
+        ],
+        "attacks": [
+          "雨伞蓄力后横扫，可后撤并绕背",
+          "抛出波浪形血球/血柱，跳跃越过或蹲在波峰下",
+          "雨伞指向前方后释放覆盖房间的旋转血潮，贴近时跳至身后",
+          "雨伞抛到空中，闭合后像追踪导弹一样飞向玩家，可跳跃躲避"
+        ],
+        "strategy": "保持近身但不要贪刀；攻击后立刻跳背，利用技能后摇输出；追踪伞可击落或绕行。"
+      },
+      {
+        "phase": 2,
+        "mechanics": [
+          "低血量 Blood Steal 吸血",
+          "Scarlet Rain 血雨",
+          "Blood Tornado 血柱",
+          "血裙缩短作为血量提示"
+        ],
+        "attacks": [
+          "约低血量时吸收房间内血液并回复大量 HP，期间基本静止，是全力输出窗口",
+          "召唤从天花板落下的血雨，可躲在漂浮雨伞下",
+          "召唤移动血柱压缩安全区，可贴墙或在柱间移动"
+        ],
+        "strategy": "Blood Steal 期间用最强输出压制；血柱阶段不要被逼到边缘；击败后向右开绿箱拿 Red Umbrella。"
+      }
+    ],
+    "drops": [
+      "Blood Steal / Blood Steel 鲜血钢铁碎片（100%，IGN/Nintendo Life/GameFAQs）",
+      "无伤击败可获得 Bloodless Medal 线索（GameFAQs 合集摘要，待核）"
+    ],
+    "rewards": [
+      "Blood Steal 可吸取入口血池，开启禁忌地下水道入口",
+      "战后右侧绿箱获得 Red Umbrella 红伞武器",
+      "推进水道与隐藏沙漠路线"
+    ],
+    "related_pages": [
+      "../05-Boss索引/Boss索引.md",
+      "../03-关键能力/关键能力与解锁路线.md",
+      "../02-主线流程/07-狄恩斯赫特大教堂.md",
+      "../02-主线流程/12-禁忌地下水道.md"
+    ],
+    "source_ids": [
+      "SRC-033",
+      "SRC-034",
+      "SRC-035",
+      "SRC-036"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "位置冲突已按多源收敛：IGN/Nintendo Life/GameFAQs 均指向大教堂右上；游侠第 20 页目录章节名写作“禁忌地下水道：boss战-无血”，但正文说明击败后回入口血池，水道是后续路线。"
+  },
+  {
+    "id": "boss-deeseama",
+    "name_zh": "迪塞玛/德塞玛（译名待核）",
+    "name_en": "Deeseama",
+    "region": "region-forbidden-underground-waterway",
+    "order": 9,
+    "type": "精英怪/碎片来源（非传统 Boss）",
+    "location": "禁忌地下水道水洞右侧水域，水面附近游动；可进出房间刷新",
+    "prerequisites": [
+      "使用 Blood Steal 抽干城堡入口血池并进入水道",
+      "到达 Deeseama 水洞"
+    ],
+    "recommended_level": "约 24–28（流程线索，待实机复核）",
+    "weaknesses": [
+      "待核验；远程/范围碎片可在水面附近消耗"
+    ],
+    "phases": [
+      {
+        "phase": 1,
+        "mechanics": [
+          "水中游动",
+          "可反复刷新"
+        ],
+        "attacks": [
+          "在水中移动，具体攻击方式与伤害待游戏内图鉴核对"
+        ],
+        "strategy": "在水边或平台用远程碎片击杀；若未掉落 Aqua Stream，可切换房间刷新后重复挑战。"
+      }
+    ],
+    "drops": [
+      "Aqua Stream 水流碎片（GameFAQs 合集摘要记录约 10% 掉落率；IGN 仅记录需反复刷取，正式概率待核）"
+    ],
+    "rewards": [
+      "Aqua Stream：在水中向反方向推进，可水下移动并通过尖刺水道；使用时不能开宝箱"
+    ],
+    "related_pages": [
+      "../03-关键能力/关键能力与解锁路线.md",
+      "../02-主线流程/12-禁忌地下水道.md",
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-031",
+      "SRC-032",
+      "SRC-037"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "早期数据曾将 Deeseama 标为区域 Boss；多源路线显示它是水洞中的精英/怪物碎片来源，不应与传统 Boss 战混为一谈。"
+  },
+  {
+    "id": "boss-alfred",
+    "name_zh": "阿尔弗雷德",
+    "name_en": "Alfred",
+    "region": "region-hidden-desert",
+    "order": 10,
+    "type": "主线 Boss",
+    "location": "隐藏沙漠顶层电梯右侧圆形环形 Boss 房",
+    "prerequisites": [
+      "取得 Aqua Stream 并穿过禁忌地下水道尖刺水路",
+      "到达隐藏沙漠并激活传送/存档路线",
+      "建议准备抗毒、抗诅咒和回复道具"
+    ],
+    "recommended_level": "约 Lv.35（GameFAQs 数值线索；Nintendo Life 未给固定等级，待实机复核）",
+    "weaknesses": [
+      "无明显元素弱点；物理斩/打/刺与毒抗性为 0",
+      "火/冰/雷约 25%、光约 50%、暗约 25%；诅咒与石化免疫（攻略摘要，待游戏内图鉴复核）"
+    ],
+    "phases": [
+      "阶段一：毒瓶/火瓶/冰瓶制造地面危险区域；冰柱坠落；紫色诅咒追踪弹；瞬移拉开距离；减速时之球。",
+      "阶段二（约 50% HP 以下）：时之领域/减速球增多；新增石化瓶或 Stone Snag；冰雨/Holy Hail 等范围攻击线索。"
+    ],
+    "drops": [
+      "Boss 本体未列碎片掉落；战后电梯下一层蓝色魔法阵消失，进入房间取得 Deep Sinker"
+    ],
+    "rewards": [
+      "Deep Sinker 深潜能力",
+      "推进隐藏沙漠与禁忌地下水道深水路线",
+      "击败 Alfred 相关成就/奖杯线索（正式名称待核）"
+    ],
+    "related_pages": [
+      "../02-主线流程/13-隐藏沙漠.md",
+      "../02-主线流程/12-禁忌地下水道.md",
+      "../03-关键能力/关键能力与解锁路线.md"
+    ],
+    "source_ids": [
+      "SRC-031",
+      "SRC-036",
+      "SRC-038",
+      "SRC-039",
+      "SRC-040",
+      "SRC-041",
+      "SRC-046",
+      "SRC-047"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "环形场地会持续走位，优先跳跃贴身或用远程碎片；诅咒命中会减半 HP/MP 上限，可用 Holy Water 或等待解除。"
+  },
+  {
+    "id": "boss-doppelganger",
+    "name_zh": "分身（Doppelganger，中文正式名待核）",
+    "name_en": "Doppelganger",
+    "region": "region-secret-sorcery-lab",
+    "order": 11,
+    "type": "主线 Boss",
+    "location": "秘密巫术实验室存档房左侧 Boss 房",
+    "prerequisites": [
+      "取得 Deep Sinker",
+      "使用 Reflector Ray 穿过禁忌地下水道深水狭缝进入秘密巫术实验室"
+    ],
+    "recommended_level": "约 Lv.38（GameFAQs 数值线索，待实机复核）",
+    "weaknesses": [
+      "无明显弱点；诅咒抗性约 80%、石化高抗/免疫",
+      "毒可作为持续伤害手段；攻略建议毒武器或毒碎片"
+    ],
+    "phases": [
+      "阶段一：跳踢 Drop Kick、斩击 Slice、突刺 Thrust、迅雷/冲刺斩 Jinrai/Streak、头盔粉碎 Helm Splitter、绯红风暴 Crimson Storm、火焰吐息 Flame Breathe、新月斩 Crescent Moon。",
+      "阶段二（约 50% HP 以下）：召唤地狱龙 Hellgate Dragon；Crimson Storm 追加地面能量波。"
+    ],
+    "drops": [
+      "Shadow Tracer 暗影追踪/影子追踪碎片（100% 线索）",
+      "无伤击败可获得 Doppelganger Medal 线索"
+    ],
+    "rewards": [
+      "Shadow Tracer 操控类碎片",
+      "解锁 Transcendence 成就/奖杯线索",
+      "战后路线可拿 Spiked Breastplate 与 Cutpurse’s Ring"
+    ],
+    "related_pages": [
+      "../02-主线流程/14-秘密巫术实验室.md",
+      "../02-主线流程/12-禁忌地下水道.md",
+      "../03-关键能力/关键能力与解锁路线.md"
+    ],
+    "source_ids": [
+      "SRC-036",
+      "SRC-042",
+      "SRC-043",
+      "SRC-044",
+      "SRC-045"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "分身使用太刀技巧与部分碎片招式，核心策略是保持绕后、避免被逼到墙角；火焰吐息和召唤龙时优先拉开或绕后。"
+  },
+  {
+    "id": "boss-orobas",
+    "name_zh": "欧若博司（Orobas）",
+    "name_en": "Orobas",
+    "region": "region-hellfire-cavern",
+    "order": 12,
+    "type": "主线 Boss/能力 Boss",
+    "location": "地狱炎窟传送房右侧 Boss 房；从秘密巫术实验室进入后经熔岩房间、存档房、书架与传送房到达",
+    "prerequisites": [
+      "推进至地狱炎窟",
+      "建议携带 Reflector Ray、回复药、打击/火/雷/光属性输出与持续碎片"
+    ],
+    "recommended_level": "待核验；公开摘要未给出可靠等级/HP",
+    "weaknesses": [
+      "GameFAQs 摘要记录 Strike 打击属性约 -50 抗性，可优先使用打击武器",
+      "Fire/Lightning/Light 元素伤害可利用；另有攻略称火属性略有弱点，需实机复核"
+    ],
+    "phases": [
+      "阶段一：Invert 倒置——起跳后旋转并落到天花板，房间上下方向反转；Flame Bombs 紫色火球/火焰弹；Leap 大跳扑击；Disco Inferno 背部四条紫色火焰流并边走边喷。",
+      "阶段二（约 50% HP 以下线索）：Light Show 从口中发射窄幅紫色光束；地面时下蹲躲避，天花板时贴近并在光束扫来前跳跃。"
+    ],
+    "drops": [
+      "Invert 反转碎片（GameFAQs 碎片表标注 100%）",
+      "Rodeo Star 成就/奖杯线索（名称与平台差异待核）"
+    ],
+    "rewards": [
+      "Invert 重力反转能力",
+      "战后可继续探索地狱炎窟倒置宝箱，并返回禁忌地下水道、双龙塔、城堡入口和东方实验室路线"
+    ],
+    "related_pages": [
+      "../02-主线流程/15-地狱炎窟.md",
+      "../03-关键能力/关键能力与解锁路线.md",
+      "../05-Boss索引/Boss索引.md"
+    ],
+    "source_ids": [
+      "SRC-043",
+      "SRC-048",
+      "SRC-049",
+      "SRC-050",
+      "SRC-051",
+      "SRC-052"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "Orobas 会主动倒置房间，但 Invert 能力要在击败后才由玩家获得；打法核心是躲火焰流与跳扑，利用打击属性和绕背/上方输出。"
+  },
+  {
+    "id": "boss-gebel",
+    "name_zh": "吉贝尔",
+    "name_en": "Gebel",
+    "region": "region-hall-of-termination",
+    "order": 14,
+    "type": "主线 Boss/结局分支 Boss",
+    "location": "终焉之间 Boss 房；经终焉之间存档房/传送房路线到达",
+    "prerequisites": [
+      "真结局路线：取得斩月刀 Zangetsuto",
+      "建议携带 Invert、治疗碎片、回复药与远程/高攻速输出碎片",
+      "早期路线可由 Reflector Ray 与里弗人工意识上层进入，但无斩月刀时击杀会触发早期坏结局"
+    ],
+    "recommended_level": "Lv25（GameFAQs 摘要）；真结局路线通常等级更高，可按装备和碎片调整",
+    "level": 25,
+    "hp": 2800,
+    "xp": 2486,
+    "resistances": {
+      "Slash": 0,
+      "Strike": 20,
+      "Thrust": 0,
+      "Fire": 0,
+      "Ice": 0,
+      "Lightning": 50,
+      "Light": 0,
+      "Dark": -25,
+      "Poison": 0,
+      "Curse": 100,
+      "Petrify": 100
+    },
+    "weaknesses": [
+      "暗属性 -25（GameFAQs 抗性表）",
+      "毒状态可作为持续伤害手段；具体效果以游戏内为准"
+    ],
+    "phases": [
+      {
+        "phase": 1,
+        "mechanics": [
+          "近战冲刺与抓取",
+          "火/冰/雷法术",
+          "召唤地狱犬",
+          "场地法术球"
+        ],
+        "attacks": [
+          "Grabbing Leap：下蹲并带紫色雷电后跃扑抓，命中后连续雷击并把玩家扔向另一侧。",
+          "Dash & Slash：按距离进行短/长距离冲刺斩击。",
+          "Fire Balls：朝面向方向连发约十枚小火球。",
+          "Riga Dohin：在施法时玩家所在方向生成焚烧火焰球领域。",
+          "Teps Salrenda：在自身周围生成持续数秒的垂直雷击领域，不要跳进去。",
+          "Va Ischa：依次发射四枚高度递增的冰锥。",
+          "Summon Hellhound：全屏魔法阵后在房间中央召唤大型地狱犬，站到房间两侧躲避。",
+          "Riga Ischa：强化版火/冰组合，先出现两个火焰球领域，随后冰锥被吸入并形成更大的暗色火球，可高跳躲第一颗后下落躲第二颗。"
+        ],
+        "strategy": "多数法术前摇明显，可在施法时跳到吉贝尔背后输出；Teps Salrenda 雷击领域是远程碎片输出窗口；抓取扑跃前摇为下蹲紫电，应横向闪避；召唤地狱犬时远离中央。"
+      },
+      {
+        "phase": 2,
+        "mechanics": [
+          "红月事件",
+          "结局分支判定"
+        ],
+        "attacks": [
+          "战斗后期背景月亮变红；此时目标不是继续击杀吉贝尔，而是装备斩月刀斩击红月。",
+          "若直接将吉贝尔 HP 打空，会进入坏结局/Game Over 分支；取得斩月刀后仍击杀吉贝尔则进入 Usurper 坏结局线索。"
+        ],
+        "strategy": "削弱至红月出现后停止贪刀，装备 Zangetsuto 跳跃斩月；若普通跳跃距离不足，GameFAQs 摘要提示可装备 Invert 倒置接近红月。斩月成功后触发 Gremory 现身、Alfred 带走 Liber Logaeth 与后续剧情。"
+      }
+    ],
+    "strategy": [
+      "战前确认斩月刀已装备，并备份存档；若想拿 Gebel Medal，需要在真结局路线中无伤击败/完成战斗，具体判定待核。",
+      "优先躲避抓取、地狱犬和大型火球，法术施法硬直期间绕背或用远程碎片输出。",
+      "红月出现后不要把吉贝尔打死；斩月成功后回到幽静花园继续第二红月路线。",
+      "若误杀吉贝尔，可读取战前存档；坏结局后可从标题/存档继续，具体解锁与继承以游戏内为准。"
+    ],
+    "drops": [
+      "无传统碎片掉落；战斗奖励为剧情推进与红月事件"
+    ],
+    "rewards": [
+      "斩月成功：揭露 Gremory，推进幽静花园红月传送门与巨兽之巢路线",
+      "直接击杀：早期坏结局 The End / Just A Flicker；取得斩月刀后击杀对应 Usurper 结局/成就线索",
+      "无伤完成线索：Gebel Medal（名称与获取条件待核）"
+    ],
+    "related_pages": [
+      "../02-主线流程/17-终焉之间.md",
+      "../05-Boss索引/Boss索引.md",
+      "../03-关键能力/关键能力与解锁路线.md",
+      "../13-FAQ卡点/FAQ与卡点排查.md"
+    ],
+    "source_ids": [
+      "SRC-055",
+      "SRC-058",
+      "SRC-059",
+      "SRC-060",
+      "SRC-061",
+      "SRC-062",
+      "SRC-063"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "Lv/HP/EXP 与抗性来自 GameFAQs 摘要；红月阈值存在“约10% HP”和“约500 HP”两种二手说法，Invert 是否为必需操作也需实机复核。"
+  },
+  {
+    "id": "boss-valefar",
+    "name_zh": "华利弗/瓦列弗（译名待核）",
+    "name_en": "Valefar",
+    "region": "region-den-of-behemoths",
+    "order": 15,
+    "type": "后期主线 Boss",
+    "location": "巨兽之巢 Boss 房；存档房向左两个屏幕的大型房间",
+    "prerequisites": [
+      "从幽静花园红月漩涡进入巨兽之巢",
+      "建议装备 Aegis Plate，并准备 Invert；Reflector Ray、回复药和远程/高攻速输出可选"
+    ],
+    "recommended_level": "Lv40（GameFAQs 摘要）",
+    "weaknesses": [
+      "Light -25（弱光）",
+      "Poison 0（毒抗性/无效线索）"
+    ],
+    "phases": [
+      {
+        "name": "Phase 1",
+        "hp_threshold": "未明确；GameFAQs 摘要称 HP 3000",
+        "attacks": [
+          "Casino Chips / Full Stack：蹲下抓取筹码并在房间两侧堆叠，随后向中央砸合；可站在筹码上躲避",
+          "Clasped Smash：双手合十后砸向玩家当前位置；一阶段最多连续砸击，需横向移动",
+          "Floor Sweep / Grab：双手从底部两角合拢并抓取挤压；跳过移动的手避免被抓",
+          "Coin Flick / Nickel Flick：双手弹出发射弹跳金币；可跳跃、攻击金币或用护盾碎片防御"
+        ],
+        "strategy": "装备 Aegis Plate 后开局 Invert 到天花板，站在黄色尖刺上输出头部；重点躲避砸击和金币。"
+      },
+      {
+        "name": "Phase 2 / Plunder",
+        "hp_threshold": "二手摘要存在“HP 归零后吸金”和“约 30% HP 触发”两种表述，需实机复核",
+        "attacks": [
+          "Plunder：吸收玩家金币回复 HP；攻略摘要称击败后金币会返还",
+          "Clasped Smash：连续三次砸击",
+          "Floor Sweep：速度更快，抓取后挤压三次",
+          "Coin Flick：每只手发射三组金币"
+        ],
+        "strategy": "身上金币越少回复越少；余额为 0 时可跳过吸金阶段。Balance Update #1 后，GameFAQs 摘要称回复上限降至 9999。"
+      }
+    ],
+    "drops": [
+      "Gold Bullet 金色子弹碎片（GameFAQs 标注 100%）"
+    ],
+    "rewards": [
+      "All Bets Are Off 成就/奖杯线索",
+      "Valefar Medal 无伤奖章线索",
+      "推进巨兽之巢战后路线与冰墓"
+    ],
+    "related_pages": [
+      "../02-主线流程/18-巨兽之巢.md",
+      "../05-Boss索引/Boss索引.md",
+      "../13-FAQ卡点/FAQ与卡点排查.md"
+    ],
+    "source_ids": [
+      "SRC-064",
+      "SRC-065",
+      "SRC-066"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "数值、抗性、阶段触发点和金币返还规则来自 GameFAQs/Nintendo Life 摘要；中文正式名、版本补丁差异和无伤奖章条件需实机或成就页复核。",
+    "resistances": {
+      "Slash": 25,
+      "Strike": 20,
+      "Thrust": 25,
+      "Fire": 25,
+      "Ice": 25,
+      "Lightning": 25,
+      "Light": -25,
+      "Dark": 0,
+      "Poison": 0,
+      "Curse": 50,
+      "Stone": "Immune"
+    }
+  },
+  {
+    "id": "boss-gremory",
+    "name_zh": "格莫瑞",
+    "name_en": "Gremory",
+    "region": "region-glacial-tomb",
+    "order": 16,
+    "type": "后期主线 Boss/能力 Boss",
+    "location": "冰墓/永久冰棺",
+    "prerequisites": [
+      "推进至冰墓"
+    ],
+    "recommended_level": "Lv44（GameFAQs 摘要；日文 Wiki 推荐 Lv42-53，待实机复核）",
+    "weaknesses": [
+      "Light -25（GameFAQs 抗性表）",
+      "Zangetsuto 斩月刀可稳定暴击；Classic II 攻略摘要另称毒有效，与本体抗性表 Poison 0 存在版本/来源冲突"
+    ],
+    "phases": [
+      {
+        "phase": 1,
+        "name": "新月/初始阶段",
+        "mechanics": [
+          "Dimension Reach / Million Hand 地面手",
+          "Shadow Ofuda / Curse Bolt 追踪符咒",
+          "黄色月牙弹可被攻击或 Welcome Company 破坏"
+        ],
+        "attacks": [
+          "从地面/传送门伸出多只手，玩家移动后可 Invert 到天花板躲避",
+          "发射约 5 枚轻微追踪符咒，命中可能附加诅咒并降低最大 HP",
+          "黄色镰刀/月牙弹随机出现并缓慢追踪，可攻击消除"
+        ],
+        "strategy": "保持近距离用 Welcome Company 持续削血，同时用斩月刀输出；地面手出现时横向跑开或 Invert，符咒靠跳跃/走位规避。"
+      },
+      {
+        "phase": 2,
+        "name": "三日月阶段",
+        "mechanics": [
+          "Sickle Blades 黄色镰刀",
+          "Red Sickle Blades 红色镰刀"
+        ],
+        "attacks": [
+          "黄色镰刀继续出现，可被破坏",
+          "红色镰刀更大、更快且无法被攻击破坏"
+        ],
+        "strategy": "不要试图砍红色镰刀，利用空隙穿过；保留 Invert 与回复药。"
+      },
+      {
+        "phase": 3,
+        "name": "半月阶段",
+        "mechanics": [
+          "Giant Scissors 巨型剪刀"
+        ],
+        "attacks": [
+          "打开次元裂缝取出大剪刀，移动到房间一侧后朝玩家当前位置突刺"
+        ],
+        "strategy": "她移动到一侧时先不要长时间停在原地，看到突刺前摇用二段跳/高跳或横向移动躲开。"
+      },
+      {
+        "phase": 4,
+        "name": "满月阶段",
+        "mechanics": [
+          "Laser Blast 旋转激光",
+          "此前招式继续使用"
+        ],
+        "attacks": [
+          "从头顶圆环生成横贯房间的大型激光并顺时针/逆时针旋转",
+          "可使用 Invert 在天花板移动，倒置后可蹲滑从 Gremory 头顶附近穿过"
+        ],
+        "strategy": "沿激光同方向移动，用 Invert 上天花板持续规避；Silver Knight 使魔有概率格挡/打断激光，Standstill 碎片可辅助但非必需。"
+      }
+    ],
+    "drops": [
+      "Dimension Shift 次元转移碎片（GameFAQs 标注 100%）"
+    ],
+    "rewards": [
+      "次元转移短距传送能力",
+      "Gremory Medal 无伤奖章线索",
+      "Moonscraper 成就/奖杯线索（Classic II 攻略摘要，需核对本体成就名）"
+    ],
+    "related_pages": [
+      "../02-主线流程/19-冰墓与终局.md",
+      "../05-Boss索引/Boss索引.md",
+      "../03-关键能力/关键能力与解锁路线.md",
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-069",
+      "SRC-070",
+      "SRC-071",
+      "SRC-074"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "数值来自 GameFAQs 搜索摘要；月相阶段、HP 阈值、毒属性有效性和无伤奖章需游戏内图鉴/成就页复核。",
+    "level": 44,
+    "hp": 6666,
+    "xp": 4444,
+    "resistances": {
+      "Slash": 40,
+      "Strike": 40,
+      "Thrust": 40,
+      "Fire": 25,
+      "Ice": 25,
+      "Lightning": 25,
+      "Light": -25,
+      "Dark": 50,
+      "Poison": 0,
+      "Curse": "Immune",
+      "Stone": "Immune"
+    }
+  },
+  {
+    "id": "boss-dominique",
+    "name_zh": "多米尼克",
+    "name_en": "Dominique",
+    "region": "region-glacial-tomb",
+    "order": 17,
+    "type": "终局连续 Boss",
+    "location": "冰墓",
+    "prerequisites": [
+      "推进冰墓终局连续战"
+    ],
+    "recommended_level": "Lv42（GameFAQs 摘要；实际等级随玩家进度变化）",
+    "weaknesses": [
+      "Dark -25（GameFAQs 抗性表）",
+      "快速近战武器与绕背输出"
+    ],
+    "phases": [
+      {
+        "phase": 1,
+        "name": "冰墓终局连战一阶段",
+        "mechanics": [
+          "长发鞭击",
+          "地面火焰圈",
+          "冰柱坠落",
+          "紫色肘击冲刺",
+          "双面激光",
+          "召唤龙踩踏"
+        ],
+        "attacks": [
+          "用长发/鞭状攻击横扫，可跳跃或蹲下躲避",
+          "抬手后地面出现紫色圆圈，随后喷发火焰",
+          "手向下压时从天花板落下大型冰柱，需横向错开",
+          "紫色发光肘部前冲，命中造成高伤并击飞",
+          "黄色封印后出现双面激光，应跑到角落蹲下直到结束",
+          "召唤龙进行踩踏/火焰攻击，可绕到另一侧或跳跃躲避"
+        ],
+        "strategy": "使用快速武器保持移动，不贪刀；优先记住火焰圈、冰柱和肘击前摇。Dominique 战后立即进入 Bael，没有存档或商店窗口，务必保留 HP/MP 与食物。"
+      },
+      {
+        "phase": 2,
+        "name": "低血量阶段（约 50% HP 以下，二手攻略线索）",
+        "mechanics": [
+          "强化冰柱",
+          "召唤龙",
+          "光弹/激光",
+          "肘击与跳跃踢击"
+        ],
+        "attacks": [
+          "冰柱数量和连续方向可能增加，墙角容易被逼位",
+          "召唤龙进行大范围拍击与爆炎",
+          "光弹/双面激光与其他招式衔接更快"
+        ],
+        "strategy": "用 Dimension Shift、Reflector Ray 或二段跳拉开空间；不要在激光和龙攻击同时交掉全部回复药。"
+      }
+    ],
+    "drops": [
+      "无传统碎片掉落；击败后直接进入 Bael 战"
+    ],
+    "rewards": [
+      "推进最终 Boss Bael",
+      "真结局剧情前置"
+    ],
+    "related_pages": [
+      "../02-主线流程/19-冰墓与终局.md",
+      "../05-Boss索引/Boss索引.md",
+      "../13-FAQ卡点/FAQ与卡点排查.md"
+    ],
+    "source_ids": [
+      "SRC-069",
+      "SRC-070",
+      "SRC-071",
+      "SRC-072",
+      "SRC-073"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "GameFAQs 数值与抗性来自搜索摘要；Classic II 合集页面出现另一组低等级数值，疑似 DLC/模式差异，不并入本体定稿。",
+    "level": 42,
+    "hp": 4989,
+    "xp": 4212,
+    "resistances": {
+      "Slash": 25,
+      "Strike": 25,
+      "Thrust": 25,
+      "Fire": 50,
+      "Ice": 50,
+      "Lightning": 50,
+      "Light": 75,
+      "Dark": -25,
+      "Poison": 0,
+      "Curse": 80,
+      "Stone": "Immune"
+    }
+  },
+  {
+    "id": "boss-bael",
+    "name_zh": "巴尔",
+    "name_en": "Bael",
+    "region": "region-glacial-tomb",
+    "order": 18,
+    "type": "最终 Boss",
+    "location": "冰墓",
+    "prerequisites": [
+      "击败格莫瑞/多米尼克并推进终局"
+    ],
+    "recommended_level": "终局连战；建议满级装备、足量回复药与食物，具体等级以玩家进度为准",
+    "weaknesses": [
+      "无统一固定弱点；多源建议中距离近战武器、空中范围攻击与持续输出"
+    ],
+    "phases": [
+      {
+        "phase": 1,
+        "name": "三头旋转/ Dominique 合体阶段",
+        "mechanics": [
+          "红色人头：火雨/火球",
+          "绿色蜥蜴/蛙头：绿色电波/气泡",
+          "猫头：激光/紫色能量环",
+          "Dominique 会在不同头之间转移"
+        ],
+        "attacks": [
+          "红色人头在上方吐落火焰岩石/火雨，可在生成平台下方或侧边躲避",
+          "绿色头发射两点汇合后才造成伤害的绿色电波，或横向舌头/气泡",
+          "猫头发射穿透平台的激光/能量弹，速度不快但需保持移动",
+          "Dominique 出现在某一头时会强化该头攻击，并可能触发特写施法"
+        ],
+        "strategy": "使用中距离武器或空中范围武器，沿三头旋转方向移动；看到 Dominique 所在头时优先输出该头，但关于“是否必须只打所在头”存在来源冲突。"
+      },
+      {
+        "phase": 2,
+        "name": "熔岩/激光与停止旋转阶段",
+        "mechanics": [
+          "熔岩上涨",
+          "紫色/粉色移动平台",
+          "猫头大口激光",
+          "紫色封印/气泡/尖舌"
+        ],
+        "attacks": [
+          "地面或 Bael 身体区域灌满熔岩，需跳上移动魔法平台",
+          "Dominique 特写后猫头蓄力发射大型光束，可用二段跳或高位平台躲避",
+          "停止旋转后猫头发射紫色封印，蜥蜴头喷气泡，恶魔头伸出尖舌"
+        ],
+        "strategy": "利用紫色/粉色平台和 Invert 规避熔岩与低位光束；保持空中机动，不要站在底部贪刀。"
+      }
+    ],
+    "drops": [
+      "无传统碎片掉落；击败后进入真结局演出"
+    ],
+    "rewards": [
+      "真结局 Dethroned 收尾",
+      "恶魔城消失剧情",
+      "通关存档与通关后自由探索/New Game+ 入口"
+    ],
+    "related_pages": [
+      "../02-主线流程/19-冰墓与终局.md",
+      "../05-Boss索引/Boss索引.md",
+      "../13-FAQ卡点/FAQ与卡点排查.md"
+    ],
+    "source_ids": [
+      "SRC-069",
+      "SRC-071",
+      "SRC-072",
+      "SRC-073",
+      "SRC-074"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "Bael 固定 HP 存在冲突：Gamer Walkthroughs 称三头各约 8000 HP，游侠提示 HP 会变化、固定血量参考价值有限；GameWith 称三头共享 HP 条，游侠/评论区则称需攻击 Dominique 所在头、其他头会复活。正式页面保留冲突，不合并为官方机制。"
+  },
+  {
+    "id": "boss-od",
+    "name_zh": "O.D.",
+    "name_en": "O.D.",
+    "region": "region-glacial-tomb",
+    "order": 99,
+    "type": "隐藏 Boss",
+    "location": "冰墓传送房左侧小房间；平时在里弗人工意识图书馆",
+    "prerequisites": [
+      "击败 Bael 并保存带星星标识的通关存档",
+      "地图探索率达到 99% 以上（主流攻略口径；个别玩家报告 98%/99.8% 可触发，存在版本或统计差异）",
+      "回里弗人工意识图书馆找 O.D. 借走《征服之卷》/Tome of Conquest",
+      "携带《征服之卷》传送至冰墓，进入传送房左侧房间触发战斗"
+    ],
+    "recommended_level": "GameFAQs 搜索摘要记录 Lv66、HP10000、EXP10000；难度/版本差异待核",
+    "weaknesses": [
+      "待核验；GameFAQs 摘要列示 Strike/Fire/Ice/Thunder 25、Dark 50、Poison/Stone 100，字段含义需核对"
+    ],
+    "phases": [
+      {
+        "phase": "P1",
+        "mechanics": [
+          "Standstill：展开斗篷后房间呈复古/负片滤镜，玩家无法移动，四角生成冰碎片并在法术结束后移动",
+          "Flame Towers：沿地面生成密集火柱",
+          "Ice Spikes / Fireball Wall：冰刺、火球墙等快速攻击"
+        ],
+        "counter": [
+          " directional shield/定向护盾可格挡大量攻击；保持移动，不要长时间站在角落",
+          "快速近战或远程武器输出，优先在技能间隙近身",
+          "准备足量回复药、食物和护盾/防御碎片"
+        ]
+      },
+      {
+        "phase": "P2（HP 低于约 50%）",
+        "mechanics": [
+          "化为烟雾后以 Gieremund 形态重现，移动和抓取节奏更快"
+        ],
+        "counter": [
+          "保持空中机动，用二段跳/高跳、Invert 和远程武器拉开距离；看到烟雾位移时不要贪刀"
+        ]
+      }
+    ],
+    "drops": [
+      "Standstill/静止水晶碎片（GameFAQs 摘要称 100% 掉落，待实机复核）",
+      "#127 号恶魔档案"
+    ],
+    "rewards": [
+      "时间静止/静止水晶能力",
+      "返回图书馆后可同时借阅多本书；SuperSoluce 称 21 本，中文攻略多写“所有书籍”，数量待核"
+    ],
+    "related_pages": [
+      "../05-Boss索引/Boss索引.md",
+      "../10-成就奖杯/成就奖杯总览.md",
+      "../13-FAQ卡点/FAQ与卡点排查.md"
+    ],
+    "source_ids": [
+      "SRC-006",
+      "SRC-004",
+      "SRC-013",
+      "SRC-075",
+      "SRC-076",
+      "SRC-077",
+      "SRC-082",
+      "SRC-083"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "触发条件的 99% 门槛存在玩家报告差异；OD 战机制主要来自 GameFAQs 搜索摘要和法语/中文攻略，正式上线前应补实机或可抓取英文攻略。"
+  },
+  {
+    "id": "boss-zangetsu-2",
+    "name_zh": "斩月（第二次）",
+    "name_en": "Zangetsu",
+    "region": "region-oriental-sorcery-lab",
+    "order": 13,
+    "type": "主线 Boss/关键武器 Boss",
+    "location": "东方实验室存档房左侧 Boss 房；经城堡入口铁处女/尖刺走廊与 Invert 路线进入",
+    "prerequisites": [
+      "取得 Invert",
+      "取得 Aegis Plate 并通过城堡入口尖刺走廊",
+      "建议携带 Craftwork、回复药、治疗碎片、毒属性武器与防御装备"
+    ],
+    "recommended_level": "Lv45（GameFAQs 摘要）；攻略称约 Lv34 可尝试，但不推荐低等级硬打",
+    "level": 45,
+    "hp": 5963,
+    "xp": 4516,
+    "resistances": {
+      "Slash": 25,
+      "Strike": 25,
+      "Thrust": 25,
+      "Light": 25,
+      "Dark": -25,
+      "Curse": 80,
+      "Petrify": 100,
+      "Fire": 0
+    },
+    "weaknesses": [
+      "毒状态可维持并持续削血；GameFAQs 推荐毒武器与天花板保守打法",
+      "暗属性抗性 -25 为游侠摘要线索，需游戏内复核"
+    ],
+    "phases": [
+      "阶段一（普通/火油前）：保留初见的斩击、冲刺、火柱、钩索等招式；钩索可把玩家拉下，建议持续横向移动或在天花板绕背。",
+      "阶段二（约 75% HP 以下）：剑附火，火焰手里剑更危险；Split 招式的额外火焰通常够不到天花板，但正上方仍需躲避。",
+      "阶段三（约 50% HP 以下）：剑附雷；Split 产生更大范围雷击柱，穿过攻击后不要停留，注意游离闪电。",
+      "阶段四（约 25% HP 以下）：剑附冰；Split 沿地面扩散冰纹，手里剑命中后在空中爆裂并释放冰弹；可考虑 Direct Shield 等防御手段。"
+    ],
+    "strategy": [
+      "开战立即 Invert 到天花板，从上方跳跃攻击并尽量给斩月上毒。",
+      "毒会随时间消失，只需在安全窗口补毒；闪避优先，不要贪刀。",
+      "火柱、钩索、雷击和冰爆都有明显前摇，优先保持移动并绕到天花板背后。",
+      "可带治疗碎片、Safety Ring 等防御装备和足量回复药；击败后走近斩月对话取得斩月刀。"
+    ],
+    "drops": [
+      "斩月刀 Zangetsuto（击败后走近对话取得）",
+      "His Blade 成就/奖杯线索（中文正式名待核）"
+    ],
+    "rewards": [
+      "斩月刀，用于终焉之间斩击红月、揭露 Gremory，并在幽静花园开启红月传送门",
+      "推进真结局路线"
+    ],
+    "related_pages": [
+      "../02-主线流程/16-东方实验室.md",
+      "../03-关键能力/关键能力与解锁路线.md",
+      "../05-Boss索引/Boss索引.md",
+      "../07-武器装备/武器装备总览.md",
+      "../13-FAQ卡点/FAQ与卡点排查.md"
+    ],
+    "source_ids": [
+      "SRC-049",
+      "SRC-053",
+      "SRC-054",
+      "SRC-055",
+      "SRC-057",
+      "SRC-058"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "数值来自 GameFAQs/游侠搜索摘要，需以游戏内图鉴或完整攻略复核；四阶段火/雷/冰顺序与 Nintendo Life 摘要一致。"
+  },
+  {
+    "id": "boss-master-carpenter",
+    "name_zh": "木匠大师（Master Carpenter，译名待核）",
+    "name_en": "Master Carpenter",
+    "region": "region-oriental-sorcery-lab",
+    "order": 14.5,
+    "type": "隐藏 Boss/后期可选",
+    "location": "东方实验室传送房正上方房间左侧门；需要 Carpenter's Key",
+    "prerequisites": [
+      "取得 Carpenter's Key（狄恩斯赫特大教堂线索，具体位置待核）",
+      "进入东方实验室",
+      "建议后期等级、装备与回复药"
+    ],
+    "recommended_level": "待核验",
+    "weaknesses": [],
+    "phases": [],
+    "drops": [
+      "待核验"
+    ],
+    "rewards": [
+      "待核验"
+    ],
+    "related_pages": [
+      "../02-主线流程/16-东方实验室.md",
+      "../03-关键能力/关键能力与解锁路线.md",
+      "../05-Boss索引/Boss索引.md"
+    ],
+    "source_ids": [
+      "SRC-049",
+      "SRC-054",
+      "SRC-082"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "GameFAQs 物品表称该门位于传送房上方房间左侧，需要 Carpenter's Key；招式、HP、掉落和钥匙来源待补，不要与早期 Craftwork 水晶巨手 Boss 混淆。 GameFAQs Secret Bosses 摘要补充：钥匙可在狄恩斯赫特大教堂 Bloodless 战前存档房用 Invert 到天花板，西北绿箱取得；Boss 位于东方实验室传送房上方高房左上门。"
+  },
+  {
+    "id": "boss-8bit-nightmare",
+    "name_zh": "8bit 噩梦/8位霸主（译名待核）",
+    "name_en": "8-bit Nightmare / Eight Bit Overlord",
+    "region": "region-hall-of-termination",
+    "order": 98,
+    "type": "隐藏 Boss/彩蛋 Boss",
+    "location": "终焉之间 8bit 肖像隐藏房；调查暗光环/着魔书架进入 8bit 世界后挑战",
+    "prerequisites": [
+      "通关后自由探索（建议）",
+      "找到终焉之间 8bit Nightmare 肖像隐藏房"
+    ],
+    "recommended_level": "后期",
+    "weaknesses": [
+      "待核验"
+    ],
+    "phases": [],
+    "drops": [
+      "8-bit Nightmare 道具（32 位 BIT 武器合成材料）；是否同时掉落碎片待核"
+    ],
+    "rewards": [
+      "解锁/刷新 32 位 BIT 武器合成材料"
+    ],
+    "related_pages": [
+      "../02-主线流程/20-通关后与OD.md",
+      "../05-Boss索引/Boss索引.md",
+      "../04-地图与收集/地图宝箱总览.md"
+    ],
+    "source_ids": [
+      "SRC-078",
+      "SRC-082",
+      "SRC-083"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "游侠称击败 8bit 世界最终 Boss 后，隐藏房箱子可再次刷新 8bit 噩梦；GameFAQs 玩家攻略称该道具也可能来自苏西任务或首次通关 8bit 地牢，来源冲突待核。"
+  },
+  {
+    "id": "boss-revenant",
+    "name_zh": "亡灵/复仇之魂（Revenant，译名待核）",
+    "name_en": "Revenant",
+    "region": "region-garden-of-silence",
+    "order": 97,
+    "type": "隐藏 Boss",
+    "location": "幽静花园马车夫区域桥左侧洞口/左墙 Boss 门；需战马钥匙",
+    "prerequisites": [
+      "在冰墓取得 Warhorse’s Key/战马钥匙"
+    ],
+    "recommended_level": "后期",
+    "weaknesses": [
+      "待核验"
+    ],
+    "phases": [],
+    "drops": [
+      "Ruinous Rood（名称与掉落排版待核）"
+    ],
+    "rewards": [
+      "隐藏 Boss 战利品/恶魔档案线索"
+    ],
+    "related_pages": [
+      "../02-主线流程/20-通关后与OD.md",
+      "../05-Boss索引/Boss索引.md",
+      "../04-地图与收集/地图宝箱总览.md"
+    ],
+    "source_ids": [
+      "SRC-082"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "GameFAQs Secret Bosses 摘要记录钥匙来自冰墓 Gusion Cannon 守卫绿箱，Boss 门在幽静花园首次马车夫区域桥左侧；具体中文正式名和掉落需核对。"
+  },
+  {
+    "id": "boss-millionaires-bane",
+    "name_zh": "百万富翁之祸（Millionaire’s Bane，译名待核）",
+    "name_en": "Millionaire’s Bane",
+    "region": "region-hall-of-termination",
+    "order": 96,
+    "type": "隐藏 Boss",
+    "location": "终焉之间传送房右侧出口，下到底层后走右侧 Boss 门",
+    "prerequisites": [
+      "在巨兽之巢取得 Millionaire’s Key/百万富翁钥匙（译名待核）"
+    ],
+    "recommended_level": "后期",
+    "weaknesses": [
+      "待核验"
+    ],
+    "phases": [],
+    "drops": [
+      "Jackpot（名称与奖励待核）"
+    ],
+    "rewards": [
+      "隐藏 Boss 战利品/恶魔档案线索"
+    ],
+    "related_pages": [
+      "../02-主线流程/20-通关后与OD.md",
+      "../05-Boss索引/Boss索引.md",
+      "../04-地图与收集/地图宝箱总览.md"
+    ],
+    "source_ids": [
+      "SRC-082"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "GameFAQs Secret Bosses 摘要称钥匙在巨兽之巢大桥房用 Invert 取得；Boss 房位于终焉之间传送房右侧底层。"
+  }
+]

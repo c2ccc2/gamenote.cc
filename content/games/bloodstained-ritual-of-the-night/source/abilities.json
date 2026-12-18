@@ -1,0 +1,746 @@
+[
+  {
+    "id": "ability-cerulean-splash",
+    "name_zh": "蔚蓝飞溅/青色飞溅（译名待核）",
+    "name_en": "Cerulean Splash",
+    "type": "shard_ability",
+    "category": "早期碎片",
+    "effect": "释放水系飞溅攻击，可用于攻击下方或狭窄空间敌人；具体操作与消耗待核验。",
+    "obtain_method": "密涅瓦号首战 Seama 后获得",
+    "location": "密涅瓦号帆船",
+    "prerequisites": [],
+    "unlocks": [
+      "早期战斗手段",
+      "Shardbinder 成就/奖杯线索"
+    ],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md",
+      "../02-主线流程/01-主线流程总览.md"
+    ],
+    "source_ids": [
+      "SRC-009",
+      "SRC-013"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "Ludo 记录 Seama 掉落并解锁 Shardbinder；GameFAQs 摘要提到 Vepar 掉落 Thrashing Tentacle，二者不要混淆。"
+  },
+  {
+    "id": "ability-village-key",
+    "name_zh": "村庄钥匙",
+    "name_en": "Village Key",
+    "type": "key_item",
+    "category": "剧情钥匙",
+    "effect": "开启阿文特村上方右侧门，进入通往城堡方向的区域。",
+    "obtain_method": "阿文特村与 Dominique 对话/商店流程后获得",
+    "location": "阿文特村 Dominique 商店",
+    "prerequisites": [
+      "抵达阿文特村",
+      "与 Dominique、Johannes 等 NPC 完成初期对话"
+    ],
+    "unlocks": [
+      "阿文特村右上房门",
+      "城堡入口方向路线"
+    ],
+    "related_pages": [
+      "../03-关键能力/关键能力与解锁路线.md",
+      "../02-主线流程/01-主线流程总览.md"
+    ],
+    "source_ids": [
+      "SRC-004",
+      "SRC-009",
+      "SRC-013"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "IGN 搜索摘要明确 Dominique 给 Village Key；具体对话顺序和门位置需游戏内复核。"
+  },
+  {
+    "id": "ability-waystone",
+    "name_zh": "回城石/传送石（译名待核）",
+    "name_en": "Waystone",
+    "type": "consumable_key_item",
+    "category": "移动道具",
+    "effect": "从城堡中返回阿文特村/据点；具体消耗与使用方式待核验。",
+    "obtain_method": "阿文特村初期左侧高台宝箱（IGN 搜索摘要线索）",
+    "location": "阿文特村",
+    "prerequisites": [
+      "抵达阿文特村"
+    ],
+    "unlocks": [
+      "快速返回村庄"
+    ],
+    "related_pages": [
+      "../03-关键能力/关键能力与解锁路线.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-013"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-16",
+    "notes": "IGN 页面被 robots 禁止抓取，当前仅采用搜索摘要；需用游戏内物品说明复核。"
+  },
+  {
+    "id": "ability-craftwork",
+    "name_zh": "工艺作品/工艺品",
+    "name_en": "Craftwork",
+    "type": "shard_ability",
+    "category": "能力碎片/机关互动",
+    "effect": "搬运或推动大型物体，例如移开幽静花园马车前方的石像，并可处理部分挡路机关。",
+    "obtain_method": "击败狄恩司赫特大教堂 Boss Craftwork 后获得",
+    "location": "狄恩司赫特大教堂",
+    "prerequisites": [
+      "进入狄恩司赫特大教堂"
+    ],
+    "unlocks": [
+      "幽静花园马车路线",
+      "部分石像/铁处女等机关路线"
+    ],
+    "related_pages": [
+      "../03-关键能力/关键能力与解锁路线.md",
+      "../06-碎片图鉴/碎片图鉴总览.md",
+      "../04-地图与收集/地图宝箱总览.md"
+    ],
+    "source_ids": [
+      "SRC-004",
+      "SRC-010",
+      "SRC-013"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "日文 Wiki 明确马车石像用途；东方实验室入口的 Iron Maiden 也可能由 Craftwork 移开，需复核。"
+  },
+  {
+    "id": "ability-double-jump",
+    "name_zh": "二段跳",
+    "name_en": "Double Jump",
+    "type": "movement_ability",
+    "category": "移动能力",
+    "effect": "空中再次跳跃，解锁高层平台、双龙塔返回路线和大量早期高处收集",
+    "obtain_method": "击败 Andrealphus 后获得",
+    "location": "里弗人工意识",
+    "prerequisites": [],
+    "unlocks": [
+      "高处平台",
+      "双龙塔上层",
+      "大量宝箱与隐藏房间",
+      "后续能力门路线"
+    ],
+    "related_pages": [
+      "../02-主线流程/09-里弗人工意识.md",
+      "../02-主线流程/08-双龙塔.md",
+      "../03-关键能力/关键能力与解锁路线.md"
+    ],
+    "source_ids": [
+      "SRC-023",
+      "SRC-025",
+      "SRC-026"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "日文 Wiki 与多个流程摘要一致；正式碎片名和操作方式待游戏内核对。",
+    "obtain_region": "region-livre-ex-machina"
+  },
+  {
+    "id": "ability-silver-bromide",
+    "name_zh": "银溴化物",
+    "name_en": "Silver Bromide",
+    "type": "key_item",
+    "category": "剧情道具",
+    "effect": "交给 Dominique 冲洗/拍照，换取 Identification",
+    "obtain_method": "击败 Valac 后沿战后斜坡下到金箱取得",
+    "location": "双龙之塔",
+    "prerequisites": [
+      "ability-double-jump"
+    ],
+    "unlocks": [
+      "村庄相机拍照",
+      "OD 制作列车通行证"
+    ],
+    "related_pages": [
+      "../02-主线流程/08-双龙塔.md",
+      "../02-主线流程/04-阿文特村.md",
+      "../02-主线流程/09-里弗人工意识.md"
+    ],
+    "source_ids": [
+      "SRC-024",
+      "SRC-025",
+      "SRC-026",
+      "SRC-028"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "IGN 摘要说明相机需要 Silver Bromide；GamingDose 摘要说明 Valac 掉落与 Dominique 拍照流程。",
+    "obtain_region": "region-towers-of-twin-dragons"
+  },
+  {
+    "id": "ability-identification-photo",
+    "name_zh": "鉴定照片/照片",
+    "name_en": "Identification Photo / Photo",
+    "type": "key_item",
+    "category": "剧情道具",
+    "effect": "作为 OD 制作 Passplate 的凭证",
+    "obtain_method": "把 Silver Bromide 交给 Dominique，在商店最左侧相机处拍照后获得",
+    "location": "阿文特村 Dominique 商店",
+    "prerequisites": [
+      "ability-silver-bromide"
+    ],
+    "unlocks": [
+      "列车通行证 Passplate"
+    ],
+    "related_pages": [
+      "../02-主线流程/04-阿文特村.md",
+      "../02-主线流程/09-里弗人工意识.md",
+      "../02-主线流程/10-邪恶之桥.md"
+    ],
+    "source_ids": [
+      "SRC-024",
+      "SRC-025",
+      "SRC-026"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "当前主要来自 GamingDose 与 IGN 搜索摘要；照片是否有正式物品名需游戏内核对。",
+    "obtain_region": "region-arvantville"
+  },
+  {
+    "id": "ability-passplate",
+    "name_zh": "列车通行证",
+    "name_en": "Passplate",
+    "type": "key_item",
+    "category": "通行道具",
+    "effect": "打开邪恶之桥列车屏障/车站通道",
+    "obtain_method": "在 Dominique 处取得 Identification 照片后，到里弗人工意识 OD 房间交付照片，由 OD 制作 Passplate",
+    "location": "里弗人工意识/图书馆 OD 处",
+    "prerequisites": [
+      "ability-silver-bromide",
+      "ability-identification-photo"
+    ],
+    "unlocks": [
+      "邪恶之桥",
+      "列车区域",
+      "暴食火车 Boss 路线"
+    ],
+    "related_pages": [
+      "../02-主线流程/09-里弗人工意识.md",
+      "../02-主线流程/10-邪恶之桥.md",
+      "../02-主线流程/08-双龙塔.md"
+    ],
+    "source_ids": [
+      "SRC-024",
+      "SRC-025",
+      "SRC-026"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "英文可能写作 Pass Plate；需以游戏内物品名为准。",
+    "obtain_region": "region-livre-ex-machina"
+  },
+  {
+    "id": "ability-reflector-ray",
+    "name_zh": "反射器射线",
+    "name_en": "Reflector Ray",
+    "type": "directional_shard",
+    "category": "移动/机关能力",
+    "effect": "发射沿直线传播的反射光线，可在墙面、镜面间反射，穿过狭缝，并可借反射高度到达高处；也可用于实验室墙洞和大教堂后期路线。",
+    "obtain_method": "击败地下巫术实验室 Boss Bathin 后 100% 获得",
+    "location": "地下巫术实验室 Bathin Boss 房",
+    "prerequisites": [
+      "击败暴食火车进入地下巫术实验室"
+    ],
+    "unlocks": [
+      "大教堂右上无血路线",
+      "地下实验室 Silver Power Ring 墙洞",
+      "里弗人工意识/教堂镜面与高处路线",
+      "后期狭缝和反射机关"
+    ],
+    "related_pages": [
+      "../02-主线流程/11-地下巫术实验室.md",
+      "../02-主线流程/07-狄恩斯赫特大教堂.md",
+      "../02-主线流程/12-禁忌地下水道.md",
+      "../03-关键能力/关键能力与解锁路线.md"
+    ],
+    "source_ids": [
+      "SRC-027",
+      "SRC-029",
+      "SRC-030"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "GameFAQs 与 Nintendo Life 均确认 Bathin 掉落；具体操作键位、反射次数和可穿过材质以游戏内说明为准。"
+  },
+  {
+    "id": "ability-blood-steel",
+    "name_zh": "鲜血钢铁/血钢（Blood Steal）",
+    "name_en": "Blood Steal / Blood Steel",
+    "type": "shard_ability",
+    "category": "地形/吸血能力",
+    "effect": "吸取血池等血液地形；在城堡入口血池使用后可抽干血池并露出禁忌地下水道入口。Boss 战中无血也会用同名吸血机制回复 HP。",
+    "obtain_method": "在狄恩司赫特大教堂右上击败 Bloodless 后获得",
+    "location": "狄恩司赫特大教堂（Reflector Ray 解锁区域）",
+    "prerequisites": [
+      "ability-reflector-ray",
+      "击败 Bloodless"
+    ],
+    "unlocks": [
+      "城堡入口血池下落路线",
+      "禁忌地下水道入口",
+      "可能的吸血/回复用途（玩家碎片效果待实机核对）"
+    ],
+    "related_pages": [
+      "../02-主线流程/07-狄恩斯赫特大教堂.md",
+      "../02-主线流程/12-禁忌地下水道.md",
+      "../05-Boss索引/Boss索引.md"
+    ],
+    "source_ids": [
+      "SRC-033",
+      "SRC-034",
+      "SRC-035",
+      "SRC-036"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "早期数据曾按游侠章节名把无血位置标为水道；多源证据指向大教堂。正式中文碎片名以游戏内图鉴为准。"
+  },
+  {
+    "id": "ability-aqua-stream",
+    "name_zh": "水流",
+    "name_en": "Aqua Stream",
+    "type": "directional_shard",
+    "category": "水域移动能力",
+    "effect": "在水中向使用方向的反方向推进，可借水流潜游穿过水域和尖刺通道；水中使用不耗 MP，但使用期间不能开启宝箱。",
+    "obtain_method": "在禁忌地下水道水洞反复击杀 Deeseama，直到掉落 Aqua Stream",
+    "location": "禁忌地下水道 Deeseama 水域",
+    "prerequisites": [
+      "ability-blood-steel",
+      "进入禁忌地下水道"
+    ],
+    "unlocks": [
+      "水下移动",
+      "尖刺水域通道",
+      "通往隐藏沙漠的水路",
+      "后期返回水下区域"
+    ],
+    "related_pages": [
+      "../02-主线流程/12-禁忌地下水道.md",
+      "../02-主线流程/13-隐藏沙漠.md",
+      "../03-关键能力/关键能力与解锁路线.md"
+    ],
+    "source_ids": [
+      "SRC-031",
+      "SRC-032",
+      "SRC-037"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "GameFAQs 合集摘要记录约 10% 掉落率，IGN 仅说明需反复刷取；不要把概率写成官方固定值。"
+  },
+  {
+    "id": "ability-deep-sinker",
+    "name_zh": "深潜者/深潜（译名待核）",
+    "name_en": "Deep Sinker",
+    "type": "movement_ability",
+    "category": "水域移动能力",
+    "effect": "可在水下站立/步行、开启水下宝箱，并在水中更自由地使用其他碎片；具体移动速度和水中机制以游戏内为准。",
+    "obtain_method": "击败隐藏沙漠 Alfred 后返回电梯，下一层原本阻挡的蓝色魔法阵消失，进入房间破坏白色技能 pedestal/水晶取得。",
+    "location": "隐藏沙漠电梯下层封印房间",
+    "prerequisites": [
+      "ability-aqua-stream",
+      "击败 Alfred",
+      "推进隐藏沙漠"
+    ],
+    "unlocks": [
+      "禁忌地下水道左下深水路线",
+      "水下宝箱与水下道具拾取",
+      "使用 Reflector Ray 穿过深水狭缝进入秘密巫术实验室"
+    ],
+    "related_pages": [
+      "../02-主线流程/13-隐藏沙漠.md",
+      "../02-主线流程/12-禁忌地下水道.md",
+      "../02-主线流程/14-秘密巫术实验室.md"
+    ],
+    "source_ids": [
+      "SRC-031",
+      "SRC-038",
+      "SRC-040",
+      "SRC-041",
+      "SRC-047"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "Deep Sinker 不是 Alfred 本体掉落；Boss 战后需回到电梯下一层领取。"
+  },
+  {
+    "id": "ability-invert",
+    "name_zh": "反转（重力反转）",
+    "name_en": "Invert",
+    "type": "movement_ability",
+    "category": "空间/重力能力",
+    "effect": "反转米丽亚姆自身与房间的重力方向，使天花板变为可站立/通行面；可在地面或空中使用，用于进入高处、倒置缝隙、尖刺下方宝箱和旧区域隐藏路线。",
+    "obtain_method": "地狱炎窟击败 Orobas 后 100% 掉落（GameFAQs 碎片表线索）",
+    "location": "地狱炎窟 Orobas Boss 房",
+    "prerequisites": [
+      "推进至地狱炎窟",
+      "击败 Orobas"
+    ],
+    "unlocks": [
+      "地狱炎窟战后倒置宝箱与隐藏区域",
+      "禁忌地下水道倒置收集",
+      "双龙塔 Valac 房间深处 Aegis Plate 路线",
+      "城堡入口铁处女/尖刺走廊与 Crow Hat",
+      "东方实验室入口与斩月二战路线"
+    ],
+    "related_pages": [
+      "../02-主线流程/15-地狱炎窟.md",
+      "../02-主线流程/08-双龙塔.md",
+      "../02-主线流程/05-城堡入口.md",
+      "../02-主线流程/16-东方实验室.md",
+      "../03-关键能力/关键能力与解锁路线.md"
+    ],
+    "source_ids": [
+      "SRC-043",
+      "SRC-048",
+      "SRC-049",
+      "SRC-050",
+      "SRC-051",
+      "SRC-052"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "部分攻略把 Invert 译作“反转/倒置”；激活组合与游戏内按键提示需截图复核。",
+    "activation": "下方向 → 上方向 → 跳跃（攻略摘要记录，主机按键以游戏内说明为准）"
+  },
+  {
+    "id": "ability-aegis-plate",
+    "name_zh": "埃癸斯胸甲/神盾胸甲（译名待核）",
+    "name_en": "Aegis Plate",
+    "type": "equipment",
+    "category": "防具/关键装备",
+    "effect": "免疫或大幅降低尖刺、摆动刃等环境陷阱伤害；具体防御数值与效果待核验。",
+    "obtain_method": "双龙塔 Valac 房间最深处使用 Invert 落到尖刺与宝箱区域获取",
+    "location": "双龙之塔右塔/Valac 房间深处",
+    "prerequisites": [
+      "Invert 反转能力"
+    ],
+    "unlocks": [
+      "尖刺陷阱路线",
+      "东方实验室 Iron Maiden/尖刺路段"
+    ],
+    "related_pages": [
+      "../07-武器装备/武器装备总览.md",
+      "../04-地图与收集/地图宝箱总览.md"
+    ],
+    "source_ids": [
+      "SRC-010",
+      "SRC-013",
+      "SRC-049",
+      "SRC-051",
+      "SRC-052",
+      "SRC-053",
+      "SRC-055",
+      "SRC-058"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "Invert 后返回双龙塔右塔/Valac 房间深处，倒置落到尖刺与绿箱区域取得；用于城堡入口铁处女尖刺走廊和东方实验室衔接。中文正式名、槽位与减伤数值待核。"
+  },
+  {
+    "id": "ability-zangetsuto",
+    "name_zh": "斩月刀",
+    "name_en": "Zangetsuto",
+    "type": "weapon_key_item",
+    "category": "关键武器",
+    "effect": "斩击红月、破除 Gremory 对吉贝尔的控制，是真结局路线关键武器；也可在吉贝尔战直接击杀吉贝尔，触发 Usurper 坏结局/成就线索。",
+    "obtain_method": "东方实验室第二次击败斩月后，走近斩月对话取得",
+    "location": "东方实验室存档房左侧 Boss 房；击败斩月二战后走近对话取得",
+    "prerequisites": [
+      "取得 Invert",
+      "取得 Aegis Plate 并通过城堡入口尖刺走廊",
+      "进入东方实验室",
+      "击败斩月二战"
+    ],
+    "unlocks": [
+      "终焉之间红月事件",
+      "幽静花园上层红月传送门",
+      "巨兽之巢/冰墓真结局路线"
+    ],
+    "related_pages": [
+      "../02-主线流程/16-东方实验室.md",
+      "../02-主线流程/17-终焉之间.md",
+      "../02-主线流程/06-幽静花园.md",
+      "../05-Boss索引/Boss索引.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-053",
+      "SRC-055",
+      "SRC-058",
+      "SRC-059",
+      "SRC-060",
+      "SRC-061",
+      "SRC-062",
+      "SRC-063"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "红月操作存在跳跃斩击与 Invert 接近两种摘要；正式操作、武器数值和成就名需游戏内复核。"
+  },
+  {
+    "id": "ability-accelerator",
+    "name_zh": "加速水晶（Accelerator Shard，译名待核）",
+    "name_en": "Accelerator Shard",
+    "type": "shard_ability",
+    "category": "移动碎片",
+    "effect": "消耗少量 MP 进入高速奔跑状态，显著提升移动速度；可与 Reflector Ray、Invert、High Jump 等移动能力组合，适合后期跑图和补探索率。",
+    "obtain_method": "巨兽之巢赛道击败蓝色忍者 Harrier 后获得；可离开房间重复挑战，累计获取同名碎片提升 Grade/Rank，攻略摘要称可再刷 8 次至 Grade 9。",
+    "location": "巨兽之巢 Harrier 赛跑房间",
+    "prerequisites": [
+      "进入巨兽之巢",
+      "建议装备 Aegis Plate 抵消赛道尖刺伤害",
+      "建议携带 Reflector Ray 通过镜面路段",
+      "Invert 或 High Jump 可降低赛道难度；Speed Belt 为可选提速装备"
+    ],
+    "unlocks": [
+      "高速跑图",
+      "后期回旧区域收集与补地图探索率",
+      "New Game+ 继承后的移动便利（具体继承规则待核）"
+    ],
+    "related_pages": [
+      "../02-主线流程/18-巨兽之巢.md",
+      "../06-碎片图鉴/碎片图鉴总览.md",
+      "../04-地图与收集/地图宝箱总览.md",
+      "../13-FAQ卡点/FAQ与卡点排查.md"
+    ],
+    "source_ids": [
+      "SRC-006",
+      "SRC-009",
+      "SRC-013",
+      "SRC-064",
+      "SRC-065",
+      "SRC-067",
+      "SRC-068"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "Harrier 不会主动攻击，赛跑失败可离开房间重试；碎片 Grade/Rank 升级机制与 MP 消耗需在碎片图鉴页补数值。"
+  },
+  {
+    "id": "ability-dimension-shift",
+    "name_zh": "次元转移",
+    "name_en": "Dimension Shift",
+    "type": "movement_ability",
+    "category": "传送/空间能力",
+    "effect": "按指定方向短距传送/空间转移，可穿过特定狭缝、封闭冰墙或特殊地形；冰墓终局通道、Benjamin 最终段、双龙塔等后期收集均会用到。",
+    "obtain_method": "冰墓击败 Gremory 后 100% 获得（GameFAQs 摘要）",
+    "location": "冰墓 Gremory Boss 房",
+    "prerequisites": [
+      "推进冰墓并击败格莫瑞"
+    ],
+    "unlocks": [
+      "冰墓 Dimension Shift 通道",
+      "后期穿墙/狭缝收集",
+      "Benjamin 最终任务段",
+      "双龙塔 Valkyrie Sword 等后期返回收集"
+    ],
+    "related_pages": [
+      "../02-主线流程/19-冰墓与终局.md",
+      "../03-关键能力/关键能力与解锁路线.md",
+      "../04-地图与收集/地图宝箱总览.md",
+      "../09-支线任务/支线任务总览.md"
+    ],
+    "source_ids": [
+      "SRC-069",
+      "SRC-070",
+      "SRC-071",
+      "SRC-074"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "Nintendo Life 描述为短距传送；GameFAQs 路线强调可穿过封闭区域。MP 消耗、Rank/Grade 效果、可穿越对象与操作键位需碎片页/实机补全。"
+  },
+  {
+    "id": "ability-time-stop",
+    "name_zh": "静止水晶/时间静止",
+    "name_en": "Time Stop / Stop Shard（正式名待核）",
+    "type": "shard_ability",
+    "category": "控制碎片",
+    "effect": "暂停敌人或机关动作；可用于安全挑战火车隐藏恶魔 Kunekune，也能在 OD 战中作为辅助。",
+    "obtain_method": "击败隐藏 Boss O.D. 后获得",
+    "location": "冰墓传送房左侧 OD Boss 房",
+    "prerequisites": [
+      "通关存档",
+      "地图探索率达到主流攻略要求的 99% 以上（存在版本/统计差异）",
+      "借《征服之卷》并触发 O.D."
+    ],
+    "unlocks": [
+      "时间静止",
+      "火车隐藏恶魔安全打法",
+      "返回图书馆借阅多本书"
+    ],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md",
+      "../05-Boss索引/Boss索引.md",
+      "../13-FAQ卡点/FAQ与卡点排查.md"
+    ],
+    "source_ids": [
+      "SRC-006",
+      "SRC-004",
+      "SRC-075",
+      "SRC-076",
+      "SRC-082",
+      "SRC-085"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "英文碎片名常见为 Standstill；中文正式名以游戏内为准。"
+  },
+  {
+    "id": "ability-carpenters-key",
+    "name_zh": "木匠钥匙",
+    "name_en": "Carpenter's Key",
+    "type": "key_item",
+    "category": "剧情钥匙",
+    "effect": "开启东方实验室传送房正上方房间左侧门，进入 Master Carpenter 隐藏 Boss 房（线索）。",
+    "obtain_method": "狄恩斯赫特大教堂相关路线/宝箱（具体位置待核）",
+    "location": "东方实验室传送房上方房间左侧门",
+    "prerequisites": [
+      "推进至东方实验室",
+      "取得木匠钥匙"
+    ],
+    "unlocks": [
+      "Master Carpenter 隐藏 Boss 房"
+    ],
+    "related_pages": [
+      "../03-关键能力/关键能力与解锁路线.md",
+      "../04-地图与收集/地图宝箱总览.md"
+    ],
+    "source_ids": [
+      "SRC-004",
+      "SRC-009",
+      "SRC-049",
+      "SRC-054"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "v1.0 据 GameFAQs 东方实验室物品表补入门用途；钥匙具体获取房间、是否为剧情钥匙及平台差异仍需核验。"
+  },
+  {
+    "id": "ability-welcome-company",
+    "name_zh": "欢迎伙伴/欢迎公司（译名待核）",
+    "name_en": "Welcome Company",
+    "type": "shard_ability",
+    "category": "攻击/召唤碎片",
+    "effect": "召唤画像环绕米丽亚姆并自动攻击附近敌人；部分攻略记录可破坏特定地板或物件。",
+    "obtain_method": "狄恩司赫特大教堂 Poltergeist 等敌人掉落/刷取线索",
+    "location": "狄恩司赫特大教堂",
+    "prerequisites": [
+      "进入狄恩司赫特大教堂"
+    ],
+    "unlocks": [
+      "Craftwork 战输出",
+      "教堂隐藏地板破坏线索"
+    ],
+    "related_pages": [
+      "../06-碎片图鉴/碎片图鉴总览.md",
+      "../02-主线流程/07-狄恩斯赫特大教堂.md",
+      "../05-Boss索引/Boss索引.md"
+    ],
+    "source_ids": [
+      "SRC-019",
+      "SRC-020",
+      "SRC-021"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "GameFAQs 与 IGN 摘要均在教堂/Craftwork 路线中提到 Welcome Company；正式中文碎片名、消耗和破坏判定需游戏内核对。"
+  },
+  {
+    "id": "ability-hammer-knuckle",
+    "name_zh": "锤子指关节/锤拳",
+    "name_en": "Hammer Knuckle",
+    "category": "定向碎片/攻击碎片",
+    "obtain_region": "region-bridge-of-evil",
+    "obtain_method": "击败暴食火车 Glutton Train 后获得（GameFAQs/Nintendo Life 线索）",
+    "effect": "召唤/发射锤拳类攻击，具体操作与强化等级待游戏内核对",
+    "prerequisites": [
+      "ability-passplate"
+    ],
+    "related_pages": [
+      "../02-主线流程/10-邪恶之桥.md",
+      "../05-Boss索引/Boss索引.md",
+      "../06-碎片图鉴/碎片图鉴总览.md"
+    ],
+    "source_ids": [
+      "SRC-026",
+      "SRC-027",
+      "SRC-028"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "中文译名可能写作锤子指关节、锤拳或锤指；正式名称以游戏内碎片图鉴为准。"
+  },
+  {
+    "id": "ability-shadow-tracer",
+    "name_zh": "暗影追踪/影子追踪（译名待核）",
+    "name_en": "Shadow Tracer",
+    "type": "manipulative_shard",
+    "category": "操控类碎片",
+    "effect": "击败 Doppelganger 后获得的操控类碎片；具体效果、Rank 成长和消耗以游戏内碎片图鉴为准。",
+    "obtain_method": "秘密巫术实验室击败 Doppelganger 后 100% 掉落（攻略摘要线索）",
+    "location": "秘密巫术实验室 Boss 房",
+    "prerequisites": [
+      "ability-deep-sinker",
+      "ability-reflector-ray",
+      "进入秘密巫术实验室"
+    ],
+    "unlocks": [
+      "待核验；与 Doppelganger 战奖励和 Transcendence 成就/奖杯关联"
+    ],
+    "related_pages": [
+      "../02-主线流程/14-秘密巫术实验室.md",
+      "../05-Boss索引/Boss索引.md"
+    ],
+    "source_ids": [
+      "SRC-036",
+      "SRC-042",
+      "SRC-043",
+      "SRC-044",
+      "SRC-045"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "GameFAQs 标注 100% 掉落；中文正式名和碎片机制需游戏内核对。"
+  },
+  {
+    "id": "ability-tome-of-conquest",
+    "name_zh": "征服之卷",
+    "name_en": "Tome of Conquest",
+    "type": "story_item/book",
+    "category": "剧情道具/书籍",
+    "effect": "通关后地图探索率达标时，OD 图书馆新增的书籍；借走后带到冰墓会触发 OD 战。SuperSoluce 称其整合三本属性书效果，具体中文效果待核。",
+    "obtain_method": "通关并达到探索率要求后，回里弗人工意识图书馆找 OD 借阅",
+    "location": "里弗人工意识 OD 图书馆",
+    "prerequisites": [
+      "击败 Bael 并保存通关存档",
+      "地图探索率达到主流攻略要求的 99% 以上"
+    ],
+    "unlocks": [
+      "冰墓 OD 隐藏 Boss 战"
+    ],
+    "related_pages": [
+      "../02-主线流程/20-通关后与OD.md",
+      "../05-Boss索引/Boss索引.md",
+      "../13-FAQ卡点/FAQ与卡点排查.md"
+    ],
+    "source_ids": [
+      "SRC-075",
+      "SRC-076",
+      "SRC-077",
+      "SRC-082"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "99% 门槛存在玩家报告差异；书名、整合效果和是否消耗/归还规则需实机核对。"
+  }
+]

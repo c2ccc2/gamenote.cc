@@ -61,13 +61,15 @@ module.exports = function expand(pages) {
     ['高跳 · 东方巫术实验室','High Jump · Oriental Sorcery Lab','从 084 哈艮地取得牛羽毛（6%），带着二段跳碎片回村找约翰内斯炼成高跳。每次用掉一根牛羽毛，二段跳会保留。','Get a Bovine Plume from 084 Haagenti (6%). With Double Jump unlocked, craft High Jump at Johannes’s workshop. Crafting consumes one plume and leaves Double Jump intact.'],
     ['加速 · 巨兽之巢','Accelerator · Den of Behemoths','找到 097 竞速者并赢下比赛。装备加速后持续发动，可高速穿过长走廊并伤害碰到的敌人，适合回访旧区域。','Beat 097 Harrier in the race. Equip Accelerator and hold the shard control to sprint down long corridors and damage enemies on contact when revisiting earlier areas.']
   )
+  demons.push(['追加内容首领 · 128','DLC boss · 128','安装五十岚背包追加内容后，在终焉之间挑战五十岚。','IGA is an optional boss in the Hall of Termination, available with IGA’s Back Pack DLC.',[
+    ['128 五十岚（IGA）','128 IGA','—','—','贪食 100%','Insatiable 100%']
+  ]])
   const ids = demons.flatMap(group => group[4].map(row => row[1].slice(0,3))).sort()
   ids.forEach((id,i) => {
     if (id !== String(i+1).padStart(3,'0')) throw Error('Check demon ID '+id)
   })
-  const range = '001–'+ids.at(-1)
-  pages.splice(4,0,['demons','怪物掉落 '+range,'Demon drops '+range,demons],
-    ['armor','防具配方','Armor recipes',[
+  pages.splice(4,0,['demons','怪物图鉴','Demon archive',demons],
+    ['armor','防具与饰品图鉴','Armor and accessories',[
       ['棉布服装','Cotton clothing','以下防具均可在村庄找约翰内斯直接炼成，无需配方书。棉花来自寂静花园 013（8%）。只有一份棉花时，乡村连衣裙比束腰衣多 1 点防御，还能提高智力和精神。','Johannes can craft all armor on this page without recipe books. Hunt 013 in the Garden for Cotton (8%). For one Cotton, Country Dress gives one more DEF than Tunic plus INT and MND.',[
         ['束腰衣','Tunic','棉花 ×1','Cotton ×1','DEF +2','DEF +2'],
         ['乡村连衣裙','Country Dress','棉花 ×1','Cotton ×1','DEF +3、INT +1、MND +2','DEF +3, INT +1, MND +2'],

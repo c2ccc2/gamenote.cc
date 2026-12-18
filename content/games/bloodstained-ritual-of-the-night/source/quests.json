@@ -1,0 +1,1189 @@
+[
+  {
+    "id": "quest-lindsay-first-mortes",
+    "name_zh": "林赛：为丈夫复仇（首个讨伐任务）",
+    "name_en": "Lindsay: Avenge The Death Of My Husband",
+    "npc": "Lindsay / 林赛（中文译名待游戏内核对）",
+    "region": "region-arvantville",
+    "order": 1,
+    "prerequisites": [
+      "到达阿文特村并建立据点",
+      "与 Dominique、Johannes 完成初期对话"
+    ],
+    "objectives": [
+      "消灭 5 只 Morte / 默特"
+    ],
+    "delivery_items": [],
+    "rewards": [
+      "3 枚戒指 Rings（Ludo 记录；具体戒指名称待核）"
+    ],
+    "follow_up": [
+      "林赛后续讨伐任务链"
+    ],
+    "miss_risk": "中",
+    "achievement": "待核验",
+    "related_pages": [
+      "../09-支线任务/支线任务总览.md",
+      "../02-主线流程/04-阿文特村.md"
+    ],
+    "source_ids": [
+      "SRC-009",
+      "SRC-013"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16",
+    "notes": "IGN 建议在村庄右侧下一区域完成 Morte 击杀后回村交付；Ludo 记录奖励为 3 Rings。"
+  },
+  {
+    "id": "quest-abigail-coat-memory",
+    "name_zh": "阿比盖尔：外套的回忆（安葬/纪念任务线索）",
+    "name_en": "Abigail: Memorial Quest / Coat Memory clue",
+    "npc": "Abigail / 阿比盖尔（中文译名待核）",
+    "region": "region-arvantville",
+    "order": 2,
+    "prerequisites": [
+      "到达阿文特村并建立据点"
+    ],
+    "objectives": [
+      "交付 1 件外套 Tunic/Coat（中文物品名待核）"
+    ],
+    "delivery_items": [
+      {
+        "name_zh": "外套（密涅瓦号宝箱获得，具体名称待核）",
+        "quantity": 1,
+        "source": "密涅瓦号滑铲通道绿色宝箱 Tunic"
+      }
+    ],
+    "rewards": [
+      "米 x5（游民摘要记录，待核）"
+    ],
+    "follow_up": [
+      "阿比盖尔后续纪念/安葬任务"
+    ],
+    "miss_risk": "中",
+    "achievement": "待核验",
+    "related_pages": [
+      "../09-支线任务/支线任务总览.md",
+      "../02-主线流程/04-阿文特村.md"
+    ],
+    "source_ids": [
+      "SRC-016",
+      "SRC-009"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-16",
+    "notes": "游民表格写“夏林的回忆/阿比盖尔/外套X1/米X5”；任务中文名、物品名和奖励需游戏内或多源核对。"
+  },
+  {
+    "id": "quest-farmer-seeds",
+    "name_zh": "农夫：种子与作物",
+    "name_en": "Farmer: Seeds and Crops",
+    "npc": "Farmer / 农夫（园艺师哈利线索，译名待核）",
+    "region": "region-arvantville",
+    "order": 3,
+    "prerequisites": [
+      "到达阿文特村",
+      "获得种子（具体来源待核）"
+    ],
+    "objectives": [
+      "把种子交给农夫",
+      "之后返回收取作物"
+    ],
+    "delivery_items": [],
+    "rewards": [
+      "作物/食材（具体清单待核）"
+    ],
+    "follow_up": [
+      "后续种植与收获"
+    ],
+    "miss_risk": "低",
+    "achievement": "待核验",
+    "related_pages": [
+      "../09-支线任务/支线任务总览.md",
+      "../08-道具炼金料理/道具炼金料理总览.md"
+    ],
+    "source_ids": [
+      "SRC-009",
+      "SRC-016"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-16",
+    "notes": "Ludo 标注 Farmer 接受种子并产出物品；游民记录据点外有园艺师哈利。"
+  },
+  {
+    "id": "quest-benjamin-waystone",
+    "name_zh": "本杰明：被困男子与回城石",
+    "name_en": "Benjamin: Trapped Man and Waystone",
+    "npc": "Benjamin / 本杰明（中文译名待游戏内核对）",
+    "region": "region-entrance",
+    "order": 5,
+    "prerequisites": [
+      "击败第一次斩月",
+      "在城堡入口战后房间找到 Benjamin",
+      "持有 Waystone"
+    ],
+    "objectives": [
+      "向 Benjamin 交付 Waystone"
+    ],
+    "delivery_items": [
+      {
+        "name_zh": "回城石 Waystone",
+        "quantity": 1,
+        "source": "斩月战后 Boss 房左侧吊灯棕色宝箱"
+      }
+    ],
+    "rewards": [
+      "金币 1000G",
+      "经验值",
+      "后续相遇/支线线索"
+    ],
+    "follow_up": [
+      "城堡入口交付 Waystone 后 Benjamin 离开，后续在东方实验室再次出现。",
+      "东方实验室首个大房间岩石拱门下为最终段；需 Dimension Shift 传送至其位置，并再次交付 Waystone 完成任务（GameFAQs 线索）。"
+    ],
+    "miss_risk": "中",
+    "achievement": "待核验",
+    "related_pages": [
+      "../09-支线任务/支线任务总览.md",
+      "../02-主线流程/05-城堡入口.md"
+    ],
+    "source_ids": [
+      "SRC-018",
+      "SRC-020",
+      "SRC-021",
+      "SRC-049"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "v1.0 据 GameFAQs 东方实验室物品表补 Benjamin 最终段；第二次交付是否消耗 Waystone、奖励与触发条件需实机复核。",
+    "final_region": "region-oriental-sorcery-lab",
+    "final_prerequisites": [
+      "获得 Dimension Shift（冰墓击败 Gremory 后）",
+      "持有 Waystone",
+      "推进至东方实验室"
+    ],
+    "final_delivery_items": [
+      {
+        "name_zh": "回城石 Waystone",
+        "quantity": 1,
+        "source": "东方实验室岩石拱门下最终段（具体获取/备用方式待核）"
+      }
+    ],
+    "final_rewards": [
+      "任务完成奖励待核验"
+    ]
+  },
+  {
+    "id": "quest-deeseama-speed-belt",
+    "name_zh": "水道讨伐：Deeseama 与速度腰带线索",
+    "name_en": "Deeseama Bounty / Speed Belt clue",
+    "npc": "阿文特村讨伐任务 NPC（具体名称待核）",
+    "region": "region-forbidden-underground-waterway",
+    "order": 6,
+    "prerequisites": [
+      "进入禁忌地下水道",
+      "在村庄接取对应讨伐任务（若已接取）"
+    ],
+    "objectives": [
+      "击败水域中的 Deeseama 并取得 Aqua Stream 碎片线索",
+      "回村交付任务（具体击杀数量待核）"
+    ],
+    "delivery_items": [],
+    "rewards": [
+      "Speed Belt 速度腰带（IGN 摘要线索，待核验）"
+    ],
+    "follow_up": [
+      "村庄后续讨伐任务链"
+    ],
+    "miss_risk": "中",
+    "achievement": "待核验",
+    "related_pages": [
+      "../09-支线任务/支线任务总览.md",
+      "../02-主线流程/12-禁忌地下水道.md"
+    ],
+    "source_ids": [
+      "SRC-032"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-16",
+    "notes": "IGN 仅写“若一直在村庄接任务，可能已被要求讨伐 Deeseama，完成后回村获得 Speed Belt”；任务名、NPC 和数量需游戏内核对。"
+  },
+  {
+    "id": "quest-lindsay-lamashtu-diamond",
+    "name_zh": "林赛讨伐：拉马什图与钻石奖励线索",
+    "name_en": "Lindsay quest: Lamashtu and Diamond clue",
+    "npc": "Lindsay（林赛，中文名待核）",
+    "region": "region-secret-sorcery-lab",
+    "order": 7,
+    "prerequisites": [
+      "推进至秘密巫术实验室",
+      "林赛讨伐任务线已开放（具体前置任务待核）"
+    ],
+    "objectives": [
+      "在秘密巫术实验室讨伐 Lamashtu（拉马什图，译名待核）",
+      "返回阿文特村向林赛交付（具体交付物/数量待核）"
+    ],
+    "delivery_items": [
+      "待核验"
+    ],
+    "rewards": [
+      "Diamond 钻石 x1 线索（Seesaa Wiki 摘要，需游戏内/多源复核）"
+    ],
+    "follow_up": "可能为林赛任务线后期环节；与 Alfred 战后新增任务线索一并核对",
+    "miss_risk": "中",
+    "achievement": "待核验",
+    "related_pages": [
+      "../02-主线流程/14-秘密巫术实验室.md",
+      "../09-支线任务/支线任务总览.md"
+    ],
+    "source_ids": [
+      "SRC-010",
+      "SRC-044",
+      "SRC-045"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-16",
+    "notes": "日文 Wiki 摘要称 Lamashtu 是林赛讨伐对象，完成后可获得钻石；NPC 任务名、击杀数量和交付条件不能写成定稿。"
+  },
+  {
+    "id": "quest-susie-cooking",
+    "name_zh": "苏西：料理任务（聚合）",
+    "name_en": "Susie: Cooking Quest (aggregate)",
+    "npc": "Susie / 苏西（中文译名待游戏内核对）",
+    "region": "region-arvantville",
+    "order": 4,
+    "prerequisites": [
+      "到达阿文特村",
+      "解锁 Johannes 料理功能"
+    ],
+    "objectives": [
+      "按苏西提示制作并交付 21 道料理（详见 quest-susie-01 至 quest-susie-21）"
+    ],
+    "delivery_items": [],
+    "rewards": [
+      "刺鞭、凸面眼镜、鹤丸、围裙、库克里、流行发型 IV、伯迪什斧、权藤镇教、羽毛长袍、穆尔格莱斯、决斗者护具、童子切安纲、慈悲短剑、方士围巾、卡拉丹达、致命戒指、恶魔项链、赌徒戒指、戴因斯莱夫、8-bit Nightmare、回收帽子（均为第三方攻略口径，中文译名待核）"
+    ],
+    "follow_up": [
+      "21 项独立委托已入表；最终回收帽子与 8-bit Nightmare 来源需交叉核对"
+    ],
+    "miss_risk": "中",
+    "achievement": "待核验",
+    "related_pages": [
+      "../08-道具炼金料理/食谱书与苏西任务.md",
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../09-支线任务/支线任务总览.md"
+    ],
+    "source_ids": [
+      "SRC-009",
+      "SRC-083",
+      "SRC-124",
+      "SRC-128"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "Ludo 确认 Susie 为 cooking quest giver；v2.2 已拆分 21 项独立委托。GameFAQs 苏西线第 20 项奖励记录为 8-bit Nightmare，该道具也有 8-bit Overlord/隐藏房来源说法，需交叉核对。"
+  },
+  {
+    "id": "quest-susie-01",
+    "name_zh": "苏西料理委托 01：便携小吃 / portable snack",
+    "name_en": "Susie Cooking Quest 01: 便携小吃 / portable snack",
+    "npc": "Susie / 苏西（中文译名待游戏内核对）",
+    "region": "region-arvantville",
+    "order": 101,
+    "prerequisites": [
+      "剧情阶段：击败第一次斩月后",
+      "已解锁 Johannes 烹饪功能",
+      "前一项苏西委托完成（链式解锁）"
+    ],
+    "objectives": [
+      "制作并向苏西交付：饭团"
+    ],
+    "delivery_items": [
+      {
+        "name_zh": "饭团",
+        "quantity": 1,
+        "source": "foods.json:food-rice-ball"
+      }
+    ],
+    "rewards": [
+      "刺鞭 Thorn Whip"
+    ],
+    "follow_up": [
+      "下一项苏西料理委托"
+    ],
+    "miss_risk": "中",
+    "achievement": "待核验",
+    "related_pages": [
+      "../08-道具炼金料理/食谱书与苏西任务.md",
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../09-支线任务/支线任务总览.md"
+    ],
+    "source_ids": [
+      "SRC-124",
+      "SRC-128"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "稻米需交给农夫种植；饭团基础料理。"
+  },
+  {
+    "id": "quest-susie-02",
+    "name_zh": "苏西料理委托 02：不可抗拒的东西 / Something Irresistible",
+    "name_en": "Susie Cooking Quest 02: 不可抗拒的东西 / Something Irresistible",
+    "npc": "Susie / 苏西（中文译名待游戏内核对）",
+    "region": "region-arvantville",
+    "order": 102,
+    "prerequisites": [
+      "剧情阶段：击败 Craftwork 后",
+      "已解锁 Johannes 烹饪功能",
+      "前一项苏西委托完成（链式解锁）"
+    ],
+    "objectives": [
+      "制作并向苏西交付：披萨"
+    ],
+    "delivery_items": [
+      {
+        "name_zh": "披萨",
+        "quantity": 1,
+        "source": "foods.json:food-pizza"
+      }
+    ],
+    "rewards": [
+      "凸面眼镜 Convex Glasses"
+    ],
+    "follow_up": [
+      "下一项苏西料理委托"
+    ],
+    "miss_risk": "中",
+    "achievement": "待核验",
+    "related_pages": [
+      "../08-道具炼金料理/食谱书与苏西任务.md",
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../09-支线任务/支线任务总览.md"
+    ],
+    "source_ids": [
+      "SRC-124",
+      "SRC-128"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "阿比盖尔纪念任务可能直接给 3 个披萨。"
+  },
+  {
+    "id": "quest-susie-03",
+    "name_zh": "苏西料理委托 03：炸手指食物 / fried finger food",
+    "name_en": "Susie Cooking Quest 03: 炸手指食物 / fried finger food",
+    "npc": "Susie / 苏西（中文译名待游戏内核对）",
+    "region": "region-arvantville",
+    "order": 103,
+    "prerequisites": [
+      "剧情阶段：击败 Craftwork 后",
+      "已解锁 Johannes 烹饪功能",
+      "前一项苏西委托完成（链式解锁）"
+    ],
+    "objectives": [
+      "制作并向苏西交付：炸土豆"
+    ],
+    "delivery_items": [
+      {
+        "name_zh": "炸土豆",
+        "quantity": 1,
+        "source": "foods.json:food-fried-potatoes"
+      }
+    ],
+    "rewards": [
+      "鹤丸 Tsurumaru"
+    ],
+    "follow_up": [
+      "下一项苏西料理委托"
+    ],
+    "miss_risk": "中",
+    "achievement": "待核验",
+    "related_pages": [
+      "../08-道具炼金料理/食谱书与苏西任务.md",
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../09-支线任务/支线任务总览.md"
+    ],
+    "source_ids": [
+      "SRC-124",
+      "SRC-128"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "土豆需农夫种植；莫科油来自莫科草/相关素材。"
+  },
+  {
+    "id": "quest-susie-04",
+    "name_zh": "苏西料理委托 04：黄色谷粒 / Yellow Kernels",
+    "name_en": "Susie Cooking Quest 04: 黄色谷粒 / Yellow Kernels",
+    "npc": "Susie / 苏西（中文译名待游戏内核对）",
+    "region": "region-arvantville",
+    "order": 104,
+    "prerequisites": [
+      "剧情阶段：击败 Andrealphus 后",
+      "已解锁 Johannes 烹饪功能",
+      "前一项苏西委托完成（链式解锁）"
+    ],
+    "objectives": [
+      "制作并向苏西交付：玉米浓汤"
+    ],
+    "delivery_items": [
+      {
+        "name_zh": "玉米浓汤",
+        "quantity": 1,
+        "source": "foods.json:food-corn-chowder"
+      }
+    ],
+    "rewards": [
+      "围裙 Apron"
+    ],
+    "follow_up": [
+      "下一项苏西料理委托"
+    ],
+    "miss_risk": "中",
+    "achievement": "待核验",
+    "related_pages": [
+      "../08-道具炼金料理/食谱书与苏西任务.md",
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../09-支线任务/支线任务总览.md"
+    ],
+    "source_ids": [
+      "SRC-124",
+      "SRC-128"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "玉米需种植；牛奶来自兽类素材/商店或掉落。"
+  },
+  {
+    "id": "quest-susie-05",
+    "name_zh": "苏西料理委托 05：烘烤料理 / A Baked Dish",
+    "name_en": "Susie Cooking Quest 05: 烘烤料理 / A Baked Dish",
+    "npc": "Susie / 苏西（中文译名待游戏内核对）",
+    "region": "region-arvantville",
+    "order": 105,
+    "prerequisites": [
+      "剧情阶段：击败 Valac 后",
+      "已解锁 Johannes 烹饪功能",
+      "前一项苏西委托完成（链式解锁）"
+    ],
+    "objectives": [
+      "制作并向苏西交付：通心粉焗烤"
+    ],
+    "delivery_items": [
+      {
+        "name_zh": "通心粉焗烤",
+        "quantity": 1,
+        "source": "foods.json:food-macaroni-gratin"
+      }
+    ],
+    "rewards": [
+      "廓尔喀弯刀 Kukri"
+    ],
+    "follow_up": [
+      "下一项苏西料理委托"
+    ],
+    "miss_risk": "中",
+    "achievement": "待核验",
+    "related_pages": [
+      "../08-道具炼金料理/食谱书与苏西任务.md",
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../09-支线任务/支线任务总览.md"
+    ],
+    "source_ids": [
+      "SRC-124",
+      "SRC-125"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "需要 Pasta/R 意面食谱。"
+  },
+  {
+    "id": "quest-susie-06",
+    "name_zh": "苏西料理委托 06：经典甜点 / Classic Sweet",
+    "name_en": "Susie Cooking Quest 06: 经典甜点 / Classic Sweet",
+    "npc": "Susie / 苏西（中文译名待游戏内核对）",
+    "region": "region-arvantville",
+    "order": 106,
+    "prerequisites": [
+      "剧情阶段：击败 Valac 后",
+      "已解锁 Johannes 烹饪功能",
+      "前一项苏西委托完成（链式解锁）"
+    ],
+    "objectives": [
+      "制作并向苏西交付：饼干"
+    ],
+    "delivery_items": [
+      {
+        "name_zh": "饼干",
+        "quantity": 1,
+        "source": "foods.json:food-cookies"
+      }
+    ],
+    "rewards": [
+      "流行发型 IV Hair Apparent IV"
+    ],
+    "follow_up": [
+      "下一项苏西料理委托"
+    ],
+    "miss_risk": "中",
+    "achievement": "待核验",
+    "related_pages": [
+      "../08-道具炼金料理/食谱书与苏西任务.md",
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../09-支线任务/支线任务总览.md"
+    ],
+    "source_ids": [
+      "SRC-124",
+      "SRC-125"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "需要 Cookies/R 饼干食谱。"
+  },
+  {
+    "id": "quest-susie-07",
+    "name_zh": "苏西料理委托 07：辣味食物 / Something Spicy",
+    "name_en": "Susie Cooking Quest 07: 辣味食物 / Something Spicy",
+    "npc": "Susie / 苏西（中文译名待游戏内核对）",
+    "region": "region-arvantville",
+    "order": 107,
+    "prerequisites": [
+      "剧情阶段：击败 Bathin 后",
+      "已解锁 Johannes 烹饪功能",
+      "前一项苏西委托完成（链式解锁）"
+    ],
+    "objectives": [
+      "制作并向苏西交付：咖喱饭"
+    ],
+    "delivery_items": [
+      {
+        "name_zh": "咖喱饭",
+        "quantity": 1,
+        "source": "foods.json:food-curry-rice"
+      }
+    ],
+    "rewards": [
+      "伯迪什斧 Berdiche"
+    ],
+    "follow_up": [
+      "下一项苏西料理委托"
+    ],
+    "miss_risk": "中",
+    "achievement": "待核验",
+    "related_pages": [
+      "../08-道具炼金料理/食谱书与苏西任务.md",
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../09-支线任务/支线任务总览.md"
+    ],
+    "source_ids": [
+      "SRC-124",
+      "SRC-125"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "需要 Curry Dish/R 咖喱食谱；食谱附近有咖喱素材。"
+  },
+  {
+    "id": "quest-susie-08",
+    "name_zh": "苏西料理委托 08：新颖想法 / Novel Idea",
+    "name_en": "Susie Cooking Quest 08: 新颖想法 / Novel Idea",
+    "npc": "Susie / 苏西（中文译名待游戏内核对）",
+    "region": "region-arvantville",
+    "order": 108,
+    "prerequisites": [
+      "剧情阶段：击败 Bathin 后",
+      "已解锁 Johannes 烹饪功能",
+      "前一项苏西委托完成（链式解锁）"
+    ],
+    "objectives": [
+      "制作并向苏西交付：蛋包饭"
+    ],
+    "delivery_items": [
+      {
+        "name_zh": "蛋包饭",
+        "quantity": 1,
+        "source": "foods.json:food-omurice"
+      }
+    ],
+    "rewards": [
+      "权藤镇教 Gondo-Shizunori"
+    ],
+    "follow_up": [
+      "下一项苏西料理委托"
+    ],
+    "miss_risk": "中",
+    "achievement": "待核验",
+    "related_pages": [
+      "../08-道具炼金料理/食谱书与苏西任务.md",
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../09-支线任务/支线任务总览.md"
+    ],
+    "source_ids": [
+      "SRC-124",
+      "SRC-128"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "基础料理；番茄、鸡蛋、米、清汤等素材需准备。"
+  },
+  {
+    "id": "quest-susie-09",
+    "name_zh": "苏西料理委托 09：卷起的点心 / Rolled Up Treat",
+    "name_en": "Susie Cooking Quest 09: 卷起的点心 / Rolled Up Treat",
+    "npc": "Susie / 苏西（中文译名待游戏内核对）",
+    "region": "region-arvantville",
+    "order": 109,
+    "prerequisites": [
+      "剧情阶段：击败 Bloodless 后",
+      "已解锁 Johannes 烹饪功能",
+      "前一项苏西委托完成（链式解锁）"
+    ],
+    "objectives": [
+      "制作并向苏西交付：草莓可丽饼"
+    ],
+    "delivery_items": [
+      {
+        "name_zh": "草莓可丽饼",
+        "quantity": 1,
+        "source": "foods.json:food-strawberry-crepe"
+      }
+    ],
+    "rewards": [
+      "羽毛长袍 Feather Robe"
+    ],
+    "follow_up": [
+      "下一项苏西料理委托"
+    ],
+    "miss_risk": "中",
+    "achievement": "待核验",
+    "related_pages": [
+      "../08-道具炼金料理/食谱书与苏西任务.md",
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../09-支线任务/支线任务总览.md"
+    ],
+    "source_ids": [
+      "SRC-124",
+      "SRC-128"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "草莓来自 Tamako-Death/相关鸟怪；龙蛋来自龙类。"
+  },
+  {
+    "id": "quest-susie-10",
+    "name_zh": "苏西料理委托 10：酱汁面条 / Saucy strands",
+    "name_en": "Susie Cooking Quest 10: 酱汁面条 / Saucy strands",
+    "npc": "Susie / 苏西（中文译名待游戏内核对）",
+    "region": "region-arvantville",
+    "order": 110,
+    "prerequisites": [
+      "剧情阶段：击败 Bloodless 后",
+      "已解锁 Johannes 烹饪功能",
+      "前一项苏西委托完成（链式解锁）"
+    ],
+    "objectives": [
+      "制作并向苏西交付：经典意面"
+    ],
+    "delivery_items": [
+      {
+        "name_zh": "经典意面",
+        "quantity": 1,
+        "source": "foods.json:food-classic-spaghetti"
+      }
+    ],
+    "rewards": [
+      "穆尔格莱斯 Murgleis"
+    ],
+    "follow_up": [
+      "下一项苏西料理委托"
+    ],
+    "miss_risk": "中",
+    "achievement": "待核验",
+    "related_pages": [
+      "../08-道具炼金料理/食谱书与苏西任务.md",
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../09-支线任务/支线任务总览.md"
+    ],
+    "source_ids": [
+      "SRC-124",
+      "SRC-125"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "需要 Pasta/R 意面食谱。"
+  },
+  {
+    "id": "quest-susie-11",
+    "name_zh": "苏西料理委托 11：清爽饮品 / Something Refreshing",
+    "name_en": "Susie Cooking Quest 11: 清爽饮品 / Something Refreshing",
+    "npc": "Susie / 苏西（中文译名待游戏内核对）",
+    "region": "region-arvantville",
+    "order": 111,
+    "prerequisites": [
+      "剧情阶段：击败 Bloodless 后",
+      "已解锁 Johannes 烹饪功能",
+      "前一项苏西委托完成（链式解锁）"
+    ],
+    "objectives": [
+      "制作并向苏西交付：柠檬水"
+    ],
+    "delivery_items": [
+      {
+        "name_zh": "柠檬水",
+        "quantity": 1,
+        "source": "foods.json:food-lemonade"
+      }
+    ],
+    "rewards": [
+      "决斗者护具 Duelist’s Guard"
+    ],
+    "follow_up": [
+      "下一项苏西料理委托"
+    ],
+    "miss_risk": "中",
+    "achievement": "待核验",
+    "related_pages": [
+      "../08-道具炼金料理/食谱书与苏西任务.md",
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../09-支线任务/支线任务总览.md"
+    ],
+    "source_ids": [
+      "SRC-124",
+      "SRC-128"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "柠檬可由 Aellos/船区域怪物掉落；气泡水由小苏打+柠檬制作。"
+  },
+  {
+    "id": "quest-susie-12",
+    "name_zh": "苏西料理委托 12：裹面包糠食物 / Something Breaded",
+    "name_en": "Susie Cooking Quest 12: 裹面包糠食物 / Something Breaded",
+    "npc": "Susie / 苏西（中文译名待游戏内核对）",
+    "region": "region-arvantville",
+    "order": 112,
+    "prerequisites": [
+      "剧情阶段：击败 Bloodless 后",
+      "已解锁 Johannes 烹饪功能",
+      "前一项苏西委托完成（链式解锁）"
+    ],
+    "objectives": [
+      "制作并向苏西交付：炸猪排"
+    ],
+    "delivery_items": [
+      {
+        "name_zh": "炸猪排",
+        "quantity": 1,
+        "source": "foods.json:food-pork-cutlet"
+      }
+    ],
+    "rewards": [
+      "童子切安纲 Dojigiri"
+    ],
+    "follow_up": [
+      "下一项苏西料理委托"
+    ],
+    "miss_risk": "中",
+    "achievement": "待核验",
+    "related_pages": [
+      "../08-道具炼金料理/食谱书与苏西任务.md",
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../09-支线任务/支线任务总览.md"
+    ],
+    "source_ids": [
+      "SRC-124",
+      "SRC-128"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "羽猪肉来自 Plume Parma/羽猪类怪物。"
+  },
+  {
+    "id": "quest-susie-13",
+    "name_zh": "苏西料理委托 13：蓬松食物 / Something Fluffy",
+    "name_en": "Susie Cooking Quest 13: 蓬松食物 / Something Fluffy",
+    "npc": "Susie / 苏西（中文译名待游戏内核对）",
+    "region": "region-arvantville",
+    "order": 113,
+    "prerequisites": [
+      "剧情阶段：击败 Orobas 后",
+      "已解锁 Johannes 烹饪功能",
+      "前一项苏西委托完成（链式解锁）"
+    ],
+    "objectives": [
+      "制作并向苏西交付：舒芙蕾蛋"
+    ],
+    "delivery_items": [
+      {
+        "name_zh": "舒芙蕾蛋",
+        "quantity": 1,
+        "source": "foods.json:food-egg-souffle"
+      }
+    ],
+    "rewards": [
+      "慈悲短剑 Misericorde"
+    ],
+    "follow_up": [
+      "下一项苏西料理委托"
+    ],
+    "miss_risk": "中",
+    "achievement": "待核验",
+    "related_pages": [
+      "../08-道具炼金料理/食谱书与苏西任务.md",
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../09-支线任务/支线任务总览.md"
+    ],
+    "source_ids": [
+      "SRC-124",
+      "SRC-128"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "GameFAQs 称舒芙蕾蛋可在地狱炎窟宝箱获得，也可按食谱制作；需复核。"
+  },
+  {
+    "id": "quest-susie-14",
+    "name_zh": "苏西料理委托 14：奇迹 / Miracle",
+    "name_en": "Susie Cooking Quest 14: 奇迹 / Miracle",
+    "npc": "Susie / 苏西（中文译名待游戏内核对）",
+    "region": "region-arvantville",
+    "order": 114,
+    "prerequisites": [
+      "剧情阶段：击败 Orobas 后",
+      "已解锁 Johannes 烹饪功能",
+      "前一项苏西委托完成（链式解锁）"
+    ],
+    "objectives": [
+      "制作并向苏西交付：戚风蛋糕"
+    ],
+    "delivery_items": [
+      {
+        "name_zh": "戚风蛋糕",
+        "quantity": 1,
+        "source": "foods.json:food-chiffon-cake"
+      }
+    ],
+    "rewards": [
+      "方士围巾 Fangshi Scarf"
+    ],
+    "follow_up": [
+      "下一项苏西料理委托"
+    ],
+    "miss_risk": "中",
+    "achievement": "待核验",
+    "related_pages": [
+      "../08-道具炼金料理/食谱书与苏西任务.md",
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../09-支线任务/支线任务总览.md"
+    ],
+    "source_ids": [
+      "SRC-124",
+      "SRC-123"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "需要蛋糕类食谱与龙蛋等素材。"
+  },
+  {
+    "id": "quest-susie-15",
+    "name_zh": "苏西料理委托 15：脆皮食物 / Crispy Skin",
+    "name_en": "Susie Cooking Quest 15: 脆皮食物 / Crispy Skin",
+    "npc": "Susie / 苏西（中文译名待游戏内核对）",
+    "region": "region-arvantville",
+    "order": 115,
+    "prerequisites": [
+      "剧情阶段：击败 Orobas 后",
+      "已解锁 Johannes 烹饪功能",
+      "前一项苏西委托完成（链式解锁）"
+    ],
+    "objectives": [
+      "制作并向苏西交付：香煎鸡肉"
+    ],
+    "delivery_items": [
+      {
+        "name_zh": "香煎鸡肉",
+        "quantity": 1,
+        "source": "foods.json:food-chicken-saute"
+      }
+    ],
+    "rewards": [
+      "卡拉丹达 Kaladanda"
+    ],
+    "follow_up": [
+      "下一项苏西料理委托"
+    ],
+    "miss_risk": "中",
+    "achievement": "待核验",
+    "related_pages": [
+      "../08-道具炼金料理/食谱书与苏西任务.md",
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../09-支线任务/支线任务总览.md"
+    ],
+    "source_ids": [
+      "SRC-124",
+      "SRC-128"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "鸡肉素材来自 Ocypetes/飞魔类怪物。"
+  },
+  {
+    "id": "quest-susie-16",
+    "name_zh": "苏西料理委托 16：海胆食物 / Something with Sea Urchin",
+    "name_en": "Susie Cooking Quest 16: 海胆食物 / Something with Sea Urchin",
+    "npc": "Susie / 苏西（中文译名待游戏内核对）",
+    "region": "region-arvantville",
+    "order": 116,
+    "prerequisites": [
+      "剧情阶段：再次击败斩月后",
+      "已解锁 Johannes 烹饪功能",
+      "前一项苏西委托完成（链式解锁）"
+    ],
+    "objectives": [
+      "制作并向苏西交付：海胆盖饭"
+    ],
+    "delivery_items": [
+      {
+        "name_zh": "海胆盖饭",
+        "quantity": 1,
+        "source": "foods.json:food-uni-rice-bowl"
+      }
+    ],
+    "rewards": [
+      "致命戒指 Lethality Ring"
+    ],
+    "follow_up": [
+      "下一项苏西料理委托"
+    ],
+    "miss_risk": "中",
+    "achievement": "待核验",
+    "related_pages": [
+      "../08-道具炼金料理/食谱书与苏西任务.md",
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../09-支线任务/支线任务总览.md"
+    ],
+    "source_ids": [
+      "SRC-124",
+      "SRC-128"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "酱油可在东方实验室等区域获取；海胆素材需对应怪物/掉落核对。"
+  },
+  {
+    "id": "quest-susie-17",
+    "name_zh": "苏西料理委托 17：烩饭 / Risotto",
+    "name_en": "Susie Cooking Quest 17: 烩饭 / Risotto",
+    "npc": "Susie / 苏西（中文译名待游戏内核对）",
+    "region": "region-arvantville",
+    "order": 117,
+    "prerequisites": [
+      "剧情阶段：再次击败斩月后",
+      "已解锁 Johannes 烹饪功能",
+      "前一项苏西委托完成（链式解锁）"
+    ],
+    "objectives": [
+      "制作并向苏西交付：苹果烩饭"
+    ],
+    "delivery_items": [
+      {
+        "name_zh": "苹果烩饭",
+        "quantity": 1,
+        "source": "foods.json:food-apple-risotto"
+      }
+    ],
+    "rewards": [
+      "恶魔项链 Demon Necklace"
+    ],
+    "follow_up": [
+      "下一项苏西料理委托"
+    ],
+    "miss_risk": "中",
+    "achievement": "待核验",
+    "related_pages": [
+      "../08-道具炼金料理/食谱书与苏西任务.md",
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../09-支线任务/支线任务总览.md"
+    ],
+    "source_ids": [
+      "SRC-124",
+      "SRC-128"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "苹果来自 Ocypetes/相关怪物；黑胡椒来自地下巫术实验室宝箱。"
+  },
+  {
+    "id": "quest-susie-18",
+    "name_zh": "苏西料理委托 18：汤面 / Noodles in Broth",
+    "name_en": "Susie Cooking Quest 18: 汤面 / Noodles in Broth",
+    "npc": "Susie / 苏西（中文译名待游戏内核对）",
+    "region": "region-arvantville",
+    "order": 118,
+    "prerequisites": [
+      "剧情阶段：再次击败斩月后",
+      "已解锁 Johannes 烹饪功能",
+      "前一项苏西委托完成（链式解锁）"
+    ],
+    "objectives": [
+      "制作并向苏西交付：酱油拉面"
+    ],
+    "delivery_items": [
+      {
+        "name_zh": "酱油拉面",
+        "quantity": 1,
+        "source": "foods.json:food-soy-ramen"
+      }
+    ],
+    "rewards": [
+      "赌徒戒指 Gambler’s Ring"
+    ],
+    "follow_up": [
+      "下一项苏西料理委托"
+    ],
+    "miss_risk": "中",
+    "achievement": "待核验",
+    "related_pages": [
+      "../08-道具炼金料理/食谱书与苏西任务.md",
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../09-支线任务/支线任务总览.md"
+    ],
+    "source_ids": [
+      "SRC-124",
+      "SRC-125"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "需要 Ramen/R 拉面食谱；酱油汤与中式面条为中间素材。"
+  },
+  {
+    "id": "quest-susie-19",
+    "name_zh": "苏西料理委托 19：易散碎食物 / Food that Falls Apart",
+    "name_en": "Susie Cooking Quest 19: 易散碎食物 / Food that Falls Apart",
+    "npc": "Susie / 苏西（中文译名待游戏内核对）",
+    "region": "region-arvantville",
+    "order": 119,
+    "prerequisites": [
+      "剧情阶段：再次击败斩月后",
+      "已解锁 Johannes 烹饪功能",
+      "前一项苏西委托完成（链式解锁）"
+    ],
+    "objectives": [
+      "制作并向苏西交付：炖弗内乌斯鱼"
+    ],
+    "delivery_items": [
+      {
+        "name_zh": "炖弗内乌斯鱼",
+        "quantity": 1,
+        "source": "foods.json:food-simmered-forneus"
+      }
+    ],
+    "rewards": [
+      "戴因斯莱夫 Dainsleif"
+    ],
+    "follow_up": [
+      "下一项苏西料理委托"
+    ],
+    "miss_risk": "中",
+    "achievement": "待核验",
+    "related_pages": [
+      "../08-道具炼金料理/食谱书与苏西任务.md",
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../09-支线任务/支线任务总览.md"
+    ],
+    "source_ids": [
+      "SRC-124",
+      "SRC-125"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "需要 Fish Dish/R 鱼料理食谱；弗内乌斯鱼片来自禁忌地下水道。"
+  },
+  {
+    "id": "quest-susie-20",
+    "name_zh": "苏西料理委托 20：牛肉火锅 / Beef Hot Pot",
+    "name_en": "Susie Cooking Quest 20: 牛肉火锅 / Beef Hot Pot",
+    "npc": "Susie / 苏西（中文译名待游戏内核对）",
+    "region": "region-arvantville",
+    "order": 120,
+    "prerequisites": [
+      "剧情阶段：再次击败斩月后",
+      "已解锁 Johannes 烹饪功能",
+      "前一项苏西委托完成（链式解锁）"
+    ],
+    "objectives": [
+      "制作并向苏西交付：寿喜烧"
+    ],
+    "delivery_items": [
+      {
+        "name_zh": "寿喜烧",
+        "quantity": 1,
+        "source": "foods.json:food-sukiyaki"
+      }
+    ],
+    "rewards": [
+      "8-bit Nightmare"
+    ],
+    "follow_up": [
+      "下一项苏西料理委托"
+    ],
+    "miss_risk": "中",
+    "achievement": "待核验",
+    "related_pages": [
+      "../08-道具炼金料理/食谱书与苏西任务.md",
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../09-支线任务/支线任务总览.md"
+    ],
+    "source_ids": [
+      "SRC-124",
+      "SRC-128"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "GameFAQs 苏西线记录奖励为 8-bit Nightmare；该道具也有 8-bit Overlord/隐藏房来源，需交叉核对。"
+  },
+  {
+    "id": "quest-susie-21",
+    "name_zh": "苏西料理委托 21：改变人生的食物 / Something Life Changing",
+    "name_en": "Susie Cooking Quest 21: 改变人生的食物 / Something Life Changing",
+    "npc": "Susie / 苏西（中文译名待游戏内核对）",
+    "region": "region-arvantville",
+    "order": 121,
+    "prerequisites": [
+      "剧情阶段：再次击败斩月后",
+      "已解锁 Johannes 烹饪功能",
+      "前一项苏西委托完成（链式解锁）"
+    ],
+    "objectives": [
+      "制作并向苏西交付：极品牛排"
+    ],
+    "delivery_items": [
+      {
+        "name_zh": "极品牛排",
+        "quantity": 1,
+        "source": "foods.json:food-exquisite-steak"
+      }
+    ],
+    "rewards": [
+      "回收帽子 Recycle Hat"
+    ],
+    "follow_up": [
+      "苏西料理任务链完成；回收帽子/最终奖励需实机复核"
+    ],
+    "miss_risk": "中",
+    "achievement": "待核验",
+    "related_pages": [
+      "../08-道具炼金料理/食谱书与苏西任务.md",
+      "../08-道具炼金料理/道具与料理图鉴总览.md",
+      "../09-支线任务/支线任务总览.md"
+    ],
+    "source_ids": [
+      "SRC-124",
+      "SRC-125"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17",
+    "notes": "需要 Supreme/Ultimate Dish/R 高阶食谱；飞牛牛肉来自 Haagenthi/哈艮地等稀有掉落，需复核。"
+  }
+]

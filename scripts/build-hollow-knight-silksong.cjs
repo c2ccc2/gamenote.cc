@@ -74,7 +74,9 @@ const bossActs = [
   ]],
 ];
 
+const expansion = require('../content/games/silksong-sea.cjs');
 const pageGroups = [
+  ['sea-of-sorrow','DLC · 悲恸之海','DLC · Sea of Sorrow',expansion.pages],
   ['walkthrough', '主线流程', 'Walkthrough', [
     ['act-1', '第一幕 · 纺络', 'Act 1 · Pharloom', '从苔藓洞穴出发，解救钟心镇，再选择进入圣堡的路线。', 'Leave Moss Grotto, free Bellhart and choose a route into the Citadel.'],
     ['act-2', '第二幕 · 圣堡', 'Act 2 · Citadel of Song', '取得飞针索，集齐三重旋律，前往摇篮。', 'Get Clawline, assemble the Threefold Melody and ascend to the Cradle.'],
@@ -109,9 +111,10 @@ const pageGroups = [
 
 const menu = [
   ['walkthrough', ['walkthrough/act-1', 'walkthrough/act-2', 'walkthrough/act-3', 'maps/area-maps', 'maps', 'maps/interactive-map']],
+  ['sea-of-sorrow', expansion.pages.map(([id])=>'sea-of-sorrow/'+id)],
   ['introduction', ['equipment/abilities','equipment/skills']],
   ['equipment', ['equipment/needle', 'equipment/tools', 'equipment/crests', 'items/collectibles','items/completion','items/secrets']],
-  ['quests', ['quests/wishes', 'quests/shops', 'shakra', 'quests/sea-of-sorrow']],
+  ['quests', ['quests/wishes', 'quests/shops', 'shakra']],
   ['bosses', bossActs.flatMap(([, , , encounters]) => encounters.map(([id]) => 'bosses/' + id))],
 ];
 
@@ -341,7 +344,7 @@ const externalLink = (href, label) => '<a href="' + escape(href) + '" target="_b
 
 for (const en of [false, true]) {
   const lang = en ? 'en' : 'zh-CN';
-  const hdMapUrl = hdMapDirectory + encodeURIComponent('地图.html') + (en ? '?lang=en' : '');
+  const hdMapUrl = hdMapDirectory + 'interactive-map.html' + (en ? '?lang=en' : '');
   const prefix = en ? '/en' : '';
   const name = en ? game.nameEn : game.name;
   const tr = (zh, english) => en ? english : zh;
@@ -603,6 +606,7 @@ for (const en of [false, true]) {
     '</ol><p>' + tr('如果下一站没有反应，先回上一站确认对话已结束。最后一次会面后检查祈愿是否完成，再去深渊击败失心蕾丝。若之前已看过「虚空的姐妹」，读回存档补完祈愿，再打一次最终战即可观看附加过场。',
       'If a stop is empty, check that the previous conversation ended. Confirm the wish is complete before defeating Lost Lace in the Abyss. If you already saw Sister of the Void, reload, finish the wish and repeat the final fight for the extra scene.') + '</p></section>';
   const supplemental = {
+    ...expansion.render({tr,table,renderEntries,seaRoute,seaMaps,content,lockets:locketLocations.slice(20,23),hdMapUrl}),
     ...require('../content/games/hollow-knight-silksong-guides.cjs')(content,tr,escape,renderEntries,jump),
     'quests/sea-of-sorrow': '<p>' + tr('想先拿潜艇，按纺络湾、Clambite Cove、捕捞者木筏、加莫加的顺序走。四钟谜题和钓具收集可以稍后回访。海湾防守结束后，接「悲恸之海」继续船队主线。','For the submarine, travel from Pharloom Bay to Clambite Cove, the raft and Gamorga. Return for the bells and jigs later. After defending the bay, take Sea of Sorrow to follow the fleet.') + '</p>' + jump(seaRoute) + renderEntries(seaRoute),
     bosses: '<p>' + tr('按首次遭遇的幕次排列。沙克拉和加蒙德的切磋请在第三幕前完成。蒙召救主只在钢魂模式出现。',

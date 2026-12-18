@@ -1,0 +1,2728 @@
+[
+  {
+    "id": "weapon-short-sword",
+    "name_zh": "短剑",
+    "name_en": "Short Sword",
+    "category": "剑",
+    "type": "剑",
+    "attack": "12",
+    "attack_type": "斩击",
+    "damage_type": "斩击",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "密涅瓦号绿色宝箱、炼金合成；阿文特村商店初始库存",
+    "location": "密涅瓦号/阿文特村",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-097",
+      "SRC-106"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "早期基础剑；商店价 600G。"
+  },
+  {
+    "id": "weapon-long-sword",
+    "name_zh": "长剑",
+    "name_en": "Long Sword",
+    "category": "剑",
+    "type": "剑",
+    "attack": "18",
+    "attack_type": "斩击",
+    "damage_type": "斩击",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "炼金合成；Sabnock 掉落；阿文特村商店初始库存",
+    "location": "阿文特村/炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-098",
+      "SRC-106"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "商店价 2700G；也是 Sword Expertise Rank1-3 强化材料之一。"
+  },
+  {
+    "id": "weapon-ulfberht",
+    "name_zh": "乌尔夫伯特剑",
+    "name_en": "Ulfberht Sword",
+    "category": "剑",
+    "type": "剑",
+    "attack": "22",
+    "attack_type": "斩击",
+    "damage_type": "斩击",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "斩月一战后回城堡入口下层，击杀 Blood Grinder Knight 后劈左侧墙取得；也可炼金/Gieremund 掉落",
+    "location": "城堡入口",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-098",
+      "SRC-105"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "IGN 称入口战后左下区域破墙取得；Seesaa 另记 Gieremund 1% 掉落。"
+  },
+  {
+    "id": "weapon-invisible-blade",
+    "name_zh": "无形之刃",
+    "name_en": "Invisible Blade",
+    "category": "剑",
+    "type": "剑",
+    "attack": "27",
+    "attack_type": "斩击",
+    "damage_type": "斩击",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "双龙塔后半段取得二段跳后，右上齿轮区域破墙；也可炼金",
+    "location": "双龙塔",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-098",
+      "SRC-105"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "刀身隐形；炼金材料含 Ectoplasm、Steel、Silver、Mercury。"
+  },
+  {
+    "id": "weapon-harpe",
+    "name_zh": "哈佩剑",
+    "name_en": "Harpe",
+    "category": "剑",
+    "type": "剑",
+    "attack": "29",
+    "attack_type": "斩击",
+    "damage_type": "斩击",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "Malediction 掉落、Susie 相关线索、炼金合成",
+    "location": "炼金/敌人掉落",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-098",
+      "SRC-097"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "镰刀状剑刃。"
+  },
+  {
+    "id": "weapon-murgleis",
+    "name_zh": "穆格尔雷斯",
+    "name_en": "Murgleis",
+    "category": "剑",
+    "type": "剑",
+    "attack": "25",
+    "attack_type": "斩击/石化",
+    "damage_type": "斩击/石化",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "任务 #45 奖励；炼金合成",
+    "location": "阿文特村任务",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-098"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "带石化属性；任务编号为 GameFAQs 口径。"
+  },
+  {
+    "id": "weapon-red-umbrella",
+    "name_zh": "红伞",
+    "name_en": "Red Umbrella",
+    "category": "剑",
+    "type": "剑",
+    "attack": "31",
+    "attack_type": "斩击",
+    "damage_type": "斩击",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "狄恩斯赫特大教堂宝箱；Seesaa 记需 Reflector Ray 或二段跳",
+    "location": "狄恩斯赫特大教堂",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-098"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "必杀技 Force Blast；具体宝箱房间待补。"
+  },
+  {
+    "id": "weapon-blutgang",
+    "name_zh": "血刃",
+    "name_en": "Blutgang",
+    "category": "剑",
+    "type": "剑",
+    "attack": "33",
+    "attack_type": "斩击",
+    "damage_type": "斩击",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "终焉之间宝箱；炼金合成",
+    "location": "终焉之间",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-098"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "必杀技 Parry；也是 Sword Expertise Rank4-6 材料之一。"
+  },
+  {
+    "id": "weapon-fragarach",
+    "name_zh": "弗拉加拉赫",
+    "name_en": "Fragarach",
+    "category": "剑",
+    "type": "剑",
+    "attack": "28",
+    "attack_type": "斩击/光",
+    "damage_type": "斩击/光",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "冰墓宝箱；炼金合成",
+    "location": "冰墓",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-098"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "光属性圣剑。"
+  },
+  {
+    "id": "weapon-hofud",
+    "name_zh": "霍福德",
+    "name_en": "Hofud",
+    "category": "剑",
+    "type": "剑",
+    "attack": "32",
+    "attack_type": "斩击/诅咒",
+    "damage_type": "斩击/诅咒",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "炼金合成；列车后商店解锁线索",
+    "location": "炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-098"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "诅咒属性；可作为 Dainsleif/Florenberg/Almace 等高级剑材料。"
+  },
+  {
+    "id": "weapon-dainsleif",
+    "name_zh": "戴因斯莱夫",
+    "name_en": "Dáinsleif",
+    "category": "剑",
+    "type": "剑",
+    "attack": "47",
+    "attack_type": "斩击/暗",
+    "damage_type": "斩击/暗",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "任务 #54 奖励；炼金合成",
+    "location": "任务/炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-098"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "暗属性；Seesaa 称普通攻击命中特定敌人溅血时低概率回复 HP。"
+  },
+  {
+    "id": "weapon-florenberg",
+    "name_zh": "弗洛伦贝格",
+    "name_en": "Florenberg",
+    "category": "剑",
+    "type": "剑",
+    "attack": "42",
+    "attack_type": "斩击/火",
+    "damage_type": "斩击/火",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "炼金合成",
+    "location": "炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-098"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "火属性；配方含 Hofud、Fiend Fang、Bixbite、Flame Ring。"
+  },
+  {
+    "id": "weapon-almace",
+    "name_zh": "阿尔马斯",
+    "name_en": "Almace",
+    "category": "剑",
+    "type": "剑",
+    "attack": "47",
+    "attack_type": "斩击/冰",
+    "damage_type": "斩击/冰",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "炼金合成",
+    "location": "炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-098"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "冰属性；配方含 Hofud、Fiend Fang、Diamond、Ice Ring。"
+  },
+  {
+    "id": "weapon-rhava-bural",
+    "name_zh": "拉瓦·布拉尔",
+    "name_en": "Rhava Bural",
+    "category": "剑",
+    "type": "剑",
+    "attack": "14",
+    "attack_type": "斩击",
+    "damage_type": "斩击",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "狄恩斯赫特大教堂 Killer Barber 掉落",
+    "location": "狄恩斯赫特大教堂",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-105",
+      "SRC-097"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "ATK 不高但攻速极快，IGN 推荐教堂阶段刷取。"
+  },
+  {
+    "id": "weapon-blue-rose",
+    "name_zh": "蓝玫瑰",
+    "name_en": "Blue Rose",
+    "category": "剑",
+    "type": "剑",
+    "attack": "58",
+    "attack_type": "斩击/冰",
+    "damage_type": "斩击/冰",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "炼金合成；IGN 装备表列为 Shardbinder 风格高级剑",
+    "location": "炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-108"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "后期高攻冰剑；具体材料与解锁进度待核。"
+  },
+  {
+    "id": "weapon-valkyrie-sword",
+    "name_zh": "女武神之剑",
+    "name_en": "Valkyrie Sword",
+    "category": "剑",
+    "type": "剑",
+    "attack": "54",
+    "attack_type": "斩击",
+    "damage_type": "斩击",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "双龙塔隐藏区域",
+    "location": "双龙塔",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-097"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "GameFAQs 总表记为 Towers of Twin Dragons hidden area。"
+  },
+  {
+    "id": "weapon-encrypted-orchid",
+    "name_zh": "加密兰花剑",
+    "name_en": "Encrypted Orchid",
+    "category": "剑/8bit",
+    "type": "剑/8bit",
+    "attack": "待核",
+    "attack_type": "斩击/雷",
+    "damage_type": "斩击/雷",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "获得 8-Bit Coin 后由约翰内斯炼金制作；可随 16/32-bit 硬币路线升级",
+    "location": "炼金/8bit 路线",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-105"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "IGN 称早期高攻、带斩击与雷属性；具体 ATK、材料和升级链待核。"
+  },
+  {
+    "id": "weapon-claymore",
+    "name_zh": "克莱莫大剑",
+    "name_en": "Claymore",
+    "category": "大剑",
+    "type": "大剑",
+    "attack": "17",
+    "attack_type": "斩击",
+    "damage_type": "斩击",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "密涅瓦号绿色宝箱、炼金合成；阿文特村商店初始库存",
+    "location": "密涅瓦号/阿文特村",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-099",
+      "SRC-106"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "早期大剑；商店价 600G。"
+  },
+  {
+    "id": "weapon-pelekus",
+    "name_zh": "佩莱库斯",
+    "name_en": "Pelekus",
+    "category": "大剑",
+    "type": "大剑",
+    "attack": "22",
+    "attack_type": "斩击",
+    "damage_type": "斩击",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "炼金合成",
+    "location": "炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-099"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "双刃战斧；必杀技 Onslaught Spin。"
+  },
+  {
+    "id": "weapon-flamberge",
+    "name_zh": "焰形剑",
+    "name_en": "Flamberge",
+    "category": "大剑",
+    "type": "大剑",
+    "attack": "29",
+    "attack_type": "斩击",
+    "damage_type": "斩击",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "炼金合成；阿文特村商店初始库存",
+    "location": "阿文特村/炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-099",
+      "SRC-106"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "商店价 3600G。"
+  },
+  {
+    "id": "weapon-spiral-sword",
+    "name_zh": "螺旋剑",
+    "name_en": "Spiral Sword",
+    "category": "大剑",
+    "type": "大剑",
+    "attack": "13",
+    "attack_type": "斩击",
+    "damage_type": "斩击",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "Blood Grinder Knight 掉落；炼金合成",
+    "location": "城堡入口/炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-099"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "普通攻击可多次命中，具体机制以游戏内为准。"
+  },
+  {
+    "id": "weapon-berdiche",
+    "name_zh": "伯迪什战斧",
+    "name_en": "Berdiche",
+    "category": "大剑",
+    "type": "大剑",
+    "attack": "35",
+    "attack_type": "斩击",
+    "damage_type": "斩击",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "Axe Outsider 掉落、任务 #42 奖励、炼金合成",
+    "location": "敌人/任务/炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-099"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "大型战斧。"
+  },
+  {
+    "id": "weapon-carnots-rebuke",
+    "name_zh": "卡诺特之责",
+    "name_en": "Carnot's Rebuke",
+    "category": "大剑",
+    "type": "大剑",
+    "attack": "39",
+    "attack_type": "斩击",
+    "damage_type": "斩击",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "双龙塔宝箱",
+    "location": "双龙塔",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-099"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "蒸汽机关大剑；蓄力与空中动作机制待核。"
+  },
+  {
+    "id": "weapon-gram",
+    "name_zh": "格拉姆",
+    "name_en": "Gram",
+    "category": "大剑",
+    "type": "大剑",
+    "attack": "42",
+    "attack_type": "斩击",
+    "damage_type": "斩击",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "终焉之间宝箱；炼金合成",
+    "location": "终焉之间",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-099"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "必杀技 Sickle Moon；也是 Greatsword Expertise Rank7-9 材料。"
+  },
+  {
+    "id": "weapon-gambanteinn",
+    "name_zh": "甘班泰因",
+    "name_en": "Gambanteinn",
+    "category": "大剑/钝器",
+    "type": "大剑/钝器",
+    "attack": "45",
+    "attack_type": "打击",
+    "damage_type": "打击",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "炼金合成",
+    "location": "炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-099"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "GameFAQs 称其提升火/冰/雷/暗/光抗性，具体数值待核。"
+  },
+  {
+    "id": "weapon-lohengrin",
+    "name_zh": "罗恩格林",
+    "name_en": "Lohengrin",
+    "category": "大剑",
+    "type": "大剑",
+    "attack": "43",
+    "attack_type": "斩击/火",
+    "damage_type": "斩击/火",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "地狱炎窟宝箱；炼金合成",
+    "location": "地狱炎窟",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-099"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "火属性骑士大剑。"
+  },
+  {
+    "id": "weapon-schedar",
+    "name_zh": "舍达尔",
+    "name_en": "Schedar",
+    "category": "大剑",
+    "type": "大剑",
+    "attack": "48",
+    "attack_type": "斩击/冰",
+    "damage_type": "斩击/冰",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "炼金合成",
+    "location": "炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-099"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "冰属性；必杀技 Sickle Moon。"
+  },
+  {
+    "id": "weapon-steel-lightning",
+    "name_zh": "钢雷",
+    "name_en": "Steel Lightning",
+    "category": "大剑",
+    "type": "大剑",
+    "attack": "39",
+    "attack_type": "斩击/雷",
+    "damage_type": "斩击/雷",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "禁忌地下水道宝箱；炼金合成",
+    "location": "禁忌地下水道",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-099"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "雷属性大剑。"
+  },
+  {
+    "id": "weapon-kaladanda",
+    "name_zh": "卡拉丹达",
+    "name_en": "Kaladanda",
+    "category": "大剑/钝器",
+    "type": "大剑/钝器",
+    "attack": "46",
+    "attack_type": "打击/石化",
+    "damage_type": "打击/石化",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "任务 #50 奖励；炼金合成",
+    "location": "任务/炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-099"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "冥界领主风格法杖/钝器。"
+  },
+  {
+    "id": "weapon-mace",
+    "name_zh": "钉头锤",
+    "name_en": "Mace",
+    "category": "钝器",
+    "type": "钝器",
+    "attack": "15",
+    "attack_type": "打击",
+    "damage_type": "打击",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "炼金合成；阿文特村商店初始库存",
+    "location": "阿文特村/炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-104",
+      "SRC-106"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "商店价 1200G。"
+  },
+  {
+    "id": "weapon-morgenstern",
+    "name_zh": "晨星锤",
+    "name_en": "Morgenstern",
+    "category": "钝器",
+    "type": "钝器",
+    "attack": "20",
+    "attack_type": "斩击/打击",
+    "damage_type": "斩击/打击",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "幽静花园绿色宝箱；炼金合成",
+    "location": "幽静花园",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-104"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "带刺晨星。"
+  },
+  {
+    "id": "weapon-macuahuitl",
+    "name_zh": "马夸威特",
+    "name_en": "Macuahuitl",
+    "category": "钝器",
+    "type": "钝器",
+    "attack": "30",
+    "attack_type": "斩击/打击",
+    "damage_type": "斩击/打击",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "狄恩斯赫特大教堂绿色宝箱；炼金合成",
+    "location": "狄恩斯赫特大教堂",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-104"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "黑曜石刃木棒。"
+  },
+  {
+    "id": "weapon-yagrush",
+    "name_zh": "雅格鲁什",
+    "name_en": "Yagrush",
+    "category": "钝器",
+    "type": "钝器",
+    "attack": "32",
+    "attack_type": "打击/雷",
+    "damage_type": "打击/雷",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "炼金合成",
+    "location": "炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-104"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "风暴神之锤。"
+  },
+  {
+    "id": "weapon-ayamur",
+    "name_zh": "阿亚穆尔",
+    "name_en": "Ayamur",
+    "category": "钝器",
+    "type": "钝器",
+    "attack": "45",
+    "attack_type": "打击",
+    "damage_type": "打击",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "Glashtyn 掉落；炼金合成",
+    "location": "禁忌地下水道/炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-104"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "水下有效；具体水下加成待核。"
+  },
+  {
+    "id": "weapon-mistilteinn",
+    "name_zh": "米斯特汀",
+    "name_en": "Mistilteinn",
+    "category": "钝器",
+    "type": "钝器",
+    "attack": "52",
+    "attack_type": "打击/光",
+    "damage_type": "打击/光",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "炼金合成",
+    "location": "炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-104"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "后期光属性圣杖。"
+  },
+  {
+    "id": "weapon-knife",
+    "name_zh": "小刀",
+    "name_en": "Knife",
+    "category": "匕首",
+    "type": "匕首",
+    "attack": "8",
+    "attack_type": "突刺",
+    "damage_type": "突刺",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "炼金合成",
+    "location": "炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-097",
+      "SRC-094"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "基础匕首；Mrfft 记购买价 600G。"
+  },
+  {
+    "id": "weapon-baselard",
+    "name_zh": "巴塞拉德匕首",
+    "name_en": "Baselard",
+    "category": "匕首",
+    "type": "匕首",
+    "attack": "14",
+    "attack_type": "突刺",
+    "damage_type": "突刺",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "阿文特村绿色宝箱、Susie 相关线索、炼金合成",
+    "location": "阿文特村/炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-097"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "标准双刃匕首。"
+  },
+  {
+    "id": "weapon-kukri",
+    "name_zh": "廓尔喀弯刀",
+    "name_en": "Kukri",
+    "category": "匕首",
+    "type": "匕首",
+    "attack": "19",
+    "attack_type": "突刺",
+    "damage_type": "突刺",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "炼金合成；任务 Craving a Baked Dish 线索",
+    "location": "任务/炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-094"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "Mrfft 记购买价 6000G、出售价 600G。"
+  },
+  {
+    "id": "weapon-poison-kukri",
+    "name_zh": "毒廓尔喀",
+    "name_en": "Poison Kukri",
+    "category": "匕首",
+    "type": "匕首",
+    "attack": "16",
+    "attack_type": "突刺/毒",
+    "damage_type": "突刺/毒",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "炼金合成；Blood Bug 掉落线索",
+    "location": "炼金/敌人掉落",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-097"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "可造成中毒；ATK 低于普通 Kukri 但带异常。"
+  },
+  {
+    "id": "weapon-swordbreaker",
+    "name_zh": "破剑匕首",
+    "name_en": "Swordbreaker",
+    "category": "匕首",
+    "type": "匕首",
+    "attack": "24",
+    "attack_type": "突刺",
+    "damage_type": "突刺",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "炼金合成",
+    "location": "炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-097"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "降低敌人攻击力；Seesaa 记约 10% STR 下降、持续约 20 秒，需复核。"
+  },
+  {
+    "id": "weapon-main-gauche",
+    "name_zh": "左手匕首",
+    "name_en": "Main Gauche",
+    "category": "匕首",
+    "type": "匕首",
+    "attack": "29",
+    "attack_type": "突刺",
+    "damage_type": "突刺",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "炼金合成",
+    "location": "炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-094",
+      "SRC-109"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "Seesaa 记 DEF+10；具体装备效果以游戏内为准。"
+  },
+  {
+    "id": "weapon-carnwennan",
+    "name_zh": "卡恩文南",
+    "name_en": "Carnwennan",
+    "category": "匕首",
+    "type": "匕首",
+    "attack": "30",
+    "attack_type": "突刺/光",
+    "damage_type": "突刺/光",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "炼金合成",
+    "location": "炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-097"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "古代圣王圣匕首。"
+  },
+  {
+    "id": "weapon-mandau-pasir",
+    "name_zh": "曼道帕西尔",
+    "name_en": "Mandau Pasir",
+    "category": "匕首",
+    "type": "匕首",
+    "attack": "45",
+    "attack_type": "突刺",
+    "damage_type": "突刺",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "炼金合成",
+    "location": "炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-097"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "猎头用大型匕首；后期高攻匕首。"
+  },
+  {
+    "id": "weapon-rapier",
+    "name_zh": "刺剑",
+    "name_en": "Rapier",
+    "category": "刺剑",
+    "type": "刺剑",
+    "attack": "12",
+    "attack_type": "突刺",
+    "damage_type": "突刺",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "炼金合成；阿文特村商店初始库存",
+    "location": "阿文特村/炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-103",
+      "SRC-106"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "商店价 1200G；必杀技百花缭乱。"
+  },
+  {
+    "id": "weapon-epee",
+    "name_zh": "重剑",
+    "name_en": "Epee",
+    "category": "刺剑",
+    "type": "刺剑",
+    "attack": "16",
+    "attack_type": "突刺",
+    "damage_type": "突刺",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "炼金合成；阿文特村商店初始库存",
+    "location": "阿文特村/炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-103",
+      "SRC-106"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "商店价 2700G。"
+  },
+  {
+    "id": "weapon-stinger",
+    "name_zh": "毒刺",
+    "name_en": "Stinger",
+    "category": "刺剑",
+    "type": "刺剑",
+    "attack": "19",
+    "attack_type": "突刺/毒",
+    "damage_type": "突刺/毒",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "Sidhe 掉落、Susie 相关线索、炼金合成",
+    "location": "地下巫术实验室/炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-103"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "蜂刺风格毒剑。"
+  },
+  {
+    "id": "weapon-misericorde",
+    "name_zh": "慈悲短剑",
+    "name_en": "Misericorde",
+    "category": "刺剑",
+    "type": "刺剑",
+    "attack": "25",
+    "attack_type": "突刺/光",
+    "damage_type": "突刺/光",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "任务 #48 奖励；炼金合成",
+    "location": "任务/炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-103"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "光属性；必杀技 Ultimate Scar。"
+  },
+  {
+    "id": "weapon-kazikli",
+    "name_zh": "卡齐克利",
+    "name_en": "Kazikli",
+    "category": "刺剑",
+    "type": "刺剑",
+    "attack": "32",
+    "attack_type": "突刺/诅咒",
+    "damage_type": "突刺/诅咒",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "炼金合成",
+    "location": "炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-103"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "诅咒属性。"
+  },
+  {
+    "id": "weapon-joyeuse",
+    "name_zh": "乔伊乌斯",
+    "name_en": "Joyeuse",
+    "category": "刺剑",
+    "type": "刺剑",
+    "attack": "52",
+    "attack_type": "突刺",
+    "damage_type": "突刺",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "炼金合成",
+    "location": "炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-103"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "后期高攻刺剑。"
+  },
+  {
+    "id": "weapon-redbeasts-edge",
+    "name_zh": "红兽之刃",
+    "name_en": "Redbeast's Edge",
+    "category": "刺剑",
+    "type": "刺剑",
+    "attack": "52",
+    "attack_type": "突刺",
+    "damage_type": "突刺",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "炼金合成；存在 v1/v2/v3 形态，ATK 分别为 52/36/52",
+    "location": "炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-103"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "形态与升级关系待核。"
+  },
+  {
+    "id": "weapon-whip",
+    "name_zh": "鞭子",
+    "name_en": "Whip",
+    "category": "鞭",
+    "type": "鞭",
+    "attack": "13",
+    "attack_type": "打击",
+    "damage_type": "打击",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "密涅瓦号绿色宝箱、Susie 相关线索、炼金合成；阿文特村商店初始库存",
+    "location": "密涅瓦号/阿文特村",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-100",
+      "SRC-106"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "早期长距离武器；商店价 600G。"
+  },
+  {
+    "id": "weapon-thorn-whip",
+    "name_zh": "荆棘鞭",
+    "name_en": "Thorn Whip",
+    "category": "鞭",
+    "type": "鞭",
+    "attack": "20",
+    "attack_type": "斩击/打击",
+    "damage_type": "斩击/打击",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "任务 #36 奖励；炼金合成",
+    "location": "任务/炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-100"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "带刺鞭；任务名 Craving a Portable Snack 为 Mrfft 口径。"
+  },
+  {
+    "id": "weapon-flame-whip",
+    "name_zh": "火焰鞭",
+    "name_en": "Flame Whip",
+    "category": "鞭",
+    "type": "鞭",
+    "attack": "27",
+    "attack_type": "打击/火",
+    "damage_type": "打击/火",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "Rul'sha/Vul'sha 掉落；炼金合成",
+    "location": "敌人掉落/炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-100"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "挥击留下火焰弧。"
+  },
+  {
+    "id": "weapon-black-cords",
+    "name_zh": "黑绳",
+    "name_en": "Black Cords",
+    "category": "鞭",
+    "type": "鞭",
+    "attack": "35",
+    "attack_type": "打击",
+    "damage_type": "打击",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "炼金合成",
+    "location": "炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-100"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "乌鸦发编织的咒绳。"
+  },
+  {
+    "id": "weapon-snakebite",
+    "name_zh": "蛇咬鞭",
+    "name_en": "Snakebite",
+    "category": "鞭",
+    "type": "鞭",
+    "attack": "32",
+    "attack_type": "打击/毒",
+    "damage_type": "打击/毒",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "炼金合成",
+    "location": "炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-100"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "蛇牙毒鞭。"
+  },
+  {
+    "id": "weapon-beast-killer",
+    "name_zh": "杀兽者",
+    "name_en": "Beast Killer",
+    "category": "鞭",
+    "type": "鞭",
+    "attack": "45",
+    "attack_type": "打击",
+    "damage_type": "打击",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "Lamashtu 掉落；炼金合成",
+    "location": "狄恩斯赫特大教堂/炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-100"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "对兽类武器；具体伤害加成待核。"
+  },
+  {
+    "id": "weapon-albireo",
+    "name_zh": "阿尔比雷欧",
+    "name_en": "Albireo",
+    "category": "鞭",
+    "type": "鞭",
+    "attack": "50",
+    "attack_type": "打击/冰",
+    "damage_type": "打击/冰",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "炼金合成",
+    "location": "炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-100"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "冰属性魔法鞭；配方含 Beast Killer、Water Horse Mane、Ice Ring。"
+  },
+  {
+    "id": "weapon-andromeda",
+    "name_zh": "仙女座",
+    "name_en": "Andromeda",
+    "category": "鞭",
+    "type": "鞭",
+    "attack": "52",
+    "attack_type": "打击/光",
+    "damage_type": "打击/光",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "炼金合成",
+    "location": "炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-100"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "圣链；配方含 Albireo、Dragon's Wrath、Diamond、Imbrued Skull。"
+  },
+  {
+    "id": "weapon-ambivalence",
+    "name_zh": "矛盾",
+    "name_en": "Ambivalence",
+    "category": "鞭",
+    "type": "鞭",
+    "attack": "18/36/52",
+    "attack_type": "打击",
+    "damage_type": "打击",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "炼金合成；存在 v1/v2/v3 形态",
+    "location": "炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-100"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "蓄力后释放光之力；形态升级与操作待核。"
+  },
+  {
+    "id": "weapon-spear",
+    "name_zh": "长矛",
+    "name_en": "Spear",
+    "category": "枪矛",
+    "type": "枪矛",
+    "attack": "13",
+    "attack_type": "突刺",
+    "damage_type": "突刺",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "炼金合成；阿文特村商店初始库存",
+    "location": "阿文特村/炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-101",
+      "SRC-106"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "商店价 1200G。"
+  },
+  {
+    "id": "weapon-lance",
+    "name_zh": "骑枪",
+    "name_en": "Lance",
+    "category": "枪矛",
+    "type": "枪矛",
+    "attack": "18",
+    "attack_type": "突刺",
+    "damage_type": "突刺",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "炼金合成；阿文特村商店初始库存",
+    "location": "阿文特村/炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-101",
+      "SRC-106"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "商店价 2700G。"
+  },
+  {
+    "id": "weapon-partisan",
+    "name_zh": "宽刃矛",
+    "name_en": "Partisan",
+    "category": "枪矛",
+    "type": "枪矛",
+    "attack": "22",
+    "attack_type": "突刺",
+    "damage_type": "突刺",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "Lance Armor 掉落、双龙塔宝箱、炼金合成",
+    "location": "双龙塔/炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-101"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "双龙塔宝箱线索；也可由 Lance Armor 掉落。"
+  },
+  {
+    "id": "weapon-shovel",
+    "name_zh": "铲子",
+    "name_en": "Shovel",
+    "category": "枪矛",
+    "type": "枪矛",
+    "attack": "27",
+    "attack_type": "突刺",
+    "damage_type": "突刺",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "Shovel Armor 掉落；炼金合成",
+    "location": "敌人掉落/炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-101"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "可作为武器的铲子。"
+  },
+  {
+    "id": "weapon-sanjiegun",
+    "name_zh": "三节棍",
+    "name_en": "Sanjiegun",
+    "category": "枪矛/特殊",
+    "type": "枪矛/特殊",
+    "attack": "29",
+    "attack_type": "打击",
+    "damage_type": "打击",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "密涅瓦号绿色宝箱；炼金合成",
+    "location": "密涅瓦号",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-101",
+      "SRC-105"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "IGN 记二段跳后回到密涅瓦号下层高台取得；必杀技 Lunging Serpent。"
+  },
+  {
+    "id": "weapon-gondo-shizunori",
+    "name_zh": "权藤静则（音译待核）",
+    "name_en": "Gondo-Shizunori",
+    "category": "枪矛",
+    "type": "枪矛",
+    "attack": "33",
+    "attack_type": "斩击/突刺",
+    "damage_type": "斩击/突刺",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "任务 #43 奖励；炼金合成",
+    "location": "任务/炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-101"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "东方名将风格长枪；中文正式名待核。"
+  },
+  {
+    "id": "weapon-leng-yan-ju",
+    "name_zh": "冷艳锯",
+    "name_en": "Leng Yan Ju",
+    "category": "枪矛",
+    "type": "枪矛",
+    "attack": "36",
+    "attack_type": "斩击/突刺",
+    "damage_type": "斩击/突刺",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "炼金合成",
+    "location": "炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-101"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "月牙刃长兵器；配方含 Gondo-Shizunori、Diamond。"
+  },
+  {
+    "id": "weapon-areadbhar",
+    "name_zh": "阿雷德巴哈",
+    "name_en": "Areadbhar",
+    "category": "枪矛",
+    "type": "枪矛",
+    "attack": "40",
+    "attack_type": "突刺/火",
+    "damage_type": "突刺/火",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "Zepar 掉落；炼金合成",
+    "location": "敌人掉落/炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-101"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "火焰长枪。"
+  },
+  {
+    "id": "weapon-niflheim",
+    "name_zh": "尼弗尔海姆",
+    "name_en": "Niflheim",
+    "category": "枪矛",
+    "type": "枪矛",
+    "attack": "45",
+    "attack_type": "突刺/冰",
+    "damage_type": "突刺/冰",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "炼金合成",
+    "location": "炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-101"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "地狱冰枪。"
+  },
+  {
+    "id": "weapon-gungnir",
+    "name_zh": "冈格尼尔",
+    "name_en": "Gungnir",
+    "category": "枪矛",
+    "type": "枪矛",
+    "attack": "36",
+    "attack_type": "突刺/雷",
+    "damage_type": "突刺/雷",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "炼金合成",
+    "location": "炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-101"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "雷神之枪；GameFAQs 称 always strikes its target，机制待核。"
+  },
+  {
+    "id": "weapon-gae-assail",
+    "name_zh": "盖·阿萨尔",
+    "name_en": "Gae Assail",
+    "category": "枪矛",
+    "type": "枪矛",
+    "attack": "46",
+    "attack_type": "突刺/光",
+    "damage_type": "突刺/光",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "炼金合成",
+    "location": "炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-101"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "净化灵魂的光枪；配方含 Areadbhar、Niflheim、Gungnir。"
+  },
+  {
+    "id": "weapon-dull-blade",
+    "name_zh": "钝刀",
+    "name_en": "Dull Blade",
+    "category": "刀",
+    "type": "刀",
+    "attack": "13",
+    "attack_type": "斩击",
+    "damage_type": "斩击",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "炼金合成",
+    "location": "炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-102"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "武士刀路线基础材料；也是 Katana Expertise Rank1-3 材料。"
+  },
+  {
+    "id": "weapon-nodachi",
+    "name_zh": "野太刀",
+    "name_en": "Nodachi",
+    "category": "刀",
+    "type": "刀",
+    "attack": "18",
+    "attack_type": "斩击",
+    "damage_type": "斩击",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "Susie 相关线索、炼金合成；阿文特村商店初始库存",
+    "location": "阿文特村/炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-102",
+      "SRC-106"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "商店价 2700G。"
+  },
+  {
+    "id": "weapon-tsurumaru",
+    "name_zh": "鹤丸",
+    "name_en": "Tsurumaru",
+    "category": "刀",
+    "type": "刀",
+    "attack": "22",
+    "attack_type": "斩击",
+    "damage_type": "斩击",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "任务 #38 奖励；炼金合成",
+    "location": "任务/炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-102"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "Kuninaga 所作优雅弯刀。"
+  },
+  {
+    "id": "weapon-honebami",
+    "name_zh": "骨喰藤四郎",
+    "name_en": "Honebami",
+    "category": "刀",
+    "type": "刀",
+    "attack": "27",
+    "attack_type": "斩击/打击",
+    "damage_type": "斩击/打击",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "邪恶之桥绿色宝箱；炼金合成",
+    "location": "邪恶之桥",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-102"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "由刀匠 Toshiro 将日本薙刀改造成刀。"
+  },
+  {
+    "id": "weapon-raikiri",
+    "name_zh": "雷切",
+    "name_en": "Raikiri",
+    "category": "刀",
+    "type": "刀",
+    "attack": "25",
+    "attack_type": "斩击/雷",
+    "damage_type": "斩击/雷",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "炼金合成",
+    "location": "炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-102"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "传说斩雷之刀；必杀技 Jinrai。"
+  },
+  {
+    "id": "weapon-swordfish",
+    "name_zh": "剑鱼",
+    "name_en": "Swordfish",
+    "category": "刀",
+    "type": "刀",
+    "attack": "36",
+    "attack_type": "斩击/打击",
+    "damage_type": "斩击/打击",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "禁忌地下水道宝箱；Susie 相关线索",
+    "location": "禁忌地下水道",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-102"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "巨型木剑；Mrfft 记无购买价、出售价 1470G。"
+  },
+  {
+    "id": "weapon-dojigiri",
+    "name_zh": "童子切安纲",
+    "name_en": "Dojigiri",
+    "category": "刀",
+    "type": "刀",
+    "attack": "40",
+    "attack_type": "斩击",
+    "damage_type": "斩击",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "Kamikaze 掉落（GameFAQs 摘要记 4%）、任务 #47 奖励、炼金合成",
+    "location": "东方实验室",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-102"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "东方实验室 Kamikaze 猫怪可刷；可解锁 Crimson Blizzard 与 Sansetsuzan。"
+  },
+  {
+    "id": "weapon-zangetsuto",
+    "name_zh": "斩月刀",
+    "name_en": "Zangetsuto",
+    "category": "刀",
+    "type": "刀",
+    "attack": "45",
+    "attack_type": "斩击",
+    "damage_type": "斩击",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "Crescent Stroke（写し銀月，中文名待核）",
+    "special_input": "4268+攻击（GameFAQs 招式摘要）",
+    "special_cost": "待核",
+    "obtain_method": "东方实验室击败斩月二战后走近对话取得",
+    "location": "东方实验室斩月二战 Boss 房",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md",
+      "../02-主线流程/16-东方实验室.md",
+      "../02-主线流程/17-终焉之间.md",
+      "../05-Boss索引/Boss索引.md"
+    ],
+    "source_ids": [
+      "SRC-102",
+      "SRC-053",
+      "SRC-055",
+      "SRC-058",
+      "SRC-059",
+      "SRC-060",
+      "SRC-061"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "Mrfft/Seesaa 记 ATK 45；对特定 Boss 有特殊斩击效果，必杀技 Crescent Stroke；红月剧情用途仍需按区域页复核。"
+  },
+  {
+    "id": "weapon-mikazuki",
+    "name_zh": "三日月宗近",
+    "name_en": "Mikazuki",
+    "category": "刀",
+    "type": "刀",
+    "attack": "49",
+    "attack_type": "斩击",
+    "damage_type": "斩击",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "炼金合成",
+    "location": "炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-102"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "Munechika 所作名刀；可使用多种刀技。"
+  },
+  {
+    "id": "weapon-grand-izayoi",
+    "name_zh": "真打·十六夜",
+    "name_en": "Grand Izayoi",
+    "category": "刀",
+    "type": "刀",
+    "attack": "51/58",
+    "attack_type": "斩击",
+    "damage_type": "斩击",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "炼金合成；Blood Steal 吸血成长机制",
+    "location": "炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-102"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "Mrfft 基础表 ATK 51；社区/日文 Wiki 称吸收血液后上限约 58，具体成长公式待核。"
+  },
+  {
+    "id": "weapon-musketoon",
+    "name_zh": "短铳",
+    "name_en": "Musketoon",
+    "category": "火器",
+    "type": "火器",
+    "attack": "5",
+    "attack_type": "打击",
+    "damage_type": "打击",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "密涅瓦号绿色宝箱、炼金合成；阿文特村商店初始库存",
+    "location": "密涅瓦号/阿文特村",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-097",
+      "SRC-106"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "早期火枪；商店价 300G。"
+  },
+  {
+    "id": "weapon-blunderbuss",
+    "name_zh": "喇叭枪",
+    "name_en": "Blunderbuss",
+    "category": "火器",
+    "type": "火器",
+    "attack": "10",
+    "attack_type": "打击",
+    "damage_type": "打击",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "GameFAQs 总表记城堡入口绿色宝箱；Archive 指南另记幽静花园，来源冲突待核",
+    "location": "城堡入口/幽静花园（冲突）",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-097",
+      "SRC-107"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "宽口火枪；位置存在两种摘要说法。"
+  },
+  {
+    "id": "weapon-tanegashima",
+    "name_zh": "种子岛铳",
+    "name_en": "Tanegashima",
+    "category": "火器",
+    "type": "火器",
+    "attack": "12",
+    "attack_type": "打击",
+    "damage_type": "打击",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "炼金合成",
+    "location": "炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-097"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "东方短管火枪。"
+  },
+  {
+    "id": "weapon-toradar",
+    "name_zh": "托拉达",
+    "name_en": "Toradar",
+    "category": "火器",
+    "type": "火器",
+    "attack": "15",
+    "attack_type": "打击",
+    "damage_type": "打击",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "Leraje 掉落；炼金合成",
+    "location": "敌人掉落/炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-097"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "远距离长火绳枪。"
+  },
+  {
+    "id": "weapon-culverin",
+    "name_zh": "长管炮",
+    "name_en": "Culverin",
+    "category": "火器",
+    "type": "火器",
+    "attack": "20",
+    "attack_type": "打击",
+    "damage_type": "打击",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "密涅瓦号绿色宝箱；炼金合成",
+    "location": "密涅瓦号/炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-097"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "骑兵小型火炮。"
+  },
+  {
+    "id": "weapon-betelgeuse",
+    "name_zh": "参宿四",
+    "name_en": "Betelgeuse",
+    "category": "火器",
+    "type": "火器",
+    "attack": "23",
+    "attack_type": "打击",
+    "damage_type": "打击",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "炼金合成",
+    "location": "炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-097"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "膛线枪管提升威力。"
+  },
+  {
+    "id": "weapon-verethragna",
+    "name_zh": "韦雷特拉格纳",
+    "name_en": "Verethragna",
+    "category": "火器",
+    "type": "火器",
+    "attack": "25",
+    "attack_type": "打击",
+    "damage_type": "打击",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "炼金合成",
+    "location": "炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-097"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "胜利之枪；配方含 Betelgeuse、Cypress、Crimsonite。"
+  },
+  {
+    "id": "weapon-adrasteia",
+    "name_zh": "阿德拉斯忒亚",
+    "name_en": "Adrasteia",
+    "category": "火器",
+    "type": "火器",
+    "attack": "26",
+    "attack_type": "打击",
+    "damage_type": "打击",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "炼金合成",
+    "location": "炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-097"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "后期火器；配方含 Verethragna、Orichalcum、Imbrued Skull。"
+  },
+  {
+    "id": "weapon-kung-fu-boots",
+    "name_zh": "功夫靴",
+    "name_en": "Kung-Fu Boots",
+    "category": "鞋/踢击",
+    "type": "鞋/踢击",
+    "attack": "8",
+    "attack_type": "打击",
+    "damage_type": "打击",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "密涅瓦号早期可获得/选择；IGN 推荐开局使用",
+    "location": "密涅瓦号",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-105"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "可使用 Flashing Air Kick；四分之一圈前+攻击，消耗 15MP，所有鞋类可共用。"
+  },
+  {
+    "id": "weapon-toy-shoes",
+    "name_zh": "玩具鞋",
+    "name_en": "Toy Shoes",
+    "category": "鞋/踢击",
+    "type": "鞋/踢击",
+    "attack": "17",
+    "attack_type": "打击",
+    "damage_type": "打击",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "任务 A-05 奖励；炼金合成；Seesaa 记移动时发出音效",
+    "location": "阿文特村任务/炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-109"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "任务编号与名称需回游戏内复核。"
+  },
+  {
+    "id": "weapon-bunny-boots",
+    "name_zh": "兔靴",
+    "name_en": "Bunny Boots",
+    "category": "鞋/踢击",
+    "type": "鞋/踢击",
+    "attack": "24",
+    "attack_type": "打击",
+    "damage_type": "打击",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "炼金合成",
+    "location": "炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-109"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "兔尾装饰靴。"
+  },
+  {
+    "id": "weapon-dragon-shoes",
+    "name_zh": "龙鞋",
+    "name_en": "Dragon Shoes",
+    "category": "鞋/踢击",
+    "type": "鞋/踢击",
+    "attack": "28",
+    "attack_type": "打击/火",
+    "damage_type": "打击/火",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "炼金合成",
+    "location": "炼金",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-109"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "必杀技旋空脚，空中可用。"
+  },
+  {
+    "id": "weapon-hells-knells",
+    "name_zh": "地狱丧钟",
+    "name_en": "Hell's Knells",
+    "category": "鞋/踢击",
+    "type": "鞋/踢击",
+    "attack": "45",
+    "attack_type": "斩击/打击/暗",
+    "damage_type": "斩击/打击/暗",
+    "range": "待核",
+    "speed": "待核",
+    "special_move": "待核",
+    "special_input": "待核",
+    "special_cost": "待核",
+    "obtain_method": "Mrfft 记购买价 43,200G、出售价 4,320G；具体商店解锁进度待核",
+    "location": "商店（待核）",
+    "upgrade_recipe": [],
+    "decompose_return": [],
+    "related_pages": [
+      "../07-武器装备/武器图鉴总览.md",
+      "../07-武器装备/武器装备总览.md"
+    ],
+    "source_ids": [
+      "SRC-094"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17",
+    "notes": "后期鞋类武器；三属性伤害。"
+  }
+]

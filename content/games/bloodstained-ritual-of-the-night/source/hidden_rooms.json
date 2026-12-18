@@ -1,0 +1,892 @@
+[
+  {
+    "id": "hidden-galleon-001",
+    "region_id": "region-galleon-minerva",
+    "name_zh": "断桅宝箱左侧破墙：HP 上限提升",
+    "name_en": "False Wall near Country Dress: HP Max Up",
+    "entrance": "乡村连衣裙绿色宝箱左侧墙壁，攻击约三次",
+    "location": "密涅瓦号甲板断桅左侧上层平台",
+    "required_ability": [],
+    "required_item": [],
+    "rewards": [
+      "HP Max Up 生命上限提升"
+    ],
+    "notes": "开局最早的破墙奖励之一；不要拿完连衣裙直接离开。",
+    "source_ids": [
+      "SRC-009",
+      "SRC-013",
+      "SRC-014",
+      "SRC-015"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "hidden-galleon-002",
+    "region_id": "region-galleon-minerva",
+    "name_zh": "发带右侧隐藏房：1000G 与 MP 上限提升",
+    "name_en": "Secret Room near Hairband: 1000G and MP Max Up",
+    "entrance": "第一存档点附近竖井最下层，发带宝箱右侧破墙",
+    "location": "第一存档点下方区域",
+    "required_ability": [],
+    "required_item": [],
+    "rewards": [
+      "金币 1000G",
+      "MP Max Up 魔力上限提升"
+    ],
+    "notes": "GameFAQs、IGN、Nintendo Life、游民均记录；房间内同时有宝箱与 MP Max Up。",
+    "source_ids": [
+      "SRC-013",
+      "SRC-014",
+      "SRC-015",
+      "SRC-016"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "hidden-galleon-003",
+    "region_id": "region-galleon-minerva",
+    "name_zh": "大炮房间下层假墙：MP 上限提升",
+    "name_en": "False Wall below Cannon Room: MP Max Up",
+    "entrance": "大炮炸开通道后，下层房间左侧墙壁",
+    "location": "短管鸟铳/大炮区域下方竖井",
+    "required_ability": [],
+    "required_item": [
+      "Flame Cannon 火焰大炮碎片（用于点燃大炮）"
+    ],
+    "rewards": [
+      "MP Max Up 魔力上限提升"
+    ],
+    "notes": "先击败 Cannon Morte 获得 Flame Cannon，点燃大炮炸开相邻墙，再进入新通道。",
+    "source_ids": [
+      "SRC-013",
+      "SRC-014",
+      "SRC-015"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "hidden-galleon-004",
+    "region_id": "region-galleon-minerva",
+    "name_zh": "Boss 房前竖井右侧破墙：安全戒指线索",
+    "name_en": "Weak Wall before Vepar: Plunderer's Ring / Safety Ring clue",
+    "entrance": "靠近 Boss 房的竖井右侧墙壁",
+    "location": "大剑/鞭子路线附近",
+    "required_ability": [],
+    "required_item": [],
+    "rewards": [
+      "安全戒指/掠夺者戒指线索（中文译名待核）"
+    ],
+    "notes": "SuperSoluce 与 GameFAQs 摘要均提到该墙；物品中文名和正式效果需游戏内核对。",
+    "source_ids": [
+      "SRC-014",
+      "SRC-017"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "hidden-arvantville-001",
+    "region_id": "region-arvantville",
+    "name_zh": "双刃短刀屋下方砖墙隐藏房：8-bit 金币",
+    "name_en": "Secret Room below Baselard House: 8-Bit Coin",
+    "entrance": "双刃短刀房间返回左侧，下到砖墙处攻击破墙",
+    "location": "阿文特村右侧废屋/塌陷屋下方",
+    "required_ability": [
+      "ability-village-key"
+    ],
+    "required_item": [],
+    "rewards": [
+      "8-bit 金币"
+    ],
+    "notes": "IGN 与游民均记录；属于早期容易错过的后期合成材料。",
+    "source_ids": [
+      "SRC-013",
+      "SRC-016"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "hidden-entrance-001",
+    "region_id": "region-entrance",
+    "name_zh": "斩月战后书架左侧破墙：乌尔夫伯特剑",
+    "name_en": "Weak Wall beside Bookcase: Ulfberht Sword",
+    "entrance": "斩月战后返回入口，进入 Blood Grinder Knight 与书架房间，击杀敌人后攻击左侧墙壁",
+    "location": "城堡入口下层/斩月战后路线",
+    "required_ability": [
+      "boss-zangetsu"
+    ],
+    "required_item": [],
+    "rewards": [
+      "乌尔夫伯特剑 Ulfberht Sword"
+    ],
+    "notes": "IGN、Nintendo Life、GameFAQs 均记录；书架同时可学 Eleventh Hour 技巧。",
+    "source_ids": [
+      "SRC-018",
+      "SRC-020",
+      "SRC-021"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "hidden-garden-001",
+    "region_id": "region-garden-of-silence",
+    "name_zh": "马车房入口上方破墙：煎蛋",
+    "name_en": "Weak Wall above Coachman Room: Fried Egg",
+    "entrance": "首次进入马车所在房间，从入口上方位置攻击左侧墙",
+    "location": "幽静花园马车区域",
+    "required_ability": [],
+    "required_item": [],
+    "rewards": [
+      "煎蛋 Fried Egg"
+    ],
+    "notes": "GameFAQs 物品表记录；属于早期食材/回复道具。",
+    "source_ids": [
+      "SRC-021"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "hidden-garden-002",
+    "region_id": "region-garden-of-silence",
+    "name_zh": "第二大桥房间左下隐藏房：MP 上限与 500G",
+    "name_en": "Secret Room in Second Bridge Room: MP Max Up and 500G",
+    "entrance": "Craftwork 后进入花园右侧第二大桥房间，攻击左下角墙壁",
+    "location": "幽静花园右侧大桥区域",
+    "required_ability": [
+      "ability-craftwork"
+    ],
+    "required_item": [],
+    "rewards": [
+      "MP Max Up",
+      "金币 500G"
+    ],
+    "notes": "IGN 与 GameFAQs 均记录；房间内同时有红箱。",
+    "source_ids": [
+      "SRC-019",
+      "SRC-020",
+      "SRC-021"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "hidden-cathedral-001",
+    "region_id": "region-dian-cecht-cathedral",
+    "name_zh": "教堂右侧破墙：MP 上限提升",
+    "name_en": "Weak Wall in Cathedral Ascent: MP Max Up",
+    "entrance": "教堂上行途中，白色星盘雕像反方向右侧墙壁",
+    "location": "狄恩司赫特大教堂上行路线",
+    "required_ability": [],
+    "required_item": [],
+    "rewards": [
+      "MP Max Up"
+    ],
+    "notes": "与 chest-cathedral-002 为同一收集点的不同记录口径，页面中合并展示。",
+    "source_ids": [
+      "SRC-019",
+      "SRC-020"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "hidden-cathedral-002",
+    "region_id": "region-dian-cecht-cathedral",
+    "name_zh": "教堂下层隐藏地板：子弹容量与圣诞帽",
+    "name_en": "Secret Floor Area: Bullet Capacity Up and Santa Hat",
+    "entrance": "教堂返回入口方向的纵向房间，使用 Welcome Company 打碎中央地板或攻击破坏地板后下落",
+    "location": "狄恩司赫特大教堂/入口连接纵向房间",
+    "required_ability": [
+      "ability-welcome-company"
+    ],
+    "required_item": [],
+    "rewards": [
+      "Bullet Capacity Up",
+      "圣诞帽 Santa Hat"
+    ],
+    "notes": "IGN 记录 Welcome Company 可破地板；GameFAQs 也记录中央地板隐藏区。圣诞帽提升运气，适合刷碎片。",
+    "source_ids": [
+      "SRC-020",
+      "SRC-021"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "hidden-livre-001",
+    "region_id": "region-livre-ex-machina",
+    "name_zh": "里弗人工意识左侧隐藏墙：乌鸦面具房间",
+    "name_en": "Hidden Wall: Crow Mask Room",
+    "entrance": "书架机关大厅左侧房间，攻击最左侧墙壁",
+    "location": "里弗人工意识前段书架区",
+    "required_ability": [],
+    "required_item": [],
+    "rewards": [
+      "Crow Mask 乌鸦面具"
+    ],
+    "notes": "Nintendo Life Part 4 记录；与 chest-livre-002 为同一收集点的不同记录口径。",
+    "source_ids": [
+      "SRC-023"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "hidden-livre-002",
+    "region_id": "region-livre-ex-machina",
+    "name_zh": "书架走廊右侧破墙：HP 上限提升",
+    "name_en": "Weak Wall: HP Max Up",
+    "entrance": "书架机关上行出口前走廊，攻击右侧墙",
+    "location": "里弗人工意识书架上行路线",
+    "required_ability": [],
+    "required_item": [],
+    "rewards": [
+      "HP Max Up"
+    ],
+    "notes": "Nintendo Life Part 4 记录。",
+    "source_ids": [
+      "SRC-023"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "hidden-towers-001",
+    "region_id": "region-towers-of-twin-dragons",
+    "name_zh": "二段跳返回塔内左侧破墙：MP 上限提升",
+    "name_en": "Weak Wall: MP Max Up",
+    "entrance": "二段跳进入塔内后，齿轮路线左侧墙壁",
+    "location": "双龙塔塔内上行路线",
+    "required_ability": [
+      "ability-double-jump"
+    ],
+    "required_item": [],
+    "rewards": [
+      "MP Max Up"
+    ],
+    "notes": "Nintendo Life Part 5 与 GameFAQs 均记录。",
+    "source_ids": [
+      "SRC-024",
+      "SRC-026"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "hidden-towers-002",
+    "region_id": "region-towers-of-twin-dragons",
+    "name_zh": "Poltergeist 房下层破墙：Invisible Blade",
+    "name_en": "Weak Wall: Invisible Blade",
+    "entrance": "三段 Poltergeist 房间跳下平台后，右侧高台墙面",
+    "location": "双龙塔塔内下层齿轮房",
+    "required_ability": [
+      "ability-double-jump"
+    ],
+    "required_item": [],
+    "rewards": [
+      "Invisible Blade 隐形之刃（译名待核）"
+    ],
+    "notes": "Nintendo Life Part 5 与 GameFAQs 均记录。",
+    "source_ids": [
+      "SRC-024",
+      "SRC-026"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "hidden-towers-003",
+    "region_id": "region-towers-of-twin-dragons",
+    "name_zh": "存档房前下层破墙：Riding Habit",
+    "name_en": "Weak Wall: Riding Habit",
+    "entrance": "存档房返回前一房间，跳下地板后攻击右侧墙",
+    "location": "双龙塔 Boss 前下层路线",
+    "required_ability": [
+      "ability-double-jump"
+    ],
+    "required_item": [],
+    "rewards": [
+      "Riding Habit 骑装/骑马服防具（译名待核）"
+    ],
+    "notes": "Nintendo Life Part 5 与 GameFAQs 均记录；IGN Valac 推荐装备中也提到 Riding Habit。",
+    "source_ids": [
+      "SRC-024",
+      "SRC-025",
+      "SRC-026"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "hidden-towers-004",
+    "region_id": "region-towers-of-twin-dragons",
+    "name_zh": "花园大桥平台破墙：MP 上限与 500G",
+    "name_en": "Weak Wall near Garden Bridge: MP Max Up and 500G",
+    "entrance": "取得通行证后经幽静花园右侧前往邪恶之桥，桥下平台左侧墙",
+    "location": "幽静花园右侧通往邪恶之桥的大桥区域",
+    "required_ability": [
+      "ability-passplate"
+    ],
+    "required_item": [],
+    "rewards": [
+      "MP Max Up",
+      "金币 500G"
+    ],
+    "notes": "GameFAQs Towers II 摘要记录；该位置在花园/邪恶之桥衔接段，页面中同时归入双龙塔后续路线。",
+    "source_ids": [
+      "SRC-026"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "hidden-lab-001",
+    "region_id": "region-underground-sorcery-lab",
+    "name_zh": "Bathin 战后脆弱地板隐藏房",
+    "name_en": "Breakable Floor Secret Room",
+    "entrance": "Bathin 战后向左到 HP Max Up 右侧，攻击/破坏下层地板后下落",
+    "location": "地下巫术实验室 Boss 战后下层",
+    "required_ability": [],
+    "required_item": [],
+    "rewards": [
+      "MP Max Up",
+      "Skull Necklace 骷髅项链"
+    ],
+    "notes": "与 chest-lab-003/004 对应；Welcome Company 或近战攻击可破地板。",
+    "source_ids": [
+      "SRC-027",
+      "SRC-029"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "hidden-lab-002",
+    "region_id": "region-underground-sorcery-lab",
+    "name_zh": "反射器射线墙洞：白银力量戒指",
+    "name_en": "Reflector Ray Wall Gap",
+    "entrance": "Mimic 走廊继续上行，左侧墙洞使用 Reflector Ray 射入并进入",
+    "location": "地下巫术实验室上层走廊",
+    "required_ability": [
+      "ability-reflector-ray"
+    ],
+    "required_item": [],
+    "rewards": [
+      "Silver Power Ring 白银力量戒指"
+    ],
+    "notes": "射线可穿过狭缝并反射；与 chest-lab-005 对应。",
+    "source_ids": [
+      "SRC-027",
+      "SRC-029"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "hidden-water-001",
+    "region_id": "region-forbidden-underground-waterway",
+    "name_zh": "Seeker 竖井左下破墙：MP Max Up",
+    "name_en": "Seeker Shaft Weak Wall",
+    "entrance": "Seeker 纵向房间底部左侧高台，攻击墙壁",
+    "location": "禁忌地下水道前段竖井",
+    "required_ability": [],
+    "required_item": [],
+    "rewards": [
+      "MP Max Up"
+    ],
+    "notes": "与 chest-water-001 对应；附近可刷 Detective’s Eye。",
+    "source_ids": [
+      "SRC-032",
+      "SRC-037"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "hidden-water-002",
+    "region_id": "region-forbidden-underground-waterway",
+    "name_zh": "Deeseama 水域右下破墙：HP Max Up",
+    "name_en": "Deeseama Water Secret Wall",
+    "entrance": "取得 Aqua Stream 后游到水域右下角，朝墙使用水流并破坏",
+    "location": "Deeseama 所在大水洞",
+    "required_ability": [
+      "ability-aqua-stream"
+    ],
+    "required_item": [],
+    "rewards": [
+      "HP Max Up"
+    ],
+    "notes": "与 chest-water-003 对应；Aqua Stream 使用中不能开普通宝箱。",
+    "source_ids": [
+      "SRC-032",
+      "SRC-037"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "hidden-water-003",
+    "region_id": "region-forbidden-underground-waterway",
+    "name_zh": "缆车房间高台破墙：Critical Ring",
+    "name_en": "Lift Room High Wall",
+    "entrance": "缆车房间末端台下折返，用功夫靴踢技上右上高台后破墙",
+    "location": "禁忌地下水道缆车/升降梯房间",
+    "required_ability": [],
+    "required_item": [
+      "功夫靴踢技"
+    ],
+    "rewards": [
+      "Critical Ring 暴击戒指"
+    ],
+    "notes": "与 chest-water-006 对应；早期能力不足可后期返回。",
+    "source_ids": [
+      "SRC-032",
+      "SRC-037"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "hidden-desert-001",
+    "region_id": "region-hidden-desert",
+    "name_zh": "流沙房间假墙：Capacity Up",
+    "name_en": null,
+    "entrance": "蓝箱旁左侧/相邻墙壁攻击破坏",
+    "location": "隐藏沙漠流沙路线房间",
+    "required_ability": [],
+    "required_item": [],
+    "rewards": [
+      "Capacity Up 子弹容量提升"
+    ],
+    "notes": "GameFAQs 摘要记录。",
+    "source_ids": [
+      "SRC-038",
+      "SRC-041"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "hidden-desert-002",
+    "region_id": "region-hidden-desert",
+    "name_zh": "沙流天花板隐藏房",
+    "name_en": null,
+    "entrance": "让沙流从天花板落下，用 Reflector Ray 射入沙洞并二段跳",
+    "location": "沙流房间上方小房间",
+    "required_ability": "ability-reflector-ray",
+    "required_item": [],
+    "rewards": [
+      "Potent Ammunition/R 配方线索",
+      "HP Max Up"
+    ],
+    "notes": "与 chest-desert-010/011 对应。",
+    "source_ids": [
+      "SRC-038",
+      "SRC-041"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "hidden-desert-003",
+    "region_id": "region-hidden-desert",
+    "name_zh": "Zepar 房间破墙与沙中隐藏箱",
+    "name_en": null,
+    "entrance": "破坏左侧墙壁进入 Zepar 房间，击杀后站在其位置按上",
+    "location": "隐藏沙漠左侧破墙房间",
+    "required_ability": [],
+    "required_item": [],
+    "rewards": [
+      "Traveler’s Hat 旅人宽檐帽"
+    ],
+    "notes": "GameFAQs 摘要记录；属性待核。",
+    "source_ids": [
+      "SRC-038",
+      "SRC-041"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "hidden-desert-004",
+    "region_id": "region-hidden-desert",
+    "name_zh": "返程路线破墙：MP Max Up",
+    "name_en": null,
+    "entrance": "Traveler’s Hat 房间右侧墙壁破坏",
+    "location": "隐藏沙漠返程路线",
+    "required_ability": [],
+    "required_item": [],
+    "rewards": [
+      "MP Max Up"
+    ],
+    "notes": "GameFAQs 物品清单记录。",
+    "source_ids": [
+      "SRC-038",
+      "SRC-041"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "hidden-desert-005",
+    "region_id": "region-hidden-desert",
+    "name_zh": "Reflector 壁龛：Weighted Ring",
+    "name_en": null,
+    "entrance": "用 Reflector Ray 挤入隐藏壁龛",
+    "location": "隐藏沙漠下一房间壁龛",
+    "required_ability": "ability-reflector-ray",
+    "required_item": [],
+    "rewards": [
+      "Weighted Ring 加权戒指"
+    ],
+    "notes": "经验加成线索，正式效果待核。",
+    "source_ids": [
+      "SRC-038",
+      "SRC-041"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "hidden-secret-001",
+    "region_id": "region-secret-sorcery-lab",
+    "name_zh": "公牛雕像右侧破墙：Cutpurse’s Ring",
+    "name_en": null,
+    "entrance": "最大断头台房间中层，攻击公牛雕像面向的右墙",
+    "location": "秘密巫术实验室最大房间",
+    "required_ability": [],
+    "required_item": [],
+    "rewards": [
+      "Cutpurse’s Ring 盗贼戒指"
+    ],
+    "notes": "GameFAQs/Neoseeker/Nintendo Life 均有线索。",
+    "source_ids": [
+      "SRC-042",
+      "SRC-043",
+      "SRC-044",
+      "SRC-045"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "hidden-inferno-001",
+    "region_id": "region-hellfire-cavern",
+    "name_zh": "Lethality Ring 左上破墙",
+    "name_en": null,
+    "entrance": "传送房左侧两格房间左上角假墙",
+    "location": "攻击左上墙壁",
+    "required_ability": [],
+    "required_item": [],
+    "rewards": "Lethality Ring 致命/致死戒指（译名待核）",
+    "notes": "GameFAQs #4；与 chest-inferno-004 对应。",
+    "source_ids": [
+      "SRC-049",
+      "SRC-050",
+      "SRC-051"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "hidden-inferno-002",
+    "region_id": "region-hellfire-cavern",
+    "name_zh": "Risk Ring 右下隐藏房",
+    "name_en": null,
+    "entrance": "Lethality Ring 房间右下墙角破墙",
+    "location": "攻击右下墙壁进入隐藏房",
+    "required_ability": [],
+    "required_item": [],
+    "rewards": "Risk Ring 风险戒指（译名待核）",
+    "notes": "GameFAQs #5；与 chest-inferno-005 对应。",
+    "source_ids": [
+      "SRC-049",
+      "SRC-050",
+      "SRC-051"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "hidden-inferno-003",
+    "region_id": "region-hellfire-cavern",
+    "name_zh": "Egg Soufflé 右侧隐藏房",
+    "name_en": null,
+    "entrance": "Lohengrin 房间右侧两格，破坏右墙",
+    "location": "攻击右墙进入隐藏房",
+    "required_ability": [
+      "ability-invert"
+    ],
+    "required_item": [],
+    "rewards": "Egg Soufflé 鸡蛋舒芙蕾/蛋酥（译名待核）",
+    "notes": "GameFAQs #12；与 chest-inferno-012 对应。",
+    "source_ids": [
+      "SRC-049",
+      "SRC-050",
+      "SRC-051"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "hidden-inferno-004",
+    "region_id": "region-hellfire-cavern",
+    "name_zh": "传送房正上方倒置隐藏区域",
+    "name_en": null,
+    "entrance": "传送房正上方房间，使用 Invert 到右上出口",
+    "location": "Invert 后进入高处隐藏区域",
+    "required_ability": [
+      "ability-invert"
+    ],
+    "required_item": [],
+    "rewards": "Ultimate Ammunition/R 终极弹药/R 配方线索",
+    "notes": "GameFAQs #7；与 chest-inferno-007 对应。",
+    "source_ids": [
+      "SRC-049",
+      "SRC-051"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-16"
+  },
+  {
+    "id": "hidden-oriental-001",
+    "region_id": "region-oriental-sorcery-lab",
+    "name_zh": "Kitsune Mask 传送门隐藏房",
+    "name_en": "Kitsune Mask Secret Room",
+    "entrance": "传送门大厅最左侧拱门传送后，破坏左侧墙",
+    "location": "红色传送门大厅左下区域",
+    "required_ability": [],
+    "required_item": [],
+    "rewards": "Kitsune Mask 狐面/狐狸面具（译名待核）",
+    "notes": "GameFAQs #2；与 chest-oriental-002 对应。",
+    "source_ids": [
+      "SRC-049",
+      "SRC-054",
+      "SRC-056"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "hidden-oriental-002",
+    "region_id": "region-oriental-sorcery-lab",
+    "name_zh": "传送房上方房间左下破墙：MP Max Up",
+    "name_en": "MP Max Up Weak Wall",
+    "entrance": "传送房正上方房间；穿过连接两房的挑战长廊，在左下角攻击弱墙",
+    "location": "传送房上方房间/挑战长廊连接段",
+    "required_ability": [],
+    "required_item": [],
+    "rewards": "MP Max Up 魔力上限提升",
+    "notes": "GameFAQs #8 记为弱墙；Chromodyne 清单记 MP MAX Up。",
+    "source_ids": [
+      "SRC-049",
+      "SRC-054"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "hidden-hall-001",
+    "region_id": "region-hall-of-termination",
+    "name_zh": "Gauge Glasses 破墙隐藏房",
+    "name_en": "Gauge Glasses Weak Wall",
+    "entrance": "Fine Equipment/R 所在底层房间左侧墙壁",
+    "location": "终焉之间 Boss 路线中段底层房间",
+    "required_ability": [],
+    "required_item": [],
+    "rewards": "Gauge Glasses",
+    "notes": "GameFAQs 摘要记录破墙后进入隐藏房并开启绿箱；房间坐标待补。",
+    "source_ids": [
+      "SRC-059"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "hidden-hall-002",
+    "region_id": "region-hall-of-termination",
+    "name_zh": "8-bit Nightmare 肖像隐藏房",
+    "name_en": "8-bit Nightmare Portrait Room",
+    "entrance": "Gram/Gamigin 与 Bloodbringer 房间左侧破墙后的隐藏房",
+    "location": "终焉之间战利品房间左侧暗光环书架",
+    "required_ability": [],
+    "required_item": [],
+    "rewards": "调查暗色光环/着魔书架传送至 8-bit Nightmare 隐藏区域；区域 Boss 与 8-bit Nightmare 道具箱待补",
+    "notes": "GameFAQs 与游侠均记录该隐藏区域；属于可选彩蛋/后期收集，不影响吉贝尔红月主线。",
+    "source_ids": [
+      "SRC-059",
+      "SRC-060",
+      "SRC-078",
+      "SRC-082"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "hidden-den-001",
+    "region_id": "region-den-of-behemoths",
+    "name_zh": "Gambler’s Ring 破墙隐藏房",
+    "name_en": "Gambler's Ring Weak Wall",
+    "entrance": "漩涡进入后向东两屏的死路蓝箱附近，攻击相邻墙壁",
+    "location": "巨兽之巢前段漩涡东侧路线",
+    "required_ability": [],
+    "required_item": [],
+    "rewards": [
+      "Gambler's Ring 赌徒戒指（译名待核）"
+    ],
+    "notes": "GameFAQs 路线摘要记录；与 chest-den-001 对应。",
+    "source_ids": [
+      "SRC-064"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "hidden-den-002",
+    "region_id": "region-den-of-behemoths",
+    "name_zh": "Capacity Up 墙面隐藏点",
+    "name_en": "Capacity Up Weak Wall",
+    "entrance": "Giant Mortes 房间向东跳到墙边小平台，攻击墙面",
+    "location": "巨兽之巢赛道前的楼梯/怪物房间",
+    "required_ability": [],
+    "required_item": [],
+    "rewards": [
+      "Capacity Up 子弹容量提升"
+    ],
+    "notes": "GameFAQs 明确为攻击墙后显现；与 chest-den-007 对应。",
+    "source_ids": [
+      "SRC-064",
+      "SRC-065"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "hidden-glacial-001",
+    "region_id": "region-glacial-tomb",
+    "name_zh": "Weighted Ring 破墙房",
+    "name_en": "Weighted Ring 破墙房",
+    "entrance": "传送房左侧向下房间的左上角墙壁",
+    "location": "冰墓前段传送房/水晶铠甲房间",
+    "required_ability": [],
+    "required_item": [],
+    "rewards": [
+      "Weighted Ring 负重戒指"
+    ],
+    "notes": "GameFAQs 路线摘要记录；精确墙位和房间连接需地图复核。",
+    "source_ids": [
+      "SRC-070"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "hidden-glacial-002",
+    "region_id": "region-glacial-tomb",
+    "name_zh": "Gremory 房旁 MP Max Up 破墙",
+    "name_en": "Gremory 房旁 MP Max Up 破墙",
+    "entrance": "Gremory Boss 房右侧相邻房间底部右侧墙壁",
+    "location": "Gremory 战前/战后路线",
+    "required_ability": [],
+    "required_item": [],
+    "rewards": [
+      "MP Max Up 法力上限提升"
+    ],
+    "notes": "GameFAQs 路线摘要记录；精确墙位和房间连接需地图复核。",
+    "source_ids": [
+      "SRC-070"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "hidden-glacial-003",
+    "region_id": "region-glacial-tomb",
+    "name_zh": "Capacity Up 次元转移后破墙",
+    "name_en": "Capacity Up 次元转移后破墙",
+    "entrance": "最终存档房外侧房间上行一层，攻击右侧墙",
+    "location": "Dimension Shift 后通往 Dominique/Bael 路线",
+    "required_ability": [
+      "ability-dimension-shift"
+    ],
+    "required_item": [],
+    "rewards": [
+      "Capacity Up 子弹容量提升"
+    ],
+    "notes": "GameFAQs 路线摘要记录；精确墙位和房间连接需地图复核。",
+    "source_ids": [
+      "SRC-070"
+    ],
+    "verified": "partial",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "hidden-livre-003",
+    "region_id": "region-livre-ex-machina",
+    "name_zh": "OD 椅子上方天花板洞",
+    "name_en": "Ceiling Hole Above OD Chair",
+    "entrance": "击败 OD 后返回图书馆，使用 Invert 进入 OD 椅子上方天花板",
+    "location": "里弗人工意识 OD 图书馆房间",
+    "required_ability": [
+      "ability-invert"
+    ],
+    "required_item": [],
+    "rewards": [
+      "OD 眼镜/外观线索绿箱"
+    ],
+    "notes": "GameFAQs Secret Bosses 摘要记录；具体道具名待核。",
+    "source_ids": [
+      "SRC-082"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "hidden-garden-003",
+    "region_id": "region-garden-of-silence",
+    "name_zh": "Revenant 隐藏 Boss 门",
+    "name_en": "Revenant Boss Door",
+    "entrance": "幽静花园马车夫区域桥左侧洞口/左墙 Boss 门，使用 Warhorse’s Key",
+    "location": "幽静花园马车/桥区域",
+    "required_ability": [],
+    "required_item": [
+      "Warhorse’s Key"
+    ],
+    "rewards": [
+      "Revenant 隐藏 Boss 战"
+    ],
+    "notes": "GameFAQs Secret Bosses 摘要；门向和钥匙消耗规则需实机核对。",
+    "source_ids": [
+      "SRC-082"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17"
+  },
+  {
+    "id": "hidden-hall-003",
+    "region_id": "region-hall-of-termination",
+    "name_zh": "Millionaire’s Bane 隐藏 Boss 门",
+    "name_en": "Millionaire’s Bane Boss Door",
+    "entrance": "终焉之间传送房右侧出口，下到底层后走右侧门",
+    "location": "终焉之间传送房附近",
+    "required_ability": [],
+    "required_item": [
+      "Millionaire’s Key"
+    ],
+    "rewards": [
+      "Millionaire’s Bane 隐藏 Boss 战"
+    ],
+    "notes": "GameFAQs Secret Bosses 摘要；钥匙来自巨兽之巢。",
+    "source_ids": [
+      "SRC-082"
+    ],
+    "verified": "draft",
+    "updated_at": "2026-12-17"
+  }
+]
