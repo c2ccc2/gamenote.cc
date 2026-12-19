@@ -186,6 +186,9 @@
   },
   {
     "slug": "ori-and-the-will-of-the-wisps",
+    "guide": "/games/ori-and-the-will-of-the-wisps.html",
+    "guideEn": "/en/games/ori-and-the-will-of-the-wisps.html",
+    "aliases": ["奥日2", "Ori 2"],
     "name": "奥日与萤火意志",
     "nameEn": "Ori and the Will of the Wisps",
     "category": "metroidvania",

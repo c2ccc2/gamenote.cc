@@ -1,0 +1,375 @@
+{
+  "ability-index": [
+    [
+      "jump",
+      "二段跳",
+      "Double Jump",
+      "第一次跳起后可在空中再跳一次，不耗能，落地后恢复。",
+      "Jump once more in midair at no energy cost.",
+      "howls-den#jump"
+    ],
+    [
+      "heal",
+      "再生",
+      "Regenerate",
+      "站稳后持续施放，消耗能量恢复生命。",
+      "Stand still and channel energy into health.",
+      "marsh-return#heal"
+    ],
+    [
+      "dash",
+      "冲刺",
+      "Dash",
+      "地面或空中快速横移，不耗能。",
+      "Move horizontally on land or in air without energy.",
+      "kwoloks-hollow#dash"
+    ],
+    [
+      "bash",
+      "猛击",
+      "Bash",
+      "借灯笼、敌人或弹丸起跳，目标朝相反方向飞，不耗能。",
+      "Launch off a lantern, enemy or projectile for free. The target travels the opposite way.",
+      "bash#tree"
+    ],
+    [
+      "hook",
+      "抓钩",
+      "Grapple",
+      "靠近蓝色抓点后拉向目标，不耗能。",
+      "Pull toward a blue anchor without spending energy.",
+      "wellspring#grapple"
+    ],
+    [
+      "glide",
+      "滑翔与扇动",
+      "Glide and Flap",
+      "滑翔减慢下落，扇动激活余烬、改变气泡方向，两者均不耗能。",
+      "Glide slows descent. Flap stirs embers and moves bubbles. Neither costs energy.",
+      "ability-order#feather"
+    ],
+    [
+      "burst",
+      "灵光迸射",
+      "Light Burst",
+      "耗能发射火球，蓄力弹可用猛击借力。",
+      "Spend energy on a fireball. Bash off a charged shot.",
+      "baurs-reach#burst"
+    ],
+    [
+      "swim",
+      "水下冲刺",
+      "Swim Dash",
+      "水中定向加速，可斜向冲出水面，不耗能。",
+      "Accelerate underwater or burst out at an angle without energy.",
+      "luma-pools#swim"
+    ],
+    [
+      "flash",
+      "闪光",
+      "Flash",
+      "维持照明并伤害周围敌人，持续消耗能量。",
+      "Illuminate the area and hurt adjacent enemies while draining energy.",
+      "mouldwood-depths#flash"
+    ],
+    [
+      "burrow",
+      "挖掘",
+      "Burrow",
+      "朝松沙或积雪冲入，离开时调整角度，不耗能。",
+      "Tunnel into loose sand or snow and aim your exit without energy.",
+      "windswept-wastes#burrow"
+    ],
+    [
+      "launch",
+      "炮弹跳跃",
+      "Launch",
+      "空中瞄准方向发射，无需目标或能量。",
+      "Launch in a chosen direction without a target or energy.",
+      "weeping-ridge#launch"
+    ],
+    [
+      "breath",
+      "水下呼吸",
+      "Water Breath",
+      "被动延长潜水至无需换气。奥菲尔处花 500 精灵之光购买，无需占主动槽。",
+      "Breathe underwater indefinitely. Purchase from Opher for 500 Spirit Light. No active slot is needed.",
+      "opher#shop"
+    ],
+    [
+      "light",
+      "先祖之光",
+      "Ancestral Light",
+      "两棵可选树各提升 25% 伤害，永久生效。分别来自守树人任务与午夜地牢反向铃花。",
+      "Two optional trees each grant a permanent 25% damage bonus. Finish The Tree Keeper and reverse the bell tune at Midnight Burrows.",
+      "tree-keeper#light,into-the-burrows#reverse"
+    ]
+  ],
+  "weapons": [
+    [
+      "edge",
+      "精灵之刃",
+      "Spirit Edge",
+      "免费取得。无能量消耗，适合地面挥斩、挑空和贴身连击。",
+      "Free to acquire and use. Swing on the ground or launch targets into aerial combos.",
+      "howls-den#blade"
+    ],
+    [
+      "arc",
+      "精灵之弧",
+      "Spirit Arc",
+      "免费取得，射击耗能。可打蓝靶、远处敌人和悬挂植物。",
+      "Free to obtain. Spend energy to hit blue switches, distant enemies and hanging plants.",
+      "spirit-arc#arc"
+    ],
+    [
+      "hammer",
+      "精灵重击",
+      "Spirit Smash",
+      "奥菲尔出售。挥击较慢，不耗能，能破裂地板，适合清理贴地敌人。",
+      "Buy from Opher. A slow, energy-free hammer blow breaks cracked floors and hits grounded enemies.",
+      "weapon-upgrades#hammer"
+    ],
+    [
+      "star",
+      "精灵之星",
+      "Spirit Star",
+      "奥菲尔出售。耗能投出回旋武器，调整站位让回程再命中一次。",
+      "Buy from Opher. Spend energy to throw a returning star and line up a second hit on its way back.",
+      "weapon-upgrades#star"
+    ],
+    [
+      "spike",
+      "光矛",
+      "Spike",
+      "奥菲尔出售。单次耗能高，等大型敌人动作结束再投。",
+      "Buy from Opher. A costly, hard-hitting spear for large targets in recovery.",
+      "weapon-upgrades#spike"
+    ],
+    [
+      "blaze",
+      "烈焰",
+      "Blaze",
+      "奥菲尔出售。耗能点燃近处多个敌人，适合封门战。",
+      "Buy from Opher. Spend energy to ignite a group at close range in arenas.",
+      "weapon-upgrades#blaze"
+    ],
+    [
+      "sentry",
+      "哨兵",
+      "Sentry",
+      "奥菲尔出售。消耗能量召唤自动攻击的光球，可在躲避时持续输出。",
+      "Buy from Opher. Summon an orb with energy. It continues shooting while you dodge.",
+      "weapon-upgrades#sentry"
+    ]
+  ],
+  "weapon-upgrades": [
+    [
+      "hammer",
+      "精灵重击 · 震荡波",
+      "Spirit Smash · Shock Smash",
+      "下砸产生冲击波，适合成排的地面敌人。",
+      "Ground slams send a wave along the floor.",
+      "1200"
+    ],
+    [
+      "star",
+      "精灵之星 · 悬停",
+      "Spirit Star · Hover",
+      "投出后再次触发，让星标在原地旋转。",
+      "Activate again to hold the spinning star in place.",
+      "1600"
+    ],
+    [
+      "spike",
+      "光矛 · 爆炸",
+      "Spike · Exploding Spike",
+      "命中时爆炸，瞄准聚集敌人的中心。",
+      "Explodes on impact. Aim into clustered enemies.",
+      "1600"
+    ],
+    [
+      "blaze",
+      "烈焰 · 蓄力",
+      "Blaze · Charge Blaze",
+      "蓄力后点燃视野内的多个目标。",
+      "Charge to ignite targets across the visible area.",
+      "1600"
+    ],
+    [
+      "sentry",
+      "哨兵 · 加速",
+      "Sentry · Sentry Speed",
+      "提高自动光球的射击频率。",
+      "Raises the orb’s firing rate.",
+      "1600"
+    ]
+  ],
+  "opher": [
+    [
+      "shop",
+      "哪里找奥菲尔",
+      "Where to find Opher",
+      "首次在水墨沼泽东侧的空地见到，之后可回泉源林地找他。五种战斗招式常规价各 800 精灵之光，首次折扣价 400。水下呼吸单独售价 500。先买基础招式，再看对应强化。",
+      "Meet Opher in the eastern marsh clearing and later in the Glades. Five combat skills normally cost 800 Spirit Light each, with the first discounted to 400. Water Breath costs 500 separately. Buy the base skill before its upgrade.",
+      "weapons,weapon-upgrades"
+    ],
+    [
+      "choose",
+      "第一笔折扣给谁",
+      "Using the first discount",
+      "想开裂地和战斗神殿选精灵重击。经常边躲边打可选哨兵。要去光之池时可优先留钱买水下呼吸。商店里若另有快速旅行，按当前版本提示确认解锁范围。",
+      "Buy Spirit Smash for cracked floors and shrines, or Sentry for damage while dodging. Save for Water Breath before the pools. Check the in-game Fast Travel listing for your version.",
+      "ability-index#breath"
+    ]
+  ],
+  "twillen": [
+    [
+      "shop",
+      "购买还是强化",
+      "Buy or upgrade",
+      "在水墨沼泽或泉源林地与 Twillen 交易。购买栏取得新碎片，强化栏改善已经拥有的碎片。两者都消耗精灵之光，不增加装备槽。",
+      "Trade with Twillen in the marsh or Glades. Buy new shards or improve existing ones. Both use Spirit Light and neither adds a slot.",
+      "shards,shard-upgrades"
+    ],
+    [
+      "choose",
+      "按缺口选购",
+      "Choose by need",
+      "高台够不到时先看三段跳，生命容错不足选生命，频繁断蓝选能量。沙地宝石可以直接交给他换奥秘碎片。",
+      "Choose Triple Jump for high ledges, Vitality for survival or Energy for casting. Bring the gem from the wastes to obtain Secret.",
+      "diamond-in-the-rough"
+    ]
+  ],
+  "lupo": [
+    [
+      "house",
+      "住所与折扣",
+      "House and discount",
+      "净水并清除林地荆棘后，潜入水下通道找制图师住所。完成寂静地图再去买后续区域图，可享半价。住所还出售能量、生命与碎片的地图标记。",
+      "After cleaning the water and clearing the thorns, swim to Lupo’s house. Finish The Silent Map before buying later regional maps for half price. The house also offers markers for energy, life and shards.",
+      "silent-map"
+    ],
+    [
+      "early",
+      "前期三张地图",
+      "First three maps",
+      "水墨沼泽第一扇门上方 50，夸洛克地穴绳索区高台 100，水磨第一处转轮上方 150。以下均按折扣前精灵之光计。",
+      "Before discounts, pay 50 above the first marsh gate, 100 above the ropes in the Hollow and 150 above the first mill wheels.",
+      "spirit-arc#east,kwoloks-hollow#lupo,wellspring#lupo"
+    ],
+    [
+      "later",
+      "分支与后期地图",
+      "Later maps",
+      "午夜地牢、光之池、鲍尔之触、沃林深处各 250，风袭废墟 300，柳树尽头免费。寂静森林的制图委托回林地住所交付。",
+      "Midnight Burrows, Luma Pools, Baur’s Reach and Mouldwood Depths cost 250 each. Windswept Wastes costs 300. Willow’s End is free. Report on Silent Woods at the Glades house.",
+      "world-map"
+    ]
+  ],
+  "grom": [
+    [
+      "well",
+      "修复精灵之井 · 1",
+      "Repair the well · 1",
+      "首次进入林地和格罗姆交谈。用一块矿石开传送点，先减少跑图时间。下列费用均为格勒克矿石，七项合计 40 块。",
+      "Talk to Grom on arrival. Spend one ore on fast travel first. All seven prices are in Gorlek Ore and total 40.",
+      "rebuilding-the-glades"
+    ],
+    [
+      "homes",
+      "修缮住宅 · 4",
+      "Dwelling Repairs · 4",
+      "建成第一批住宅，到碎片商人旁找莫基拿钥匙。",
+      "Build the first homes and visit the Moki near Twillen for the key.",
+      "family-reunion"
+    ],
+    [
+      "thorns",
+      "清除荆棘 · 5",
+      "Thorny Situation · 5",
+      "打开林地低处通路。净水后可走水路拜访制图师。",
+      "Open the lower paths. After restoring the water, swim to Lupo.",
+      "silent-map"
+    ],
+    [
+      "roofs",
+      "增建住宅 · 6",
+      "Roofs Over Heads · 6",
+      "完成第一批住宅后继续建设树屋，检查锅旁和树顶的新入口。",
+      "Expand the tree houses. Check the new doors by the pot and in the canopy."
+    ],
+    [
+      "cave",
+      "清理洞口 · 6",
+      "Clear the Cave Entrance · 6",
+      "开放寻找橡果的洞穴。拿到闪光后再深入。",
+      "Open the acorn cave and return with Flash.",
+      "into-the-darkness"
+    ],
+    [
+      "high",
+      "高处住宅 · 8",
+      "Onwards and Upwards · 8",
+      "继续住宅工程，沿格罗姆头顶的树干向上找新屋。",
+      "Continue the housing projects and climb above Grom for the new hut."
+    ],
+    [
+      "finish",
+      "林地装饰 · 10",
+      "Gorlek Touch · 10",
+      "去奥菲尔上方的平台找莫基谈装饰，再回格罗姆完成最后建设。",
+      "Speak to the Moki on the ledges above Opher about decorations and return to Grom."
+    ]
+  ],
+  "tuley": [
+    [
+      "flower",
+      "泉源 · 蓝花",
+      "The Wellspring · Blue Moon",
+      "最后一道门右侧尽头拾取。交图里后林地长出抓钩花，可上高枝。",
+      "Collect at the far right inside the final entrance. Plant for grapple flowers leading to high branches.",
+      "mill-escape#seed"
+    ],
+    [
+      "moss",
+      "光之池 · 蓝苔",
+      "Luma Pools · Sticky Situation",
+      "与夸洛克初次对话后清除气泡口的海星，踩泡向左滑翔。种下后沿林地新苔藓攀爬。",
+      "Free the vent after meeting Kwolok, bounce and glide left. Plant for climbable moss in the Glades.",
+      "luma-pools#bubble"
+    ],
+    [
+      "spring",
+      "鲍尔之触 · 弹跳植物",
+      "Baur’s Reach · Left Behind",
+      "在图里的旧屋内用灵光迸射点燃烛台，开门取种。种下后可弹上高台。",
+      "Light the candle in Tuley’s old hut with Light Burst to open the seed room. Plant to grow spring pads.",
+      "baurs-reach#burst"
+    ],
+    [
+      "lantern",
+      "沃林深处 · 灯笼",
+      "Mouldwood Depths · Firemoth’s Delight",
+      "靠近回井捷径的西侧平台，滑过尖刺取种。种下后林地增加猛击借力点。",
+      "Glide over spikes on the western platform near the well shortcut. Plant for new Bash anchors.",
+      "moras-lair#shortcut"
+    ],
+    [
+      "wild",
+      "风袭废墟 · 野花",
+      "Windswept Wastes · Wildflowers",
+      "在沙地按种子标记定位，带挖掘回收。交付后林地长出可掉落光球的花。",
+      "Return with Burrow to the marked seed in the wastes. Plant for flowers that drop orbs.",
+      "windswept-wastes#burrow"
+    ],
+    [
+      "last",
+      "寂静森林 · 最后的种子",
+      "Silent Woods · Last Seed",
+      "通过守树人任务取得，交付后在碎片商人旁生成先祖之光精灵树。",
+      "Complete Kii’s errand and plant the seed for the Ancestral Light tree near Twillen.",
+      "tree-keeper#light"
+    ]
+  ]
+}

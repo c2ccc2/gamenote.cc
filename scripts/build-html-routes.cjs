@@ -16,6 +16,7 @@ function indexFiles(dir) {
 
 const pages = ['catalog','news','games','notes','updates','about','search','en']
   .flatMap(dir => indexFiles(path.join(root, dir)))
+  .filter(file => !process.argv.includes('--gta6') || file.includes('grand-theft-auto-vi') || ['games/index.html','en/index.html','en/games/index.html'].includes(path.relative(root,file).split(path.sep).join('/')))
   .filter(file => !process.argv.includes('--islets') || /[\\/]games[\\/]islets[\\/]/.test(file))
   .map(file => {
     const route = '/' + path.relative(root, file).split(path.sep).join('/').replace(/index\.html$/, '');

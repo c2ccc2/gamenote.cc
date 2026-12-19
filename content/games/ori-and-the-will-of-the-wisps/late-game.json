@@ -1,0 +1,590 @@
+{
+  "baurs-reach": [
+    "baurs-reach",
+    "鲍尔之触 · 唤醒鲍尔",
+    "Baur’s Reach · Wake Baur",
+    [
+      [
+        "wake",
+        "在鼻子前扇羽毛",
+        "Wake Baur with the feather",
+        "从泉源林地走向水磨，在路牌处转向东边的洞口。走到睡着的鲍尔鼻子前，在能力菜单装备扇动，对着鼻子用黑子的羽毛。等他打喷嚏让开通道，跳上背部向右走。",
+        "Follow the mill route from the Glades. At the signs turn east into the cave. Equip Flap and use Kuro’s Feather at the sleeping bear’s nose. Once Baur sneezes, climb onto his back and head right."
+      ],
+      [
+        "log",
+        "推石砸开原木",
+        "Drop the rock onto the log",
+        "抓蓝花绕到左上平台。冰杆抓不牢，碰到就朝对岸跳。把石块推下边缘，回到鲍尔旁边，从砸断的原木下去。前方的冰湖等融冰后再来。",
+        "Use the flowers to reach the upper-left ledge. Jump off the slippery pole as soon as you touch it. Push the rock over the edge and drop through the log it breaks beside Baur. Leave the frozen lake for later."
+      ],
+      [
+        "fire",
+        "还没拿到火球，怎么点灯？",
+        "Light the lantern before learning Light Burst",
+        "站到沸腾的锅边扇动羽毛，让火球弹出。靠近火球发动猛击，箭头朝左，火球就会向右飞进石灯。借下一发往上走。融冰后的舌头一踩就缩，连续跳到食人花上方拉杆。",
+        "Flap beside the bubbling pot to release a fireball. Bash it with the arrow pointing left to send the fireball into the stone lantern on the right. Ride the next shot upward. Jump off the thawed tongues before they retract and climb past the snapping plants to the lever."
+      ],
+      [
+        "well",
+        "从井边向上走",
+        "Climb from the well",
+        "沿解冻的通道找到下一口锅，再点一盏石灯。激活西侧精灵之井后往上爬。东方被堵时，回到吐弹虫的射程内，借炮弹上升，沿食人花继续往高处走。",
+        "Use the next pot to light another lantern and activate the western Spirit Well. Climb above it. When the east passage ends, step back into the mortar worm’s range and Bash upward from a shot to the snapping plants."
+      ],
+      [
+        "stones",
+        "第一组四块楔石",
+        "First set of four keystones",
+        "先借炮弹上到顶部拿一块。回锅边扇出火球，往左下追上去，借猛击把火送入石灯。再查解冻的舌头、蓝花上方的墙边和锅旁横杆后面的瀑布。最后一处要从横杆荡到水幕后。",
+        "Ride a mortar shot to the high stone. Flap at the pot, follow the fireball southwest and Bash it into the lantern. Check the thawed tongue, the wall above the blue flower and the waterfall beside the pot. Swing behind the water from the bar."
+      ],
+      [
+        "burst",
+        "进门向右找精灵树",
+        "Find the tree east of the gate",
+        "带四块楔石回上层大门，穿门向右吸收灵光迸射。先在平地蓄满力竖直抛出火球，起跳贴近火球后向上猛击。后面的攀登要连续用到这两个动作。",
+        "Open the upper gate and go right to learn Light Burst. Practice on flat ground. Fully charge a shot, throw it straight up, jump alongside it and Bash upward. You will use this combination throughout the climb."
+      ]
+    ]
+  ],
+  "mountain-escape": [
+    "mountain-escape",
+    "鲍尔之触 · 雪崩逃生",
+    "Baur’s Reach · Avalanche escape",
+    [
+      [
+        "candle",
+        "从烛台回到上升气流",
+        "Return to the candle and updraft",
+        "拿到灵光迸射后，回找烛台和热气流相邻的通道。用火球点燃烛台打开门，展开羽毛上升。在尖刺间隙横向冲刺，先落到有篝火的平台再继续。",
+        "Return to the passage with a candle beside a warm current. Light the candle with Light Burst and glide upward. Dash through the break in the spikes and land near the campfire before climbing again."
+      ],
+      [
+        "ledge",
+        "用自己的火球搭落脚点",
+        "Make your own Bash target",
+        "站在树枝边缘向上蓄力抛球。跳到火球旁再朝右上猛击，滑翔接下一根树枝。高度不够时先检查有没有蓄满力。到盾兵所在的开阔地后，记住这里是登顶路和下层支路的分岔。",
+        "Throw a charged shot above the branch. Jump alongside it, Bash northeast and glide to the next branch. If you fall short, make sure the shot was fully charged. The clearing with the shielded Gorlek separates the summit route from the lower detour."
+      ],
+      [
+        "trial",
+        "可选岔路：下层试炼门",
+        "Optional lower trial gate",
+        "想开第二扇门，就从分岔向下滑翔，沿冰湖上方的通道从西往东找四块楔石。前三块靠近西侧，第四块在靠近门的东侧。开门后可挑战试炼。只想推进主线就从盾兵处往任务标记走。",
+        "For the second gate, glide down from the fork. Sweep above the frozen lake from west to east. Three stones are close together on the west side and one lies farther east near the gate. Open it for the trial. For the summit, follow the objective from the shielded enemy instead."
+      ],
+      [
+        "summit",
+        "越过旋转尖刺",
+        "Climb past the spinning spikes",
+        "借热气滑翔上升，等尖刺转过再穿。到生命植物和能量水晶旁先补满，抓蓝花上去。清掉上方敌人，借蓄力火球猛击一次，再借紫色弹丸猛击一次，登上灵光所在的平台。",
+        "Glide up the current and cross behind the spinning spikes. Refill at the life plant and energy crystal, then grapple upward. Clear the enemy above. Bash first off a charged fireball and then off the purple shot to reach the wisp."
+      ],
+      [
+        "escape",
+        "雪崩时把冲刺留给缺口",
+        "Save Dash for gaps in the avalanche",
+        "取得灵光后进入追逐。下坡贴地跑，断崖起跳后再冲刺，避免过早撞上下一段坡面。遇到蓝花先抓钩再补跳，落地就收起羽毛。逃出后回到鲍尔附近，按未取得的灵光选择下一站。",
+        "The chase starts after collecting the wisp. Run downhill, jump from the lip and dash only once clear of the slope. Grapple to flowers before using your extra jump. Stop gliding as soon as you can run. Back near Baur, pick a remaining wisp."
+      ]
+    ]
+  ],
+  "luma-pools": [
+    "luma-pools",
+    "光之池 · 水下冲刺",
+    "Luma Pools · Swim Dash",
+    [
+      [
+        "entry",
+        "从水磨外潜入光之池",
+        "Dive in from the mill",
+        "水磨净水后，从第一道门外东侧的水池潜入，沿水下通道往西游。在东侧精灵之井存档。若氧气总不够，先去找奥菲尔购买水下呼吸，或每到水面先换气再折返找物品。",
+        "After restoring the mill, dive into the pools east of the first entrance and follow the underwater passage west. Activate the eastern well. Buy Water Breath from Opher if you run out of air often, or surface before each detour."
+      ],
+      [
+        "bubble",
+        "先清除堵住气泡的海星",
+        "Free the bubble vents",
+        "第一次遇到夸洛克后，向西的水路还过不去。回水面借藤蔓吐出的弹丸猛击，让弹丸击中附着在植物上的海星。水下遇到同样的堵塞物，用追踪鱼雷代替。",
+        "After meeting Kwolok, leave the western passage for later. Surface and Bash a vine shot into the starfish covering the plant. For submerged vents, redirect a homing torpedo instead."
+      ],
+      [
+        "stones",
+        "从水底开始收四块楔石",
+        "Collect four stones from the bottom up",
+        "潜到左下，借鱼雷猛击去拿低处的一块。出水后用羽毛改变气泡方向，蹬墙踩泡拿第二块。向右抓蓝花，避开会爆炸的敌人拿第三块。最后从竖台往左上方的试炼石座走，跳过左侧尖刺拿第四块。",
+        "Bash off a torpedo for the low stone on the left. Surface, steer a bubble with Flap and wall jump onto it for the next stone. Grapple east past the explosive enemy for the third. From the upright platform climb left to the trial pedestal and jump over the spikes on its left for the last."
+      ],
+      [
+        "swim",
+        "门后的水下冲刺",
+        "Swim Dash beyond the gate",
+        "回到楔石门，穿门吸收精灵树。潜回池中，对准水面斜向上冲出水。先在宽池试一次，再去冲有挤压机关的通道。水面太低时，检查附近是否还有封门战没打完。",
+        "Return to the gate, spend the stones and absorb the tree. Dive and dash diagonally up through the surface. Practice in an open pool before tackling crushers. If the water is too low, check for an unfinished arena nearby."
+      ]
+    ]
+  ],
+  "luma-pools-depths": [
+    "luma-pools-depths",
+    "光之池 · 追寻夸洛克",
+    "Luma Pools · Find Kwolok",
+    [
+      [
+        "level",
+        "回到封门战场升高水位",
+        "Raise the water in the arena",
+        "从技能树往回，经过蓝花和裂墙，利用鱼雷炸开挡路处。回到先前打过的房间，门会再次关闭。清完敌人等水位上升，借水下冲刺跳出左边的池子。",
+        "Backtrack from the tree past the flowers and use a torpedo on the cracked wall. Reenter the earlier arena. The doors close again. Defeat the enemies, wait for the water to rise and dash out of the pool on the left."
+      ],
+      [
+        "west",
+        "穿过石闸，激活西井",
+        "Pass the crushers to the western well",
+        "回到第一次遇见夸洛克的水域。这次向西潜，等两块石闸张开，沿中线冲过一组，停在下一组外等时机。尽头对准水面上冲，激活西侧精灵之井。",
+        "Return to the pool where you met Kwolok. Dive west. Wait for the blocks to separate and dash along the middle through one pair at a time. Pause outside the next pair. Dash upward at the end to reach the western well."
+      ],
+      [
+        "chase",
+        "追逐直接接首领战",
+        "Prepare before the chase",
+        "井边先换好战斗碎片，给再生和远程武器留位置。经过莫基后开始追逐，窄水道顺着出口方向冲，遇到高岸从水下斜冲上岸。进入开阔场地后立刻转身，留意第一次落地攻击。",
+        "Equip combat shards, Regenerate and a ranged attack at the well. The chase follows the Moki encounter. Dash along narrow channels and launch diagonally out of the water at high banks. Turn in the clearing and watch for the first landing attack."
+      ],
+      [
+        "memory",
+        "战后沿藤蔓上去",
+        "Climb the vines after the battle",
+        "击败夸洛克后先沿藤蔓往上找到他，完成对话取得灵光。若要继续夸洛克的智慧支线，沿追逐路线返回光之池入口找莫基，再去下一片区域。",
+        "After defeating Kwolok, climb the vines to find him and collect the wisp during the conversation. For Kwolok’s Wisdom, retrace the chase route to the Moki at the entrance before leaving."
+      ]
+    ]
+  ],
+  "kwolok": [
+    "kwolok",
+    "夸洛克",
+    "Kwolok",
+    [
+      [
+        "land",
+        "陆地上引出远程攻击",
+        "Draw out ranged attacks",
+        "先往场地一侧拉开距离。夸洛克退到角落吐弹时，跳到弹丸旁，用猛击把弹丸送回头部。近身时留冲刺躲落地，背上的触手钻入地面就离开原来的位置。",
+        "Create space on one side of the arena. When Kwolok retreats to a corner and spits, jump beside a shot and Bash it back toward his head. Save Dash for his landing. Move as soon as a tentacle burrows underground."
+      ],
+      [
+        "heal",
+        "半血前把生命补满",
+        "Heal before half health",
+        "左墙能暂时借力，但触手也会从墙面钻出。看到顶上落石就换边。首领生命接近一半时停止抢攻，敲碎能量水晶，趁还有干地用再生补血。",
+        "Use the left wall briefly, watching for tentacles emerging from it. Switch sides when debris falls. As the boss approaches half health, stop attacking, break an energy crystal and use Regenerate while dry ground remains."
+      ],
+      [
+        "water",
+        "水淹场地后的换边方法",
+        "Switch sides after the flood",
+        "水涨起来后失去站地再生的机会。潜到攻击路径下方，用水下冲刺换侧，从水面斜冲出来射击。被压在角落时先潜走，等头部转向再反弹来弹。",
+        "The flood removes the ground needed for Regenerate. Dive under an attack, Swim Dash across and burst out diagonally for a ranged hit. When cornered, escape underwater first. Wait for the head to turn before reflecting another shot."
+      ]
+    ]
+  ],
+  "mouldwood-depths": [
+    "mouldwood-depths",
+    "沃林深处 · 闪光",
+    "Mouldwood Depths · Flash",
+    [
+      [
+        "entry",
+        "从路牌下到暗区",
+        "Descend from the signpost",
+        "从夸洛克地穴东侧分岔往沃林深处走。借热气越过尖刺，看到蓝色卷叶时用抓钩拉开，趁叶片展开跳上去。进黑暗前先看清下一处黄光的位置。",
+        "Take the Mouldwood branch at the eastern sign in Kwolok’s Hollow. Glide up the current over the spikes. Grapple to unfurl blue plants and land on them before they close. Locate the next yellow light before leaving safety."
+      ],
+      [
+        "first",
+        "第一扇门的东西两条路",
+        "Explore both sides of the first gate",
+        "打破黄色囊，紧跟萤火虫往西拿第一块楔石，等它变暗前打破前方的囊照亮回程。往东滑过尖刺，从发光植物旁往下跳，拉开蓝叶落脚。再沿发光弹丸往西，拉出下一片叶子取第二块，放出萤火虫回门口。",
+        "Break the yellow sac and follow its firefly west for the first stone. Release a fresh light ahead for the return. Glide east across spikes, drop beside the glowing plant and pull out a blue leaf. Follow the glowing shots west, extend the next leaf for the second stone and release a firefly to return."
+      ],
+      [
+        "well",
+        "让光照进下层",
+        "Let light into the lower passage",
+        "过门后借小蜘蛛吐出的弹丸越过尖刺，拉叶片向右滑到虫巢。先打破地面的紫色障碍，让光透下去。借右侧叶片越过尖刺再破一处障碍，沿右上方支路找到精灵之井。",
+        "Bash off a spider shot beyond the gate. Pull the plants and glide right to the hive. Break the purple growth on the floor to let light through. Use the right leaf to clear the spikes and break the next obstruction. Take the upper-right path to the well."
+      ],
+      [
+        "second",
+        "第二扇门的两块楔石",
+        "Collect the second pair",
+        "井边放出萤火虫，跟到第二扇门。再放一只向东，在竖茧形平台旁拿一块。打掉右边的黄囊，跟光走完一圈拿第二块，路过上方的生命碎片时先别脱离光圈。",
+        "Follow the light from the well to the next gate. Release another firefly eastward and grab a stone beside the upright cocoon. Break the sac on the right and complete the circuit for the second. Ignore the fragment overhead until you have your own light."
+      ],
+      [
+        "flash",
+        "跟萤火虫下到精灵树",
+        "Reach the Flash tree",
+        "穿门往西，跟萤火虫先下、再左、再下。借悬着的发光虫猛击越过尖刺，接着借飞虫登上有能量水晶的平台。依次拉开左边和上方的蓝叶，在试炼石座附近打破黄囊，跟到精灵树。闪光会持续耗能，在固定光源下关掉它。",
+        "Go west through the gate. Follow the firefly down, left and down again. Bash off the hanging insects over spikes, then use flying enemies to reach the energy crystal. Pull the left and upper leaves. Release the firefly near the trial pedestal and follow it to the tree. Switch Flash off in safe light to conserve energy."
+      ]
+    ]
+  ],
+  "moras-lair": [
+    "moras-lair",
+    "沃林深处 · 蜘蛛巢穴",
+    "Mouldwood Depths · Mora’s lair",
+    [
+      [
+        "hive",
+        "从技能树返回虫巢",
+        "Return to the hive",
+        "沿来路回到飞虫成群的开阔房间。开启闪光向西走，留一只飞虫作跳板，猛击到左上平台。向右跳过去打碎路障，沿高处回到第二组楔石所在区域。",
+        "Backtrack to the wide room with the hive. Turn on Flash and head west. Leave one flying enemy alive to Bash onto the upper-left ledge. Jump right, break the barrier and climb back to the second pair of keystones."
+      ],
+      [
+        "shortcut",
+        "先打开回井的捷径",
+        "Open the well shortcut",
+        "从黄囊旁向东穿过暗道。到木台后可从下方绕行；已有灵光迸射时也可借蓄力火球往上猛击。朝井的方向连续抓两朵蓝花，落到平台后往左破障，回井补给。",
+        "Go east from the yellow sac. At the wooden platform take the lower passage, or Bash off a charged Light Burst if available. Grapple from two blue flowers toward the well. Land on the ledge, break the barrier on the left and restock at the well."
+      ],
+      [
+        "cocoon",
+        "茧前留出闪光的位置",
+        "Reserve a slot for Flash",
+        "从井往东走，白色蛛茧里就是灵光。靠近会跌进竞技场。先给闪光分配按键，带一件不耗能的武器，保留足够能量应付最后的黑暗。战斗结束后确认灵光进度，再回井选下一站。",
+        "The wisp is inside the cocoon east of the well. Approaching drops you into the arena. Bind Flash first and bring a weapon that works without energy. Reserve energy for the dark phase. After the fight check your wisps and return to the well."
+      ]
+    ]
+  ],
+  "mora": [
+    "mora",
+    "莫拉",
+    "Mora",
+    [
+      [
+        "flower",
+        "先放下蓝花再打头",
+        "Free the flower first",
+        "开场到右墙，打破天花板的紫色囊，让蓝花垂到场地中间。抓花升到头部高度打几下就离开。蛛腿下刺时横移，头部砸地喷毒时抓花避开两侧地面。",
+        "Climb the right wall and break the purple growth on the ceiling to lower a flower into the arena. Grapple to head height for short attacks. Move sideways under stabbing legs and grapple above the poison spreading from a head slam."
+      ],
+      [
+        "chase",
+        "墙破后先清小蜘蛛",
+        "Clear the spiderlings",
+        "莫拉撞破墙后会召唤小蜘蛛。先清出一块落脚点，别一路追头部挤到墙边。半血附近进入追逐，立刻转向上方，借蓝花和墙壁连续攀升，回到蛛茧附近才重新攻击。",
+        "After Mora breaks the wall, clear the spiderlings to secure a landing spot. Avoid chasing her head into a corner. Around half health the fight turns into a chase. Climb immediately using flowers and walls. Resume attacking when you reach the cocoon area."
+      ],
+      [
+        "dark",
+        "靠两只发光虫换边",
+        "Use the two lights to switch sides",
+        "第二场地有两只发光虫。莫拉在角落抛酸液时从弧线下方换侧，倒挂喷射时借虫猛击拉开。听到吼声、场地变黑就开闪光，看脚的位置找空隙，再升到头部攻击。",
+        "Two luminous insects hang in the second arena. Move under the arcing acid when Mora backs into a corner. Bash away from the stream when she hangs overhead. Turn on Flash when she roars and the lights go out. Read the gaps between her feet before climbing to strike her head."
+      ]
+    ]
+  ],
+  "windswept-wastes": [
+    "windswept-wastes",
+    "风袭废墟 · 挖掘",
+    "Windswept Wastes · Burrow",
+    [
+      [
+        "hide",
+        "从第二口井进入觅食场",
+        "Enter the Feeding Grounds",
+        "传送到寂静森林东侧的井，沿史雷克出现过的空地向东南走。先躲在骨架里等它向左看，再抓前方平台。乘热气爬上木杆，停在破布后面。下一次抓钩后掩体会被砸，立刻跳左台再向右越过岩石，进洞激活井。",
+        "Start at the eastern Silent Woods well and go southeast from Shriek’s clearing. Hide in the bones until she looks left. Grapple forward, ride the air and climb behind the fabric on the pole. After the next grapple the cover breaks. Jump to the left ledge, then cross the rocks to the right and enter the cave for the well."
+      ],
+      [
+        "bridge",
+        "经过铁铲和断桥",
+        "Pass the shovel and bridge",
+        "从井下去抓钩越过尖刺。沙台踩上就会塌，先看好下一跳。记住下方的铁铲，等有挖掘再来。向东快速穿过大锅下方，借食人花登上断桥，往右上找路牌，沿落沙缺口下去。",
+        "Drop from the well and grapple over spikes. Plan the next jump before stepping on crumbling sand. Remember the shovel below for after Burrow. Hurry east beneath the large pot, bounce up to the broken bridge and climb northeast to the sign. Drop through the loose sand."
+      ],
+      [
+        "burrow",
+        "矿工左侧取挖掘",
+        "Find Burrow west of the miner",
+        "从木架附近抓蓝色苔藓，绕向西侧连续踩食人花，最后一株起跳后滑翔越过尖刺。虫巢旁蹬墙，借蓝花上到顶再落到矿工旁。向左找到精灵树，学会挖掘后从左侧沙层钻出。",
+        "Grapple to the blue moss by the scaffolding. Work west up the snapping plants and glide from the last one over spikes. Wall jump by the hive, grapple to the top and drop beside the miner. Go left to the tree and Burrow out through the sand on the west."
+      ],
+      [
+        "keys",
+        "从断桥上到两块楔石",
+        "Climb from the bridge to the gate",
+        "回断桥，钻过上方沙层，借悬空沙球改变方向。见到腐化格勒克时，从木台下穿拿低处楔石，再回台上钻沙找左上方的另一块。向右开门。路过铁铲时可向下挖出支线宝石。",
+        "Return to the bridge, tunnel up and redirect through suspended sandballs. At the corrupted Gorlek, drop through the wood for the lower stone. Burrow above the ledge to reach the second one higher to the left. Open the gate to the right. Burrow at the shovel for the optional gem."
+      ],
+      [
+        "ruins",
+        "到遗迹前检查灵光",
+        "Check the wisps before the ruins",
+        "顺沙道向上，让追踪弹撞开拉杆前的裂墙。拉杆后向东穿过激光，沿高处到东北侧精灵之井。若是提前来拿挖掘，记住这口井，先去完成雪山、光之池和沃林深处。",
+        "Follow the sand up. Steer a homing shot into the wall guarding the lever. Pull it, pass the beams to the east and climb to the northeastern well. If you came early for Burrow, use this well to return after finishing the mountain, pools and depths."
+      ]
+    ]
+  ],
+  "windtorn-ruins": [
+    "windtorn-ruins",
+    "风蚀遗迹 · 沙虫逃生",
+    "Windtorn Ruins · Sandworm escape",
+    [
+      [
+        "door",
+        "从沙地最高处进遗迹",
+        "Enter from the upper wastes",
+        "从风袭废墟东北侧精灵之井沿山路上行。确认已有森林之声，以及雪山、光之池、沃林深处的三道灵光。大门开启后往左看第一幅壁画，向下钻沙，再往右找下一幅壁画和拉杆。",
+        "Climb from the northeastern well in the wastes. Check for the Voice and the wisps from the mountain, pools and depths. Beyond the gate go left to the first mural, Burrow down and turn right for the next mural and lever."
+      ],
+      [
+        "shrine",
+        "破损壁画下方先存档",
+        "Stop below the damaged mural",
+        "沿壁画一路下行，在破损的那幅下方落地，钻进右侧沙层激活井。回来往西走到祭坛，灵光在此汇合。往前之前先确认挖掘、冲刺和抓钩的按法。",
+        "Follow the murals downward. Drop below the broken mural and tunnel right for the well. Return west to the shrine where the wisps reunite. Check your Burrow, Dash and Grapple controls before moving on."
+      ],
+      [
+        "worm",
+        "沙虫追逐的出沙角度",
+        "Steer before leaving the sand",
+        "起跑时不要在塌陷平台上等下一块落稳。进入沙层后先朝出口调整方向，再加速冲出。连续沙球段对准下一颗的中心，够不到时才补冲刺。看到蓝花就改用抓钩跨过空档，落地后立即继续跑。",
+        "Start running before the platforms crumble. In sand, turn toward the exit before accelerating out. Aim for the center of the next sandball and save Dash for a shortfall. Switch to Grapple when a flower appears across a gap. Keep moving on landing."
+      ],
+      [
+        "return",
+        "逃生后去哪里",
+        "Where to go after the chase",
+        "完成物品交换链的玩家可回祭坛以西使用地图石碎片。推进主线则传回风袭废墟最西侧的第一口井，往左进入觅食场。剧情后往左上方爬，穿过传送门进入悲泣山脊。",
+        "If you finished the trading chain, revisit the device west of the shrine with the Map Stone Fragment. For the story, warp to the westernmost well in the wastes and go left to the Feeding Grounds. After the scene, climb northwest through the portal to Weeping Ridge."
+      ]
+    ]
+  ],
+  "weeping-ridge": [
+    "weeping-ridge",
+    "悲泣山脊 · 炮弹跳跃",
+    "Weeping Ridge · Launch",
+    [
+      [
+        "lift",
+        "升降台停下时先清场",
+        "Clear each elevator wave",
+        "从入口向西拉杆启动升降台。平台中途停下是因为敌人登台，先清掉远程敌人，再绕到格勒克背后攻击。站在平台中间等它重新上升。",
+        "Go west and pull the elevator lever. When it stops, clear the ranged enemies first and then circle behind the Gorlek. Return to the middle of the platform as it resumes climbing."
+      ],
+      [
+        "launch",
+        "顶端选右边传送门",
+        "Take the right portal at the top",
+        "左门通回升降台下方，右门通向能力树。进右门往东，滑翔越过尖刺和光束，先经过沿途的传送门再从尽头落下。吸收精灵树取得炮弹跳跃。它能在空中直接选方向起飞，不需要借力目标。",
+        "The left portal returns to the foot of the lift. Take the right one and glide east past spikes and beams. Pass the intervening portals and drop at the end to reach Launch. Aim it in midair without needing a Bash target."
+      ],
+      [
+        "ascent",
+        "回到升降台上方",
+        "Return above the lift",
+        "沿回程进入激光尖刺段上方的传送门，先猛击光球，再用炮弹跳跃补高度。回到升降台后向正上方发射，借两侧墙面重新起跳，等光束移开再向左上方的平台移动。",
+        "On the way back enter the portal above the laser and spike section. Bash off the orb and follow with Launch. Above the elevator, Launch straight up, use the walls to jump again and cross to the upper-left ledge between beams."
+      ]
+    ]
+  ],
+  "willows-end": [
+    "willows-end",
+    "柳树尽头 · 清除腐化",
+    "Willow’s End · Clear the corruption",
+    [
+      [
+        "well",
+        "先开回入口的捷径",
+        "Open the entrance shortcut",
+        "从入口左台穿上方传送门，爬墙向西发射，借红球弹丸上升。往东找制图师免费拿图，打破右边带蓝点的墙，再回西侧激活井。每清完一条支路，在地图上确认堵塞是否消退。",
+        "Take the portal above the left ledge, climb and Launch west. Bash upward off a red orb’s shot. Head east for Lupo’s free map, break the blue-dotted wall on the right and activate the well to the west. Check the central blockage after each branch."
+      ],
+      [
+        "lower",
+        "入口下层 · 转轮与滚石",
+        "Lower paths · Wheels and boulders",
+        "先走西路，滑过污水，向上发射穿门，借两个转轮和抓钩到生命植物旁。向右越过光束，穿上方门后滑下来打掉核心。回入口走东路，绕过粉色尖刺，爬右墙再折向左打掉黄色囊。躲到挡板后，等滚石经过，借石上的门绕过封路处，再回黄囊方向清掉另一处。",
+        "Go west over the pool. Launch through the ceiling portal and use the wheels and Grapple to reach the life plant. Cross the beams eastward, enter above and glide down to the heart. Return east from the entrance. Avoid the pink spikes, climb the right wall and double back left to burst the yellow sac. Shelter behind the barrier. Use the rolling stone’s portal to get around it, then return toward the sac for the other heart."
+      ],
+      [
+        "east",
+        "东路 · 弹丸传送与沙层",
+        "East · Portal shots and sand",
+        "从井向右，越过尖刺和水面，借红球上到左墙后转入右下房间。打破蓝点墙，把红球射出的弹丸依次送进传送门，奥日跟进去，在出口再次猛击，最后把弹丸送进紫色裂墙。清掉墙后的核心。再往东钻沙，借沙球和蓝花上升，从树枝旁借弹丸钻进头顶沙层，清掉高处核心。",
+        "From the well cross the spikes and water to the right. Bash up to the left wall and take the lower-right room. Break the blue-dotted wall. Redirect a shot into the portal, follow it and Bash again at the exit. Finish by sending it into the purple wall. Clear the heart behind it. Farther east, climb via sandballs and a flower. Bash from the branch into the overhead sand for the upper heart."
+      ],
+      [
+        "orb",
+        "石甲光球 · 从生命植物旁入场",
+        "Armored orb · Enter by the life plant",
+        "回封路处往西越过激光，等落石露出门，再沿平台到有生命植物和水晶的入口。跳进门后先打散石甲，光球露出时集火。多束激光开始旋转就穿门换侧。获胜会清除背景中的腐化，地图的七个脓包编号不单列这场战斗。",
+        "Return to the blocked path, cross the western beam and let the falling rock reveal a portal. Follow the platforms to the life plant and crystal. Drop in, break the stone armor and attack the exposed orb. Use portals to switch sides as multiple beams rotate. Winning clears the growth behind it. This fight has no separate pin among the seven mapped growths."
+      ],
+      [
+        "west",
+        "西路 · 旋转激光和大轮",
+        "West · Rotating beams and the great wheel",
+        "向西顺着激光旋转方向移动，先落左台击破核心，再进中间传送门。滑过尖刺进入大轮。右上缺口通往矿石，要找核心就转到左上出口。打掉核心后破左墙，沿捷径回去。",
+        "Move west with the rotating beams, land on the left ledge and break the heart before entering the middle portal. Glide over spikes into the great wheel. The northeast gap leads to ore. Take the northwest exit for the heart, then break the left wall to return."
+      ],
+      [
+        "top",
+        "上层 · 从旋转球体穿门",
+        "Upper route · Spinning portals",
+        "向上避开自爆敌人，等右侧球体的门转到面前，穿门后立刻抓蓝花。再做一次到达上层。看准激光间隔穿门，向东滑翔，借弹丸进入球内最后的房间。打掉核心后沿新开的路回中央。若主入口仍封闭，先查光球战和上下两侧的支路。",
+        "Climb past explosive enemies. Enter the portal on the spinning sphere to the right and grapple immediately. Repeat to reach the upper section. Time the next portal between beams, glide east and Bash off a shot into the final chamber. Break the heart and take the new path back to the center. If it remains sealed, check the orb arena and the outer branches."
+      ],
+      [
+        "check",
+        "回中央前按方位查漏",
+        "Check the map before returning",
+        "从井 E15 对照地图。下方是 E10，右侧是 E11，左上方依次查看最西的 E13 和靠近井的 E12、E14，最高一排从左往右是 E08、E09。以下编号只表示位置，不代表清理顺序。若七处都去过，别漏掉石甲光球所在的独立战斗房。",
+        "Use well E15 as the reference. Check E10 below, E11 to the right, then E13 far to the west and E12 and E14 just northwest of the well. The top row runs from E08 to E09. These numbers indicate positions, not a required order. Check the separate armored orb arena as well."
+      ]
+    ]
+  ],
+  "finale": [
+    "finale",
+    "最终决战与结局",
+    "Final battle and ending",
+    [
+      [
+        "prepare",
+        "最后一口井与补给",
+        "Last stop before the fight",
+        "中央入口打通后先去左侧精灵之井。把再生、便于空中瞄准的远程攻击和不耗能的近战招式放到常用键位。想先补收集就从这里传送离开，回来后再进中央通道。",
+        "Once the central way opens, visit the well to its left. Bind Regenerate, a ranged attack you can aim in midair and a melee attack that costs no energy. For cleanup before the fight, travel from this well and return to the central passage later."
+      ],
+      [
+        "battle",
+        "进入灵树前确认空中操作",
+        "Check your aerial controls",
+        "从石台向墙上跳，转到左台后再向东接近灵树。终战后半段地面会消失。先确认能连续做出滑翔、猛击弹丸、炮弹跳跃，再往前触发剧情。下一节含结局剧透。",
+        "Jump from the stone platform to the wall, cross to the left ledge and head east toward the Spirit Willow. The floor disappears late in the fight. Practice switching from Glide to Bash and Launch before starting the scene. The next section contains ending spoilers."
+      ],
+      [
+        "ending",
+        "剧透 · 结局与补漏",
+        "Spoilers · Ending and cleanup",
+        "击败史雷克后，奥日接受灵光，扎根成为新的精灵树，库得以复苏。片尾后要继续探索，回标题画面选择原存档继续，按终战前的地图进度补漏。若只想回看战斗，沿中央入口再次前进。",
+        "After Shriek falls, Ori embraces the light and takes root as a new Spirit Tree. Ku revives. For cleanup after the credits, continue the existing save from the title screen and check the pre-finale map. Follow the central passage again to revisit the battle."
+      ]
+    ]
+  ],
+  "shriek": [
+    "shriek",
+    "史雷克",
+    "Shriek",
+    [
+      [
+        "ground",
+        "看画面边缘预判横扫",
+        "Read the edge warning",
+        "不要一直站在头部正下方。石翼砸地时跳过火浪，吼叫时离开头部周围。史雷克飞到远景时看屏幕边缘的提示，从提示一侧扫来就跳起滑翔，等它停下再打头。",
+        "Stay out from directly under the head. Jump the fire wave from the stone wings and back away from the scream. When Shriek flies into the background, watch the screen edge. Jump and glide over the sweep from the indicated side. Strike the head when she stops."
+      ],
+      [
+        "collapse",
+        "地面崩塌后先找下一块平台",
+        "Run across the collapsing floor",
+        "场地开始碎裂时停止追击，沿还有落点的方向跑。第二处场地每次俯冲后都会变窄，先躲到完整平台中间。横向光束扫来时升空，弹雨出现后留一颗近处弹丸作猛击目标。",
+        "Break off the attack when the ground crumbles. Run toward solid footing. Each dive reduces the next platform, so move back toward intact ground. Rise over the sweeping beam and keep a nearby projectile available to Bash when the rain begins."
+      ],
+      [
+        "air",
+        "无地面阶段先保高度",
+        "Stay aloft without a floor",
+        "最后一块地面消失前起跳。借弹丸向斜上方猛击，展开羽毛减慢下落。史雷克俯冲时横向闪开，下一轮弹雨太远再用炮弹跳跃补高度。反弹方向能对准头部时再兼顾伤害。",
+        "Jump before the last ledge disappears. Bash diagonally upward from a shot and glide to slow the descent. Dodge sideways on the dive. Use Launch to bridge the gap if the next salvo is out of reach. Aim reflected shots at the head when you can do so without losing height."
+      ]
+    ]
+  ],
+  "chases": [
+    "chases",
+    "追逐战攻略",
+    "Escape sequences",
+    [
+      [
+        "mill",
+        "水磨 · 抓不到下一朵花",
+        "Mill · Missing the next flower",
+        "先跑到平台边缘再跳。蓝花进入抓钩范围就拉近，离开花朵后再用二段跳补高度。抓钩没响应时确认目标是蓝花还是需要猛击的悬灯。",
+        "Jump from the edge and grapple as soon as the flower is in reach. Save Double Jump for the release. If Grapple does nothing, check whether you are facing a lantern that needs Bash."
+      ],
+      [
+        "snow",
+        "雪山 · 总是撞坡",
+        "Mountain · Hitting the slope",
+        "下坡时减少长时间滑翔，落地后跑过坡底，再从下一处断口起跳冲刺。在短平台上只跳一次，把空中补跳留到看清下一处落点。",
+        "Avoid long glides down slopes. Run through the dip and jump before dashing across the next gap. Use one jump on short ledges and save the second until you see the landing."
+      ],
+      [
+        "pools",
+        "光之池 · 出水高度不够",
+        "Pools · Falling short of the bank",
+        "先潜下去给上冲留距离，冲刺瞄准水面上方的出口。若撞到岸壁，提前向水池中央退一点，改用更陡的角度出水。",
+        "Dive deep enough for a run-up and aim above the waterline. If you hit the bank, start farther from the wall and burst upward at a steeper angle."
+      ],
+      [
+        "spider",
+        "莫拉 · 转场被追上",
+        "Mora · Losing the climb",
+        "追逐开始后立刻朝上方蓝花移动，不用等首领回到画面里。抓花后蹬墙调整方向，把冲刺留给没有抓点的横向空隙。",
+        "Move toward the next flower when the chase begins. Do not wait for Mora to reappear. Wall jump after grappling and save Dash for gaps without anchors."
+      ],
+      [
+        "worm",
+        "沙虫 · 钻出后掉进坑里",
+        "Sandworm · Missing the next sandball",
+        "出沙前先转向，离开沙层后才补跳或冲刺。若总从沙球边缘擦过，缩短前一段滑翔，在接近球心的高度发动挖掘。",
+        "Turn before leaving the sand. Use the extra jump or Dash after emerging. If you skim past a sandball, shorten the previous glide and start Burrow level with its center."
+      ]
+    ]
+  ],
+  "ability-order": [
+    "ability-order",
+    "能力解锁顺序",
+    "Ability progression",
+    [
+      [
+        "start",
+        "开局先拿二段跳",
+        "Opening · Double Jump first",
+        "火把只能解眼前的战斗。到巢穴先拿精灵之刃，再经过精灵之井和木台拿二段跳。回第一扇门上方之前可绕去拿再生，接着拿精灵之弧射击机关。",
+        "The torch covers the opening fight. Learn Spirit Edge in the den, pass the well and weighted platform for Double Jump, then detour for Regenerate. Get Spirit Arc to shoot the switches."
+      ],
+      [
+        "hollow",
+        "冲刺、猛击、抓钩",
+        "Dash, Bash and Grapple",
+        "地穴下层先拿冲刺，回上层开门打角甲虫。战后拿猛击，借弹丸打通去林地的路。水磨第一处内部取抓钩，此时再回头检查高处蓝花。",
+        "Find Dash below the Hollow and return above to face the Horn Beetle. Learn Bash after the fight and use projectiles to open the Glades route. Get Grapple inside the first mill section, then revisit high blue flowers."
+      ],
+      [
+        "feather",
+        "羽毛与雪山入口",
+        "The feather and the mountain",
+        "穿过寂静森林、回到地穴后，确认能力菜单里的扇动。它能唤醒鲍尔、吹动气泡和激活火锅。滑翔用于减缓下降，两种操作分开练习。",
+        "After Silent Woods, check for Flap in the Hollow. Use it to wake Baur, steer bubbles and activate fire pots. Practice it separately from Glide, which slows your fall."
+      ],
+      [
+        "branches",
+        "分支能力与回访",
+        "Branch abilities and revisits",
+        "雪山拿灵光迸射，回收没有现成猛击目标的高台。光之池拿水下冲刺，再查高岸和压石。沃林深处拿闪光，回查暗道。沙地拿挖掘后回看铁铲和松软沙层。",
+        "Learn Light Burst on the mountain for ledges without Bash targets. Swim Dash opens high banks and crushers in the pools. Flash lets you revisit dark tunnels. With Burrow, check the shovel and loose sand in the wastes."
+      ],
+      [
+        "launch",
+        "最后再补高处收集",
+        "Save the highest pickups for Launch",
+        "遗迹剧情后上悲泣山脊，搭升降台从右门取炮弹跳跃。再回头检查需要空中转向、又没有灯笼和飞虫的收集点，最后进入柳树尽头。",
+        "After the ruins, ride the ridge elevator and take the right portal for Launch. Revisit airborne pickups that lack lanterns or insects before entering Willow’s End."
+      ]
+    ]
+  ]
+}

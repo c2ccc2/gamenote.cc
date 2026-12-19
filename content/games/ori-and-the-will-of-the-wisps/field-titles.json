@@ -1,0 +1,110 @@
+{
+  "beginners": [
+    "新手入门",
+    "Getting started"
+  ],
+  "controls": [
+    "基础操作",
+    "Controls"
+  ],
+  "combat": [
+    "战斗技巧",
+    "Combat basics"
+  ],
+  "movement": [
+    "移动与探索",
+    "Movement and exploration"
+  ],
+  "shard-builds": [
+    "碎片搭配推荐",
+    "Shard builds"
+  ],
+  "ability-index": [
+    "精灵能力图鉴",
+    "Ability index"
+  ],
+  "weapons": [
+    "精灵武器图鉴",
+    "Weapons and combat skills"
+  ],
+  "shards": [
+    "精灵碎片图鉴",
+    "Spirit Shards"
+  ],
+  "weapon-upgrades": [
+    "武器升级",
+    "Weapon upgrades"
+  ],
+  "shard-upgrades": [
+    "碎片升级",
+    "Shard upgrades"
+  ],
+  "characters": [
+    "人物图鉴",
+    "Characters"
+  ],
+  "opher": [
+    "奥菲尔 · 武器商人",
+    "Opher · Combat trainer"
+  ],
+  "twillen": [
+    "碎片商人",
+    "Twillen · Shard trader"
+  ],
+  "lupo": [
+    "制图师",
+    "Lupo · Cartographer"
+  ],
+  "grom": [
+    "格罗姆 · 林地建设",
+    "Grom · Glades projects"
+  ],
+  "tuley": [
+    "图里 · 林地种植",
+    "Tuley · Planting"
+  ],
+  "tokk": [
+    "托克 · 旅行者",
+    "Tokk · Traveler"
+  ],
+  "motay": [
+    "莫泰 · 游戏统计",
+    "Motay · Statistics"
+  ],
+  "quests": [
+    "支线任务总览",
+    "Side quest index"
+  ],
+  "into-the-burrows": [
+    "深入地牢",
+    "Into the Burrows"
+  ],
+  "hand-to-hand": [
+    "物品交换全流程",
+    "Hand to Hand"
+  ],
+  "rebuilding-the-glades": [
+    "重建林地",
+    "Rebuilding the Glades"
+  ],
+  "regrowing-the-glades": [
+    "重植林地",
+    "Regrowing the Glades"
+  ],
+  "into-the-darkness": [
+    "深入黑暗",
+    "Into the Darkness"
+  ],
+  "silent-map": [
+    "寂静地图",
+    "The Silent Map"
+  ],
+  "kwoloks-wisdom": [
+    "夸洛克的智慧",
+    "Kwolok’s Wisdom"
+  ],
+  "diamond-in-the-rough": [
+    "沙中宝石",
+    "A Diamond in the Rough"
+  ]
+}

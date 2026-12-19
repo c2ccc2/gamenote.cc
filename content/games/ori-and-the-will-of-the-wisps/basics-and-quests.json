@@ -1,0 +1,391 @@
+{
+  "beginners": [
+    [
+      "difficulty",
+      "难度怎么选",
+      "Choosing a difficulty",
+      "第一次玩、想兼顾剧情和探索可以选普通。更想练路线、减少战斗压力可选简单。困难模式建议先熟悉精灵之刃的攻击距离，优先留出韧性和生命碎片的槽位。",
+      "Normal is a good starting point for exploring and fighting. Choose Easy to focus on routes. On Hard, learn the reach of Spirit Edge and reserve slots for Resilience and Vitality."
+    ],
+    [
+      "save",
+      "退出前确认存档",
+      "Before you quit",
+      "中途会自动保存，死亡后从最近的检查点恢复。完成长段跳跃或拿到重要能力后，经过精灵之井时先互动。等存档图标消失再退出，回来时查看物品栏确认最后一件拾取物还在。",
+      "Deaths return you to the last automatic checkpoint. After a long platforming section or a new ability, interact with a Spirit Well when you pass one. Wait for the save indicator to disappear before quitting. Check your last pickup on return."
+    ],
+    [
+      "travel",
+      "传送与回访",
+      "Travel and backtracking",
+      "第一次到井边先激活。想回旧区时在井边打开地图，选另一口已激活的井。若从野外打不开传送，回井操作并检查奥菲尔的快速旅行选项。林地的井还需要格罗姆维修。",
+      "Activate each well on arrival. At a well, open the map and choose another active well. If travel from the field is unavailable, use a well and check Opher’s Fast Travel option. Grom must repair the well in the Glades."
+    ],
+    [
+      "spend",
+      "第一笔资源怎么花",
+      "First purchases",
+      "精灵之光买地图、招式和碎片。先留 50 买水墨沼泽图，遇到奥菲尔时看首购优惠，常遇裂地就选重击。格勒克矿石单独用于建设，第一块建议修林地精灵之井。",
+      "Spirit Light pays for maps, skills and shards. Reserve 50 for the marsh map. Check Opher’s first-purchase offer and pick Spirit Smash for cracked floors. Gorlek Ore funds construction. Use your first ore on the Glades well."
+    ]
+  ],
+  "controls": [
+    [
+      "keys",
+      "移动与互动",
+      "Movement and interaction",
+      "PC 常用默认键为 WASD 或方向键移动、空格跳跃、Ctrl 冲刺、Shift 抓取或滑翔、E 互动。用 Xbox 手柄时，左摇杆移动，A 跳跃。站在薄木台上按住下再跳可以落到下一层。",
+      "On PC use WASD or arrows to move, Space to jump, Ctrl to dash, Shift to grab or glide and E to interact. On Xbox controllers use the left stick and A to jump. Hold down and jump to drop through thin platforms."
+    ],
+    [
+      "wheel",
+      "学了技能却用不出来",
+      "Assigning a skill",
+      "键鼠按住 Q 打开能力轮，指向要用的能力，再按目标能力键。手柄按住 LT，用左摇杆选中后按 X、Y 或 B。先站在安全地面试一次；如果图标亮着却不能施放，查看蓝色能量。",
+      "Hold Q, point to an ability and press the button you want to assign. On an Xbox controller hold LT, select with the left stick and press X, Y or B. Test on safe ground and check your blue energy if casting fails."
+    ],
+    [
+      "menu",
+      "地图、碎片和改键",
+      "Map, shards and bindings",
+      "键盘用 M 看地图，H 看碎片，I 看物品，Esc 暂停。操作提示与这里不同时，打开设置里的控制选项查看当前设备绑定。改键后先确认跳跃、冲刺和猛击能分别触发。",
+      "Press M for the map, H for shards, I for inventory and Esc to pause. If prompts differ, check the active device under control settings. After rebinding, test Jump, Dash and Bash separately."
+    ]
+  ],
+  "combat": [
+    [
+      "edge",
+      "先练上挑，再追击",
+      "Launch a target first",
+      "拿到精灵之刃后，靠近小型地面敌人，向上挥击挑起目标。跟跳补一两刀，保留二段跳改变落点。敌人没有离地时立刻退开，不要把同一套连击用在重甲身上。",
+      "Approach a small enemy and swing Spirit Edge upward. Jump after it for one or two hits, keeping Double Jump for landing. If it stays grounded, disengage rather than continuing the combo against armor."
+    ],
+    [
+      "return",
+      "把敌人的弹丸送回去",
+      "Return a projectile",
+      "看到弹丸时先横移到它和敌人之间。猛击瞄准奥日的退路，弹丸会飞向反方向。打墙面炮台时，先让弹丸飞离炮口一点，避免奥日撞上墙。",
+      "Move between an incoming shot and its source. Aim Bash along Ori’s escape path to send the shot the other way. Let a wall turret’s shot clear the muzzle before acting so Ori has room to move."
+    ],
+    [
+      "reserve",
+      "保留一轮恢复的能量",
+      "Save enough energy to heal",
+      "用近战解决落单敌人，留蓝给机关和再生。打首领时先等大招结束，拉开距离站稳再治疗。夸洛克战涨水后很难找到立足点，要在半血转场前完成恢复。",
+      "Use melee against isolated enemies to save energy for switches and healing. Wait out a boss attack and stand clear before using Regenerate. Heal before Kwolok reaches half health and floods the arena."
+    ]
+  ],
+  "movement": [
+    [
+      "jump",
+      "墙跳接二段跳",
+      "Wall jump into Double Jump",
+      "在巢穴二段跳树旁练习。先贴左墙，蹬墙离开，再朝高台补跳。若总贴在墙上，暂时卸下吸附。过长沟时把冲刺留到身体已经高过对岸边缘。",
+      "Practice at the Double Jump tree. Cling to the left wall, kick off and jump again toward the high ledge. Remove Sticky if you keep clinging. Delay Dash until you are above the far lip."
+    ],
+    [
+      "anchors",
+      "蓝花、悬灯与火球",
+      "Flowers, lanterns and fireballs",
+      "蓝花把你拉到固定点，接近花心再补跳。悬灯能让你选择猛击方向。附近没有灯时，学会灵光迸射后可朝上抛蓄力火球，跳到球边再向上猛击。",
+      "Grapple pulls you to a flower. Jump again close to its center. A lantern lets you aim Bash instead. Without a lantern, throw a fully charged Light Burst overhead and jump beside it to Bash upward."
+    ],
+    [
+      "air",
+      "从热气流横渡",
+      "Crossing on warm air",
+      "站在余烬旁扇动羽毛，出现气流后展开滑翔。先在气柱中央升到目标平台以上，再向侧面移动。提前离开气柱会开始下降，最后一段可用冲刺修正。",
+      "Flap over embers and glide in the current. Rise above the landing before steering out of the column. Leaving early costs height. Use Dash to finish the gap."
+    ]
+  ],
+  "shard-builds": [
+    [
+      "early",
+      "初期三槽 · 探索",
+      "Early exploration · Three slots",
+      "吸附、磁力、韧性。吸附让你停在墙上观察，磁力减少回头捡球，韧性降低失误代价。需要沿墙下滑时，把吸附换成生命。",
+      "Use Sticky, Magnet and Resilience. Pause on walls to plan jumps, collect orbs from farther away and take less damage. Swap Sticky for Vitality when you need to slide."
+    ],
+    [
+      "boss",
+      "首领三槽 · 近战续航",
+      "Melee sustain · Three slots",
+      "催化、充盈、韧性。近战补能，能量满后把溢出部分转成生命。尚未收齐时先用生命和能量替代前两项。多一槽时可补生命之力，保持半血以上才有输出收益。",
+      "Equip Catalyst, Overflow and Resilience. Melee restores energy and excess energy becomes health. Use Vitality and Energy until you find the pair. Add Lifeforce in a fourth slot if you can stay above half health."
+    ],
+    [
+      "risk",
+      "远程与试炼前的取舍",
+      "Ranged combat and trials",
+      "打大型目标可用高速射击、散射、能量，贴近后让多支箭同时命中。赶路可换三段跳，但精灵试炼开始后不要依赖碎片加成，先按基础跳跃和场地借力点练路线。",
+      "Try Quickshot, Splinter and Energy against large targets. Move closer to land multiple arrows. Triple Jump helps on the approach to a race, but train the timed route using regular jumps and local anchors without relying on shards."
+    ]
+  ],
+  "characters": [
+    [
+      "ori",
+      "奥日与库",
+      "Ori and Ku",
+      "序章先熟悉家园中的移动。失散后由奥日独自探索；寂静森林重逢后改用库的滑翔和扇动。要找羽毛用法，先确认已经完成这段同行剧情。",
+      "Learn movement at home in the prologue. Ori explores alone after the separation. In Silent Woods, Ku’s glide and flap change how you travel. Finish the shared flight before looking for the feather controls."
+    ],
+    [
+      "guides",
+      "托克与夸洛克",
+      "Tokk and Kwolok",
+      "托克在水墨沼泽第一扇门附近给出楔石线索，之后多次移动。夸洛克在地穴东侧指引水磨路线，净水后还要回去见他一次。",
+      "Tokk explains the keystones near the first marsh gate and moves several times. Kwolok directs you to the mill from the eastern Hollow. Visit him again after cleaning the water."
+    ],
+    [
+      "glades",
+      "林地里该找谁",
+      "Who to see in the Glades",
+      "技能找奥菲尔，碎片找 Twillen，工程找格罗姆，种子交给图里。制图师的住所需要从水下绕入。莫泰负责统计和交换任务，不能代替商人升级。",
+      "See Opher for skills, Twillen for shards, Grom for construction and Tuley for seeds. Swim to reach the cartographer’s house. Motay tracks statistics and participates in a trade."
+    ],
+    [
+      "forest",
+      "森林里的委托人",
+      "The forest errands",
+      "寂静森林西井左侧的 Kii 交出枯枝，林地住宅旁的莫基持有旧屋钥匙。两条委托先在林地办完手续，再一起回森林可少跑一次。",
+      "Kii west of the first forest well gives you a branch. A Moki beside the Glades homes has a hut key. Collect both errands in the Glades before returning to the woods."
+    ]
+  ],
+  "tokk": [
+    [
+      "marsh",
+      "沼泽与地下入口",
+      "Marsh and burrows",
+      "在沼泽门下方见到托克后，先去洞里找楔石，再回来对话拿第二块。获得猛击后，可到沼泽底部的三朵铃花旁找他接石板任务。",
+      "Meet Tokk below the gate, retrieve the cave stone and return for his stone. After Bash, find him beside the three flower bells under the marsh for the tablet quest."
+    ],
+    [
+      "trades",
+      "林地与水磨",
+      "Glades and mill",
+      "林地断桥另一侧的托克用旅行者背包换地图。水磨外的托克需要铁针，拿到抓钩后再进第二道门寻找。两件物品属于不同任务。",
+      "Tokk trades a pouch for the map beyond the broken bridge. Outside the mill he needs an Iron Needle from the second entrance after Grapple. These items belong to separate quests."
+    ],
+    [
+      "sand",
+      "沙地的提示",
+      "A clue in the wastes",
+      "在风袭废墟跟托克谈宝物，记住铁铲。挖到怪异宝石后先给他看，再回林地找碎片商人鉴定。",
+      "Ask Tokk about treasure in the wastes and note the shovel. Show him the Eerie Gem after digging it up, then take it to the shard trader."
+    ]
+  ],
+  "motay": [
+    [
+      "find",
+      "林地平台上的记录员",
+      "Find the keeper of records",
+      "在格罗姆和碎片商人一带，沿平台往高处跳，找站在上方平台的莫泰。若只看到住宅，先退出室内再沿树干旁的平台上去。",
+      "Near Grom and the shard trader, climb the platforms beside the tree to find Motay outdoors. If you only see a house interior, step outside before climbing."
+    ],
+    [
+      "stats",
+      "挑战前后比较记录",
+      "Compare records before a challenge",
+      "对话查看当前存档的游玩时间、死亡等统计。挑战无死亡或限时通关前先记下起点，失误后再看记录是否增加。分区遗漏则打开区域地图核对。",
+      "Talk to Motay for statistics such as play time and deaths on this save. Record the baseline for a timed or deathless run and check again after mistakes. Use the area map for missing pickups."
+    ],
+    [
+      "trade",
+      "望远镜换水壶",
+      "Spyglass for a canteen",
+      "带光之池钓鱼莫基给的望远镜回来，再与莫泰交谈。拿到水壶后，下一位收件人是风袭废墟挖掘树旁的矿工。",
+      "Bring the spyglass from the fishing Moki in Luma Pools. Talk to Motay for the canteen and deliver it to the miner near the Burrow tree in the wastes."
+    ]
+  ],
+  "hand-to-hand": [
+    [
+      "soup",
+      "草药袋换辣汤",
+      "Herbs for soup",
+      "回到泉源林地，往鲍尔之触方向找锅旁的厨师 Veral。把草药袋交给他，得到辣汤。",
+      "Return to the Glades and look for Veral beside the cooking pot on the way to Baur’s Reach. Trade the herbs for Spicy Soup."
+    ],
+    [
+      "hat",
+      "辣汤换帽子",
+      "Soup for a hat",
+      "到鲍尔之触，在热气流上方靠左的篝火平台找怕冷的莫基。把汤交出去，拿到暖帽。",
+      "In Baur’s Reach, find the cold Moki by a campfire on the left ledge above the warm current. Trade the soup for a Comfy Hat."
+    ],
+    [
+      "lantern",
+      "帽子换灯笼",
+      "Hat for a lantern",
+      "回泉源林地，在碎片商人旁找莫基。用帽子换灯笼。这盏灯是交换物，探索黑暗仍需要跟随萤火虫或开启闪光。",
+      "Return to the Moki beside Twillen in the Glades. Trade the hat for a lantern. This is a trade item. Follow fireflies or use Flash to travel in darkness."
+    ],
+    [
+      "silk",
+      "灯笼换丝线",
+      "Lantern for silk",
+      "在沃林深处第二扇楔石门后往西，跟萤火虫第二次下降时钻入左侧暗道，交出灯笼换取丝线。",
+      "Go west beyond the second gate in Mouldwood Depths. Slip left through the hidden opening on the firefly’s second descent. Give the Moki the lantern for Mouldwood Silk."
+    ],
+    [
+      "glass",
+      "丝线换望远镜",
+      "Silk for a spyglass",
+      "在光之池岸边找拿着钓竿的莫基。他需要丝线修钓具，交谈后取得望远镜。",
+      "Look for the Moki with a fishing rod on the bank in Luma Pools. Give him the silk for his line and take the Spyglass."
+    ],
+    [
+      "canteen",
+      "望远镜换水壶",
+      "Spyglass for a canteen",
+      "传送回泉源林地，找记录游戏统计的莫泰，交出望远镜取得水壶。",
+      "Warp back to the Glades and give the spyglass to Motay, the keeper of statistics. He gives you a Canteen."
+    ],
+    [
+      "fragment",
+      "水壶换地图石碎片",
+      "Canteen for a fragment",
+      "去风袭废墟，找到挖掘精灵树东侧的格勒克矿工。交水壶后检查背包中是否出现地图石碎片。",
+      "Visit the Gorlek miner just east of the Burrow tree in the wastes. Give him the canteen and check your inventory for the Map Stone Fragment."
+    ],
+    [
+      "stone",
+      "最后一步 · 嵌入地图石",
+      "Finish at the Map Stone",
+      "进入风蚀遗迹后，沿壁画下到祭坛，继续往西找地图石装置。把碎片嵌进去才算完成交换链。打开游戏地图查看新显示的秘密位置。",
+      "Follow the murals down to the shrine inside Windtorn Ruins. Continue west to the Map Stone and insert the fragment to complete the chain. Open the in-game map to see the secrets it reveals."
+    ]
+  ],
+  "into-the-burrows": [
+    [
+      "bells",
+      "铃花入口",
+      "Flower bells",
+      "从水墨沼泽下方找到托克。面向三朵铃花，以画面位置为准，连续猛击左、中、右、右、左、中、左。第四次要再碰右花一次，尽量别落地。",
+      "Find Tokk below Inkwater Marsh. Bash the bells by screen position in this order: left, middle, right, right, left, middle, left. Hit the right bell twice in succession and stay airborne."
+    ],
+    [
+      "tablet",
+      "四块楔石与石板",
+      "Four stones and the tablet",
+      "落入地牢后以传送门大厅为中心。逐条走完上层拉杆、下方传送门和循环落下的岔路，每拿一块就回大厅对照编号。集齐四块开门，带石板回入口找托克换取精灵之光。",
+      "Use the portal hall as a hub. Check the upper lever, lower portals and the looping fall. Return to the hall between branches to check your stones. Open the four-stone gate, retrieve the tablet and take it to Tokk for Spirit Light."
+    ],
+    [
+      "reverse",
+      "反向敲响铃花",
+      "Play the sequence backward",
+      "按石板线索倒着演奏，顺序为左、中、左、右、右、中、左。进入侧面开启的通路，吸收另一棵先祖之光精灵树。",
+      "Reverse the tune from the tablet: left, middle, left, right, right, middle, left. Take the newly opened side passage to a tree granting Ancestral Light."
+    ]
+  ],
+  "rebuilding-the-glades": [
+    [
+      "start",
+      "第一次交矿",
+      "First project",
+      "进入泉源林地，和格罗姆对话打开工程菜单。交一块格勒克矿石修井，确认井已能传送，再决定先开住宅还是清障。",
+      "Talk to Grom in the Glades to open the projects menu. Spend one Gorlek Ore on the well, check that it works and decide whether to build homes or clear paths next."
+    ],
+    [
+      "unlock",
+      "先开任务，再补住宅",
+      "Unlock errands before extra homes",
+      "第一批住宅解锁家庭团聚。清荆棘后从水下找制图师，从下层找丢橡果的莫基。想深入洞穴还要单独清入口并学会闪光。",
+      "The first homes unlock Family Reunion. Clear the thorns to reach the cartographer underwater and the Moki missing an acorn below. Clear the cave entrance separately and learn Flash before entering."
+    ],
+    [
+      "finish",
+      "最后一项看不到怎么办",
+      "Missing the final project",
+      "先做完已开放工程，再到奥菲尔上方约两层平台找莫基谈装饰。回格罗姆处核对七项工程的完成状态，最后一项需要十块矿石。",
+      "Finish the available projects and talk to the Moki two platforms above Opher about decorations. Return to Grom and check all seven projects. Reserve ten ore for the last one."
+    ]
+  ],
+  "regrowing-the-glades": [
+    [
+      "start",
+      "找园丁图里",
+      "Find Tuley",
+      "从林地入口上到高台，找屋旁的图里接种植任务。每带回一颗种子就和他交谈，选择对应植物。拿到种子后还需在这里种下。",
+      "Climb above the Glades entrance and find Tuley beside his house. Speak to him and select the matching plant after each pickup. Collecting a seed alone does not plant it."
+    ],
+    [
+      "order",
+      "先补通路",
+      "Grow routes first",
+      "建议先种泉源带回的蓝花，再种光之池的苔藓，方便回收高处物品。其余普通种子在雪山、沃林深处与沙地。",
+      "Start with the grapple flowers from the mill and the moss from Luma Pools to reach high pickups. The other ordinary seeds come from the mountain, depths and wastes."
+    ],
+    [
+      "last",
+      "缺最后一颗",
+      "Missing one seed",
+      "查完五个区域还差一颗时，去寂静森林西侧找 Kii。把枯枝给图里看，再回 Kii 处取种子，交回图里种植，最后去碎片商人旁吸收先祖之光。",
+      "If five regions are clear, visit Kii in western Silent Woods. Show Tuley the branch, collect the last seed from Kii and have Tuley plant it. Absorb Ancestral Light by the shard trader."
+    ]
+  ],
+  "into-the-darkness": [
+    [
+      "cave",
+      "清除两处障碍",
+      "Clear both obstructions",
+      "请格罗姆清掉荆棘，下到林地低处找丢失橡果的莫基。再花六块矿石清洞口。洞口通了也先别急着下去，带上沃林深处学到的闪光。",
+      "Ask Grom to remove the thorns. Drop to the lower Glades and speak to the Moki missing an acorn. Spend six ore to clear the cave. Bring Flash from Mouldwood Depths before descending."
+    ],
+    [
+      "acorn",
+      "右下角发光蘑菇旁",
+      "Look by the glowing mushrooms",
+      "进洞开启闪光，展开羽毛沿尖刺之间下滑。靠近水边后往右，检查发光蘑菇附近的地面。拾取橡果，原路返回交给莫基，获得精灵之光。",
+      "Activate Flash and glide down between the spikes. At the waterline, go right and search the ground beside the glowing mushrooms. Return the acorn to the Moki for Spirit Light."
+    ]
+  ],
+  "silent-map": [
+    [
+      "house",
+      "从林地水下进入住所",
+      "Swim to the house",
+      "水磨恢复清水后，请格罗姆移除林地荆棘。潜到湖中向右游，在能换气的位置离水，进屋找制图师接任务。",
+      "Restore clean water at the mill and have Grom clear the thorns. Swim right beneath the lake, surface in the air pocket and enter the cartographer’s house."
+    ],
+    [
+      "report",
+      "返回制图师处交付",
+      "Report to Lupo",
+      "推进寂静森林，沿两口井之间的上下通道探索，再回林地住所对话。若还不能交付，继续补森林地图上的未探索区域。完成后区域地图半价，购买后期地图前先确认报价。",
+      "Explore the upper and lower paths between the Silent Woods wells, then talk to Lupo at home. If he still needs information, fill in unexplored corridors. Check for the half-price regional map offer before buying later maps."
+    ]
+  ],
+  "kwoloks-wisdom": [
+    [
+      "request",
+      "光之池入口接取",
+      "Meet the Moki at the pools",
+      "第一次进光之池时和入口的莫基对话。沿主线取得水下冲刺，穿过西侧石闸并结束夸洛克战，再沿追逐路线返回。",
+      "Talk to the Moki near the Luma Pools entrance. Follow the story through Swim Dash and the western crushers, defeat Kwolok and retrace the chase route."
+    ],
+    [
+      "amulet",
+      "把护符带回地穴",
+      "Take the amulet back to the Hollow",
+      "再和原来的莫基谈一次，拿到护符。传送回夸洛克地穴，前往最初见到夸洛克的空地，在纪念处按互动键放下护符，获得精灵之光。",
+      "Speak to the same Moki again for the amulet. Warp to Kwolok’s Hollow, return to the clearing where you first met Kwolok and place the amulet at the memorial for Spirit Light."
+    ]
+  ],
+  "diamond-in-the-rough": [
+    [
+      "gem",
+      "向铁铲下方挖掘",
+      "Dig beneath the shovel",
+      "在风袭废墟听托克说完宝物线索，先取得挖掘。回到铁铲露出沙面的位置，站到铁铲旁跳起，朝正下方钻沙，确认拿到怪异宝石。",
+      "Hear Tokk’s clue in the wastes and learn Burrow. Return to the shovel sticking out of the sand. Jump beside it and Burrow straight down to pick up the Eerie Gem."
+    ],
+    [
+      "secret",
+      "找碎片商人鉴定",
+      "Have the gem identified",
+      "把宝石给托克看。得到找专家的提示后，回泉源林地交给 Twillen，获得奥秘碎片。装上它再去找隐藏墙，隐蔽通路会变得半透明。",
+      "Show Tokk the gem. After he suggests an expert, give it to Twillen in the Glades for Secret. Equip the shard to make hidden walls translucent."
+    ]
+  ]
+}

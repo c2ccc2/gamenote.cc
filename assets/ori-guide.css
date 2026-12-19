@@ -1,0 +1,50 @@
+[data-theme=classic] .ori-bar{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.ori-home{--ink:#123f53;--line:#b9d1d5;color:#233c47;font-size:16px;line-height:1.65}
+.ori-home header{display:grid;grid-template-columns:1fr 46%;gap:24px;align-items:center;padding:clamp(20px,3vw,40px);background:radial-gradient(ellipse at 95% 75%,#394287,transparent 65%),linear-gradient(122deg,#0a213b,#154456);color:white;border-radius:12px}
+.ori-home header small{font-size:13px;letter-spacing:.16em;font-weight:700;color:#93e5eb}
+[data-theme=classic] .ori-home h1{margin:10px 0 12px;border:0;padding:0;color:white;font:700 clamp(28px,3vw,40px)/1.16 system-ui;text-wrap:balance}
+.ori-home header img{width:100%;height:auto;border-radius:8px;box-shadow:0 12px 30px #04032266}
+.ori-home header p{color:#e1f1fa;margin:0 0 20px}
+[data-theme=classic] .ori-home .ori-start{display:inline-block;padding:10px 16px;background:#bcf6eb;color:#083952;font-weight:700;border-radius:6px;text-decoration:none}
+[data-theme=classic] .ori-home .ori-start:hover{background:white}
+.ori-status{display:flex;align-items:baseline;gap:6px 14px;flex-wrap:wrap;padding:12px 0;border-bottom:1px solid var(--line);font-size:14px}
+.ori-status strong,.ori-home h2 small{color:#156865}
+.ori-status a{margin-left:auto}
+.ori-status time,.ori-home dt{color:#526971}
+[data-theme=classic] .ori-home h2{margin:28px 0 10px;font-size:23px;color:var(--ink);border:0}
+.ori-home h2 small{font:600 15px system-ui;margin-right:12px}
+.ori-home h3{margin:0 0 10px;color:var(--ink);font-size:17px}
+.ori-stages section,.ori-library section{padding:16px 0;border-top:1px solid var(--line)}
+.ori-stages ol,.ori-library{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 18px;padding:0;margin:0}
+.ori-stages li{display:flex;gap:10px;align-items:baseline;background:#f0f6f7;padding:10px 12px;border-radius:5px}
+.ori-stages li b{font:600 13px system-ui;color:#337576}
+.ori-stages li a{flex:1}
+.ori-library a{display:inline-block;margin:2px 16px 4px 0}
+.ori-home #update{background:#e7f3f2;padding:16px;margin:18px 0}
+.ori-home #update p{margin:0}
+.ori-home dl{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ori-home dd{margin:0;font-weight:600}
+.ori-home footer{font-size:14px;color:#526971}
+.ori-home footer a{display:inline-block}
+.ori-home footer h2{font-size:17px!important}
+.ori-table{overflow:auto;margin:12px 0 24px}
+.ori-table table{border-collapse:collapse;width:100%;font-size:15px}
+.ori-table :is(td,th){border:1px solid #afc6cc;text-align:left;padding:9px;vertical-align:top;min-width:100px}
+.ori-table thead{background:#dcecef}
+.ori-table tr:nth-child(even){background:#f1f6f7}
+@media(max-width:960px){
+ .ori-home header{grid-template-columns:1fr 40%;gap:14px}
+ .ori-status span{order:4;width:100%}
+}
+@media(max-width:660px){
+ .ori-home header,.ori-stages ol,.ori-library,.ori-home dl{grid-template-columns:1fr}
+ .ori-home header img{max-width:340px;justify-self:center}
+ .ori-home header p{font-size:15px;margin-bottom:12px}
+ .ori-status{font-size:13px;gap:4px 9px}
+}
+@media(max-width:760px){
+ .ori-shell main{grid-row:1}
+ .ori-shell{display:flex!important;flex-direction:column}
+ .ori-shell .classic-sidebar{order:2}
+ .ori-shell main{order:1}
+}

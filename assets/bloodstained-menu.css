@@ -38,3 +38,20 @@
   border-left-color: var(--directory-accent);
   color: var(--directory-active-text);
 }
+
+/* Guide overview */
+.bs-guide-home .bs-home-hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:24px;align-items:center;padding:26px;background:#eee8f3;border-radius:10px}
+.bs-guide-home .bs-home-hero h1{margin:0 0 10px;font-size:clamp(28px,3vw,42px);line-height:1.2}
+.bs-guide-home .bs-home-hero img{width:100%;height:auto;display:block;border-radius:8px}
+.bs-home-start{display:inline-block;padding:10px 16px;border-radius:6px;background:#66428d;color:#fff!important;font-weight:700;text-decoration:none}
+.bs-home-status{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;padding:14px 0;border-bottom:1px solid #d9d3e3;font-size:14px}
+.bs-home-status strong{color:#66428d}.bs-home-status a{margin-left:auto}
+.bs-guide-home h2{margin-top:34px;font-size:24px}
+.bs-home-routes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.bs-home-routes a{display:flex;gap:12px;align-items:center;padding:13px;background:#f3f0f6;text-decoration:none;line-height:1.45;border-radius:5px;font-weight:600}
+.bs-home-routes a span{color:#765a92;font-weight:700;font-variant-numeric:tabular-nums}
+.bs-guide-home .bs-home-library{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.bs-guide-home .bs-home-library section{padding:16px;border:1px solid #ddd6e8;border-radius:6px;background:transparent}
+.bs-home-library h3{margin:0 0 10px}.bs-home-library a{display:block;margin:5px 0}
+.bs-home-facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.bs-home-facts dt{font-size:14px;color:#586075}.bs-home-facts dd{margin:0;font-weight:600}
+@media(max-width:760px){.bs-guide-home .bs-home-hero{grid-template-columns:1fr;padding:18px}.bs-home-routes,.bs-home-facts{grid-template-columns:repeat(2,minmax(0,1fr))}.bs-guide-home .bs-home-library{grid-template-columns:1fr}.bs-home-status a{margin-left:0}}

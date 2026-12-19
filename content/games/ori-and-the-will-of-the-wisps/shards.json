@@ -1,0 +1,267 @@
+{
+  "shards": [
+    [
+      "Ai1",
+      "生命契约",
+      "Life Pact",
+      "能量不足时消耗生命施法，残血时慎用。",
+      "Casts cost health when energy runs out. Avoid at low health.",
+      "水墨沼泽通往午夜地牢的沙地支路。",
+      "Sandy branch toward Midnight Burrows in the marsh."
+    ],
+    [
+      "Ai2",
+      "韧性",
+      "Resilience",
+      "减伤 15% → 20% → 25% → 30%。",
+      "Damage reduction rises from 15% to 20%, 25% and 30%.",
+      "从沼泽西井往东下落，再向西攀蓝苔。",
+      "Drop east of the west marsh well and climb the moss to the west."
+    ],
+    [
+      "Ai3",
+      "鲁莽",
+      "Reckless",
+      "输出和承伤一起增加 15% → 25% → 35%。",
+      "Both outgoing and incoming damage rise by 15%, 25% or 35%.",
+      "豪尔战后，往再生树走之前查台下。",
+      "Below the ledge before the Regenerate tree after Howl."
+    ],
+    [
+      "Ai4",
+      "磁力",
+      "Magnet",
+      "扩大拾取光球的范围。",
+      "Attract orbs from farther away.",
+      "从精灵之刃树往上走，检查右上角。",
+      "Climb above the Spirit Edge tree to the upper right."
+    ],
+    [
+      "Ai5",
+      "吸附",
+      "Sticky",
+      "贴墙停住，沿墙攀爬。",
+      "Hold position and climb on walls.",
+      "从二段跳树向左上蹬墙。",
+      "Wall jump above and left of the Double Jump tree."
+    ],
+    [
+      "Ak1",
+      "高速射击",
+      "Quickshot",
+      "缩短精灵之弧的射击间隔。",
+      "Fire Spirit Arc more rapidly.",
+      "地穴制图师左侧的落石机关门。",
+      "Behind the falling-block gate west of Lupo in the Hollow."
+    ],
+    [
+      "Ag1",
+      "奥秘",
+      "Secret",
+      "让隐藏墙半透明。",
+      "See through secret walls.",
+      "在沙地挖宝后交给林地碎片商人。",
+      "Deliver the gem from the wastes to Twillen in the Glades."
+    ],
+    [
+      "Ag2",
+      "电弧",
+      "Arcing",
+      "弓箭能连锁命中附近敌人。",
+      "Bow shots chain to nearby enemies.",
+      "清理林地荆棘后检查中央树枝。",
+      "Check the central branches after clearing thorns in the Glades."
+    ],
+    [
+      "Ag3",
+      "恩赐",
+      "Bounty",
+      "敌人掉落更多精灵之光，也更耐打、伤害更高。",
+      "Enemies yield more light but gain health and damage.",
+      "林地东侧大树的左上枝，利用种植后的花朵。",
+      "Use planted flowers to reach the upper-left branch of the eastern Glades tree."
+    ],
+    [
+      "Aw1",
+      "超级抓钩",
+      "Ultra Grapple",
+      "空中可抓敌人，强化后每跳可抓两次并造成伤害。",
+      "Grapple an enemy in midair. Upgrade for two damaging grabs per jump.",
+      "从水磨顶部向东跳到高台。",
+      "Jump east from the top of the mill to the ledge."
+    ],
+    [
+      "Aw2",
+      "生命收割",
+      "Life Harvest",
+      "增加敌人掉落的生命球。",
+      "More health orbs from enemies.",
+      "水磨外西侧破墙，拉杆后借藤蔓炮弹向上。",
+      "Break the west wall outside the mill. Pull the lever and Bash up on vine shots."
+    ],
+    [
+      "Aw3",
+      "荆棘",
+      "Thorn",
+      "反弹近战伤害的 25% → 50%。",
+      "Reflect 25% or 50% of melee damage.",
+      "第一座水磨内，沿蓝苔向右躲喷口下落。",
+      "Follow the moss right in the first mill room and drop between jets."
+    ],
+    [
+      "As1",
+      "充盈",
+      "Overflow",
+      "多余的能量转生命，多余的生命转能量。",
+      "Turn spare energy into health and spare health into energy.",
+      "寂静森林第二口井往西的试炼附近。",
+      "Near the trial west of the second Silent Woods well."
+    ],
+    [
+      "Am1",
+      "偏转",
+      "Deflector",
+      "近战攻击能弹开来弹。",
+      "Deflect incoming shots with melee hits.",
+      "午夜地牢第一块楔石之后的传送门房间。",
+      "Portal room beyond the first stone in Midnight Burrows."
+    ],
+    [
+      "Al1",
+      "超级猛击",
+      "Ultra Bash",
+      "猛击造成伤害。",
+      "Deal damage with Bash.",
+      "光之池第一口井往西，潜入水下支路。",
+      "Dive west of the first Luma Pools well."
+    ],
+    [
+      "Al2",
+      "能量收割",
+      "Energy Harvest",
+      "增加敌人掉落的能量球。",
+      "More energy orbs from enemies.",
+      "光之池封门战涨水后从左边水池冲出。",
+      "Swim Dash out of the left pool after the arena water rises."
+    ],
+    [
+      "Ab1",
+      "生命之力",
+      "Lifeforce",
+      "生命超过一半时增伤 10% → 20% → 30%。",
+      "Above half health, gain 10%, 20% or 30% damage.",
+      "从鲍尔之触的井向左上，挖过积雪。",
+      "Burrow through snow northwest of the mountain well."
+    ],
+    [
+      "Ab2",
+      "分裂",
+      "Fracture",
+      "灵光迸射爆开后分成三枚小火球。",
+      "Light Burst breaks into three smaller bursts.",
+      "雪山倒树之后，从湖底左侧游进暗道。",
+      "Swim into the lower-left passage in the lake past the fallen tree."
+    ],
+    [
+      "Ab3",
+      "催化",
+      "Catalyst",
+      "近战命中回能。",
+      "Melee hits restore energy.",
+      "雪山往林地的路上，点灯后向西游。",
+      "Light the lantern on the return to the Glades and swim west."
+    ],
+    [
+      "Ad1",
+      "散射",
+      "Splinter",
+      "精灵之弧改为 3 → 4 → 5 支短程箭，每支伤害减半。",
+      "Fire 3, 4 or 5 short-range arrows at half damage each.",
+      "地穴通往沃林深处的岔路，经过螳螂找蜘蛛像。",
+      "Take the depths branch past the mantis to the spider statue."
+    ],
+    [
+      "Ad2",
+      "精灵澎湃",
+      "Spirit Surge",
+      "持有精灵之光越多伤害越高，计入上限 3000 → 6000。",
+      "Damage scales with held light, counting up to 3,000 or 6,000.",
+      "从闪光树向西下到暗道，开闪光搜索。",
+      "Descend west of the Flash tree and light the dark passage."
+    ],
+    [
+      "At1",
+      "背水一战",
+      "Last Stand",
+      "生命低于 15% 时增加 20% 伤害。",
+      "Gain 20% damage below 15% health.",
+      "沙地拉杆附近，从沙台向上找房间。",
+      "Climb the sand platform by the lever in the wastes."
+    ],
+    [
+      "At2",
+      "混乱",
+      "Turmoil",
+      "敌人更快重生。",
+      "Enemies respawn faster.",
+      "从沙地第二口井向上再往西，利用炮台弹丸。",
+      "Climb above the second wastes well and Bash west on turret shots."
+    ],
+    [
+      "vitality",
+      "生命",
+      "Vitality",
+      "增加生命上限 1 → 2 → 3 格。",
+      "Add 1, 2 or 3 health cells."
+    ],
+    [
+      "energy",
+      "能量",
+      "Energy",
+      "增加能量上限 1 → 2 → 3 格。",
+      "Add 1, 2 or 3 energy cells."
+    ],
+    [
+      "harvest",
+      "光芒收割",
+      "Light Harvest",
+      "击败敌人额外掉落 2 → 3 → 4 颗精灵之光球。",
+      "Enemies drop 2, 3 or 4 extra Spirit Light orbs."
+    ],
+    [
+      "overcharge",
+      "过载",
+      "Overcharge",
+      "技能耗能减半，承伤翻倍。适合能稳定闪避时使用。",
+      "Halve energy use and double damage taken."
+    ],
+    [
+      "swap",
+      "交换",
+      "Swap",
+      "交换生命与能量上限，装备前检查交换后还剩几格生命。",
+      "Swap maximum health and energy."
+    ],
+    [
+      "finesse",
+      "巧劲",
+      "Finesse",
+      "有 10% → 20% 概率多造成 50% 伤害。",
+      "Gain a 10% or 20% chance of 50% bonus damage."
+    ],
+    [
+      "wingclip",
+      "折翼",
+      "Wingclip",
+      "对空中敌人造成额外伤害，飞虫密集的房间可以临时换上。",
+      "Deal extra damage to flying enemies."
+    ],
+    [
+      "triple",
+      "三段跳",
+      "Triple Jump",
+      "落地前再多跳一次，需要占用一个槽位。",
+      "Gain another jump before landing at the cost of a slot."
+    ]
+  ]
+}

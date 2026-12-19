@@ -1,0 +1,52 @@
+const content = require('./sections.cjs').flatMap(group => group[2]);
+const {missions} = require('./guide.cjs');
+const beginner = content.find(page => page[0] === 'beginner')[3];
+const practice = id => {
+  const row = missions.find(mission => mission[0] === id);
+  return [...row, id];
+};
+const extra = [
+  ['combat-wanted','战斗与通缉','Combat & wanted levels',[beginner[0],beginner[3],practice('gear-up'),practice('attention')]],
+  ['driving','驾驶与交通','Driving & transport',[beginner[2],practice('scratch'),practice('gone-fishing')]],
+  ['money','金钱与资源','Money & resources',[beginner[1],practice('bank'),practice('lab')]],
+];
+const available = new Map([...content,...extra,...require('./chapters.cjs'),...require('./priority.cjs')].map(page => [page[0],page]));
+// Ordered bilingual routes shared by the planned menu and the published menu.
+const layout = [
+  ['主线流程','Story',[
+    ['story','主线总览','Story overview'],
+    ['missables','章节结束前必做','Before each chapter ends'],
+    ['missions','第一章流程','Chapter 1 walkthrough'],
+    ['chapter-2','第二章','Chapter 2'],
+    ['chapter-3','第三章','Chapter 3'],
+    ['chapter-4','第四章','Chapter 4'],
+    ['chapter-5','第五章','Chapter 5'],
+    ['endings','结局与分支','Endings and branches'],
+  ]],
+  ['地图','Maps',[
+    ['regions','区域与地标','Areas and landmarks'],
+    ['world-map','总地图','World map'],
+    ['interactive-map','交互地图 ↗','Interactive map ↗'],
+  ]],
+  ['介绍','Basics',[
+    ['beginner','新手指南','Beginner guide'],
+    ['combat-wanted','战斗与通缉','Combat & wanted levels'],
+    ['driving','驾驶与交通','Driving & transport'],
+    ['money','金钱与资源','Money & resources'],
+  ]],
+  ['资料图鉴','Database',[
+    ['weapons','武器与工具','Weapons and tools'],
+    ['vehicles','载具图鉴','Vehicle locations'],
+    ['items','物品与装备','Items & equipment'],
+  ]],
+  ['支线与收集','Side content & collectibles',[
+    ['side-missions','支线任务','Side missions'],
+    ['events','随机事件与活动','Events & activities'],
+    ['collectibles','地标扫描','Landmark scans'],
+    ['hunting','捕猎位置','Hunting locations'],
+    ['hunting-decks','Bret 狩猎委托','Bret hunting decks'],
+    ['completion','成就与完成度','Achievements & completion'],
+  ]],
+];
+const groups = layout.map(([zh,en,pages])=>[zh,en,pages.filter(([id])=>available.has(id)).map(([id,a,b])=>[id,a,b,available.get(id)[3]])]).filter(group=>group[2].length);
+module.exports = {layout,groups};

@@ -1,0 +1,5770 @@
+{
+  "regions": [
+    {
+      "code": "i",
+      "name": {
+        "zh": "水墨沼泽",
+        "en": "Inkwater Marsh"
+      },
+      "count": 58,
+      "bboxPx": [
+        1202.25,
+        2113.5,
+        1756.25,
+        2381.5625
+      ],
+      "source": "https://www.ign.com/wikis/ori-and-the-will-of-the-wisps/Inkwater_Marsh"
+    },
+    {
+      "code": "k",
+      "name": {
+        "zh": "夸洛克洞穴",
+        "en": "Kwolok's Hollow"
+      },
+      "count": 32,
+      "bboxPx": [
+        1671.5,
+        2117,
+        2090,
+        2301
+      ],
+      "source": "https://www.ign.com/wikis/ori-and-the-will-of-the-wisps/Kwolok%27s_Hollow"
+    },
+    {
+      "code": "g",
+      "name": {
+        "zh": "泉源林地",
+        "en": "Wellspring Glades"
+      },
+      "count": 34,
+      "bboxPx": [
+        1009.25,
+        1730,
+        1809.25,
+        2117.25
+      ],
+      "source": "https://www.ign.com/wikis/ori-and-the-will-of-the-wisps/The_Wellspring_Glades"
+    },
+    {
+      "code": "w",
+      "name": {
+        "zh": "泉源",
+        "en": "The Wellspring"
+      },
+      "count": 37,
+      "bboxPx": [
+        962.1875,
+        1752,
+        1459.5,
+        2064
+      ],
+      "source": "https://www.ign.com/wikis/ori-and-the-will-of-the-wisps/The_Wellspring"
+    },
+    {
+      "code": "s",
+      "name": {
+        "zh": "寂静森林",
+        "en": "Silent Woods"
+      },
+      "count": 36,
+      "bboxPx": [
+        2121.5,
+        1800.75,
+        2895.5,
+        2132.25
+      ],
+      "source": "https://www.ign.com/wikis/ori-and-the-will-of-the-wisps/Silent_Woods"
+    },
+    {
+      "code": "m",
+      "name": {
+        "zh": "午夜地牢",
+        "en": "Midnight Burrows"
+      },
+      "count": 10,
+      "bboxPx": [
+        1263.75,
+        2325.5,
+        1507.875,
+        2408.375
+      ],
+      "source": "https://www.ign.com/wikis/ori-and-the-will-of-the-wisps/Optional_Area%3A_Midnight_Burrows"
+    },
+    {
+      "code": "l",
+      "name": {
+        "zh": "光之池",
+        "en": "Luma Pools"
+      },
+      "count": 44,
+      "bboxPx": [
+        582.1875,
+        1984.5,
+        1361,
+        2135.5
+      ],
+      "source": "https://www.ign.com/wikis/ori-and-the-will-of-the-wisps/Luma_Pools"
+    },
+    {
+      "code": "b",
+      "name": {
+        "zh": "鲍尔之触",
+        "en": "Baur's Reach"
+      },
+      "count": 45,
+      "bboxPx": [
+        1574.25,
+        1786.5,
+        1991.25,
+        2056.75
+      ],
+      "source": "https://www.ign.com/wikis/ori-and-the-will-of-the-wisps/Baur%27s_Reach"
+    },
+    {
+      "code": "d",
+      "name": {
+        "zh": "沃林深处",
+        "en": "Mouldwood Depths"
+      },
+      "count": 30,
+      "bboxPx": [
+        2010,
+        2175.25,
+        2480.25,
+        2386
+      ],
+      "source": "https://www.ign.com/wikis/ori-and-the-will-of-the-wisps/Mouldwood_Depths"
+    },
+    {
+      "code": "t",
+      "name": {
+        "zh": "风袭废墟",
+        "en": "Windswept Wastes"
+      },
+      "count": 43,
+      "bboxPx": [
+        2938.5,
+        1716.25,
+        3346.5,
+        2000.1875
+      ],
+      "source": "https://www.ign.com/wikis/ori-and-the-will-of-the-wisps/Windswept_Wastes"
+    },
+    {
+      "code": "r",
+      "name": {
+        "zh": "风蚀遗迹",
+        "en": "Windtorn Ruins"
+      },
+      "count": 3,
+      "bboxPx": [
+        3324.25,
+        1973.25,
+        3408.25,
+        2015.9375
+      ],
+      "source": "https://www.ign.com/wikis/ori-and-the-will-of-the-wisps/Windtorn_Ruins"
+    },
+    {
+      "code": "e",
+      "name": {
+        "zh": "柳树尽头",
+        "en": "Willow's End"
+      },
+      "count": 16,
+      "bboxPx": [
+        2127.25,
+        1729,
+        2428.5,
+        1965.75
+      ],
+      "source": "https://www.ign.com/wikis/ori-and-the-will-of-the-wisps/Willow%27s_End"
+    }
+  ],
+  "layers": [
+    {
+      "id": "S",
+      "name": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "group": "collectibles",
+      "color": "#ffd76a",
+      "count": 149
+    },
+    {
+      "id": "E",
+      "name": {
+        "zh": "能量核心",
+        "en": "Energy Cells"
+      },
+      "group": "collectibles",
+      "color": "#7ad7ff",
+      "count": 24
+    },
+    {
+      "id": "L",
+      "name": {
+        "zh": "生命核心",
+        "en": "Life Cells"
+      },
+      "group": "collectibles",
+      "color": "#ff8fa3",
+      "count": 24
+    },
+    {
+      "id": "G",
+      "name": {
+        "zh": "格勒克矿石",
+        "en": "Gorlek Ore"
+      },
+      "group": "collectibles",
+      "color": "#c58bff",
+      "count": 40
+    },
+    {
+      "id": "K",
+      "name": {
+        "zh": "技能",
+        "en": "Skills"
+      },
+      "group": "collectibles",
+      "color": "#8fe388",
+      "count": 16
+    },
+    {
+      "id": "A",
+      "name": {
+        "zh": "精灵碎片",
+        "en": "Spirit Shards"
+      },
+      "group": "collectibles",
+      "color": "#ff9f68",
+      "count": 23
+    },
+    {
+      "id": "I",
+      "name": {
+        "zh": "楔石",
+        "en": "Keystones"
+      },
+      "group": "collectibles",
+      "color": "#b9c6ff",
+      "count": 34
+    },
+    {
+      "id": "D",
+      "name": {
+        "zh": "神秘种子",
+        "en": "Seeds"
+      },
+      "group": "collectibles",
+      "color": "#9ef2a0",
+      "count": 6
+    },
+    {
+      "id": "O",
+      "name": {
+        "zh": "其他",
+        "en": "Other"
+      },
+      "group": "collectibles",
+      "color": "#d9b38c",
+      "count": 7
+    },
+    {
+      "id": "T",
+      "name": {
+        "zh": "精灵之井",
+        "en": "Spirit Wells"
+      },
+      "group": "structures",
+      "color": "#8ad6ff",
+      "count": 17
+    },
+    {
+      "id": "J",
+      "name": {
+        "zh": "精灵大门",
+        "en": "Spirit Gates"
+      },
+      "group": "structures",
+      "color": "#c9a6ff",
+      "count": 12
+    },
+    {
+      "id": "R",
+      "name": {
+        "zh": "精灵试炼",
+        "en": "Spirit Trials"
+      },
+      "group": "structures",
+      "color": "#ffa8d2",
+      "count": 16
+    },
+    {
+      "id": "H",
+      "name": {
+        "zh": "神殿挑战",
+        "en": "Shrines"
+      },
+      "group": "structures",
+      "color": "#ffe28a",
+      "count": 5
+    },
+    {
+      "id": "CL",
+      "name": {
+        "zh": "Lupo（制图师）",
+        "en": "Lupo"
+      },
+      "group": "various",
+      "color": "#e0e0e0",
+      "count": 10
+    },
+    {
+      "id": "W",
+      "name": {
+        "zh": "五簇精灵之光",
+        "en": "Wisps"
+      },
+      "group": "various",
+      "color": "#fff6b0",
+      "count": 5
+    }
+  ],
+  "markers": [
+    {
+      "id": "m_Si1",
+      "layer": "S",
+      "region": "i",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1202.25,
+      "py": 2177,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Si2",
+      "layer": "S",
+      "region": "i",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1222.25,
+      "py": 2299.75,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Si3",
+      "layer": "S",
+      "region": "i",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1238,
+      "py": 2340.75,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Si4",
+      "layer": "S",
+      "region": "i",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1372.25,
+      "py": 2300.25,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Si5",
+      "layer": "S",
+      "region": "i",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1402.25,
+      "py": 2279.5,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Si6",
+      "layer": "S",
+      "region": "i",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1334.5,
+      "py": 2205,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Si7",
+      "layer": "S",
+      "region": "i",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1394,
+      "py": 2204.75,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Si8",
+      "layer": "S",
+      "region": "i",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1406.25,
+      "py": 2210.5,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Si9",
+      "layer": "S",
+      "region": "i",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1465.75,
+      "py": 2222.25,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Si10",
+      "layer": "S",
+      "region": "i",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1624,
+      "py": 2276.75,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Si11",
+      "layer": "S",
+      "region": "i",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1659,
+      "py": 2333.5,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Si12",
+      "layer": "S",
+      "region": "i",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1566.5,
+      "py": 2363.75,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Si13",
+      "layer": "S",
+      "region": "i",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1475.375,
+      "py": 2141.75,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Si14",
+      "layer": "S",
+      "region": "i",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1581.75,
+      "py": 2169.375,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Si15",
+      "layer": "S",
+      "region": "i",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1550.25,
+      "py": 2232.75,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Si16",
+      "layer": "S",
+      "region": "i",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1681.875,
+      "py": 2232.5,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sk1",
+      "layer": "S",
+      "region": "k",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1671.5,
+      "py": 2191.75,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sk2",
+      "layer": "S",
+      "region": "k",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1713.5,
+      "py": 2189,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sk3",
+      "layer": "S",
+      "region": "k",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1866.5,
+      "py": 2242,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sk4",
+      "layer": "S",
+      "region": "k",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1862,
+      "py": 2270.5,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sk5",
+      "layer": "S",
+      "region": "k",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1931.5,
+      "py": 2265.5,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sk6",
+      "layer": "S",
+      "region": "k",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1894.5,
+      "py": 2301,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sk7",
+      "layer": "S",
+      "region": "k",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1861,
+      "py": 2133.5,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sk8",
+      "layer": "S",
+      "region": "k",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1885,
+      "py": 2126.75,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sk9",
+      "layer": "S",
+      "region": "k",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1929.5,
+      "py": 2130.25,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sk10",
+      "layer": "S",
+      "region": "k",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1964.25,
+      "py": 2117,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sk11",
+      "layer": "S",
+      "region": "k",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1900,
+      "py": 2194.75,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sk12",
+      "layer": "S",
+      "region": "k",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1987,
+      "py": 2141,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sk13",
+      "layer": "S",
+      "region": "k",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 2038.75,
+      "py": 2143.75,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sk14",
+      "layer": "S",
+      "region": "k",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 2052,
+      "py": 2156.25,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sg1",
+      "layer": "S",
+      "region": "g",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1485.25,
+      "py": 2049.75,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sg2",
+      "layer": "S",
+      "region": "g",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1513.75,
+      "py": 2074,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sg3",
+      "layer": "S",
+      "region": "g",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1513.25,
+      "py": 2050.75,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sg4",
+      "layer": "S",
+      "region": "g",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1563,
+      "py": 2058,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sg5",
+      "layer": "S",
+      "region": "g",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1644,
+      "py": 2081.625,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sg6",
+      "layer": "S",
+      "region": "g",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1650.375,
+      "py": 2094.375,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sg7",
+      "layer": "S",
+      "region": "g",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1662.375,
+      "py": 2057.75,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sg8",
+      "layer": "S",
+      "region": "g",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1693.875,
+      "py": 2068,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sg9",
+      "layer": "S",
+      "region": "g",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1673,
+      "py": 2104,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sg10",
+      "layer": "S",
+      "region": "g",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1680.5,
+      "py": 2112.125,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sg11",
+      "layer": "S",
+      "region": "g",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1709.25,
+      "py": 2101.125,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sg12",
+      "layer": "S",
+      "region": "g",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1704,
+      "py": 2067.625,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sg13",
+      "layer": "S",
+      "region": "g",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1729.25,
+      "py": 2103.875,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sg14",
+      "layer": "S",
+      "region": "g",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1755.875,
+      "py": 2078.875,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sg15",
+      "layer": "S",
+      "region": "g",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1759.125,
+      "py": 2061.625,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sg16",
+      "layer": "S",
+      "region": "g",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1761.25,
+      "py": 2049.25,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sg17",
+      "layer": "S",
+      "region": "g",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1765.5,
+      "py": 2099,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sg18",
+      "layer": "S",
+      "region": "g",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1009.25,
+      "py": 1730,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sw1",
+      "layer": "S",
+      "region": "w",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1003.375,
+      "py": 1752,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sw2",
+      "layer": "S",
+      "region": "w",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1038.375,
+      "py": 1766.375,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sw3",
+      "layer": "S",
+      "region": "w",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1060.375,
+      "py": 1804,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sw4",
+      "layer": "S",
+      "region": "w",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1120.25,
+      "py": 1868.625,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sw5",
+      "layer": "S",
+      "region": "w",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1117.5,
+      "py": 1899.75,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sw6",
+      "layer": "S",
+      "region": "w",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1052.5,
+      "py": 1919.125,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sw7",
+      "layer": "S",
+      "region": "w",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1009.625,
+      "py": 1907.875,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sw8",
+      "layer": "S",
+      "region": "w",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1053.875,
+      "py": 1935.3125,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sw9",
+      "layer": "S",
+      "region": "w",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 965.125,
+      "py": 1941.5,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sw10",
+      "layer": "S",
+      "region": "w",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1080.25,
+      "py": 1963.5,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sw11",
+      "layer": "S",
+      "region": "w",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1179.375,
+      "py": 1958.625,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sw12",
+      "layer": "S",
+      "region": "w",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1244.625,
+      "py": 1925.375,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sw13",
+      "layer": "S",
+      "region": "w",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1403.25,
+      "py": 1946.5,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sw14",
+      "layer": "S",
+      "region": "w",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1329.25,
+      "py": 2004.25,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sw15",
+      "layer": "S",
+      "region": "w",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1279.25,
+      "py": 2049.25,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sw16",
+      "layer": "S",
+      "region": "w",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1348.5,
+      "py": 2037.1875,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ss1",
+      "layer": "S",
+      "region": "s",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 2121.5,
+      "py": 2125.5,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ss2",
+      "layer": "S",
+      "region": "s",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 2258,
+      "py": 2099,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ss3",
+      "layer": "S",
+      "region": "s",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 2280.75,
+      "py": 2113,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ss4",
+      "layer": "S",
+      "region": "s",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 2361.25,
+      "py": 2090.5,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ss5",
+      "layer": "S",
+      "region": "s",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 2581.75,
+      "py": 2132.25,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ss6",
+      "layer": "S",
+      "region": "s",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 2576.5,
+      "py": 2114,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ss7",
+      "layer": "S",
+      "region": "s",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 2584.5,
+      "py": 2102.25,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ss8",
+      "layer": "S",
+      "region": "s",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 2598,
+      "py": 2083.25,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ss9",
+      "layer": "S",
+      "region": "s",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 2596.25,
+      "py": 2070.25,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ss10",
+      "layer": "S",
+      "region": "s",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 2668.25,
+      "py": 2053.25,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ss11",
+      "layer": "S",
+      "region": "s",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 2563.5,
+      "py": 2035.75,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ss12",
+      "layer": "S",
+      "region": "s",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 2569,
+      "py": 2014.5,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ss13",
+      "layer": "S",
+      "region": "s",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 2895.5,
+      "py": 2033.25,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ss14",
+      "layer": "S",
+      "region": "s",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 2857.25,
+      "py": 1850,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ss15",
+      "layer": "S",
+      "region": "s",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 2884.5,
+      "py": 1824.25,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sm1",
+      "layer": "S",
+      "region": "m",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1279.625,
+      "py": 2328.625,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sl1",
+      "layer": "S",
+      "region": "l",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 768.25,
+      "py": 2113.75,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sl2",
+      "layer": "S",
+      "region": "l",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 775.75,
+      "py": 2096.5,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sl3",
+      "layer": "S",
+      "region": "l",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 767.4375,
+      "py": 2086.75,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sl4",
+      "layer": "S",
+      "region": "l",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 773.25,
+      "py": 2035.75,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sl5",
+      "layer": "S",
+      "region": "l",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 824.5,
+      "py": 2028.25,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sl6",
+      "layer": "S",
+      "region": "l",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 819.5,
+      "py": 2036.25,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sl7",
+      "layer": "S",
+      "region": "l",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 912.75,
+      "py": 2012,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sl8",
+      "layer": "S",
+      "region": "l",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 899,
+      "py": 2053.75,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sl9",
+      "layer": "S",
+      "region": "l",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 920,
+      "py": 2116.5,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sl10",
+      "layer": "S",
+      "region": "l",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 935.75,
+      "py": 2093.25,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sl11",
+      "layer": "S",
+      "region": "l",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 990,
+      "py": 2054.25,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sl12",
+      "layer": "S",
+      "region": "l",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1063.75,
+      "py": 2074.25,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sl13",
+      "layer": "S",
+      "region": "l",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1076.75,
+      "py": 2112.25,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sl14",
+      "layer": "S",
+      "region": "l",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1102.4375,
+      "py": 2111.25,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sl15",
+      "layer": "S",
+      "region": "l",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1190.25,
+      "py": 2135.5,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sl16",
+      "layer": "S",
+      "region": "l",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1262.25,
+      "py": 2086.5,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sl17",
+      "layer": "S",
+      "region": "l",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1293.75,
+      "py": 2079.75,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sl18",
+      "layer": "S",
+      "region": "l",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1361,
+      "py": 2115.25,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sb1",
+      "layer": "S",
+      "region": "b",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1643.75,
+      "py": 2020.5,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sb2",
+      "layer": "S",
+      "region": "b",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1574.25,
+      "py": 1965,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sb3",
+      "layer": "S",
+      "region": "b",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1617.5,
+      "py": 1947.25,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sb4",
+      "layer": "S",
+      "region": "b",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1632.25,
+      "py": 1960.75,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sb5",
+      "layer": "S",
+      "region": "b",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1675.25,
+      "py": 2010,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sb6",
+      "layer": "S",
+      "region": "b",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1691.75,
+      "py": 2020,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sb7",
+      "layer": "S",
+      "region": "b",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1687,
+      "py": 1984.75,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sb8",
+      "layer": "S",
+      "region": "b",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1685.5,
+      "py": 1972.75,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sb9",
+      "layer": "S",
+      "region": "b",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1628.75,
+      "py": 1903.5,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sb10",
+      "layer": "S",
+      "region": "b",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1726.5,
+      "py": 1994,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sb11",
+      "layer": "S",
+      "region": "b",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1772.5,
+      "py": 2024.75,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sb12",
+      "layer": "S",
+      "region": "b",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1782,
+      "py": 2014.75,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sb13",
+      "layer": "S",
+      "region": "b",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1777,
+      "py": 1988,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sb14",
+      "layer": "S",
+      "region": "b",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1750.5,
+      "py": 1931,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sb15",
+      "layer": "S",
+      "region": "b",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1786.5,
+      "py": 1883,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sb16",
+      "layer": "S",
+      "region": "b",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1809.5,
+      "py": 1931.5,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sb17",
+      "layer": "S",
+      "region": "b",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1880,
+      "py": 1937.5,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sb18",
+      "layer": "S",
+      "region": "b",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1846,
+      "py": 1951.25,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sb19",
+      "layer": "S",
+      "region": "b",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1861.25,
+      "py": 1952,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sb20",
+      "layer": "S",
+      "region": "b",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 1894.75,
+      "py": 2005,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sd1",
+      "layer": "S",
+      "region": "d",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 2010,
+      "py": 2175.25,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sd2",
+      "layer": "S",
+      "region": "d",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 2042.25,
+      "py": 2236,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sd3",
+      "layer": "S",
+      "region": "d",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 2023.75,
+      "py": 2246,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sd4",
+      "layer": "S",
+      "region": "d",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 2217.25,
+      "py": 2254,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sd5",
+      "layer": "S",
+      "region": "d",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 2259,
+      "py": 2250.75,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sd6",
+      "layer": "S",
+      "region": "d",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 2193,
+      "py": 2351,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sd7",
+      "layer": "S",
+      "region": "d",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 2317.75,
+      "py": 2297,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Sd8",
+      "layer": "S",
+      "region": "d",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 2480.25,
+      "py": 2343.75,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_St1",
+      "layer": "S",
+      "region": "t",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 2943.5,
+      "py": 2000.1875,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_St2",
+      "layer": "S",
+      "region": "t",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 3000.75,
+      "py": 1980.75,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_St3",
+      "layer": "S",
+      "region": "t",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 3046,
+      "py": 1972.5,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_St4",
+      "layer": "S",
+      "region": "t",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 3040.5,
+      "py": 1954.25,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_St5",
+      "layer": "S",
+      "region": "t",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 3066.25,
+      "py": 1947,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_St6",
+      "layer": "S",
+      "region": "t",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 3123,
+      "py": 1958.25,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_St7",
+      "layer": "S",
+      "region": "t",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 3174.75,
+      "py": 1979.5,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_St8",
+      "layer": "S",
+      "region": "t",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 3244.75,
+      "py": 1961.1875,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_St9",
+      "layer": "S",
+      "region": "t",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 3153.75,
+      "py": 1930,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_St10",
+      "layer": "S",
+      "region": "t",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 3204.75,
+      "py": 1921.75,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_St11",
+      "layer": "S",
+      "region": "t",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 3179.5,
+      "py": 1907.25,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_St12",
+      "layer": "S",
+      "region": "t",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 3219.5,
+      "py": 1899.5,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_St13",
+      "layer": "S",
+      "region": "t",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 3246,
+      "py": 1848.5,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_St14",
+      "layer": "S",
+      "region": "t",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 3281,
+      "py": 1869.5,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_St15",
+      "layer": "S",
+      "region": "t",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 3321,
+      "py": 1863.75,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_St16",
+      "layer": "S",
+      "region": "t",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 3274.75,
+      "py": 1815.75,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_St17",
+      "layer": "S",
+      "region": "t",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 3285,
+      "py": 1795.5,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_St18",
+      "layer": "S",
+      "region": "t",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 3322.25,
+      "py": 1797,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_St19",
+      "layer": "S",
+      "region": "t",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 3335.5,
+      "py": 1798.25,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Se1",
+      "layer": "S",
+      "region": "e",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 2228.25,
+      "py": 1740.5,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Se2",
+      "layer": "S",
+      "region": "e",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 2301,
+      "py": 1767.25,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Se3",
+      "layer": "S",
+      "region": "e",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 2379.75,
+      "py": 1833.5,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Se4",
+      "layer": "S",
+      "region": "e",
+      "icon": "s",
+      "iconSize": 32,
+      "px": 2249.5,
+      "py": 1928.1875,
+      "label": {
+        "zh": "精灵之光",
+        "en": "Spirit Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ei1",
+      "layer": "E",
+      "region": "i",
+      "icon": "e",
+      "iconSize": 32,
+      "px": 1452.5,
+      "py": 2113.5,
+      "label": {
+        "zh": "能量核心",
+        "en": "Energy Cell"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ei2",
+      "layer": "E",
+      "region": "i",
+      "icon": "e",
+      "iconSize": 32,
+      "px": 1458.25,
+      "py": 2212,
+      "label": {
+        "zh": "能量核心",
+        "en": "Energy Cell"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ei3",
+      "layer": "E",
+      "region": "i",
+      "icon": "e",
+      "iconSize": 32,
+      "px": 1487.5,
+      "py": 2276,
+      "label": {
+        "zh": "能量核心",
+        "en": "Energy Cell"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ei4",
+      "layer": "E",
+      "region": "i",
+      "icon": "e",
+      "iconSize": 32,
+      "px": 1595,
+      "py": 2220,
+      "label": {
+        "zh": "能量核心",
+        "en": "Energy Cell"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ei5",
+      "layer": "E",
+      "region": "i",
+      "icon": "e",
+      "iconSize": 32,
+      "px": 1619.5,
+      "py": 2171.75,
+      "label": {
+        "zh": "能量核心",
+        "en": "Energy Cell"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ei6",
+      "layer": "E",
+      "region": "i",
+      "icon": "e",
+      "iconSize": 32,
+      "px": 1756.25,
+      "py": 2249.5,
+      "label": {
+        "zh": "能量核心",
+        "en": "Energy Cell"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ek1",
+      "layer": "E",
+      "region": "k",
+      "icon": "e",
+      "iconSize": 32,
+      "px": 1756.25,
+      "py": 2194.5,
+      "label": {
+        "zh": "能量核心",
+        "en": "Energy Cell"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ek2",
+      "layer": "E",
+      "region": "k",
+      "icon": "e",
+      "iconSize": 32,
+      "px": 1797.5,
+      "py": 2234,
+      "label": {
+        "zh": "能量核心",
+        "en": "Energy Cell"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ek3",
+      "layer": "E",
+      "region": "k",
+      "icon": "e",
+      "iconSize": 32,
+      "px": 1952.75,
+      "py": 2148.625,
+      "label": {
+        "zh": "能量核心",
+        "en": "Energy Cell"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Eg1",
+      "layer": "E",
+      "region": "g",
+      "icon": "e",
+      "iconSize": 32,
+      "px": 1766.5,
+      "py": 2047,
+      "label": {
+        "zh": "能量核心",
+        "en": "Energy Cell"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Eg2",
+      "layer": "E",
+      "region": "g",
+      "icon": "e",
+      "iconSize": 32,
+      "px": 1440,
+      "py": 2063.25,
+      "label": {
+        "zh": "能量核心",
+        "en": "Energy Cell"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ew1",
+      "layer": "E",
+      "region": "w",
+      "icon": "e",
+      "iconSize": 32,
+      "px": 1404,
+      "py": 1971.5,
+      "label": {
+        "zh": "能量核心",
+        "en": "Energy Cell"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ew2",
+      "layer": "E",
+      "region": "w",
+      "icon": "e",
+      "iconSize": 32,
+      "px": 1323.25,
+      "py": 2064,
+      "label": {
+        "zh": "能量核心",
+        "en": "Energy Cell"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ew3",
+      "layer": "E",
+      "region": "w",
+      "icon": "e",
+      "iconSize": 32,
+      "px": 1147,
+      "py": 1887.25,
+      "label": {
+        "zh": "能量核心",
+        "en": "Energy Cell"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Es1",
+      "layer": "E",
+      "region": "s",
+      "icon": "e",
+      "iconSize": 32,
+      "px": 2154.25,
+      "py": 2117.25,
+      "label": {
+        "zh": "能量核心",
+        "en": "Energy Cell"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_El1",
+      "layer": "E",
+      "region": "l",
+      "icon": "e",
+      "iconSize": 32,
+      "px": 1283.25,
+      "py": 2101.5,
+      "label": {
+        "zh": "能量核心",
+        "en": "Energy Cell"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_El2",
+      "layer": "E",
+      "region": "l",
+      "icon": "e",
+      "iconSize": 32,
+      "px": 955,
+      "py": 2010.75,
+      "label": {
+        "zh": "能量核心",
+        "en": "Energy Cell"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_El3",
+      "layer": "E",
+      "region": "l",
+      "icon": "e",
+      "iconSize": 32,
+      "px": 774.1875,
+      "py": 1984.5,
+      "label": {
+        "zh": "能量核心",
+        "en": "Energy Cell"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ed1",
+      "layer": "E",
+      "region": "d",
+      "icon": "e",
+      "iconSize": 32,
+      "px": 2015.75,
+      "py": 2299.75,
+      "label": {
+        "zh": "能量核心",
+        "en": "Energy Cell"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ed2",
+      "layer": "E",
+      "region": "d",
+      "icon": "e",
+      "iconSize": 32,
+      "px": 2152.8125,
+      "py": 2367.75,
+      "label": {
+        "zh": "能量核心",
+        "en": "Energy Cell"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Et1",
+      "layer": "E",
+      "region": "t",
+      "icon": "e",
+      "iconSize": 32,
+      "px": 3071.5,
+      "py": 1995.25,
+      "label": {
+        "zh": "能量核心",
+        "en": "Energy Cell"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Et2",
+      "layer": "E",
+      "region": "t",
+      "icon": "e",
+      "iconSize": 32,
+      "px": 3163,
+      "py": 1896.75,
+      "label": {
+        "zh": "能量核心",
+        "en": "Energy Cell"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Et3",
+      "layer": "E",
+      "region": "t",
+      "icon": "e",
+      "iconSize": 32,
+      "px": 3282.75,
+      "py": 1829.5,
+      "label": {
+        "zh": "能量核心",
+        "en": "Energy Cell"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Er1",
+      "layer": "E",
+      "region": "r",
+      "icon": "e",
+      "iconSize": 32,
+      "px": 3355,
+      "py": 2015.9375,
+      "label": {
+        "zh": "能量核心",
+        "en": "Energy Cell"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Li1",
+      "layer": "L",
+      "region": "i",
+      "icon": "l",
+      "iconSize": 32,
+      "px": 1252.25,
+      "py": 2204.125,
+      "label": {
+        "zh": "生命核心",
+        "en": "Life Cell"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Li2",
+      "layer": "L",
+      "region": "i",
+      "icon": "l",
+      "iconSize": 32,
+      "px": 1421.5,
+      "py": 2178,
+      "label": {
+        "zh": "生命核心",
+        "en": "Life Cell"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Li3",
+      "layer": "L",
+      "region": "i",
+      "icon": "l",
+      "iconSize": 32,
+      "px": 1525.25,
+      "py": 2303,
+      "label": {
+        "zh": "生命核心",
+        "en": "Life Cell"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Li4",
+      "layer": "L",
+      "region": "i",
+      "icon": "l",
+      "iconSize": 32,
+      "px": 1690.5,
+      "py": 2290.5,
+      "label": {
+        "zh": "生命核心",
+        "en": "Life Cell"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Li5",
+      "layer": "L",
+      "region": "i",
+      "icon": "l",
+      "iconSize": 32,
+      "px": 1620,
+      "py": 2249.75,
+      "label": {
+        "zh": "生命核心",
+        "en": "Life Cell"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Lk1",
+      "layer": "L",
+      "region": "k",
+      "icon": "l",
+      "iconSize": 32,
+      "px": 1837,
+      "py": 2171.75,
+      "label": {
+        "zh": "生命核心",
+        "en": "Life Cell"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Lk2",
+      "layer": "L",
+      "region": "k",
+      "icon": "l",
+      "iconSize": 32,
+      "px": 1742,
+      "py": 2141,
+      "label": {
+        "zh": "生命核心",
+        "en": "Life Cell"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Lk3",
+      "layer": "L",
+      "region": "k",
+      "icon": "l",
+      "iconSize": 32,
+      "px": 1978.75,
+      "py": 2168,
+      "label": {
+        "zh": "生命核心",
+        "en": "Life Cell"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Lg1",
+      "layer": "L",
+      "region": "g",
+      "icon": "l",
+      "iconSize": 32,
+      "px": 1809.25,
+      "py": 2117.25,
+      "label": {
+        "zh": "生命核心",
+        "en": "Life Cell"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Lg2",
+      "layer": "L",
+      "region": "g",
+      "icon": "l",
+      "iconSize": 32,
+      "px": 1693,
+      "py": 2055,
+      "label": {
+        "zh": "生命核心",
+        "en": "Life Cell"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Lg3",
+      "layer": "L",
+      "region": "g",
+      "icon": "l",
+      "iconSize": 32,
+      "px": 1445.75,
+      "py": 1991.75,
+      "label": {
+        "zh": "生命核心",
+        "en": "Life Cell"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Lw1",
+      "layer": "L",
+      "region": "w",
+      "icon": "l",
+      "iconSize": 32,
+      "px": 1108,
+      "py": 1976.75,
+      "label": {
+        "zh": "生命核心",
+        "en": "Life Cell"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Lw2",
+      "layer": "L",
+      "region": "w",
+      "icon": "l",
+      "iconSize": 32,
+      "px": 1310,
+      "py": 1954,
+      "label": {
+        "zh": "生命核心",
+        "en": "Life Cell"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ll1",
+      "layer": "L",
+      "region": "l",
+      "icon": "l",
+      "iconSize": 32,
+      "px": 969.9375,
+      "py": 2059,
+      "label": {
+        "zh": "生命核心",
+        "en": "Life Cell"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ll2",
+      "layer": "L",
+      "region": "l",
+      "icon": "l",
+      "iconSize": 32,
+      "px": 1032.6875,
+      "py": 2049.25,
+      "label": {
+        "zh": "生命核心",
+        "en": "Life Cell"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ll3",
+      "layer": "L",
+      "region": "l",
+      "icon": "l",
+      "iconSize": 32,
+      "px": 1325.75,
+      "py": 2120.5,
+      "label": {
+        "zh": "生命核心",
+        "en": "Life Cell"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Lb1",
+      "layer": "L",
+      "region": "b",
+      "icon": "l",
+      "iconSize": 32,
+      "px": 1790.5,
+      "py": 1995.5,
+      "label": {
+        "zh": "生命核心",
+        "en": "Life Cell"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ld1",
+      "layer": "L",
+      "region": "d",
+      "icon": "l",
+      "iconSize": 32,
+      "px": 2268,
+      "py": 2335,
+      "label": {
+        "zh": "生命核心",
+        "en": "Life Cell"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ld2",
+      "layer": "L",
+      "region": "d",
+      "icon": "l",
+      "iconSize": 32,
+      "px": 2294.75,
+      "py": 2298.5,
+      "label": {
+        "zh": "生命核心",
+        "en": "Life Cell"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Lt1",
+      "layer": "L",
+      "region": "t",
+      "icon": "l",
+      "iconSize": 32,
+      "px": 3108.25,
+      "py": 1968.4375,
+      "label": {
+        "zh": "生命核心",
+        "en": "Life Cell"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Lt2",
+      "layer": "L",
+      "region": "t",
+      "icon": "l",
+      "iconSize": 32,
+      "px": 3217.75,
+      "py": 1920,
+      "label": {
+        "zh": "生命核心",
+        "en": "Life Cell"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Lt3",
+      "layer": "L",
+      "region": "t",
+      "icon": "l",
+      "iconSize": 32,
+      "px": 3211.5,
+      "py": 1995.75,
+      "label": {
+        "zh": "生命核心",
+        "en": "Life Cell"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Lt4",
+      "layer": "L",
+      "region": "t",
+      "icon": "l",
+      "iconSize": 32,
+      "px": 3335,
+      "py": 1872.75,
+      "label": {
+        "zh": "生命核心",
+        "en": "Life Cell"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Le1",
+      "layer": "L",
+      "region": "e",
+      "icon": "l",
+      "iconSize": 32,
+      "px": 2209.25,
+      "py": 1965.75,
+      "label": {
+        "zh": "生命核心",
+        "en": "Life Cell"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Gi1",
+      "layer": "G",
+      "region": "i",
+      "icon": "g",
+      "iconSize": 32,
+      "px": 1268.75,
+      "py": 2232.75,
+      "label": {
+        "zh": "格勒克矿石",
+        "en": "Gorlek Ore"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Gi2",
+      "layer": "G",
+      "region": "i",
+      "icon": "g",
+      "iconSize": 32,
+      "px": 1323.5,
+      "py": 2279,
+      "label": {
+        "zh": "格勒克矿石",
+        "en": "Gorlek Ore"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Gi3",
+      "layer": "G",
+      "region": "i",
+      "icon": "g",
+      "iconSize": 32,
+      "px": 1358,
+      "py": 2219.75,
+      "label": {
+        "zh": "格勒克矿石",
+        "en": "Gorlek Ore"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Gi4",
+      "layer": "G",
+      "region": "i",
+      "icon": "g",
+      "iconSize": 32,
+      "px": 1622.5,
+      "py": 2334.5,
+      "label": {
+        "zh": "格勒克矿石",
+        "en": "Gorlek Ore"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Gi5",
+      "layer": "G",
+      "region": "i",
+      "icon": "g",
+      "iconSize": 32,
+      "px": 1665.75,
+      "py": 2272,
+      "label": {
+        "zh": "格勒克矿石",
+        "en": "Gorlek Ore"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Gi6",
+      "layer": "G",
+      "region": "i",
+      "icon": "g",
+      "iconSize": 32,
+      "px": 1572.75,
+      "py": 2220.75,
+      "label": {
+        "zh": "格勒克矿石",
+        "en": "Gorlek Ore"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Gk1",
+      "layer": "G",
+      "region": "k",
+      "icon": "g",
+      "iconSize": 32,
+      "px": 1854,
+      "py": 2118.25,
+      "label": {
+        "zh": "格勒克矿石",
+        "en": "Gorlek Ore"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Gk2",
+      "layer": "G",
+      "region": "k",
+      "icon": "g",
+      "iconSize": 32,
+      "px": 2090,
+      "py": 2140,
+      "label": {
+        "zh": "格勒克矿石",
+        "en": "Gorlek Ore"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Gg1",
+      "layer": "G",
+      "region": "g",
+      "icon": "g",
+      "iconSize": 32,
+      "px": 1627.375,
+      "py": 2106.125,
+      "label": {
+        "zh": "格勒克矿石",
+        "en": "Gorlek Ore"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Gg2",
+      "layer": "G",
+      "region": "g",
+      "icon": "g",
+      "iconSize": 32,
+      "px": 1631.375,
+      "py": 2065.25,
+      "label": {
+        "zh": "格勒克矿石",
+        "en": "Gorlek Ore"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Gg3",
+      "layer": "G",
+      "region": "g",
+      "icon": "g",
+      "iconSize": 32,
+      "px": 1440.75,
+      "py": 2052.5,
+      "label": {
+        "zh": "格勒克矿石",
+        "en": "Gorlek Ore"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Gg4",
+      "layer": "G",
+      "region": "g",
+      "icon": "g",
+      "iconSize": 32,
+      "px": 1522.25,
+      "py": 2035.75,
+      "label": {
+        "zh": "格勒克矿石",
+        "en": "Gorlek Ore"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Gw1",
+      "layer": "G",
+      "region": "w",
+      "icon": "g",
+      "iconSize": 32,
+      "px": 1411.25,
+      "py": 1995.9375,
+      "label": {
+        "zh": "格勒克矿石",
+        "en": "Gorlek Ore"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Gw2",
+      "layer": "G",
+      "region": "w",
+      "icon": "g",
+      "iconSize": 32,
+      "px": 1453,
+      "py": 1939.25,
+      "label": {
+        "zh": "格勒克矿石",
+        "en": "Gorlek Ore"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Gw3",
+      "layer": "G",
+      "region": "w",
+      "icon": "g",
+      "iconSize": 32,
+      "px": 1393.5,
+      "py": 2049,
+      "label": {
+        "zh": "格勒克矿石",
+        "en": "Gorlek Ore"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Gw4",
+      "layer": "G",
+      "region": "w",
+      "icon": "g",
+      "iconSize": 32,
+      "px": 1319,
+      "py": 1979.6875,
+      "label": {
+        "zh": "格勒克矿石",
+        "en": "Gorlek Ore"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Gw5",
+      "layer": "G",
+      "region": "w",
+      "icon": "g",
+      "iconSize": 32,
+      "px": 1172.4375,
+      "py": 1939.25,
+      "label": {
+        "zh": "格勒克矿石",
+        "en": "Gorlek Ore"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Gw6",
+      "layer": "G",
+      "region": "w",
+      "icon": "g",
+      "iconSize": 32,
+      "px": 1099.25,
+      "py": 1819,
+      "label": {
+        "zh": "格勒克矿石",
+        "en": "Gorlek Ore"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Gw7",
+      "layer": "G",
+      "region": "w",
+      "icon": "g",
+      "iconSize": 32,
+      "px": 1080.75,
+      "py": 1784,
+      "label": {
+        "zh": "格勒克矿石",
+        "en": "Gorlek Ore"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Gs1",
+      "layer": "G",
+      "region": "s",
+      "icon": "g",
+      "iconSize": 32,
+      "px": 2206.25,
+      "py": 2099.5,
+      "label": {
+        "zh": "格勒克矿石",
+        "en": "Gorlek Ore"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Gs2",
+      "layer": "G",
+      "region": "s",
+      "icon": "g",
+      "iconSize": 32,
+      "px": 2608.75,
+      "py": 2106.5,
+      "label": {
+        "zh": "格勒克矿石",
+        "en": "Gorlek Ore"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Gs3",
+      "layer": "G",
+      "region": "s",
+      "icon": "g",
+      "iconSize": 32,
+      "px": 2632.75,
+      "py": 2039.1875,
+      "label": {
+        "zh": "格勒克矿石",
+        "en": "Gorlek Ore"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Gs4",
+      "layer": "G",
+      "region": "s",
+      "icon": "g",
+      "iconSize": 32,
+      "px": 2830,
+      "py": 1800.75,
+      "label": {
+        "zh": "格勒克矿石",
+        "en": "Gorlek Ore"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Gl1",
+      "layer": "G",
+      "region": "l",
+      "icon": "g",
+      "iconSize": 32,
+      "px": 1132.25,
+      "py": 2064,
+      "label": {
+        "zh": "格勒克矿石",
+        "en": "Gorlek Ore"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Gl2",
+      "layer": "G",
+      "region": "l",
+      "icon": "g",
+      "iconSize": 32,
+      "px": 1050,
+      "py": 2083.75,
+      "label": {
+        "zh": "格勒克矿石",
+        "en": "Gorlek Ore"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Gl3",
+      "layer": "G",
+      "region": "l",
+      "icon": "g",
+      "iconSize": 32,
+      "px": 960.25,
+      "py": 2098.5,
+      "label": {
+        "zh": "格勒克矿石",
+        "en": "Gorlek Ore"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Gl4",
+      "layer": "G",
+      "region": "l",
+      "icon": "g",
+      "iconSize": 32,
+      "px": 851.75,
+      "py": 2008.5,
+      "label": {
+        "zh": "格勒克矿石",
+        "en": "Gorlek Ore"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Gl5",
+      "layer": "G",
+      "region": "l",
+      "icon": "g",
+      "iconSize": 32,
+      "px": 687,
+      "py": 2072.75,
+      "label": {
+        "zh": "格勒克矿石",
+        "en": "Gorlek Ore"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Gb1",
+      "layer": "G",
+      "region": "b",
+      "icon": "g",
+      "iconSize": 32,
+      "px": 1586,
+      "py": 1966.25,
+      "label": {
+        "zh": "格勒克矿石",
+        "en": "Gorlek Ore"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Gb2",
+      "layer": "G",
+      "region": "b",
+      "icon": "g",
+      "iconSize": 32,
+      "px": 1688.25,
+      "py": 1947.4375,
+      "label": {
+        "zh": "格勒克矿石",
+        "en": "Gorlek Ore"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Gb3",
+      "layer": "G",
+      "region": "b",
+      "icon": "g",
+      "iconSize": 32,
+      "px": 1779,
+      "py": 1899.75,
+      "label": {
+        "zh": "格勒克矿石",
+        "en": "Gorlek Ore"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Gb4",
+      "layer": "G",
+      "region": "b",
+      "icon": "g",
+      "iconSize": 32,
+      "px": 1864.5,
+      "py": 1911.25,
+      "label": {
+        "zh": "格勒克矿石",
+        "en": "Gorlek Ore"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Gd1",
+      "layer": "G",
+      "region": "d",
+      "icon": "g",
+      "iconSize": 32,
+      "px": 2054.75,
+      "py": 2249.25,
+      "label": {
+        "zh": "格勒克矿石",
+        "en": "Gorlek Ore"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Gd2",
+      "layer": "G",
+      "region": "d",
+      "icon": "g",
+      "iconSize": 32,
+      "px": 2226.5,
+      "py": 2337.75,
+      "label": {
+        "zh": "格勒克矿石",
+        "en": "Gorlek Ore"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Gt1",
+      "layer": "G",
+      "region": "t",
+      "icon": "g",
+      "iconSize": 32,
+      "px": 2965,
+      "py": 1991.75,
+      "label": {
+        "zh": "格勒克矿石",
+        "en": "Gorlek Ore"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Gt2",
+      "layer": "G",
+      "region": "t",
+      "icon": "g",
+      "iconSize": 32,
+      "px": 3077.75,
+      "py": 1965.75,
+      "label": {
+        "zh": "格勒克矿石",
+        "en": "Gorlek Ore"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Gt3",
+      "layer": "G",
+      "region": "t",
+      "icon": "g",
+      "iconSize": 32,
+      "px": 3268,
+      "py": 1903.25,
+      "label": {
+        "zh": "格勒克矿石",
+        "en": "Gorlek Ore"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Gt4",
+      "layer": "G",
+      "region": "t",
+      "icon": "g",
+      "iconSize": 32,
+      "px": 3284.5,
+      "py": 1716.25,
+      "label": {
+        "zh": "格勒克矿石",
+        "en": "Gorlek Ore"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ge1",
+      "layer": "G",
+      "region": "e",
+      "icon": "g",
+      "iconSize": 32,
+      "px": 2147.5,
+      "py": 1856.5,
+      "label": {
+        "zh": "格勒克矿石",
+        "en": "Gorlek Ore"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ge2",
+      "layer": "G",
+      "region": "e",
+      "icon": "g",
+      "iconSize": 32,
+      "px": 2310.25,
+      "py": 1898.25,
+      "label": {
+        "zh": "格勒克矿石",
+        "en": "Gorlek Ore"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ki1",
+      "layer": "K",
+      "region": "i",
+      "icon": "k_torch",
+      "iconSize": 32,
+      "px": 1454,
+      "py": 2249.75,
+      "label": {
+        "zh": "火把",
+        "en": "Torch"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ki2",
+      "layer": "K",
+      "region": "i",
+      "icon": "k_regen",
+      "iconSize": 32,
+      "px": 1541.25,
+      "py": 2267.75,
+      "label": {
+        "zh": "恢复",
+        "en": "Regenerate"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ki3",
+      "layer": "K",
+      "region": "i",
+      "icon": "k_sword",
+      "iconSize": 32,
+      "px": 1711.75,
+      "py": 2320.75,
+      "label": {
+        "zh": "精灵之刃",
+        "en": "Spirit Edge"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ki4",
+      "layer": "K",
+      "region": "i",
+      "icon": "k_doublejump",
+      "iconSize": 32,
+      "px": 1535.75,
+      "py": 2367.5,
+      "label": {
+        "zh": "二段跳",
+        "en": "Double Jump"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ki5",
+      "layer": "K",
+      "region": "i",
+      "icon": "k_bow",
+      "iconSize": 32,
+      "px": 1599.75,
+      "py": 2168.25,
+      "label": {
+        "zh": "精灵弧击",
+        "en": "Spirit Arc"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Kk1",
+      "layer": "K",
+      "region": "k",
+      "icon": "k_dash",
+      "iconSize": 32,
+      "px": 1872,
+      "py": 2298.5,
+      "label": {
+        "zh": "冲刺",
+        "en": "Dash"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Kk2",
+      "layer": "K",
+      "region": "k",
+      "icon": "k_bash",
+      "iconSize": 32,
+      "px": 1909,
+      "py": 2210.25,
+      "label": {
+        "zh": "精灵猛击",
+        "en": "Bash"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Kk3",
+      "layer": "K",
+      "region": "k",
+      "icon": "k_feather",
+      "iconSize": 32,
+      "px": 2055.25,
+      "py": 2131,
+      "label": {
+        "zh": "扇动 (在静谧森林之后获取)",
+        "en": "Kuro's Feather (after Silent Woods)"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Kg1",
+      "layer": "K",
+      "region": "g",
+      "icon": "k_damage",
+      "iconSize": 32,
+      "px": 1669.75,
+      "py": 2094.25,
+      "label": {
+        "zh": "先祖之光",
+        "en": "Ancestral Light"
+      },
+      "shownOnSite": false
+    },
+    {
+      "id": "m_Kw1",
+      "layer": "K",
+      "region": "w",
+      "icon": "k_grapple",
+      "iconSize": 32,
+      "px": 994,
+      "py": 1919.6875,
+      "label": {
+        "zh": "抓钩",
+        "en": "Grapple"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ks1",
+      "layer": "K",
+      "region": "s",
+      "icon": "k_launch",
+      "iconSize": 32,
+      "px": 2868.5,
+      "py": 1854.75,
+      "label": {
+        "zh": "炮弹跳跃",
+        "en": "Launch"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Km1",
+      "layer": "K",
+      "region": "m",
+      "icon": "k_damage",
+      "iconSize": 32,
+      "px": 1336.125,
+      "py": 2325.5,
+      "label": {
+        "zh": "先祖之光",
+        "en": "Ancestral Light"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Kl1",
+      "layer": "K",
+      "region": "l",
+      "icon": "k_waterdash",
+      "iconSize": 32,
+      "px": 926,
+      "py": 2039.1875,
+      "label": {
+        "zh": "水下冲刺",
+        "en": "Swim Dash"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Kb1",
+      "layer": "K",
+      "region": "b",
+      "icon": "k_lightburst",
+      "iconSize": 32,
+      "px": 1850.25,
+      "py": 1935.5,
+      "label": {
+        "zh": "灵光迸射",
+        "en": "Light Burst"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Kd1",
+      "layer": "K",
+      "region": "d",
+      "icon": "k_flash",
+      "iconSize": 32,
+      "px": 2462.5,
+      "py": 2363.5,
+      "label": {
+        "zh": "闪光",
+        "en": "Flash"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Kt1",
+      "layer": "K",
+      "region": "t",
+      "icon": "k_burrow",
+      "iconSize": 32,
+      "px": 3026.5,
+      "py": 1933.75,
+      "label": {
+        "zh": "挖掘",
+        "en": "Burrow"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ai1",
+      "layer": "A",
+      "region": "i",
+      "icon": "a",
+      "iconSize": 32,
+      "px": 1281.25,
+      "py": 2260.5,
+      "label": {
+        "zh": "生命契约",
+        "en": "Life Pact"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ai2",
+      "layer": "A",
+      "region": "i",
+      "icon": "a",
+      "iconSize": 32,
+      "px": 1370.75,
+      "py": 2218.25,
+      "label": {
+        "zh": "韧性",
+        "en": "Resilience"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ai3",
+      "layer": "A",
+      "region": "i",
+      "icon": "a",
+      "iconSize": 32,
+      "px": 1581.75,
+      "py": 2269.5,
+      "label": {
+        "zh": "鲁莽",
+        "en": "Reckless"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ai4",
+      "layer": "A",
+      "region": "i",
+      "icon": "a",
+      "iconSize": 32,
+      "px": 1747.5,
+      "py": 2287.75,
+      "label": {
+        "zh": "磁力",
+        "en": "Magnet"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ai5",
+      "layer": "A",
+      "region": "i",
+      "icon": "a",
+      "iconSize": 32,
+      "px": 1541,
+      "py": 2354.75,
+      "label": {
+        "zh": "吸附",
+        "en": "Sticky"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ak1",
+      "layer": "A",
+      "region": "k",
+      "icon": "a",
+      "iconSize": 32,
+      "px": 1711.25,
+      "py": 2212,
+      "label": {
+        "zh": "高速射击",
+        "en": "Quickshot"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ag1",
+      "layer": "A",
+      "region": "g",
+      "icon": "a",
+      "iconSize": 32,
+      "px": 1642.75,
+      "py": 2096.125,
+      "label": {
+        "zh": "奥秘 (交纳怪异宝石)",
+        "en": "Secret (from the Eerie Gem)"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ag2",
+      "layer": "A",
+      "region": "g",
+      "icon": "a",
+      "iconSize": 32,
+      "px": 1694.75,
+      "py": 2078.75,
+      "label": {
+        "zh": "电弧",
+        "en": "Arcing"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ag3",
+      "layer": "A",
+      "region": "g",
+      "icon": "a",
+      "iconSize": 32,
+      "px": 1749.875,
+      "py": 2056.75,
+      "label": {
+        "zh": "恩赐",
+        "en": "Bounty"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Aw1",
+      "layer": "A",
+      "region": "w",
+      "icon": "a",
+      "iconSize": 32,
+      "px": 1366.25,
+      "py": 1921.25,
+      "label": {
+        "zh": "超级抓钩",
+        "en": "Ultra Grapple"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Aw2",
+      "layer": "A",
+      "region": "w",
+      "icon": "a",
+      "iconSize": 32,
+      "px": 1221,
+      "py": 2005,
+      "label": {
+        "zh": "生命收割",
+        "en": "Life Harvest"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Aw3",
+      "layer": "A",
+      "region": "w",
+      "icon": "a",
+      "iconSize": 32,
+      "px": 962.1875,
+      "py": 1979.5,
+      "label": {
+        "zh": "荆棘",
+        "en": "Thorn"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_As1",
+      "layer": "A",
+      "region": "s",
+      "icon": "a",
+      "iconSize": 32,
+      "px": 2498.75,
+      "py": 1942.75,
+      "label": {
+        "zh": "充盈",
+        "en": "Overflow"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Am1",
+      "layer": "A",
+      "region": "m",
+      "icon": "a",
+      "iconSize": 32,
+      "px": 1386.25,
+      "py": 2353.25,
+      "label": {
+        "zh": "偏转",
+        "en": "Deflector"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Al1",
+      "layer": "A",
+      "region": "l",
+      "icon": "a",
+      "iconSize": 32,
+      "px": 1023.625,
+      "py": 2119.5,
+      "label": {
+        "zh": "超级猛击",
+        "en": "Ultra Bash"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Al2",
+      "layer": "A",
+      "region": "l",
+      "icon": "a",
+      "iconSize": 32,
+      "px": 920.6875,
+      "py": 2069.75,
+      "label": {
+        "zh": "能量收割",
+        "en": "Energy Harvest"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ab1",
+      "layer": "A",
+      "region": "b",
+      "icon": "a",
+      "iconSize": 32,
+      "px": 1642,
+      "py": 1887.25,
+      "label": {
+        "zh": "生命之力",
+        "en": "Life Force"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ab2",
+      "layer": "A",
+      "region": "b",
+      "icon": "a",
+      "iconSize": 32,
+      "px": 1877.5,
+      "py": 1990.75,
+      "label": {
+        "zh": "分裂",
+        "en": "Fracture"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ab3",
+      "layer": "A",
+      "region": "b",
+      "icon": "a",
+      "iconSize": 32,
+      "px": 1860.5,
+      "py": 2056.75,
+      "label": {
+        "zh": "催化",
+        "en": "Catalyst"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ad1",
+      "layer": "A",
+      "region": "d",
+      "icon": "a",
+      "iconSize": 32,
+      "px": 2070.5,
+      "py": 2201.5,
+      "label": {
+        "zh": "散射",
+        "en": "Splinter"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ad2",
+      "layer": "A",
+      "region": "d",
+      "icon": "a",
+      "iconSize": 32,
+      "px": 2315.75,
+      "py": 2382.75,
+      "label": {
+        "zh": "精灵澎湃",
+        "en": "Spirit Surge"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_At1",
+      "layer": "A",
+      "region": "t",
+      "icon": "a",
+      "iconSize": 32,
+      "px": 3190.5,
+      "py": 1931.25,
+      "label": {
+        "zh": "背水一战",
+        "en": "Last Stand"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_At2",
+      "layer": "A",
+      "region": "t",
+      "icon": "a",
+      "iconSize": 32,
+      "px": 3160.5,
+      "py": 1834.5,
+      "label": {
+        "zh": "混乱",
+        "en": "Turmoil"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ii1a",
+      "layer": "I",
+      "region": "i",
+      "icon": "i",
+      "iconSize": 32,
+      "px": 1328.25,
+      "py": 2266,
+      "label": {
+        "zh": "楔石",
+        "en": "Keystone"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ii1b",
+      "layer": "I",
+      "region": "i",
+      "icon": "i",
+      "iconSize": 32,
+      "px": 1450.75,
+      "py": 2268.625,
+      "label": {
+        "zh": "楔石",
+        "en": "Keystone"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ii2a",
+      "layer": "I",
+      "region": "i",
+      "icon": "i",
+      "iconSize": 32,
+      "px": 1613.5,
+      "py": 2306.625,
+      "label": {
+        "zh": "楔石",
+        "en": "Keystone"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ii2b",
+      "layer": "I",
+      "region": "i",
+      "icon": "i",
+      "iconSize": 32,
+      "px": 1647.25,
+      "py": 2381.25,
+      "label": {
+        "zh": "楔石",
+        "en": "Keystone"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ii3a",
+      "layer": "I",
+      "region": "i",
+      "icon": "i_eye",
+      "iconSize": 32,
+      "px": 1600.5,
+      "py": 2121.75,
+      "label": {
+        "zh": "石像眼珠",
+        "en": "Keystone (eye)"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ii3b",
+      "layer": "I",
+      "region": "i",
+      "icon": "i_eye",
+      "iconSize": 32,
+      "px": 1646.625,
+      "py": 2116,
+      "label": {
+        "zh": "石像眼珠",
+        "en": "Keystone (eye)"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Is1a",
+      "layer": "I",
+      "region": "s",
+      "icon": "i",
+      "iconSize": 32,
+      "px": 2372.25,
+      "py": 2097.75,
+      "label": {
+        "zh": "楔石",
+        "en": "Keystone"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Is1b",
+      "layer": "I",
+      "region": "s",
+      "icon": "i",
+      "iconSize": 32,
+      "px": 2402.5,
+      "py": 2120,
+      "label": {
+        "zh": "楔石",
+        "en": "Keystone"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Is2a",
+      "layer": "I",
+      "region": "s",
+      "icon": "i",
+      "iconSize": 32,
+      "px": 2544.5,
+      "py": 2074.75,
+      "label": {
+        "zh": "楔石",
+        "en": "Keystone"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Is2b",
+      "layer": "I",
+      "region": "s",
+      "icon": "i",
+      "iconSize": 32,
+      "px": 2586.75,
+      "py": 2090,
+      "label": {
+        "zh": "楔石",
+        "en": "Keystone"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Is2c",
+      "layer": "I",
+      "region": "s",
+      "icon": "i",
+      "iconSize": 32,
+      "px": 2537.5,
+      "py": 2088.25,
+      "label": {
+        "zh": "楔石",
+        "en": "Keystone"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Is2d",
+      "layer": "I",
+      "region": "s",
+      "icon": "i",
+      "iconSize": 32,
+      "px": 2566,
+      "py": 2108.25,
+      "label": {
+        "zh": "楔石",
+        "en": "Keystone"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Im1a",
+      "layer": "I",
+      "region": "m",
+      "icon": "i",
+      "iconSize": 32,
+      "px": 1365.375,
+      "py": 2388.625,
+      "label": {
+        "zh": "楔石",
+        "en": "Keystone"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Im1b",
+      "layer": "I",
+      "region": "m",
+      "icon": "i",
+      "iconSize": 32,
+      "px": 1417.375,
+      "py": 2349.375,
+      "label": {
+        "zh": "楔石",
+        "en": "Keystone"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Im1c",
+      "layer": "I",
+      "region": "m",
+      "icon": "i",
+      "iconSize": 32,
+      "px": 1431.625,
+      "py": 2408.375,
+      "label": {
+        "zh": "楔石",
+        "en": "Keystone"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Im1d",
+      "layer": "I",
+      "region": "m",
+      "icon": "i",
+      "iconSize": 32,
+      "px": 1507.875,
+      "py": 2366.5,
+      "label": {
+        "zh": "楔石",
+        "en": "Keystone"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Il1a",
+      "layer": "I",
+      "region": "l",
+      "icon": "i",
+      "iconSize": 32,
+      "px": 821,
+      "py": 2075.625,
+      "label": {
+        "zh": "楔石",
+        "en": "Keystone"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Il1b",
+      "layer": "I",
+      "region": "l",
+      "icon": "i",
+      "iconSize": 32,
+      "px": 843.375,
+      "py": 2041.75,
+      "label": {
+        "zh": "楔石",
+        "en": "Keystone"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Il1c",
+      "layer": "I",
+      "region": "l",
+      "icon": "i",
+      "iconSize": 32,
+      "px": 850.9375,
+      "py": 2036.125,
+      "label": {
+        "zh": "楔石",
+        "en": "Keystone"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Il1d",
+      "layer": "I",
+      "region": "l",
+      "icon": "i",
+      "iconSize": 32,
+      "px": 866.75,
+      "py": 2040.5,
+      "label": {
+        "zh": "楔石",
+        "en": "Keystone"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ib1a",
+      "layer": "I",
+      "region": "b",
+      "icon": "i",
+      "iconSize": 32,
+      "px": 1749,
+      "py": 1909,
+      "label": {
+        "zh": "楔石",
+        "en": "Keystone"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ib1b",
+      "layer": "I",
+      "region": "b",
+      "icon": "i",
+      "iconSize": 32,
+      "px": 1760.5,
+      "py": 1892.875,
+      "label": {
+        "zh": "楔石",
+        "en": "Keystone"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ib1c",
+      "layer": "I",
+      "region": "b",
+      "icon": "i",
+      "iconSize": 32,
+      "px": 1778.125,
+      "py": 1876.25,
+      "label": {
+        "zh": "楔石",
+        "en": "Keystone"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ib1d",
+      "layer": "I",
+      "region": "b",
+      "icon": "i",
+      "iconSize": 32,
+      "px": 1793.25,
+      "py": 1894,
+      "label": {
+        "zh": "楔石",
+        "en": "Keystone"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ib2a",
+      "layer": "I",
+      "region": "b",
+      "icon": "i",
+      "iconSize": 32,
+      "px": 1863.375,
+      "py": 2001.625,
+      "label": {
+        "zh": "楔石",
+        "en": "Keystone"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ib2b",
+      "layer": "I",
+      "region": "b",
+      "icon": "i",
+      "iconSize": 32,
+      "px": 1869.625,
+      "py": 2010.75,
+      "label": {
+        "zh": "楔石",
+        "en": "Keystone"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ib2c",
+      "layer": "I",
+      "region": "b",
+      "icon": "i",
+      "iconSize": 32,
+      "px": 1883.125,
+      "py": 2023.375,
+      "label": {
+        "zh": "楔石",
+        "en": "Keystone"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ib2d",
+      "layer": "I",
+      "region": "b",
+      "icon": "i",
+      "iconSize": 32,
+      "px": 1943.625,
+      "py": 2003.125,
+      "label": {
+        "zh": "楔石",
+        "en": "Keystone"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Id1a",
+      "layer": "I",
+      "region": "d",
+      "icon": "i",
+      "iconSize": 32,
+      "px": 2020,
+      "py": 2282.125,
+      "label": {
+        "zh": "楔石",
+        "en": "Keystone"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Id1b",
+      "layer": "I",
+      "region": "d",
+      "icon": "i",
+      "iconSize": 32,
+      "px": 2143.125,
+      "py": 2299.625,
+      "label": {
+        "zh": "楔石",
+        "en": "Keystone"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Id2a",
+      "layer": "I",
+      "region": "d",
+      "icon": "i",
+      "iconSize": 32,
+      "px": 2269.75,
+      "py": 2307.75,
+      "label": {
+        "zh": "楔石",
+        "en": "Keystone"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Id2b",
+      "layer": "I",
+      "region": "d",
+      "icon": "i",
+      "iconSize": 32,
+      "px": 2298.875,
+      "py": 2311,
+      "label": {
+        "zh": "楔石",
+        "en": "Keystone"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_It1a",
+      "layer": "I",
+      "region": "t",
+      "icon": "i",
+      "iconSize": 32,
+      "px": 3192.5,
+      "py": 1821.6875,
+      "label": {
+        "zh": "楔石",
+        "en": "Keystone"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_It1b",
+      "layer": "I",
+      "region": "t",
+      "icon": "i",
+      "iconSize": 32,
+      "px": 3231.125,
+      "py": 1874.875,
+      "label": {
+        "zh": "楔石",
+        "en": "Keystone"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Dw1",
+      "layer": "D",
+      "region": "w",
+      "icon": "d",
+      "iconSize": 32,
+      "px": 1096.5,
+      "py": 1756,
+      "label": {
+        "zh": "神秘种子",
+        "en": "Seed"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ds1",
+      "layer": "D",
+      "region": "s",
+      "icon": "d",
+      "iconSize": 32,
+      "px": 2299,
+      "py": 2094.625,
+      "label": {
+        "zh": "神秘种子",
+        "en": "Seed"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Dl1",
+      "layer": "D",
+      "region": "l",
+      "icon": "d",
+      "iconSize": 32,
+      "px": 857.9375,
+      "py": 2081.5,
+      "label": {
+        "zh": "神秘种子",
+        "en": "Seed"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Db1",
+      "layer": "D",
+      "region": "b",
+      "icon": "d",
+      "iconSize": 32,
+      "px": 1897.75,
+      "py": 1934.9375,
+      "label": {
+        "zh": "神秘种子",
+        "en": "Seed"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Dd1",
+      "layer": "D",
+      "region": "d",
+      "icon": "d",
+      "iconSize": 32,
+      "px": 2261.875,
+      "py": 2287.5,
+      "label": {
+        "zh": "神秘种子",
+        "en": "Seed"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Dt1",
+      "layer": "D",
+      "region": "t",
+      "icon": "d",
+      "iconSize": 32,
+      "px": 3315.0625,
+      "py": 1741.125,
+      "label": {
+        "zh": "神秘种子",
+        "en": "Seed"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_OHe1",
+      "layer": "O",
+      "region": "e",
+      "icon": "o_willowheart",
+      "iconSize": 32,
+      "px": 2287.5,
+      "py": 1729,
+      "label": {
+        "zh": "脓包",
+        "en": "Corrupted Heart"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_OHe2",
+      "layer": "O",
+      "region": "e",
+      "icon": "o_willowheart",
+      "iconSize": 32,
+      "px": 2428.5,
+      "py": 1733.5,
+      "label": {
+        "zh": "脓包",
+        "en": "Corrupted Heart"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_OHe3",
+      "layer": "O",
+      "region": "e",
+      "icon": "o_willowheart",
+      "iconSize": 32,
+      "px": 2220.75,
+      "py": 1933,
+      "label": {
+        "zh": "脓包",
+        "en": "Corrupted Heart"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_OHe4",
+      "layer": "O",
+      "region": "e",
+      "icon": "o_willowheart",
+      "iconSize": 32,
+      "px": 2373.375,
+      "py": 1871.25,
+      "label": {
+        "zh": "脓包",
+        "en": "Corrupted Heart"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_OHe5",
+      "layer": "O",
+      "region": "e",
+      "icon": "o_willowheart",
+      "iconSize": 32,
+      "px": 2198.5,
+      "py": 1854.1875,
+      "label": {
+        "zh": "脓包",
+        "en": "Corrupted Heart"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_OHe6",
+      "layer": "O",
+      "region": "e",
+      "icon": "o_willowheart",
+      "iconSize": 32,
+      "px": 2127.25,
+      "py": 1841.25,
+      "label": {
+        "zh": "脓包",
+        "en": "Corrupted Heart"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_OHe7",
+      "layer": "O",
+      "region": "e",
+      "icon": "o_willowheart",
+      "iconSize": 32,
+      "px": 2200.5,
+      "py": 1822,
+      "label": {
+        "zh": "脓包",
+        "en": "Corrupted Heart"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ti1",
+      "layer": "T",
+      "region": "i",
+      "icon": "t",
+      "iconSize": 32,
+      "px": 1372.5,
+      "py": 2204,
+      "label": {
+        "zh": "精灵之井",
+        "en": "Spirit Well"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ti2",
+      "layer": "T",
+      "region": "i",
+      "icon": "t",
+      "iconSize": 32,
+      "px": 1693.5,
+      "py": 2359.75,
+      "label": {
+        "zh": "精灵之井",
+        "en": "Spirit Well"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Tk1",
+      "layer": "T",
+      "region": "k",
+      "icon": "t",
+      "iconSize": 32,
+      "px": 1818,
+      "py": 2150.75,
+      "label": {
+        "zh": "精灵之井",
+        "en": "Spirit Well"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Tg1",
+      "layer": "T",
+      "region": "g",
+      "icon": "t",
+      "iconSize": 32,
+      "px": 1702.75,
+      "py": 2091.5,
+      "label": {
+        "zh": "精灵之井",
+        "en": "Spirit Well"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Tw1",
+      "layer": "T",
+      "region": "w",
+      "icon": "t",
+      "iconSize": 32,
+      "px": 1014,
+      "py": 1760.75,
+      "label": {
+        "zh": "精灵之井",
+        "en": "Spirit Well"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ts1",
+      "layer": "T",
+      "region": "s",
+      "icon": "t",
+      "iconSize": 32,
+      "px": 2345.75,
+      "py": 2096.5,
+      "label": {
+        "zh": "精灵之井",
+        "en": "Spirit Well"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ts2",
+      "layer": "T",
+      "region": "s",
+      "icon": "t",
+      "iconSize": 32,
+      "px": 2680,
+      "py": 2020.75,
+      "label": {
+        "zh": "精灵之井",
+        "en": "Spirit Well"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Tm1",
+      "layer": "T",
+      "region": "m",
+      "icon": "t",
+      "iconSize": 32,
+      "px": 1263.75,
+      "py": 2393,
+      "label": {
+        "zh": "精灵之井",
+        "en": "Spirit Well"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Tl1",
+      "layer": "T",
+      "region": "l",
+      "icon": "t",
+      "iconSize": 32,
+      "px": 1003.5,
+      "py": 2091,
+      "label": {
+        "zh": "精灵之井",
+        "en": "Spirit Well"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Tl2",
+      "layer": "T",
+      "region": "l",
+      "icon": "t",
+      "iconSize": 32,
+      "px": 769.25,
+      "py": 2103.25,
+      "label": {
+        "zh": "精灵之井",
+        "en": "Spirit Well"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Tb1",
+      "layer": "T",
+      "region": "b",
+      "icon": "t",
+      "iconSize": 32,
+      "px": 1738.5,
+      "py": 1958.5,
+      "label": {
+        "zh": "精灵之井",
+        "en": "Spirit Well"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Td1",
+      "layer": "T",
+      "region": "d",
+      "icon": "t",
+      "iconSize": 32,
+      "px": 2281.5,
+      "py": 2238,
+      "label": {
+        "zh": "精灵之井",
+        "en": "Spirit Well"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Tt1",
+      "layer": "T",
+      "region": "t",
+      "icon": "t",
+      "iconSize": 32,
+      "px": 2938.5,
+      "py": 1983.75,
+      "label": {
+        "zh": "精灵之井",
+        "en": "Spirit Well"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Tt2",
+      "layer": "T",
+      "region": "t",
+      "icon": "t",
+      "iconSize": 32,
+      "px": 3311.75,
+      "py": 1917,
+      "label": {
+        "zh": "精灵之井",
+        "en": "Spirit Well"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Tt3",
+      "layer": "T",
+      "region": "t",
+      "icon": "t",
+      "iconSize": 32,
+      "px": 3346.5,
+      "py": 1760.75,
+      "label": {
+        "zh": "精灵之井",
+        "en": "Spirit Well"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Tr1",
+      "layer": "T",
+      "region": "r",
+      "icon": "t",
+      "iconSize": 32,
+      "px": 3408.25,
+      "py": 1973.25,
+      "label": {
+        "zh": "精灵之井",
+        "en": "Spirit Well"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Te1",
+      "layer": "T",
+      "region": "e",
+      "icon": "t",
+      "iconSize": 32,
+      "px": 2214,
+      "py": 1889.75,
+      "label": {
+        "zh": "精灵之井",
+        "en": "Spirit Well"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ji1",
+      "layer": "J",
+      "region": "i",
+      "icon": "j_2",
+      "iconSize": 32,
+      "px": 1517,
+      "py": 2258,
+      "label": {
+        "zh": "精灵大门",
+        "en": "Spirit Gate"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ji2",
+      "layer": "J",
+      "region": "i",
+      "icon": "j_2",
+      "iconSize": 32,
+      "px": 1601.125,
+      "py": 2325,
+      "label": {
+        "zh": "精灵大门",
+        "en": "Spirit Gate"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Jk1",
+      "layer": "J",
+      "region": "k",
+      "icon": "j_2",
+      "iconSize": 32,
+      "px": 1804.25,
+      "py": 2148,
+      "label": {
+        "zh": "精灵大门",
+        "en": "Spirit Gate"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Js1",
+      "layer": "J",
+      "region": "s",
+      "icon": "j_2",
+      "iconSize": 32,
+      "px": 2396.75,
+      "py": 2108,
+      "label": {
+        "zh": "精灵大门",
+        "en": "Spirit Gate"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Js2",
+      "layer": "J",
+      "region": "s",
+      "icon": "j_4",
+      "iconSize": 32,
+      "px": 2585.25,
+      "py": 2077,
+      "label": {
+        "zh": "精灵大门",
+        "en": "Spirit Gate"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Jm1",
+      "layer": "J",
+      "region": "m",
+      "icon": "j_4",
+      "iconSize": 32,
+      "px": 1343.75,
+      "py": 2352.4375,
+      "label": {
+        "zh": "精灵大门",
+        "en": "Spirit Gate"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Jl1",
+      "layer": "J",
+      "region": "l",
+      "icon": "j_4",
+      "iconSize": 32,
+      "px": 896.5,
+      "py": 2034.75,
+      "label": {
+        "zh": "精灵大门",
+        "en": "Spirit Gate"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Jb1",
+      "layer": "J",
+      "region": "b",
+      "icon": "j_4",
+      "iconSize": 32,
+      "px": 1806,
+      "py": 1921.75,
+      "label": {
+        "zh": "精灵大门",
+        "en": "Spirit Gate"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Jb2",
+      "layer": "J",
+      "region": "b",
+      "icon": "j_4",
+      "iconSize": 32,
+      "px": 1982,
+      "py": 2015.25,
+      "label": {
+        "zh": "精灵大门",
+        "en": "Spirit Gate"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Jd1",
+      "layer": "J",
+      "region": "d",
+      "icon": "j_2",
+      "iconSize": 32,
+      "px": 2117.5,
+      "py": 2268.75,
+      "label": {
+        "zh": "精灵大门",
+        "en": "Spirit Gate"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Jd2",
+      "layer": "J",
+      "region": "d",
+      "icon": "j_2",
+      "iconSize": 32,
+      "px": 2230.75,
+      "py": 2320.5,
+      "label": {
+        "zh": "精灵大门",
+        "en": "Spirit Gate"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Jt1",
+      "layer": "J",
+      "region": "t",
+      "icon": "j_2",
+      "iconSize": 32,
+      "px": 3252.25,
+      "py": 1839.5,
+      "label": {
+        "zh": "精灵大门",
+        "en": "Spirit Gate"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ri1a",
+      "layer": "R",
+      "region": "i",
+      "icon": "r_start",
+      "iconSize": 32,
+      "px": 1496.25,
+      "py": 2205.25,
+      "label": {
+        "zh": "试炼起点",
+        "en": "Trial start"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Ri1b",
+      "layer": "R",
+      "region": "i",
+      "icon": "r_finish",
+      "iconSize": 32,
+      "px": 1629,
+      "py": 2196.75,
+      "label": {
+        "zh": "试炼终点",
+        "en": "Trial finish"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Rk1a",
+      "layer": "R",
+      "region": "k",
+      "icon": "r_start",
+      "iconSize": 32,
+      "px": 1842,
+      "py": 2164.5,
+      "label": {
+        "zh": "试炼起点",
+        "en": "Trial start"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Rk1b",
+      "layer": "R",
+      "region": "k",
+      "icon": "r_finish",
+      "iconSize": 32,
+      "px": 1797.5,
+      "py": 2291.75,
+      "label": {
+        "zh": "试炼终点",
+        "en": "Trial finish"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Rw1a",
+      "layer": "R",
+      "region": "w",
+      "icon": "r_start",
+      "iconSize": 32,
+      "px": 1459.5,
+      "py": 1939.75,
+      "label": {
+        "zh": "试炼起点",
+        "en": "Trial start"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Rw1b",
+      "layer": "R",
+      "region": "w",
+      "icon": "r_finish",
+      "iconSize": 32,
+      "px": 1337,
+      "py": 1908.5,
+      "label": {
+        "zh": "试炼终点",
+        "en": "Trial finish"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Rs1a",
+      "layer": "R",
+      "region": "s",
+      "icon": "r_start",
+      "iconSize": 32,
+      "px": 2493.75,
+      "py": 2015.9375,
+      "label": {
+        "zh": "试炼起点",
+        "en": "Trial start"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Rs1b",
+      "layer": "R",
+      "region": "s",
+      "icon": "r_finish",
+      "iconSize": 32,
+      "px": 2520.5,
+      "py": 1941,
+      "label": {
+        "zh": "试炼终点",
+        "en": "Trial finish"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Rl1a",
+      "layer": "R",
+      "region": "l",
+      "icon": "r_start",
+      "iconSize": 32,
+      "px": 936,
+      "py": 2071.25,
+      "label": {
+        "zh": "试炼起点",
+        "en": "Trial start"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Rl1b",
+      "layer": "R",
+      "region": "l",
+      "icon": "r_finish",
+      "iconSize": 32,
+      "px": 886.75,
+      "py": 2023.5,
+      "label": {
+        "zh": "试炼终点",
+        "en": "Trial finish"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Rb1a",
+      "layer": "R",
+      "region": "b",
+      "icon": "r_start",
+      "iconSize": 32,
+      "px": 1973.75,
+      "py": 2015.75,
+      "label": {
+        "zh": "试炼起点",
+        "en": "Trial start"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Rb1b",
+      "layer": "R",
+      "region": "b",
+      "icon": "r_finish",
+      "iconSize": 32,
+      "px": 1991.25,
+      "py": 2015.75,
+      "label": {
+        "zh": "试炼终点",
+        "en": "Trial finish"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Rd1a",
+      "layer": "R",
+      "region": "d",
+      "icon": "r_start",
+      "iconSize": 32,
+      "px": 2251.75,
+      "py": 2341.5,
+      "label": {
+        "zh": "试炼起点",
+        "en": "Trial start"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Rd1b",
+      "layer": "R",
+      "region": "d",
+      "icon": "r_finish",
+      "iconSize": 32,
+      "px": 2323.25,
+      "py": 2339.75,
+      "label": {
+        "zh": "试炼终点",
+        "en": "Trial finish"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Rt1a",
+      "layer": "R",
+      "region": "t",
+      "icon": "r_start",
+      "iconSize": 32,
+      "px": 2986.75,
+      "py": 1991.25,
+      "label": {
+        "zh": "试炼起点",
+        "en": "Trial start"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Rt1b",
+      "layer": "R",
+      "region": "t",
+      "icon": "r_finish",
+      "iconSize": 32,
+      "px": 3026.5,
+      "py": 1913.1875,
+      "label": {
+        "zh": "试炼终点",
+        "en": "Trial finish"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Hi1",
+      "layer": "H",
+      "region": "i",
+      "icon": "h",
+      "iconSize": 32,
+      "px": 1696.125,
+      "py": 2381.5625,
+      "label": {
+        "zh": "神庙挑战终点",
+        "en": "Trial finish"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Hi2",
+      "layer": "H",
+      "region": "i",
+      "icon": "h",
+      "iconSize": 32,
+      "px": 1656.125,
+      "py": 2222.75,
+      "label": {
+        "zh": "神庙挑战终点",
+        "en": "Trial finish"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Hg1",
+      "layer": "H",
+      "region": "g",
+      "icon": "h",
+      "iconSize": 32,
+      "px": 1481.375,
+      "py": 2001.75,
+      "label": {
+        "zh": "神庙挑战终点",
+        "en": "Trial finish"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Hs1",
+      "layer": "H",
+      "region": "s",
+      "icon": "h",
+      "iconSize": 32,
+      "px": 2872,
+      "py": 2032.5,
+      "label": {
+        "zh": "神庙挑战终点",
+        "en": "Trial finish"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Hd1",
+      "layer": "H",
+      "region": "d",
+      "icon": "h",
+      "iconSize": 32,
+      "px": 2072.25,
+      "py": 2344.5,
+      "label": {
+        "zh": "神庙挑战终点",
+        "en": "Trial finish"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_CLi1",
+      "layer": "CL",
+      "region": "i",
+      "icon": "c_lupo",
+      "iconSize": 32,
+      "px": 1513.25,
+      "py": 2226.75,
+      "label": {
+        "zh": "Lupo",
+        "en": "Lupo"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_CLk1",
+      "layer": "CL",
+      "region": "k",
+      "icon": "c_lupo",
+      "iconSize": 32,
+      "px": 1822.5,
+      "py": 2207.75,
+      "label": {
+        "zh": "Lupo",
+        "en": "Lupo"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_CLg1",
+      "layer": "CL",
+      "region": "g",
+      "icon": "c_lupo",
+      "iconSize": 32,
+      "px": 1778.25,
+      "py": 2097.75,
+      "label": {
+        "zh": "Lupo",
+        "en": "Lupo"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_CLw1",
+      "layer": "CL",
+      "region": "w",
+      "icon": "c_lupo",
+      "iconSize": 32,
+      "px": 1094.25,
+      "py": 1887,
+      "label": {
+        "zh": "Lupo",
+        "en": "Lupo"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_CLm1",
+      "layer": "CL",
+      "region": "m",
+      "icon": "c_lupo",
+      "iconSize": 32,
+      "px": 1313.5,
+      "py": 2370.75,
+      "label": {
+        "zh": "Lupo",
+        "en": "Lupo"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_CLl1",
+      "layer": "CL",
+      "region": "l",
+      "icon": "c_lupo",
+      "iconSize": 32,
+      "px": 948.6875,
+      "py": 2098.25,
+      "label": {
+        "zh": "Lupo",
+        "en": "Lupo"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_CLb1",
+      "layer": "CL",
+      "region": "b",
+      "icon": "c_lupo",
+      "iconSize": 32,
+      "px": 1730.75,
+      "py": 1981.5,
+      "label": {
+        "zh": "Lupo",
+        "en": "Lupo"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_CLd1",
+      "layer": "CL",
+      "region": "d",
+      "icon": "c_lupo",
+      "iconSize": 32,
+      "px": 2399,
+      "py": 2386,
+      "label": {
+        "zh": "Lupo",
+        "en": "Lupo"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_CLt1",
+      "layer": "CL",
+      "region": "t",
+      "icon": "c_lupo",
+      "iconSize": 32,
+      "px": 3074.5,
+      "py": 1917.5,
+      "label": {
+        "zh": "Lupo",
+        "en": "Lupo"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_CLe1",
+      "layer": "CL",
+      "region": "e",
+      "icon": "c_lupo",
+      "iconSize": 32,
+      "px": 2250.5,
+      "py": 1883.5,
+      "label": {
+        "zh": "Lupo",
+        "en": "Lupo"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Wk1",
+      "layer": "W",
+      "region": "k",
+      "icon": "w",
+      "iconSize": 32,
+      "px": 2039.75,
+      "py": 2131,
+      "label": {
+        "zh": "森林之声",
+        "en": "Voice of the Forest"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Wl1",
+      "layer": "W",
+      "region": "l",
+      "icon": "w",
+      "iconSize": 32,
+      "px": 582.1875,
+      "py": 2031.75,
+      "label": {
+        "zh": "森林之力",
+        "en": "Strength of the Forest"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Wb1",
+      "layer": "W",
+      "region": "b",
+      "icon": "w",
+      "iconSize": 32,
+      "px": 1927.5,
+      "py": 1786.5,
+      "label": {
+        "zh": "森林记忆",
+        "en": "Memory of the Forest"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Wd1",
+      "layer": "W",
+      "region": "d",
+      "icon": "w",
+      "iconSize": 32,
+      "px": 2421.5,
+      "py": 2249.25,
+      "label": {
+        "zh": "森林之眼",
+        "en": "Eyes of the Forest"
+      },
+      "shownOnSite": true
+    },
+    {
+      "id": "m_Wr1",
+      "layer": "W",
+      "region": "r",
+      "icon": "w",
+      "iconSize": 32,
+      "px": 3324.25,
+      "py": 1998.75,
+      "label": {
+        "zh": "森林之心",
+        "en": "Heart of the Forest"
+      },
+      "shownOnSite": true
+    }
+  ]
+}

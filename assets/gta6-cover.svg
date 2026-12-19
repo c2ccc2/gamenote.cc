@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 540">
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#30203e"/><stop offset=".6" stop-color="#fc867c"/><stop offset="1" stop-color="#ffd895"/></linearGradient>
+<rect width="400" height="540" fill="url(#sky)"/>
+<circle cx="250" cy="340" r="105" fill="#ffe3ab"/>
+<path fill="#321f42" d="M0 540V330h48v-70h46v104h35v-48h22v62h75v-35h29v24h40V245h47v100h58v195"/>
+<text x="200" y="165" text-anchor="middle" font-family="Arial" font-weight="900" font-size="102" fill="#fff3d6">GTA 6</text>
+</svg>

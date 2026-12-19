@@ -1,0 +1,16 @@
+[data-theme="classic"] .classic-shell{max-width:1500px}
+.gta-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(120px,230px);align-items:center;gap:28px;margin-top:20px;padding:clamp(18px,4vw,48px);background:linear-gradient(120deg,#2d2440,#65425a 70%,#bd766c);color:#fff5e9}
+[data-theme="classic"] .gta-hero h1{font:700 clamp(28px,4vw,54px)/1.15 Georgia,serif;color:#fff2d9;margin:0 0 16px}
+.gta-hero p{max-width:40ch}
+.gta-hero img{display:block;width:100%;height:auto;box-shadow:0 8px 24px #23162a66}
+[data-theme="classic"] .gta-start{display:inline-block;background:#ffe2ad;color:#39253f;padding:9px 17px;font-weight:700;text-decoration:none}
+.gta-status{display:flex;align-items:baseline;gap:8px 16px;flex-wrap:wrap;padding:13px 0;border-bottom:1px solid #c5b8ae;font-size:14px}
+.gta-status strong{color:#963c31}.gta-status span{flex:1 1 230px}
+.gta-chapters,.gta-library{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+[data-theme="classic"] .gta-chapters a,[data-theme="classic"] .gta-library a{display:grid;gap:5px;padding:17px 20px;border:1px solid #a9bbc4;background:#f0f5f6;text-decoration:none}
+[data-theme="classic"] .gta-chapters a{border-left:4px solid #963c31;background:#fff7e7}
+[data-theme="classic"] .gta-chapters a:hover,[data-theme="classic"] .gta-library a:hover{border-color:#963c31;background:#fff7e7}
+.gta-chapters span,.gta-library span{font-size:13px;color:#59666c}
+.gta-facts dl{display:grid;grid-template-columns:minmax(85px,1fr) 3fr;margin:0;gap:8px 16px;padding:16px;background:#eef3f5;font-size:14px}
+.gta-facts dt{font-weight:bold}.gta-facts dd{margin:0}
+@media(max-width:760px){.gta-hero{grid-template-columns:minmax(0,1fr) minmax(80px,105px);gap:14px}.gta-hero p{font-size:14px}.gta-status span{order:2;flex-basis:100%}.gta-hero a{font-size:14px}}
