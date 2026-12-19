@@ -34,6 +34,24 @@
       .toLowerCase();
   }
 
+  // Keep the filter list independent of the map viewport.
+  const panelKey = 'gamenote:map-panel:bloodstained';
+  const scrollPanel = document.querySelector('.bsmap-panel');
+  if (scrollPanel) {
+    const restorePanel = () => {
+      if (!scrollPanel.clientHeight) return;
+      try { scrollPanel.scrollTop = Number(sessionStorage.getItem(panelKey)) || 0; } catch {}
+    };
+    window.addEventListener('pageshow',restorePanel);
+    if (window.ResizeObserver) new ResizeObserver(restorePanel).observe(scrollPanel);
+    const savePanel = () => {
+      if (scrollPanel.clientHeight) {
+        try { sessionStorage.setItem(panelKey,String(scrollPanel.scrollTop)); } catch {}
+      }
+    };
+    scrollPanel.addEventListener('scroll',savePanel,{passive:true});
+    window.addEventListener('pagehide',savePanel);
+  }
   var map = L.map(root.querySelector('[data-bsmap-canvas]'), {
     crs: L.CRS.EPSG3857,
     attributionControl: false,
@@ -117,7 +135,7 @@
 
   data.markers.forEach(function (marker) {
     var layer = L.circleMarker([marker.lat, marker.lng], {
-      radius: 4,
+      radius: 14,
       color: CATEGORY_COLOR[marker.category] || '#666',
       fillColor: CATEGORY_COLOR[marker.category] || '#666',
       fillOpacity: 0.9,
@@ -126,7 +144,7 @@
       className: 'bsmap-dot',
       bsmapId: marker.id
     });
-    layer.bindTooltip(labelOf(marker.entry), { direction: 'top', offset: [0, -4] });
+    layer.bindTooltip(labelOf(marker.entry), { direction: 'top', offset: [0, -20] });
     layer.bindPopup(popupHtml(marker), { maxWidth: 320, minWidth: 220 });
     layer.on('click', function () {
       history.replaceState(null, '', '?marker=' + encodeURIComponent(marker.id));
@@ -358,12 +376,31 @@
     for (var i = 0; i < boxes.length; i++) boxes[i].checked = false;
   });
 
+  // CSS pixels at fit, 2x and 4x. Leaflet zoom levels are logarithmic.
+  var touchPins = matchMedia('(any-pointer: coarse)');
+  function pinPixels(levels) {
+    var z = Math.max(0, Math.min(2, levels));
+    return Math.round(touchPins.matches ? 32 + 8*z : 28 + 4*z + 4*Math.max(0,z-1));
+  }
+  var fitBounds;
+  function resizePins() {
+    if (!fitBounds) return;
+    var size = pinPixels(map.getZoom()-map.getBoundsZoom(fitBounds,false,[48,48]));
+    var weight = (touchPins.matches ? 48 : 40) - size;
+    markerById.forEach(function(layer){
+      layer.setRadius(size/2);
+      layer.setStyle({weight:weight,stroke:true,opacity:0});
+    });
+  }
+  map.on('zoomend resize',resizePins);
   function resetView() {
     var bounds = L.latLngBounds([]);
     data.markers.forEach(function (marker) {
       bounds.extend([marker.lat, marker.lng]);
     });
+    fitBounds = bounds;
     map.fitBounds(bounds, { padding: [24, 24] });
+    resizePins();
   }
   reset.addEventListener('click', resetView);
   resetView();

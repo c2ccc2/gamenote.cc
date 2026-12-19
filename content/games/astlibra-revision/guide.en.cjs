@@ -2,7 +2,7 @@ module.exports = [
   ['walkthrough/chapter-1', 'The Scale Cave', [
     'Accept the village requests, then gather firewood and resin to make a torch for the underground route.',
     'Enter the cave from the lower path, recover the blue orb and follow the orb exchange to open the deeper passage.',
-    'Aim for the gold dragon’s head when it is exposed. After the fight, collect the Scale before leaving.',
+    'Aim for the gold dragon’s head when it is exposed. After the fight, collect Libra before leaving.',
   ]],
   ['walkthrough/chapter-2', 'The Wetlands', [
     'Join the guild and take its delivery assignment. Follow the animal trail to the hut and speak to the elderly couple.',
@@ -12,7 +12,7 @@ module.exports = [
   ['walkthrough/chapter-3', 'The Volcano', [
     'Revisit the earlier area for the relic assignment. After meeting up with your companion, use the boomerang to knock down the hanging rock and open the route.',
     'Defeat the guardian to get the Feather Boots. Equip them to reach the paths and chests behind the lava.',
-    'Collect the scroll and the Scale pan along the route. Replenish healing before the fire boss.',
+    'Collect the scroll and the Libra pan along the route. Replenish healing before the fire boss.',
   ]],
   ['walkthrough/chapter-4', 'The Fishing Village and Sea Serpent Cave', [
     'Check the arena rewards before travelling. In the village, follow the medical quest to the white-flower cliff and recover the herb needed for treatment.',
@@ -20,9 +20,9 @@ module.exports = [
     'Use explosives to open the shortcut inside the cave. Solve the flower-colour and bridge puzzles, then resupply before the serpent fight.',
   ]],
   ['walkthrough/chapter-5', 'The Demon King’s Castle', [
-    'Escort the girl, retrieve the earring and disable the device generating the fog. Get the sluice key and drain the well.',
-    'Once inside the castle, find the ancient key and bring the three coloured gems to the sealed door.',
-    'Open the elevator shortcut, position the hero for the switch puzzle, then check behind the throne. Leave healing for the fight that follows the Demon King.',
+    'Escort Shiro, retrieve the earring and disable the device generating the fog. Get the sluice key and drain the well.',
+    'At the castle entrance, choose No to leave Sheero behind. Inside, find the ancient key and bring the three coloured gems to the sealed door.',
+    'Open the elevator shortcut, position the hero for the switch puzzle, then check behind the throne. After rejoining Gau, return to Sheero at the gate before facing the Demon King. Save healing for the Marionette.',
   ]],
   ['walkthrough/chapter-6', 'The Snowy Mountains and Ruins', [
     'Resupply before the prison sequence. Recover your equipment after escaping and meet the mountain route’s weight requirement before heading up.',
@@ -32,7 +32,7 @@ module.exports = [
   ['walkthrough/chapter-7', 'Homecoming and the Timeline Split', [
     'Make a separate save before returning home. At the cemetery, choose to continue if you want to advance this route.',
     'Prepare the sleeping medicine to get past the guard and work through the mining town encounters.',
-    'Follow the rescue route while KARON’s abilities are unavailable. Once they return, use the Scale and deal with the town invasion.',
+    'Follow the rescue route while KARON’s abilities are unavailable. Once they return, use Libra and deal with the town invasion.',
   ]],
   ['walkthrough/chapter-8', 'The Future City and Laboratory', [
     'Get past the machines to reach Tokyo. Retrieve the World Tree flower, then return to restock.',

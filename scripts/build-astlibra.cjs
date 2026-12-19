@@ -141,15 +141,17 @@ function detailBody(page){
  const endingLinks=page.category!=='postgame'?[]:({
   gaia:[{title:'阿努莉斯的爱情交付与结局变化',href:base+'postgame/love/#events'}],
   love:[
-   {title:'第四章：给小黑喂药',href:base+'walkthrough/chapter-4/#route-pickup-kuro-medicine-choice'},
-   {title:'第五章：小白的追加战',href:base+'walkthrough/chapter-5/#route-pickup-shiro-hidden-fight'},
+   {title:'第四章：给黑喂药',href:base+'walkthrough/chapter-4/#route-pickup-kuro-medicine-choice'},
+   {title:'第五章：白的追加战',href:base+'walkthrough/chapter-5/#route-pickup-shiro-hidden-fight'},
    {title:'盖亚迷宫：宝箱与补给',href:base+'postgame/gaia/#maze'},
    {title:'盖亚最终首领打法',href:base+'postgame/gaia/#final-boss'}
   ]
  }[page.id]||[]);
  const related=isRoute?`<section><h2 class="classic-heading">相关查询</h2>${links([...endingLinks,{title:'对应区域地图与宝箱',href:collection?.href||base+'collectibles/postscript/'},{title:'补给与合成配方',href:base+'systems/crafting/'},{title:'嘉隆技能查询',href:base+'skills/'}])}</section>`:'';
  const siblings=group(page.category).pages.filter(p=>!p.redirect&&!p.indexType),index=siblings.indexOf(page),previous=siblings[index-1],next=siblings[index+1];
- const systemLinks=page.category==='systems'?`<h2 class="classic-heading">相关查询</h2>${links([{title:'地图宝箱与小徽章位置',href:base+'collectibles/'},{title:'装备与道具资料',href:base+'equipment/'},{title:'新章流程',href:base+'postgame/'}])}`:'';
+ const systemLinks=page.category==='walkthrough'&&page.id==='chapter-5'
+  ? links([g.events.find(event=>event.id==='ciro')])
+  : page.category==='systems'?`<h2 class="classic-heading">相关查询</h2>${links([{title:'地图宝箱与小徽章位置',href:base+'collectibles/'},{title:'装备与道具资料',href:base+'equipment/'},{title:'新章流程',href:base+'postgame/'}])}`:'';
  const guideBody=page.id==='arena'?`<div data-astlibra-lookup-scope data-arena-search>${lookupForm('例如：双皇连、高级合成配方、东京杯')}${body}</div>`:body;
  return `${page.id==='arena'?arenaIntro():''}${page.category==='walkthrough'&&collection?chapterCollectibles(collection):''}${page.sections.length>1?toc(page.sections):''}${guideBody}${page.category==='bosses'?medium.hidden(page.id):''}${related}${systemLinks}${references(page.sources)}<nav class="classic-pager" aria-label="前后篇">${previous?link('← '+(previous.label||previous.title),previous.href):''}${link('返回目录',base+page.category+'/')}${next?link((next.label||next.title)+' →',next.href):''}</nav>`;
 }
@@ -180,7 +182,7 @@ const crafting=require('./lib/astlibra-crafting-render.cjs')({g,base,esc,link,lo
 const medium=require('./lib/astlibra-medium-render.cjs')({g,base,esc,link,table,references,lookupForm});
 const expansion=require('./lib/astlibra-expansion-render.cjs')({base,esc,link,table,lookupForm,references,g,crafting});
 for(const page of g.pages){
- if(page.indexType){emit(page.href,page.title,page.description,page.indexType==='crafting'?crafting.crafting():medium[page.indexType]?medium[page.indexType]():page.indexType==='gems'?gemIndexBody():page.indexType==='reminders'?remindersBody():page.indexType==='beginner'?expansion.beginner():expansion.itemTable()+references(['equipment']),page.category,{spoiler:page.indexType==='gems'});continue;}
+ if(page.indexType){emit(page.href,page.title,page.description,page.indexType==='libraBuilds'?require('./lib/astlibra-scale-builds.cjs').render(page.id):page.indexType==='crafting'?crafting.crafting():medium[page.indexType]?medium[page.indexType]():page.indexType==='gems'?gemIndexBody():page.indexType==='reminders'?remindersBody():page.indexType==='beginner'?expansion.beginner():expansion.itemTable()+references(['equipment']),page.category,{spoiler:page.indexType==='gems'});continue;}
  if(page.redirect){emit(page.href,page.title,page.description,`<p>${link('阅读爱情与记忆事件 →',page.redirect)}</p>`,page.category,{spoiler:true});continue;}
  if(page.category==='collectibles'){
   const anchorByBlock=new Map(page.records.map(r=>[r.blocks[0].index,r.id]));
@@ -191,7 +193,7 @@ for(const page of g.pages){
  emit(page.href,page.title,page.description,(page.category==='equipment'?expansion.itemTable(page.id):'')+detailBody(page),page.category,{spoiler:page.spoiler||page.category==='postgame'});
 }
 for(const category of g.categories){
- let body=cards(category.pages);
+ let body=category.id==='systems/libra-builds'?require('./lib/astlibra-scale-builds.cjs').overview():cards(category.pages);
  if(category.id==='walkthrough')body=`<p>每段流程同时保留路线说明和相邻截图；沿途宝箱可从对应区域的收集页查找。</p>${body}`;
  if(category.id==='postgame')body=`<p class="classic-notice">以下为终章之后的追加内容，涉及新章剧情与结局。</p>${body}`;
  if(category.id==='skills')body=`<span id="systems"></span><span id="abilities"></span><span id="builds"></span><p>技能先通过装备精通等方式习得，再用魔导水晶配置。按探索、防御和攻击需求选择分类；各页列出配置消耗与取得来源。</p>${body}${references(['systems'])}`;

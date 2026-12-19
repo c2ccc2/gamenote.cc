@@ -21,6 +21,24 @@
     'Physical Melee': '物理近战', 'Physical Charge': '物理冲撞'
   };
 
+  // Keep the filter list independent of the map viewport.
+  const panelKey = 'gamenote:map-panel:salt';
+  const scrollPanel = document.querySelector('.ssmap-panel');
+  if (scrollPanel) {
+    const restorePanel = () => {
+      if (!scrollPanel.clientHeight) return;
+      try { scrollPanel.scrollTop = Number(sessionStorage.getItem(panelKey)) || 0; } catch {}
+    };
+    window.addEventListener('pageshow',restorePanel);
+    if (window.ResizeObserver) new ResizeObserver(restorePanel).observe(scrollPanel);
+    const savePanel = () => {
+      if (scrollPanel.clientHeight) {
+        try { sessionStorage.setItem(panelKey,String(scrollPanel.scrollTop)); } catch {}
+      }
+    };
+    scrollPanel.addEventListener('scroll',savePanel,{passive:true});
+    window.addEventListener('pagehide',savePanel);
+  }
   var map = L.map(root.querySelector('[data-ssmap-canvas]'), {
     drawControl: false,
     zoomControl: false,
@@ -35,13 +53,27 @@
   var islandBounds = L.latLngBounds(payload.markers.concat(payload.locations).map(function (point) {
     return [point.lat, point.lng];
   }));
+  // CSS pixels at fit, 2x and 4x. Leaflet zoom levels are logarithmic.
+  var touchPins = matchMedia('(any-pointer: coarse)');
+  function pinPixels(levels) {
+    var z = Math.max(0, Math.min(2, levels));
+    return Math.round(touchPins.matches ? 32 + 8*z : 28 + 4*z + 4*Math.max(0,z-1));
+  }
   function fitIsland() {
     var size = map.getSize();
     var padding = Math.min(48, Math.round(Math.min(size.x, size.y) * 0.06));
     map.fitBounds(islandBounds, { padding: [padding, padding], animate: false });
     if (size.x >= 900) map.setZoom(map.getZoom() + 0.25, { animate: false });
   }
+  function resizePins() {
+    var size = map.getSize();
+    var pad = 2*Math.min(48,Math.round(Math.min(size.x,size.y)*0.06));
+    var fit = map.getBoundsZoom(islandBounds,false,[pad,pad]) + (size.x>=900 ? 0.25 : 0);
+    map.getContainer().style.setProperty('--pin-size',pinPixels(map.getZoom()-fit)+'px');
+  }
+  map.on('zoomend resize',resizePins);
   fitIsland();
+  resizePins();
 
   L.tileLayer('/assets/ssmap/tiles/{z}/{x}/{y}.webp', {
     maxNativeZoom: 7,
@@ -75,12 +107,11 @@
     var layer = L.layerGroup();
     layerByGroup.set(group.key, layer);
     group.markers.forEach(function (marker) {
-      var icon = L.icon({
-        iconUrl: '/assets/ssmap/images/markerIcons/' + marker.icon,
-        iconAnchor: [14, 14],
-        tooltipAnchor: [15, 0],
-        popupAnchor: [0, -16],
-        className: 'ssmap-icon'
+      var icon = L.divIcon({
+        className: 'ssmap-target',
+        iconSize: null,
+        html: '<img class="ssmap-icon" alt="" src="/assets/ssmap/images/markerIcons/' + encodeURIComponent(marker.icon).replace(/%2F/g,'/') + '">',
+        popupAnchor: [0, -20]
       });
       var layerMarker = L.marker([marker.lat, marker.lng], { icon: icon, title: marker.label });
       layerMarker.bindTooltip(marker.label, { direction: 'left' });

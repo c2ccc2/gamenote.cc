@@ -1,5 +1,6 @@
 window.GAMENOTE_CONTENT = {
   games: [
+    {id:'tunic',slug:'tunic',title:'TUNIC',titleZh:'TUNIC',cover:'/assets/catalog/tunic.jpg',status:'Complete',completionLabel:{zh:'主体已完成',en:'Core guide complete'},type:'directory',guideUrl:'/games/tunic.html',description:'探索、战斗与说明书解谜。',sections:['Walkthrough','Equipment','Collectibles','Bosses'],featured:true,order:11},
     {id:'bloodstained-ritual-of-the-night',slug:'bloodstained-ritual-of-the-night',title:'Bloodstained: Ritual of the Night',titleZh:'血污：夜之仪式',cover:'/assets/catalog/bloodstained-ritual-of-the-night.jpg',status:'in-progress',type:'directory',guideUrl:'/games/bloodstained-ritual-of-the-night.html',description:'探索恶魔城堡，收集碎片解锁新路线，寻找隐藏房间与真结局。',sections:['Walkthrough','Maps','Bosses','Equipment','Collectibles','Systems'],featured:true,order:0},
     {id:'hollow-knight-silksong',slug:'hollow-knight-silksong',title:'Hollow Knight: Silksong',titleZh:'空洞骑士：丝之歌',cover:'/assets/catalog/hollow-knight-silksong.jpg',status:'in-progress',guideUrl:'/games/hollow-knight-silksong/',description:'查阅三幕主线、早期祈愿、首领打法、装备获取、地图与沙克拉。',sections:['Walkthrough','Bosses','Maps','Equipment','Collectibles'],featured:true,order:10},
     {

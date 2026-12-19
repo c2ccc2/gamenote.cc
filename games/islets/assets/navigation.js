@@ -12,17 +12,40 @@
     button.setAttribute('aria-expanded', String(!expanded))
     document.getElementById(button.getAttribute('aria-controls')).hidden = expanded
   }
+  const key = 'gamenote:classic-directory:/games/islets'
+  const side = menu.parentElement
+  const groups = [...menu.querySelectorAll('button[aria-controls]')]
+  function saveMenu() {
+    if (menu.hidden) return
+    const closed = groups.filter(b=>b.getAttribute('aria-expanded')==='false').map(b=>b.getAttribute('aria-controls'))
+    try { sessionStorage.setItem(key, JSON.stringify({closed,top:side.scrollTop,inner:menu.scrollTop})) } catch {}
+  }
+  function restoreMenu() {
+    try {
+      const saved = JSON.parse(sessionStorage.getItem(key))
+      if (!saved) return false
+      groups.forEach(b=>{
+        if(saved.closed.includes(b.getAttribute('aria-controls')) !== (b.getAttribute('aria-expanded')==='false')) toggle(b)
+      })
+      side.scrollTop = saved.top
+      menu.scrollTop = saved.inner
+      return true
+    } catch { return false }
+  }
+  menu.addEventListener('click', saveMenu)
+  window.addEventListener('pagehide',saveMenu)
+  window.addEventListener('pageshow',e=>{if(e.persisted)restoreMenu()})
   function layout() {
     const desktop = matchMedia('(min-width: 861px)').matches
     menu.hidden = !desktop
     mobile.setAttribute('aria-expanded', String(desktop))
-    if (desktop) {
+    if (desktop && !restoreMenu()) {
       const active = menu.querySelector('[aria-current]')
-      if (active.getBoundingClientRect().bottom > innerHeight)
+      if (active && active.getBoundingClientRect().bottom > innerHeight)
         menu.parentElement.scrollTop = active.offsetTop - innerHeight / 2
     }
   }
-  mobile.onclick = () => toggle(mobile)
+  mobile.onclick = () => { saveMenu(); toggle(mobile); if(!menu.hidden) restoreMenu() }
   menu.querySelectorAll('button').forEach(button => button.onclick = () => toggle(button))
   matchMedia('(min-width: 861px)').addEventListener('change', layout)
   layout()

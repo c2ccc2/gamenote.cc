@@ -331,6 +331,8 @@
   },
   {
     "slug": "tunic",
+    "guide": "/games/tunic.html",
+    "guideEn": "/en/games/tunic.html",
     "name": "TUNIC",
     "nameEn": "TUNIC",
     "category": "exploration-action",
@@ -1319,3 +1321,4 @@
     }
   }
 ]
+

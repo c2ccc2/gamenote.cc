@@ -5,7 +5,11 @@
  const shell=document.querySelector('.classic-shell'),summary=menu.querySelector('summary');
  const en=document.documentElement.lang==='en';
  const sidebar=document.querySelector('.classic-sidebar'),nav=menu.querySelector('.classic-nav');
- const storageKey='gamenote:classic-directory:'+location.pathname.replace(/^\/en\//,'/').split('/').slice(0,3).join('/');
+ if(!nav||!shell)return;
+ // /games/name.html, /games/name/ and its chapters share one directory.
+ const directory=location.pathname.replace(/^\/en\//,'/').split('/').slice(0,3).join('/').replace(/\.html$/i,'');
+ if(directory!=='/games/tunic')sidebar.style.overflowAnchor=nav.style.overflowAnchor='none';
+ const storageKey='gamenote:classic-directory:'+directory;
  let state={collapsed:[],sidebarScroll:0,navScroll:0};
  try{const saved=JSON.parse(sessionStorage.getItem(storageKey));if(saved&&Array.isArray(saved.collapsed))state={collapsed:saved.collapsed.filter(id=>typeof id==='string'),sidebarScroll:Number.isFinite(saved.sidebarScroll)?Math.max(0,saved.sidebarScroll):0,navScroll:Number.isFinite(saved.navScroll)?Math.max(0,saved.navScroll):0}}catch{}
  const controllers=[];
@@ -45,7 +49,7 @@
   sidebar.scrollTop=0;nav.scrollTop=0;state.sidebarScroll=0;state.navScroll=0;save();
  });
  // Capture the position before normal same-tab navigation or mobile menu closure.
- nav.addEventListener('click',save);
+ nav.addEventListener('click',save,true);
  sidebar.addEventListener('scroll',save,{passive:true});nav.addEventListener('scroll',save,{passive:true});
  window.addEventListener('pagehide',save);
  const sync=()=>{
@@ -55,6 +59,16 @@
  const resize=()=>{menu.open=!media.matches};resize();media.addEventListener('change',resize);
  menu.addEventListener('toggle',()=>{sync();restoreScroll()});media.addEventListener('change',sync);sync();
  restoreScroll();requestAnimationFrame(restoreScroll);
+ window.addEventListener('pageshow',event=>{
+  if(!event.persisted)return;
+  try{
+   const saved=JSON.parse(sessionStorage.getItem(storageKey));
+   if(!Array.isArray(saved?.collapsed))return;
+   state=saved;
+   controllers.forEach(c=>{c.items.hidden=state.collapsed.includes(c.items.id);c.update()});
+   updateAll();restoreScroll();
+  }catch{}
+ });
  menu.addEventListener('keydown',e=>{if(e.key==='Escape'){menu.open=false;summary.focus()}});
  menu.addEventListener('click',e=>{if(media.matches&&e.target.closest('a'))menu.open=false});
 })();

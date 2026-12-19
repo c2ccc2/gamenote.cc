@@ -164,12 +164,9 @@
   display: none;
 }
 /* Marker icons are transparent PNGs on a dark map. */
-.ssmap-icon {
-  width: 22px;
-  height: 22px;
-  margin-left: -11px;
-  margin-top: -11px;
-}
+.ssmap-target {width:40px;height:40px;margin:-20px;display:grid;place-items:center;border-radius:50%}
+.ssmap-target .ssmap-icon {width:var(--pin-size);height:var(--pin-size);object-fit:contain;pointer-events:none}
+@media(any-pointer:coarse){.ssmap-target{width:48px;height:48px;margin:-24px}}
 .ssmap-popup h3 {
   margin: 0 0 4px;
   font-size: 1rem;

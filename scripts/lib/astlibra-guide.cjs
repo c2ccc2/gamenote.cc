@@ -5,6 +5,17 @@ const supplements=require('../../content/games/astlibra-revision/supplements.cjs
 const base='/games/astlibra-revision/';
 const docs=Object.fromEntries(data.documents.map(d=>[d.id,d]));
 for(const d of data.documents)if(signatures[d.id]!==d.sha256)throw Error('Astlibra source changed; review reading boundaries before updating source-signatures.json: '+d.id);
+// Keep the imported transcript intact while distinguishing the two companion entries.
+for(const doc of data.documents){
+ for(const block of doc.blocks){
+  if(!block.text) continue;
+  block.text=block.text.replace('随行伙伴是小百时','随行伙伴是白（Sheero）时')
+   .replace('随行伙伴是小白时','随行伙伴是白（Shiro）时')
+   .replace('选择“否”小百离队（这里也可以选是，但关系到剧情选否的最佳选项）','选择“否”，让白留在城门口')
+   .replace(/小[百白]/g,'白').replaceAll('小黑','黑')
+   .replaceAll('精金钢石','精金刚石').replaceAll('投掷飞刀','投掷小刀');
+ }
+}
 const blocks=(doc,start,end)=>{
  if(!docs[doc]||start<0||end>docs[doc].blocks.length||start>=end)throw Error(`Invalid Astlibra range: ${doc}:${start}-${end}`);
  return docs[doc].blocks.slice(start,end).map((block,i)=>({...block,doc,index:start+i}));
@@ -43,7 +54,7 @@ const bosses=[
  ['loretta','女神洛丽塔：城镇壁画入口',628,631],['al-khamis','龙王阿尔哈米斯：城外地下路线',634,637],['unknown-creature','未知生物：井下隐藏区域',638,641],['beatrice','女神贝阿朵莉切：伊利西昂隐藏门',642,647],['adolphus','暴君阿道弗斯：贤者塔守卫',648,653]
 ].map(([id,title,start,end])=>detail('bosses',id,title,'查看隐藏区域入口、战前准备、招式应对与胜利奖励。','systems',start,end));
 const collectionSpecs=[
- ['chapter-1','边境、村庄与天平洞窟','collect-upper',1,22,'第一章'],['chapter-2','城镇与布里帝恩湿地','collect-upper',23,51,'第二章'],['chapter-3','贝尔克多火山','collect-upper',52,81,'第三章'],['chapter-4','渔村海岸与海蛇洞窟','collect-upper',82,116,'第四章'],['chapter-5','阿克拉希诺城外与魔王城','collect-upper',117,160,'第五章'],['chapter-6','雪山与伊利西昂','collect-lower',1,34,'第六章'],['chapter-7','故乡与贝尔克多矿镇','collect-lower',35,69,'第七章'],['chapter-8','东京战区与研究所','collect-lower',70,99,'第八章'],['final-chapter','城镇回收与铁娘子','collect-lower',100,117,'最终章'],['postscript','新章区域追加收集','collect-lower',118,143,'新章']
+ ['chapter-1','边境、村庄与天平洞窟','collect-upper',1,22,'第一章'],['chapter-2','城镇与布里帝恩湿地','collect-upper',23,51,'第二章'],['chapter-3','贝尔克多火山','collect-upper',52,81,'第三章'],['chapter-4','渔村海岸与海蛇洞窟','collect-upper',82,116,'第四章'],['chapter-5','阿克拉希诺城外与魔王城','collect-upper',117,160,'第五章'],['chapter-6','雪山与伊利西昂','collect-lower',1,34,'第六章'],['chapter-7','故乡与贝尔克多矿石镇','collect-lower',35,69,'第七章'],['chapter-8','东京战区与研究所','collect-lower',70,99,'第八章'],['final-chapter','城镇回收与铁娘子','collect-lower',100,117,'最终章'],['postscript','新章区域追加收集','collect-lower',118,143,'新章']
 ];
 const pickups=[];
 const collections=collectionSpecs.map(([id,title,doc,start,end,sourceChapter])=>{
@@ -77,7 +88,7 @@ for(const record of chestRewards.records){
  pickup.category=pickup.title.includes('小徽章')?'medal':pickup.title.includes('天平挂盘')?'libra':pickup.title.includes('奥义')?'technique':'other';
 }
 const events=[
- {category:'side-quests',id:'ciro',title:'小百的同行选择与生存路线',description:'在魔王城保留关键人物的后续事件，先完成两次必要对话。',spoiler:true,sections:[{id:'choice',title:'入城时的同行选择',blocks:blocks('flow-upper',117,118)},{id:'return',title:'与盖乌会合后返回入口',blocks:blocks('flow-upper',137,140)}]},
+ {category:'side-quests',id:'ciro',title:'白的同行选择与生存路线',description:'第五章进入魔王城时选“否”，让白（Sheero）留在入口。与盖乌会合后，先返回入口和她对话，再挑战魔王。',spoiler:true,sections:[{id:'choice',title:'入城时的同行选择',blocks:blocks('flow-upper',117,118)},{id:'return',title:'与盖乌会合后返回入口',blocks:blocks('flow-upper',137,140)}]},
  {category:'side-quests',id:'time-branches',title:'时间分歧：哪些选择会提前结束旅程',description:'按第六、七章的实际对话节点查看继续主线的选择。',spoiler:true,sections:[{id:'past',title:'第六章：是否改变过去',blocks:blocks('flow-upper',153,154)},{id:'future',title:'第七章：继续寻找嘉隆',blocks:blocks('flow-lower',26,33)}]},
  {category:'side-quests',id:'love',title:'阿努莉斯的记忆与爱情事件',description:'查看爱情的使用、记忆变化和后续结局入口。',redirect:base+'postgame/love/'}
 ];
@@ -98,6 +109,13 @@ for(const record of [...supplements.gems,...supplements.reminders,...supplements
   record.imageSrc=image.src;
  }
 }
+const scales=require('./astlibra-scale-builds.cjs');
+const [rules]=systems.splice(systems.findIndex(p=>p.id==='libra'),1);
+rules.category=scales.category;
+const scalePages=[rules,...scales.chapters.map(([id,label])=>({
+ category:scales.category,id,label,title:label+' · 天平搭配推荐',
+ description:'按战斗方式选择一套搭配。每件道具占一个挂盘，括号内为重量。',indexType:'libraBuilds'
+}))];
 systems.unshift({category:'systems',id:'beginners',title:'新手入门：成长、加点与战斗配置',description:'从难度选择到成长盘、装备精通、嘉隆与天平，按第一次游玩的顺序理解系统。',indexType:'beginner',sources:[]});
 equipment.unshift({category:'equipment',id:'database',title:'装备与道具文字查询',description:'按名称、属性、精通奖励和来源检索 521 条装备与道具记录，并对照原图。',indexType:'items',sources:['equipment']});
 equipment.unshift({category:'equipment',id:'crafting',title:'装备制作：材料、数量与费用',description:'221 条装备记录的制作条件、材料来源与用途反查。',indexType:'crafting',sources:['equipment']});
@@ -105,15 +123,16 @@ equipment.unshift({category:'equipment',id:'builds',title:'分阶段配装与嘉
 bosses.unshift({category:'bosses',id:'tactics',title:'首领打法：招式、应对与卡点排查',description:'48 场主线与新章遭遇的准备、招式处理与常见失败原因。',indexType:'tactics',sources:[]});
 bosses.push({category:'bosses',id:'geraldin',title:'斗神杰拉丁：火山入口与限时战',description:'从火山隐藏入口挑战守卫与杰拉丁，核对胜利奖励。',indexType:'geraldin',sources:[]});
 const rewardAudit={category:'collectibles',id:'reward-audit',title:'宝箱奖励与开启条件核对',description:'104 条位置记录的奖励、数量、开启条件与对应核对依据。',indexType:'collectionAudit',sources:[]};
-const pages=[...main,...postgame,...equipment,...skills,...systems,...bosses,...collections,...events,gemIndex,reminderIndex,rewardAudit];
-for(const p of pages){p.href=href(p);p.sources=[...new Set((p.sources||[]).concat((p.sections||[]).flatMap(s=>s.blocks.map(b=>b.doc)),(p.all||[]).map(b=>b.doc)))];}
+const pages=[...main,...postgame,...equipment,...skills,...scalePages,...systems,...bosses,...collections,...events,gemIndex,reminderIndex,rewardAudit];
+for(const p of pages){p.href=p===rules?base+'systems/libra/':href(p);p.sources=[...new Set((p.sources||[]).concat((p.sections||[]).flatMap(s=>s.blocks.map(b=>b.doc)),(p.all||[]).map(b=>b.doc)))];}
 const categories=[
  {id:'walkthrough',title:'主线图文流程',description:'从天平洞窟到铁娘子，按区域和推进目标阅读。',pages:main},
  {id:'postgame',title:'新章与结局',description:'重访区域、元件回收、盖亚迷宫与爱情事件。',pages:[gemIndex,...postgame]},
  {id:'collectibles',title:'地图与宝箱',description:'按探索区域查地图、开启条件和宝箱位置。',pages:[rewardAudit,...collections]},
  {id:'equipment',title:'装备与道具',description:'521 条文字记录与原图对照，按名称、属性和来源查询。',pages:equipment},
  {id:'skills',title:'嘉隆技能',description:'按战斗与探索用途查询 96 项技能的消耗、来源和效果。',pages:skills},
- {id:'systems',title:'天平、合成与斗技场',description:'查询天平效果、强化、配方、小徽章奖励与杯赛。',pages:systems},
+ {id:scales.category,title:'天平',description:'先看平衡与强化规则，再按章节选择近战、魔法或全攻击搭配。',pages:scalePages},
+ {id:'systems',title:'合成与斗技场',description:'查询合成配方、小徽章奖励与杯赛。',pages:systems},
  {id:'bosses',title:'首领与隐藏区域',description:'48 场主线与新章遭遇打法，以及 6 名隐藏首领的入口、机制和奖励。',pages:bosses},
  {id:'side-quests',title:'人物事件与分支',description:'按进度检查易错过事项，单独查看人物选择和结局相关事件。',pages:[reminderIndex,...events]},
  {id:'achievements',title:'成就与常见问题',description:'本体与新章 84 项成就的条件、前置、完成顺序与对应路线。',pages:[]}
@@ -121,4 +140,3 @@ const categories=[
 // Preserve existing inbound step links when the new reading sections change.
 const aliases={'chapter-1':{finish:'golden-dragon'},'chapter-4':{underwater:'cards'},'chapter-5':{mist:'mist'},'chapter-7':{hometown:'branch'},'chapter-8':{retreat:'future'},'final-chapter':{rush:'trials'}};
 module.exports={base,data,docs,blocks,main,postgame,equipment,skills,systems,bosses,collections,pickups,events,pages,categories,aliases,ref,href,...supplements,gemIndex,reminderIndex};
-
