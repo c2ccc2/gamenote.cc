@@ -1,4 +1,14 @@
 const titles=require('../../content/games/ori-and-the-will-of-the-wisps/field-titles.json');
+const stock={
+  vitality:[200,'配合韧性碎片练首领。若只差一枚生命碎片就能合成一格，也可以先回收集区。','Pair with Resilience for boss practice. If one fragment would complete a permanent cell, consider collecting it first.'],
+  energy:[200,'常用弓或闪光时优先买。它提高上限，连续施法仍要安排补给。','Prioritize this for frequent bow shots or Flash. A larger pool still needs refills.'],
+  harvest:[250,'沿路反复打小怪时装备，准备挑战首领前把槽位换给生存或输出。','Equip while clearing groups on repeat visits. Swap to defense or damage before a boss.'],
+  overcharge:[300,'先在熟悉的房间试用。练新首领时避免与鲁莽同时装备，两者都会增加承伤。','Test in familiar rooms. Avoid combining with Reckless while learning a boss, since both increase incoming damage.'],
+  swap:[300,'能量上限较高时可换出更多生命。交换后再检查能否负担照明和恢复。','Trade a larger energy pool for health. Check that you can still afford Flash and Regenerate afterward.'],
+  finesse:[200,'适合持续连击。需要一击清掉小怪时，按未触发增伤的情况安排下一次闪避。','Use for sustained attacks. When planning a dodge, assume the bonus will not trigger.'],
+  wingclip:[200,'配精灵之弧清理空中目标。进入地面战前换回通用碎片。','Pair with Spirit Arc for airborne targets. Switch back to a general shard for ground fights.'],
+  triple:[2200,'集中回收高台物品时再买。若卡在沙层或水下通道，先推进挖掘或水下冲刺。','Buy for a sweep of high ledges. For sand or underwater barriers, pursue Burrow or Swim Dash first.']
+};
 const records={
   ...require('../../content/games/ori-and-the-will-of-the-wisps/basics-and-quests.json'),
   ...require('../../content/games/ori-and-the-will-of-the-wisps/field-guide.json'),
@@ -19,7 +29,8 @@ const quests=[
   ['diamond-in-the-rough','风袭废墟 · 托克','Wastes · Tokk','挖掘铁铲旁的宝石，交给碎片商人得奥秘。','Burrow by the shovel and deliver the gem to Twillen for Secret.']
 ];
 records.quests=quests.map(([id,a,b,c,d])=>[id,a,b,c,d,id]);
-records['shard-upgrades']=records.shards.filter(r=>r[3].includes('→')||r[0]==='Aw1')
+const shardLevels={Ai2:4,Ai3:3,Ai4:2,Aw1:2,Aw3:2,Al1:2,Ab1:3,Ab3:2,Ad1:3,Ad2:2,vitality:3,energy:3,harvest:3,finesse:2};
+records['shard-upgrades']=records.shards.filter(r=>Object.hasOwn(shardLevels,r[0]))
   .map(([id,a,b,c,d])=>[id,a,b,c,d,'shards#'+id]);
 records.twillen.push(...records.shards.filter(r=>r.length===5).map(([id,a,b,c,d])=>[id,a,b,c,d,'shards#'+id]));
 const links={
@@ -58,9 +69,9 @@ function render(key,entries,t,go,url,maps,pages){
   };
   const note={
     'shards':t('按地图区域排列，最后八项由 Twillen 出售。箭头表示强化后的数值。','Listed by area, followed by eight purchases from Twillen. Arrows show successive levels.'),
-    'shard-upgrades':t('先取得碎片，再到 Twillen 的强化栏查看。下表列出已核对的等级变化。各级费用与总价尚待核对，请以当前存档报价为准。','Obtain the shard and visit Twillen’s upgrade tab. Verified level changes appear below. Individual prices and totals still need checking against the shop.'),
+    'shard-upgrades':t('31 种碎片中有 14 种可以强化。取得时按 1 级计，全部升满共需强化 22 次。表内初购价不含强化费，各级强化费请查看 Twillen 当前报价。','14 of the 31 shards can be upgraded. Counting each starting tier as level 1, maxing all shards takes 22 upgrades. Purchase prices exclude upgrades. Check Twillen’s menu for each upgrade fee.'),
     'weapon-upgrades':t('以下按 PC Gamer 记录的精灵之光报价举例，实际费用以当前难度的商店为准。合计按原价 800 计算，首购半价时减 400。','Examples use PC Gamer’s prices. Check your shop for difficulty differences. Totals include 800 Spirit Light for the base skill. Subtract 400 for a half-price purchase.'),
-    'twillen':t('以下八种碎片可直接购买。单价尚待核对。','Eight purchasable shards are listed below. Shop prices are pending verification.'),
+    'twillen':t('八件初购合计 3,850 精灵之光，暂缓三段跳则需 1,650。生命和能量一起买需 400，再加光芒收割共 650。以上均不含强化费。','All eight cost 3,850 Spirit Light, or 1,650 without Triple Jump. Vitality and Energy together cost 400, or 650 with Light Harvest. Upgrades cost extra.'),
     'quests':t('按委托人所在区域查找。点击任务名查看步骤。','Find the quest giver by region. Select a quest for the full route.')
   }[key];
   const table=['quests','weapon-upgrades','shard-upgrades'].includes(key);
@@ -69,21 +80,48 @@ function render(key,entries,t,go,url,maps,pages){
     '<a href="#'+entries[idx][0]+'">'+t(['水墨沼泽','夸洛克地穴','泉源林地','泉源','寂静森林','午夜地牢','光之池','鲍尔之触','沃林深处','风袭废墟','商店'][i],['Marsh','Hollow','Glades','Mill','Woods','Burrows','Pools','Mountain','Depths','Wastes','Shop'][i])+'</a>').join(' · ')+'</nav>':
     table?'':'<nav>'+entries.map(anchor).join(' · ')+'</nav>';
   let body=nav+(note?'<p>'+note+'</p>':'');
+  const number='<input type="number" min="0" max="99999999" step="1" inputmode="numeric">';
+  const cart=()=>'<p>'+t('只勾选准备购买的碎片，买完后取消勾选。购物清单和持有金额在本浏览器的商店与强化页共用。','Select only planned purchases. Uncheck each shard after buying it. Both pages share this list and your balance in this browser.')+'</p><div class="ori-cart">'+
+    records.twillen.filter(([id])=>stock[id]).map(([id,a,b])=>'<label><input type="checkbox" data-buy="'+id+'" value="'+stock[id][0]+'"> '+t(a,b)+' · '+stock[id][0]+'</label>').join('')+'</div>';
+  if(key==='twillen'){
+    body+='<p>'+t('首次见面在水墨沼泽通往夸洛克地穴的交界。回访时传送到林地井 G32，向西进入村庄左侧洞穴。井未修好时，先找格罗姆交一块矿石。','Meet Twillen at the crossing from Inkwater Marsh into Kwolok’s Hollow. On return, warp to G32 and enter the cave on the west side of the village. Give Grom one ore to repair the well if needed.')+' <a href="'+url('spirit-wells')+'#Tg1">G32</a> · '+go('kwoloks-hollow')+'</p>';
+    body+='<h2>'+t('强化栏 · 14 种','Upgrade menu · 14 shards')+'</h2><p>'+records['shard-upgrades'].map(([id,a,b])=>'<a href="'+url('shard-upgrades')+'#'+id+'">'+t(a,b)+'</a>').join(' · ')+'</p>';
+    body+='<div id="ori-budget" hidden><h2>'+t('初购预算','Shopping list')+'</h2><label>'+t('持有精灵之光','Spirit Light on hand')+' '+number+'</label>'+cart()+'<p><output aria-live="polite"></output></p><small></small><a href="'+url('shard-upgrades')+'#ori-budget">'+t('合并计算强化开销','Add upgrade costs')+'</a></div><script defer src="/assets/ori-budget.js"></script>';
+  }
+  if(['shards','twillen','shard-upgrades'].includes(key))body+='<p>'+t('初购价参考','Purchase prices from')+' · <a href="https://www.jeuxvideo.com/wikis-soluce-astuces/1194621/fragments-spirituels-fragments-vendus-par-twillen.htm">Jeuxvideo.com · Twillen</a></p>';
   if(table){
     const heads=key==='quests'?t(['任务','区域与委托人','条件与奖励'],['Quest','Location and giver','Requirements and rewards']):
       key==='weapon-upgrades'?t(['升级','效果','强化费','合计'],['Upgrade','Effect','Upgrade cost','Total']):
       t(['碎片','强化变化','获取'],['Shard','Progression','Source']);
     body+='<div class="ori-table"><table><thead><tr>'+heads.map(v=>'<th scope="col">'+v+'</th>').join('')+'</tr></thead><tbody>';
     for(const [id,a,b,c,d,x] of entries){
-      const cells=key==='quests'?[go(id),t(a,b),t(c,d)]:key==='weapon-upgrades'?[t(a,b),t(c,d),x,Number(x)+800]:[t(a,b),t(c,d),ref(x)];
+      const cells=key==='quests'?[go(id),t(a,b),t(c,d)]:key==='weapon-upgrades'?[t(a,b),t(c,d),x,Number(x)+800]:[t(a,b)+'<br>'+t('满级 '+shardLevels[id],'Max Lv. '+shardLevels[id]),t(c,d),ref(x)+(stock[id]?'<br><a href="'+url('twillen')+'#'+id+'">'+t('初购 ','Buy for ')+stock[id][0]+'</a>':'')];
       body+='<tr id="'+id+'"><th scope="row">'+cells[0]+'</th>'+cells.slice(1).map(v=>'<td>'+v+'</td>').join('')+'</tr>';
     }
-    return body+'</tbody></table></div>';
+    body+='</tbody></table></div>';
+    if(key==='shard-upgrades'){
+      body+='<div id="ori-budget" hidden><h2>'+t('剩余强化预算','Remaining upgrade budget')+'</h2><p>'+
+        t('按存档选择当前等级，未取得的按 1 级估算。填入各级报价，未知留空。合计包含已勾选的初购价和全部已填的剩余强化费。','Set current levels, starting at 1 for unowned shards. Leave unknown prices blank. The total includes selected purchases and all priced upgrades above your current levels.')+
+        '</p><label>'+t('持有精灵之光','Spirit Light on hand')+' '+number+'</label>'+cart()+'<p><output aria-live="polite"></output></p><small></small><div class="ori-cost-grid">'+
+        entries.map(([id,a,b])=>{
+          const levels=Array.from({length:shardLevels[id]},(_,i)=>i+1);
+          return '<fieldset data-shard="'+id+'"><legend><a href="#'+id+'">'+t(a,b)+'</a></legend><label>'+t('当前等级','Current level')+' <select>'+
+            levels.map(n=>'<option>'+n+'</option>').join('')+'</select></label>'+
+            levels.slice(1).map(n=>'<label>'+t('升级 ','Level ')+(n-1)+' → '+n+' '+number+'</label>').join('')+'</fieldset>';
+        }).join('')+'</div><a href="#ori-budget">'+t('查看合计','View summary')+'</a></div><script defer src="/assets/ori-budget.js"></script>';
+      body+='<h2>'+t('不可强化的 17 种碎片','17 shards with no upgrades')+'</h2><p class="ori-fixed-shards">'+records.shards.filter(([id])=>!shardLevels[id]).map(([id])=>ref('shards#'+id)).join(' · ')+'</p>';
+      body+='<p>'+t('等级参考','Upgrade reference')+' · <a href="https://www.xboxachievements.com/game/ori-and-the-will-of-the-wisps/achievement/192638-shard-hunter.html">XboxAchievements · Shard Hunter</a></p>';
+    }
+    return body;
   }
   return body+entries.map(([id,a,b,c,d,x,y])=>{
     const refs=key==='shards'?'':x;
-    const extra=key==='shards'?'<p>'+t('获取方式 · ','Source · ')+(x?t(x,y):go('twillen'))+'</p>':
-      key==='weapons'&&x.startsWith('weapon-upgrades')?'<p>'+t('常规售价 800 精灵之光，首购 400。','Regular price 800 Spirit Light. First purchase 400.')+'</p>':'';
+    const item=['shards','twillen'].includes(key)&&stock[id];
+    const level=key==='shards'||item?'<p class="ori-tier">'+(shardLevels[id]?'<a href="'+url('shard-upgrades')+'#'+id+'">'+t('最高 '+shardLevels[id]+' 级 · 查看强化效果','Max level '+shardLevels[id]+' · View upgrades')+'</a>':t('不可强化','No upgrades'))+'</p>':'';
+    const extra=level+(item?'<p class="ori-price"><strong>'+t('初购 '+item[0]+' 精灵之光','Purchase for '+item[0]+' Spirit Light')+'</strong> · '+
+      (key==='shards'?'<a href="'+url('twillen')+'#'+id+'">Twillen</a>':t('商店','Shop'))+'</p><p>'+t(item[1],item[2])+'</p>':
+      key==='shards'?'<p>'+t('获取方式 · ','Source · ')+(x?t(x,y):go('twillen'))+'</p>':
+      key==='weapons'&&x.startsWith('weapon-upgrades')?'<p>'+t('常规售价 800 精灵之光，首购 400。','Regular price 800 Spirit Light. First purchase 400.')+'</p>':'');
     const details=[refs,links[key+'#'+id]].filter(Boolean).join(',').split(',').filter(Boolean).map(ref);
     const map=maps.locations(key,id,t,url('interactive-map')) ||
       (key==='shards'&&id==='Ak1'?ref('kwoloks-hollow#quickshot'):key==='shards'&&id==='Aw3'?ref('wellspring#thorn'):'');

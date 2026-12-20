@@ -6,12 +6,19 @@
  const bar=root.querySelector('.ori-progress'),filter=bar.querySelector('button');
  const en=document.documentElement.lang==='en';
  let pending=false;
+ const links=[...root.querySelectorAll('[data-light]')].map(a=>[a,document.getElementById(a.hash.slice(1)).querySelector('input')]);
  const groups=[...root.querySelectorAll('[data-area-count]')].map(counter=>{
    const heading=document.getElementById(counter.closest('a').hash.slice(1));
    const intro=heading.nextElementSibling,grid=intro.nextElementSibling;
    return {counter,parts:[heading,intro,grid,grid.nextElementSibling],items:[...grid.querySelectorAll('.ori-tick input')]};
  });
  function paint(){
+   for(const [a,b] of links){
+     a.classList.toggle('done',b.checked);
+     a.hidden=pending&&b.checked;
+     a.setAttribute('aria-label',a.textContent+(b.checked?(en?' completed':' 已完成'):''));
+   }
+   root.querySelectorAll('.ori-light li').forEach(row=>row.hidden=!row.querySelector('[data-light]:not([hidden])'));
    boxes.forEach(b=>b.closest('section').hidden=pending&&b.checked);
    for(const {counter,parts,items} of groups){
      const done=items.filter(b=>b.checked).length;

@@ -20,7 +20,10 @@ module.exports = [
   ]],
   ['资料图鉴','Database',[
     ['weapons','武器与工具','Weapons and tools',[
-      ['moreland','Moreland 850','长枪。Gear Up 领钱后可在 Ammu-Nation 找 Andrew 选购，用于出店后的遭遇战。任务也接受其他长枪。','Long gun available from Andrew at Ammu-Nation after collecting payment in Gear Up. Useful for the encounter outside. Other long guns also qualify.','gear-up'],
+      ['moreland','Moreland 850','泵动式霰弹枪，12号口径，标准弹匣5发，售价700美元。Gear Up 时在 Ammu-Nation 选购；适合近距离战斗。','Pump-action 12-gauge shotgun, 5-round standard capacity, $700. Available at Ammu-Nation in Gear Up; useful at close range.','gear-up'],
+      ['sm69','Shrewsbury SM-69','大型猎物适用狙击步枪，7.62×51毫米，标准弹匣5发，售价1,850美元。武装国度狩猎武器门店购买。','Big-game sniper rifle, 7.62×51 mm, standard 5-round capacity, $1,850. Buy from Ammu-Nation hunting inventory.'],
+      ['bret-rifle','Killtelligence SM-69','SM-69独特狩猎变体，第二章老兵猎手教学中获得，遗失可查看武装国度武器储物柜。','Unique SM-69 hunting variant granted in Veteran Hunted in Chapter 2. Check the Ammu-Nation weapon locker if lost.'],
+      ['w22','Wortham W-22','小型猎物半自动步枪，.22 LR，标准弹匣15发。武装国度狩猎门店购买，或完成布雷特首组委托获得。','Semi-automatic small-game rifle, .22 LR, 15-round standard capacity. Available at hunting-inventory Ammu-Nation stores or as Bret’s first deck reward.'],
       ['revolver','左轮手枪 / Revolver','手枪类，任务限定拾取机会。Don Gone 搜查拖车时优先拾取，处理 Blista 前检查武器栏。','A sidearm with a limited pickup window. Search the trailer during Don Gone and check your loadout before disposing of the Blista.','don'],
       ['cutter','切割工具 / Cut-Off Tool','第三章 Meet the Heders 期间随码头任务获得，免费且两位角色均可使用。用专注模式找发亮的黄色 SCOOP 货柜，靠近箱门按提示切开。','Free permanent tool shared by both characters after the Chapter 3 dock job Meet the Heders. Highlight yellow SCOOP containers with Focus and follow the cutting prompt at the doors.']
     ]],
@@ -28,7 +31,12 @@ module.exports = [
       ['ganado','Ganado','Jason 的任务用车。在 Just a Scratch 驾驶，发动机修复与喷漆均为 0 美元。','Jason’s vehicle in Just a Scratch. The mission covers both engine restoration and a respray.','scratch'],
       ['bison','Bravado Bison 900','Cal 的 1995 年款皮卡。钓点会合后可驾驶它去 Hamlet，途中会遇到活动桥。','Cal’s 1995 pickup. Meet him at the fishing spot to drive it towards the Hamlet drawbridge.','attention'],
       ['phoenix','Phoenix','扣车场任务目标车。在 Hamlet 警局对面取车，喷漆后需要交给 Brian。','Recover this impounded car across from Hamlet police station. Respray it before handing it over to Brian.','attention'],
-      ['fr36','Fathom FR36','高速跑车，登记费 3,650 美元。中午后去 Port Gellhorn 南侧赛车场，在直线赛道和看台后停车区找。没有出现就睡到次日中午再试。','Fast sports car with a $3,650 registration fee. Search the drag strip and the parking behind the stands south of Port Gellhorn after noon. Sleep until the next midday to retry.']
+      ['fr36','Fathom FR36','高速跑车，登记费 3,650 美元。中午后去 Port Gellhorn 南侧赛车场，在直线赛道和看台后停车区找。没有出现就睡到次日中午再试。','Fast sports car with a $3,650 registration fee. Search the drag strip and the parking behind the stands south of Port Gellhorn after noon. Sleep until the next midday to retry.'],
+      ['thrax','Truffade Thrax','超级跑车，双座，登记需100,000美元。可在 Hamlet 的 Boone Speedway 南侧停车区寻找运车卡车，重点检查黄色货柜旁车辆。未出现可存档重读。Randy 最后一项汽车委托另有任务专属刷新。','Two-seat supercar with a $100,000 registration fee. Search the transporter lot south of Boone Speedway in Hamlet, especially near the yellow container. Save and reload if absent. Randy’s final request has a separate mission-only spawn.'],
+      ['gauntlet','Bravado Gauntlet Hellfire','双座肌肉车，标准车型登记费28,400美元。安布罗西亚喷漆店西北的 Hog Stars Garage 据点内有独特改装款 Devil’s Rope Gauntlet，也可用于兰迪的车辆委托。','Two-seat muscle car, $28,400 standard registration. A customised Devil’s Rope variant is found inside Hog Stars Garage northwest of Ambrosia’s respray shop and can satisfy Randy’s request.'],
+      ['growler','Pfister Growler','第三章傍湾区公寓笔记本密码 MuffinsQueen15，获得车库密码92665后去拉佩尔领取粉色车。另可在罪恶城南区北部加油站对面二手车商前寻找普通款。','In Chapter 3, use MuffinsQueen15 on the Bayside laptop, then 92665 at the La Perle garage for the pink car. Ordinary versions also appear at the used dealership opposite the northern Southside gas station.'],
+      ['jugular','Ocelot Bloodless Jugular','独特改装轿车，四座，登记费28,550美元。到贝尔维尔北部住宅区检查房屋旁的车库，兰迪委托也会指向这里。','Unique four-seat sedan, $28,550 to register. Check the garage beside a house in northern Belville; Randy’s request points here as well.'],
+      ['cheetah','1010 Cheetah','第三章提前查看联名帖子并拍摄五处1010壁画。完成后到萨尔顿南部仓库输入1010开门，取得特殊跑车。登记后才可长期保留。','Activate the collaboration post early in Chapter 3 and photograph all five murals. Enter 1010 at the southern Salton garage to claim the unique car, then register it to keep it.']
     ]]
   ]],
   ['探索与收集','Exploration',[

@@ -89,11 +89,6 @@ const notes={
  Tt3:['沿上层沙道越过激光，是进入遗迹前的回访点。','Follow the upper sand route past the beams to return to the ruins entrance.'],
  Tr1:['从破损壁画下方钻入右侧沙层，再向西找祭坛。','Burrow right below the broken mural. Return west for the shrine.'],
  Te1:['中央入口左侧，终战前可从这里传送离开补漏。','Left of the central entrance. Travel from here before the finale.'],
- Hi1:['从巢穴下层井往下，用精灵重击砸穿裂地。贴地敌人靠近时上挑，落地前留二段跳。','Smash the cracked floor below the den well. Launch ground enemies and save your second jump for landing.'],
- Hi2:['从初遇奥菲尔的空地下到空心木头内，向下寻找入口。先打空中敌人，别在角落停留。','Drop into the hollow log below Opher’s clearing. Clear flying enemies first and avoid the corners.'],
- Hg1:['在林地井西北，沿树枝向左上回查。先观察上一波留下的弹丸，再跳向下一处落点。','Check the branches northwest of the Glades well. Watch for lingering shots before moving into the next wave.'],
- Hs1:['从森林东井向东到史雷克出现过的空地，分岔走下路。把远处的弹丸反弹给射手。','Go east of the second woods well to Shriek’s clearing. Take the lower fork. Bash shots back at ranged enemies.'],
- Hd1:['从交灯笼的莫基继续往西。带闪光进暗道，用精灵之刃清近身敌人，保留照明能量。','Continue west past the lantern trade. Take Flash into the dark and use Spirit Edge to conserve energy.'],
  Ri1a:['从奥菲尔下方树洞往东找石座。抓钩离花后再冲刺，别在短台上多跳。','Go east from the log below Opher. Dash after releasing a flower and skip extra jumps on short ledges.'],
  Rk1a:['从井往西下到水边，在制图师前的岔路往上。下行段贴内侧落下，留冲刺修正落点。','Descend west from the well. Turn up before Lupo. Drop along the inside edge and keep Dash for corrections.'],
  Rw1a:['从水磨上层向东滑翔找入口。利用水轮上升侧起跳，接蓝花越过空隙。','Glide east from the upper mill. Jump from the rising side of a wheel and grapple across gaps.'],
@@ -147,6 +142,8 @@ function render(key,t,url,go){
   const [,,,kind,,zh,en]=info.get(key);
   const list=rows(kind);
   let html='<p>'+t(zh,en)+'</p>';
+  if(kind==='H')html+='<p>'+t('初始 3 个碎片槽，五座首胜后共 8 个。水墨沼泽有两座，I56 在豪尔巢穴，I57 在奥菲尔下方。若只差一槽，先核对这两处。','Start with three slots and reach eight after five first clears. If you are one short, check both marsh shrines first. I56 is in Howl’s Den and I57 is below Opher.')+'</p><p>'+t('参考','References')+' · <a href="https://gamerwalkthroughs.com/ori-and-the-will-of-the-wisps/inkwater-marsh/">Gamer Walkthroughs · I57</a> · <a href="https://video-game-guide-walkthrough.supersoluce.com/solution/ori-and-the-will-of-the-wisps-guide-walkthrough/spirit-shrines/">Game of Guides · Spirit Shrines</a></p>';
+  if(kind==='R')html+='<p>'+t('共 8 项。以游戏内默认竞速影子的成绩为目标，跑得更快才算胜出。首胜每项奖励 1,000 精灵之光。先跟跑认路，再比较自己从哪个落点开始落后。','There are eight trials. Beat the default ghost for 1,000 Spirit Light on your first win per course. Follow it once to learn the turns, then find the first landing where you lose ground.')+' <a href="https://www.bilibili.com/video/BV1W7411f7Gs/">'+t('八区跑法演示','Eight course demos (Chinese)')+'</a></p>';
   if(kind==='Q'){
     const rewards=[
       ['格勒克矿石','Gorlek Ore',['fang','lost-compass']],
@@ -176,11 +173,36 @@ function render(key,t,url,go){
   const support={G:['grom','fang','lost-compass'],D:['tuley','tree-keeper'],J:['spirit-arc'],S:['quest-rewards','spirit-trials'],W:['wisps'],T:['beginners'],H:['shard-builds'],m:['into-the-burrows'],R:['movement'],L:['lupo'],E:['lupo']};
   html+='<p>'+support[kind].map(go).join(' · ')+'</p><nav id="areas">'+byRegion.map(([r,items])=>'<a href="#area-'+r.code+'">'+r.name[lang]+' (<span data-area-count>'+items.length+'</span>)</a>').join(' · ')+'</nav>';
   html+='<p>'+t('金圈标明点位。井的方位按同区域直线距离估算，实际通道可能需要绕行。点编号可在交互地图定位。','Gold rings mark locations. Well references use straight-line distance within each area, not traversable paths. Select a number to open the interactive map.')+'</p>';
+  if(kind==='G')html+='<p>'+t('按地标查路线，按下方地图编号勾选。路线顺序与编号无关。','Use landmarks to find routes and map pins to track pickups. Route order differs from pin order.')+' <a href="https://www.neoseeker.com/ori-and-the-will-of-the-wisps/Gorlek_Ore">Neoseeker · Gorlek Ore</a></p>';
+  const closestWell=m=>ids(m)==='Sg18'?index.get('Tw1'):wells.filter(w=>w.region===m.region).reduce((a,b)=>distance(a,m)<distance(b,m)?a:b);
+  if(kind==='S')html+='<p>'+t('先选参照井，再按方位查漏。每组按离井的直线距离从近到远排列，编号可跳到下方小图。编号挤在一起时，先核对上下层再勾选。','Choose a well and scan one direction at a time. Pins are sorted by straight-line distance from the well. Follow a number to its inset and check the floor before marking nearby pins.')+'</p>';
   for(const [r,items] of byRegion){
-    html+='<h2 id="area-'+r.code+'">'+r.name[lang]+' · '+items.length+'</h2><p>'+t(...r.note)+' <a href="'+url('regional-maps')+'#region-'+r.code+'">'+t('区域图','Area map')+'</a></p><div class="ori-points">';
+    let routes='';
+    if(kind==='S'){
+      const groups=new Map();
+      for(const m of items){
+        const w=closestWell(m);
+        const x=Math.abs(m.px-w.px)>10?(m.px<w.px?t('西','W'):t('东','E')):'';
+        const y=Math.abs(m.py-w.py)>10?(m.py<w.py?t('北','N'):t('南','S')):'';
+        const direction=t(x+y,y+x)||t('附近','Nearby');
+        const label=point(w)+' · '+direction;
+        if(!groups.has(label))groups.set(label,{w,pins:[]});
+        groups.get(label).pins.push(m);
+      }
+      routes=require('./ori-light.cjs')(r.code,items,t)+'<ul class="ori-light">'+[...groups].sort(([a],[b])=>a.localeCompare(b)).map(([label,{w,pins}])=>{
+        pins.sort((a,b)=>distance(a,w)-distance(b,w));
+        return '<li>'+label+' ('+pins.length+') '+pins.map(m=>'<a data-light href="#'+ids(m)+'">'+m.num+'</a>').join(' ')+'</li>';
+      }).join('')+'</ul>';
+    }
+    if(kind==='G'){
+      const ore=require('./ori-ore.cjs')[r.code];
+      assert.equal(ore.length,items.length);
+      routes='<ul class="ori-ore">'+ore.map(row=>'<li>'+t(...row)+'</li>').join('')+'</ul>';
+    }
+    html+='<h2 id="area-'+r.code+'">'+r.name[lang]+' · '+items.length+'</h2><div><p>'+t(...r.note)+' <a href="'+url('regional-maps')+'#region-'+r.code+'">'+t('区域图','Area map')+'</a></p>'+routes+'</div><div class="ori-points">';
     for(const m of items){
       const id=ids(m);
-      const well=wells.filter(w=>w.region===r.code).reduce((a,b)=>distance(a,m)<distance(b,m)?a:b);
+      const well=closestWell(m);
       const x=m.px-well.px,y=m.py-well.py;
       const dir=(Math.abs(y)>10?(y>0?t('南','south'):t('北','north')):'')+(Math.abs(x)>10?(x>0?t('东','east'):t('西','west')):'');
       const near=m.layer==='T'?t('井的位置','Well coordinates'):point(well)+' '+t('井附近','nearby');
@@ -189,17 +211,18 @@ function render(key,t,url,go){
       const title=m.icon==='i_eye'?t('雕像眼石','Eyestone'):m.layer==='R'?t('起点','Start'):m.label[lang];
       const pair=['Ei3 Ei4','Ed1 Ed2','Ll1 Ll2','Ew1 Ew3','Li4 Li5','Ek1 Ek2'].find(s=>s.split(' ').includes(id));
       let body=notes[id]?'<p>'+t(...notes[id])+'</p>':'';
+      if(kind==='H')body=require('./ori-shrines.cjs')(id,t);
       if(pair){
         const other=pair.split(' ').find(code=>code!==id);
         body='<p>'+t('这两处的路线与编号尚待实机核对，请按地形辨认。','The two routes may be reversed. Match them by terrain until the pins are verified in game.')+'</p>'+body+
           '<p><a href="#'+other+'">'+t('对照','Compare')+' '+index.get(other).num+'</a> · '+t(...notes[other])+'</p>';
       }
       if('LEGS'.includes(m.layer)){
-        const anchor=markers.filter(n=>n.region===m.region&&['K','J','H','R','CL','D'].includes(n.layer)&&n!==m).sort((a,b)=>distance(a,m)-distance(b,m))[0];
+        const anchor=markers.filter(n=>n.region===well.region&&['K','J','H','R','CL','D'].includes(n.layer)&&n!==m).sort((a,b)=>distance(a,m)-distance(b,m))[0];
         body+='<p>'+t('底图坐标','Map coordinates')+' · '+Math.round(m.px)+' / '+Math.round(m.py)+'</p>';
         if(anchor)body+='<p>'+t('附近地标','Nearby landmark')+' · '+point(anchor)+' '+anchor.label[lang]+'</p>';
       }
-      if(kind==='R')body+='<p>'+t('终点','Finish')+' '+point(index.get(id.replace(/a$/,'b')))+'</p>';
+      if(kind==='R')body+='<p>'+t('起点','Start')+' '+point(m)+' → '+t('终点','Finish')+' '+point(index.get(id.replace(/a$/,'b')))+'</p>'+require('./ori-trials.cjs')(id,t);
       if(m.layer==='J'){
         const stones=markers.filter(n=>n.layer==='I'&&ids(n).startsWith('I'+id.slice(1)));
         if(stones.length)body+='<p>'+t('楔石','Keystones')+' × '+stones.length+' · '+stones.map(point).join(' · ')+'</p>';
@@ -210,12 +233,35 @@ function render(key,t,url,go){
         body+='<p>'+t(row[3],row[4])+'</p>';
       }
       const dest=extras[id]||m.guide;
+      if(kind==='T'){
+        const [page,cn,en]=require('./ori-wells.cjs')[id];
+        body+='<p class="ori-well-trip">'+t(cn,en)+'</p><p>'+go(page)+'</p>';
+        const nearby=markers.filter(n=>n.region===r.code&&['L','E','G','S'].includes(n.layer)&&closestWell(n)===m);
+        const links=['L','E','G','S'].map(layer=>{
+          const pins=nearby.filter(n=>n.layer===layer).sort((a,b)=>distance(a,m)-distance(b,m));
+          if(!pins.length)return '';
+          const [slug,zh,en]=definitions.find(row=>row[3]===layer);
+          return '<a href="'+url(slug)+'#'+ids(pins[0])+'">'+t(zh,en)+' '+pins[0].num+'</a>';
+        }).filter(Boolean);
+        if(links.length)body+='<p>'+t('以此井为参照的各类最近点（直线距离）','Closest pins assigned to this well by straight-line distance')+' · '+links.join(' · ')+'</p>';
+      }else if(['L','E','G','S','H'].includes(kind)){
+        body+='<p><a href="'+url('spirit-wells')+'#'+ids(well)+'">'+t('如何抵达参照井','How to reach the well')+' '+well.num+'</a></p>';
+      }
+      if(kind==='S'){
+        if(r.code==='i')body=require('./ori-marsh-light.cjs')(id,index,point,t)+body;
+        if(r.code==='k')body=require('./ori-hollow-light.cjs')(id,index,point,t)+body;
+        if(r.code==='g')body=require('./ori-glades-light.cjs').card(id,index,point,t)+body;
+        const stacked=items.filter(n=>n!==m&&Math.abs(n.px-m.px)<25&&Math.abs(n.py-m.py)>15);
+        if(stacked.length)body+='<p>'+t('同列查漏','Check nearby levels')+' · '+stacked.map(n=>
+          (n.py<m.py?t('上方','Above'):t('下方','Below'))+' <a href="#'+ids(n)+'">'+n.num+'</a>').join(' · ')+'</p>';
+        body+='<p><a href="#area-'+r.code+'">'+t('返回本区方位表','Back to local groups')+'</a></p>';
+      }
       if(dest&&!dest.startsWith(key+'#'))body+='<p>'+ref(dest)+'</p>';
       body+='<label hidden class="ori-tick"><input type="checkbox" value="'+id+'"> '+t('已完成','Completed')+' · '+m.num+'</label>';
       html+='<section id="'+id+'"><h3>'+point(m)+' · '+title+'</h3><div class="ori-note"><svg aria-hidden="true" viewBox="'+(m.px-88)+' '+(m.py-44)+' 176 88"><image href="/assets/ori-map/world.webp" width="4096" height="4096"/><circle cx="'+m.px+'" cy="'+m.py+'" r="5" fill="none" stroke="#ffcc55" stroke-width="1.8"/></svg><p>'+where+'</p>'+body+'</div></section>';
     }
     html+='</div><a href="#areas">'+t('返回区域索引','Back to areas')+'</a>';
   }
-  return html+'</div><script defer src="/assets/ori-checklist.js"></script>';
+  return html+'</div><script defer src="/assets/ori-checklist.js"></script>'+(kind==='R'?'<script defer src="/assets/ori-times.js"></script>':'');
 }
 module.exports={add,render,counts,info};

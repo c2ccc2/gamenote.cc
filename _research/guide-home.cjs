@@ -31,12 +31,12 @@ ${$('.pbz-landscape').html()}</header>
 <section class="guide-status"><strong>${/guide-complete/.test(note.attr('href')) ? t('攻略已完成','Guide complete') : t('攻略更新','Guide update')}</strong>
 <time datetime="${date}">${date}</time><span>${note.siblings('p').first().html()}</span>
 ${link(note,t('更新详情 →','Details →'))}</section>
-${heading('01',t('主线流程','Walkthrough'))}
-<section class="route">${group(a.slice(3,13),(el,i)=>link(el,'<b>'+String(i+1).padStart(2,'0')+'</b>'+el.text()))}</section>
-${heading('02',t('攻略手册','Field guide'))}
-<section class="library">${group(grid,el=>$.html(el))}</section>
-${heading('03',t('游戏资料','Game information'))}
+${heading('01',t('游戏资料','Game information'))}
 ${$.html($('.pbz-facts'))}${$.html($('.pbz-info p').last())}
+${heading('02',t('主线流程','Walkthrough'))}
+<section class="route">${group(a.slice(3,13),(el,i)=>link(el,'<b>'+String(i+1).padStart(2,'0')+'</b>'+el.text()))}</section>
+${heading('03',t('攻略手册','Field guide'))}
+<section class="library">${group(grid,el=>$.html(el))}</section>
 </main></body></html>`;
   const page = load(html);
   for (const el of page('a,img,link').toArray()) {

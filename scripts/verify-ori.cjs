@@ -38,10 +38,48 @@ const delay=ms=>new Promise(resolve=>setTimeout(resolve,ms));
   for(const width of process.argv.includes('--focused')?[]:[1280,768,390]){
    await send('Emulation.setDeviceMetricsOverride',{width,height:850,deviceScaleFactor:1,mobile:false});
    for(const locale of ['','/en'])for(const [slug,count] of guidePages){
+    if(process.argv.includes('--shards')&&!['/shards','/twillen','/shard-upgrades'].includes(slug))continue;
+    if(process.argv.includes('--collections')&&!Object.hasOwn(require('./lib/ori-collections.cjs').counts,slug.slice(1)))continue;
     if(process.argv.includes('--completion')&&!['/completion','/achievements','/secrets',''].includes(slug))continue;
     const url='http://127.0.0.1:'+server.address().port+locale+'/games/ori-and-the-will-of-the-wisps'+slug+'.html';
     await send('Page.navigate',{url});await delay(200);
     const result=await send('Runtime.evaluate',{expression:'({title:document.title,width:document.documentElement.scrollWidth,entries:document.querySelectorAll("main .ori-note,main .ori-table tbody tr").length,links:document.querySelectorAll("main a").length,ready:document.readyState})',returnByValue:true});
+    if(slug==='/gorlek-ore')assert.equal((await send('Runtime.evaluate',{expression:'document.querySelectorAll(".ori-ore li").length',returnByValue:true})).result.value,40);
+    if(slug==='/shard-upgrades'||slug==='/shards'){
+      const expression=slug==='/shards'?'[document.querySelectorAll(".ori-tier").length,document.querySelectorAll(".ori-tier a").length]':'[document.querySelectorAll(".ori-fixed-shards a").length,[...document.querySelectorAll(".ori-table tbody th")].reduce((n,th)=>n+Number(th.textContent.match(/[0-9]+/)[0])-1,0)]';
+      const tiers=await send('Runtime.evaluate',{expression,returnByValue:true});
+      assert.deepEqual(tiers.result.value,slug==='/shards'?[31,14]:[17,22]);
+    }
+    if(slug==='/shards'||slug==='/twillen'){
+      const prices=await send('Runtime.evaluate',{expression:'[...document.querySelectorAll(".ori-price strong")].map(el=>Number(el.textContent.match(/[0-9]+/)[0])).sort((a,b)=>a-b)',returnByValue:true});
+      assert.deepEqual(prices.result.value,[200,200,200,200,250,300,300,2200]);
+    }
+    if(slug==='/combat-shrines'){
+      const shrines=await send('Runtime.evaluate',{expression:'[...document.querySelectorAll(".ori-shrine")].filter(el=>el.textContent.length>60&&el.parentElement.querySelector("a[href*=spirit-wells]")).length',returnByValue:true});
+      assert.equal(shrines.result.value,5);
+    }
+    if(slug==='/spirit-trials'){
+      const races=await send('Runtime.evaluate',{expression:'[...document.querySelectorAll(".ori-race")].filter(r=>r.textContent.length>30&&r.previousElementSibling.querySelectorAll("a").length===2).length',returnByValue:true});
+      assert.equal(races.result.value,8);
+    }
+    if(slug==='/spirit-wells'){
+      const trips=await send('Runtime.evaluate',{expression:'document.querySelectorAll(".ori-well-trip + p a").length',returnByValue:true});
+      assert.equal(trips.result.value,17);
+    }
+    if(slug==='/spirit-light'){
+      const pins=await send('Runtime.evaluate',{expression:'new Set([...document.querySelectorAll("[data-light]")].filter(a=>document.getElementById(a.hash.slice(1))?.querySelector("h3 a")?.textContent.startsWith(a.textContent)).map(a=>a.hash)).size',returnByValue:true});
+      assert.equal(pins.result.value,149);
+      const marsh=await send('Runtime.evaluate',{expression:'[...document.querySelectorAll(".ori-marsh-check")].filter(p=>p.textContent.length>30&&p.querySelector("a[href*=point]")).length',returnByValue:true});
+      assert.equal(marsh.result.value,16);
+      const hollow=await send('Runtime.evaluate',{expression:'[...document.querySelectorAll(".ori-hollow-check")].filter(p=>p.textContent.length>30&&p.querySelector("a[href*=point]")).length',returnByValue:true});
+      assert.equal(hollow.result.value,14);
+      const glades=await send('Runtime.evaluate',{expression:'[...document.querySelectorAll(".ori-glades-groups a")].filter(a=>document.getElementById(a.hash.slice(1))?.querySelector(".ori-glades-check a[href*=point]")).map(a=>a.hash)',returnByValue:true});
+      assert.equal(new Set(glades.result.value).size,18);
+      const millWell=await send('Runtime.evaluate',{expression:'document.getElementById("Sg18").querySelector("a[href*=spirit-wells]").hash',returnByValue:true});
+      assert.equal(millWell.result.value,'#Tw1');
+      const routes=await send('Runtime.evaluate',{expression:'[...document.querySelectorAll(".ori-light-route")].filter(r=>r.textContent.length>35 && [...r.querySelectorAll("a")].every(a=>document.getElementById(a.hash.slice(1))?.querySelector("h3 a")?.textContent.startsWith(a.textContent))).length',returnByValue:true});
+      assert.equal(routes.result.value,11);
+    }
     if(slug==='/regional-maps'){
       const stat=await send('Runtime.evaluate',{expression:'[document.querySelectorAll("main svg").length,document.querySelectorAll("main a[href*=point]").length,document.querySelectorAll("main svg a").length]',returnByValue:true});
       assert.deepEqual(stat.result.value,[12,388,388]);
@@ -51,15 +89,64 @@ const delay=ms=>new Promise(resolve=>setTimeout(resolve,ms));
   }
   await send('Emulation.setScriptExecutionDisabled',{value:false});
   const evaluate=async expression=>(await send('Runtime.evaluate',{expression,returnByValue:true})).result.value;
+  await send('Page.navigate',{url:'http://127.0.0.1:'+server.address().port+'/games/ori-and-the-will-of-the-wisps/twillen.html'});
+  for(let i=0;i<40;i++){
+    await delay(100);
+    if(await evaluate('!!document.querySelector("#ori-budget:not([hidden])")'))break;
+  }
+  assert.equal(await evaluate('document.querySelectorAll("[data-buy]").length'),8);
+  await evaluate('document.querySelectorAll("[data-buy]").forEach(el=>el.click())');
+  assert.equal(await evaluate('document.querySelector("#ori-budget output").textContent'),'初购 3850');
+  assert(await evaluate('document.documentElement.scrollWidth<=innerWidth'));
+  for(const locale of ['','/en']){
+    const url='http://127.0.0.1:'+server.address().port+locale+'/games/ori-and-the-will-of-the-wisps/shard-upgrades.html';
+    await send('Page.navigate',{url});
+    for(let i=0;i<40;i++){
+      await delay(100);
+      if(await evaluate('!!document.querySelector("#ori-budget:not([hidden])")'))break;
+    }
+    assert.equal(await evaluate('document.querySelectorAll("#ori-budget fieldset input").length'),22);
+    await evaluate('window.fillBudget=(el,v)=>{el.value=v;el.dispatchEvent(new Event("input",{bubbles:true}))};window.budget=document.querySelector("#ori-budget")');
+    if(!locale){
+      await evaluate('fillBudget(budget.querySelector("input"),50);fillBudget(budget.querySelector("fieldset input"),125)');
+      assert.match(await evaluate('budget.querySelector("output").textContent'),/待填 21 项.*已知合计 3975.*至少还差 3925/);
+    }else{
+      assert.match(await evaluate('budget.querySelector("output").textContent'),/Unpriced 21.*Known total 3975.*Need at least 3925/);
+      await evaluate('budget.querySelectorAll("[data-buy]:checked").forEach(el=>el.click())');
+      await evaluate('fillBudget(budget.querySelector("select"),2)');
+      assert.match(await evaluate('budget.querySelector("output").textContent'),/left 21.*Known cost 0.*Unpriced 21/);
+      await evaluate('budget.querySelectorAll("fieldset input:enabled").forEach(el=>fillBudget(el,2))');
+      assert.match(await evaluate('budget.querySelector("output").textContent'),/Balance 8/);
+      await evaluate('budget.querySelectorAll("select").forEach(el=>fillBudget(el,el.options.length))');
+      assert.match(await evaluate('budget.querySelector("output").textContent'),/left 0.*Known cost 0.*Unpriced 0/);
+    }
+    assert(await evaluate('document.documentElement.scrollWidth<=innerWidth'));
+  }
   for(const [key,count] of Object.entries({...require('./lib/ori-completion.cjs').counts,...require('./lib/ori-collections.cjs').counts})){
     if(key==='quest-rewards')continue;
     for(const locale of ['','/en']){
       const page='http://127.0.0.1:'+server.address().port+locale+'/games/ori-and-the-will-of-the-wisps/'+key+'.html';
       await send('Page.navigate',{url:page});await delay(400);
       assert.equal(await evaluate('document.querySelectorAll(".ori-tick input").length'),count);
+      if(key==='spirit-trials'){
+        assert.equal(await evaluate('document.querySelectorAll(".ori-times:not([hidden])").length'),8);
+        if(!locale){
+          await evaluate('document.querySelector(".ori-times").querySelectorAll("input").forEach((el,i)=>{el.value=i?"31.999":"32";el.oninput()})');
+        }
+        assert.equal(await evaluate('document.querySelector(".ori-times output").textContent'),locale?'Ahead by 0.001 s':'领先 0.001 秒');
+        assert(await evaluate('document.documentElement.scrollWidth<=innerWidth'));
+      }
       if(!locale){
         await evaluate('document.querySelector(".ori-tick input").click();document.querySelector(".ori-progress button").click()');
         assert.equal(await evaluate('document.querySelectorAll("[data-tracker] section[hidden]").length'),1);
+        if(key==='spirit-light')assert.equal(await evaluate('document.querySelectorAll("[data-light].done[hidden]").length'),1);
+        if(key==='spirit-light'){
+          assert.equal(await evaluate('document.querySelectorAll(".ori-hollow-groups [data-light]").length'),14);
+          await evaluate('document.querySelector("#Sk1 input").click()');
+          await evaluate('document.querySelector("#Sg18 input").click()');
+          assert.equal(await evaluate('[...document.querySelectorAll("[data-light][hidden]")].filter(a=>a.hash==="#Sg18").length'),2);
+          assert.equal(await evaluate('[...document.querySelectorAll("[data-light][hidden]")].filter(a=>a.hash==="#Sk1").length'),2);
+        }
         if(key==='life-cells'){
           assert.match(await evaluate('document.querySelector("[data-area-count]").textContent'),/^1 \/ /);
           await evaluate('document.querySelector(".ori-points").querySelectorAll("input:not(:checked)").forEach(b=>b.click())');
@@ -76,7 +163,11 @@ const delay=ms=>new Promise(resolve=>setTimeout(resolve,ms));
     await send('Emulation.setTouchEmulationEnabled',{enabled:mobile});
     for(const locale of ['','/en']){
       const url='http://127.0.0.1:'+server.address().port+locale+'/games/ori-and-the-will-of-the-wisps/interactive-map.html';
-      await send('Page.navigate',{url});await delay(600);
+      await send('Page.navigate',{url});
+      for(let retry=0;retry<50;retry++){
+        await delay(150);
+        if(await evaluate('document.querySelector(".leaflet-image-layer")?.naturalWidth===4096 && !!document.querySelector(".pin")'))break;
+      }
       const state=await evaluate('({layers:document.querySelectorAll("[data-layer]").length,pins:document.querySelectorAll(".pin").length,width:document.body.scrollWidth,height:document.body.scrollHeight,img:document.querySelector(".leaflet-image-layer")?.naturalWidth})');
       console.log(width,locale,state);
       assert.equal(state.layers,15);assert(state.pins>0);assert.equal(state.img,4096);assert(state.width<=width&&state.height<=850);

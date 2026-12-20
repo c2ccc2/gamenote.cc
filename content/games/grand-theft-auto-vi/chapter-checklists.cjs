@@ -8,11 +8,13 @@ module.exports = {
     ['save','Tourist Trap 前存档 / Save before Tourist Trap','另存独立档位，确认家中收集品和限时任务已处理。','Use a separate save slot after checking the house and timed errands.']
   ],
   'chapter-2': [
-    ['cards','旅馆卡片 / Motel cards','办公室浴室地面找 Vicki，厨房冰箱找 Victor Maravilla；未收集者后续仍有其他位置。','Find Vicki on the office bathroom floor and Victor Maravilla on the kitchen fridge. Both have alternate locations later.'],
+    ['cards','旅馆卡片 / Motel cards','办公室浴室地面找维吉，厨房冰箱找维克多·马拉维利亚，洗衣房洗衣机上找布莱森·鲍尔斯。前两张有后续替代点。','Find Vicki on the office bathroom floor, Victor Maravilla on the kitchen fridge and Bryson Powers on a laundry machine. The first two have alternate locations.'],
     ['books','旅馆杂志 / Motel magazines','食堂找 Children of Wizard Wang，接待处找 Help Me, Help You, Help Me。','Check the cafeteria for Children of Wizard Wang and reception for Help Me, Help You, Help Me.'],
     ['investigation','失踪游客 / Missing tourists','建议在两位角色均可自由切换时调查，完成后再搬往 Vice City。','Investigate when both protagonists can be freely switched, then move to Vice City.']
   ],
   'chapter-3': [
+    ['shayna-early','接上雪娜 / Pick up Shayna','南雷奥奈达地产后用露西亚在哈姆雷特周边活动，若收到雪娜限时来电立即前往监狱接人。该任务第三或第四章均可能出现。','After South Leonida Real Estate, explore Hamlet as Lucia and respond to Shayna’s timed request at the prison. It may appear in Chapter 3 or 4.'],
+    ['apartment-books','公寓书刊 / Apartment publications','读取浴缸旁的史前激情及电视机前的灌木丛里的两个混蛋。','Read Passion B.C. near the bathtub and Two Pricks in the Bush in front of the TV.'],
     ['murals','1010 壁画 / 1010 murals','第三章初期查看 Snapmatic 的 1010 与 Grotti 联名帖子，尽早激活任务；完成五幅壁画后可获独特车辆。','Read the 1010/Grotti collaboration post early in Chapter 3; activate the hunt before the post disappears. Five murals unlock a unique car.'],
     ['halifax','Dubious Provenance','尽早答应 Halifax 鉴定雕像；如已拒绝，章节结束前重新联系，以保留后续车辆机会。','Accept Halifax’s appraisal early. If you declined, call him before the chapter closes to retain the follow-up vehicle opportunity.'],
     ['monty','The Missing Link','击倒第一名枪手后返回拍照房间，检查地面上的 Monty 手枪。','After the first gunman is defeated, return to the photo room and check the floor for Monty’s pistol.'],

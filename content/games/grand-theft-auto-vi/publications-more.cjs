@@ -1,0 +1,20 @@
+module.exports=[
+ ['remote','Remote Strike','玛丽安娜郡南风区，奇奇的提基酒吧东北码头建筑，下层露台桌面。','Table on the lower deck of the dock building northeast of Chicky’s Tiki Bar in Southwind.'],
+ ['deep-space','Dicked Down in Deep Space','伦托岛海岸汽车护理店东边住宅，院内桌面。','Table in the garden of a house east of Coastal Auto Care in Key Lento.'],
+ ['rx','RX Men','伦托岛247便利店，后方墙边杂志架。','Magazine rack toward the back of the Key Lento 247 store.'],
+ ['bombazo','¡BOMBAZO!','哈姆雷特247便利店内杂志架。','Magazine rack in Hamlet’s 247 store.'],
+ ['friends','Special Friends Force','哈姆雷特247便利店内杂志架，与爆炸新闻同处。','Hamlet’s 247 magazine rack, alongside BOMBAZO.'],
+ ['law','Law and Litigation in Leonida','哈姆雷特玛丽安娜食堂西侧中间公寓楼，二层左手公寓，进门左侧桌面。','Middle apartment building west of Mariana’s Cafeteria in Hamlet; second-floor left apartment, table just inside.'],
+ ['driveshaft','Driveshaft','罪恶城南区索罗食品便利店，杂志架。','Magazine rack at Xero Food Mart in Southside.'],
+ ['peche','PÊCHE','罪恶城南区索罗食品便利店，杂志架。','Magazine rack at Xero Food Mart in Southside.'],
+ ['rollerz','High Rollerz','特奎斯塔度假区北端建筑外，凉亭桌面，旁边还有收藏卡。','Gazebo table beside the building at the northern tip of Tequesta Retreat, near a collectible card.'],
+ ['ratface','Ratface','小古巴罗恩便利店，杂志架。','Magazine rack at Ron Stop’n’Snack in Little Cuba.'],
+ ['lights','Lights, Camera, Affirmative Action','牲畜市场区6号地酒吧与赛车租赁店之间的建筑，中间办公室桌面。','Central office table in the building between Lot6 and Stockyard Speedshop Rentals.'],
+ ['endowed','Endowed','绿叶高尔夫球场最北住宅后院，泳池旁沙发。','Poolside couch behind the northernmost Leaf Links house.'],
+ ['johnsons','The Johnsons','盖尔霍恩阿尔法便利店杂志架。','Magazine rack in the Alpha convenience store in Gellhorn.'],
+ ['1159','11:59','盖尔霍恩港热心海狸快递店，杂志架。','Magazine rack at Eager Beaver Express in Port Gellhorn.'],
+ ['foiled','Foiled','盖尔霍恩港热心海狸快递店，杂志架。','Magazine rack at Eager Beaver Express in Port Gellhorn.'],
+ ['gaze','Manly Gaze','曼尼菲斯特峡谷苹果园主楼后方，从拖拉机登上敞开的后门，房内桶上。旁边有卡片。','At Farmer Scrumpy’s Apple Orchard, climb the tractor behind the main building to the open door; the magazine is on a barrel.'],
+ ['cowboy','The Cowboy’s Prayer is to Die Young','米尔波特雅各布酒馆内的桌上。','Table inside Jacob’s Tavern in Millport.'],
+ ['trigger','Trigger Happy','米尔波特北面伐木营地的小型工地办公室柜台。','Counter in the small construction office at the logging camp north of Millport.']
+];

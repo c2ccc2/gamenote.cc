@@ -8,7 +8,7 @@ const checklists = [
 const side = [
  ['shirley','Get Shirley’s Rum / Steal the Scooter','第一章 Pipework 时留意 Key Lento 的 Shirley。到 Key Lento 南部 Three Sheets Liquor，向店员询问并取走朗姆酒，送回 Shirley 可提升 Focus。Tourist Trap 前处理。','Watch for Shirley during Pipework in Key Lento. Ask the clerk at Three Sheets Liquor for the rum, then deliver it for a Focus boost before Tourist Trap.'],
  ['ring','Ring the Bell!','第一章 Swamped 前收到 Cal 短信时先去 Rusty Anchor 酒吧。','Visit the Rusty Anchor when Cal texts before Swamped.'],
- ['yago','Race Against Yago','第三章 Bumper to Bumper 后等带沙漏邀请，优先参加，奖励约 $3,800。','After Bumper to Bumper, respond to the timed invitation promptly; the prize is about $3,800.'],
+ ['yago','Race Against Yago','保险杠碰保险杠后等亚戈短信，带沙漏时立即去萨尔顿。与桑地亚哥对话选第二场高速公路赛事，自选租车完赛，第一名参考奖励3,800美元。','After Bumper to Bumper, respond promptly to the timed Salton invitation. Speak to Santiago, select the second race and rent a car. First place pays a reported $3,800.'],
  ['bret','Veteran Hunted','第二章 Coffee Break 后单独操控 Jason，查看 Bret 短信，前往 Lummox County 北部、Mount Kalaga National Park 附近。完成教学即可开始向 Bret 提交猎物。','After Coffee Break, play as Jason alone and check Bret’s text. Meet him in northern Lummox County near Mount Kalaga National Park to unlock hunting deliveries.']
 ];
 side.push(
@@ -20,6 +20,16 @@ side.push(
  ['scooter','Steal the Scooter','送酒后隔几天观察 Shirley 与邻居交谈，再等待邀约。去邻居屋前楼梯下骑走代步车，送回 Shirley 家内。第一章限时。','After the rum errand, watch Shirley speak with her neighbour and wait for another request. Find the scooter at the foot of the neighbour’s stairs and deliver it inside Shirley’s home. Chapter 1 only.'],
  ['kirk-ape','Search for the Skunk Ape','加油站、酒吧或 ATM 附近留意传单。读后打电话给 Kirk，夜间前往 Gullet Marsh 北面标记，跟随无人机并调查树上爪印与动物遗体。奖励 $500，可通关后补做。','Find Kirk’s flyer at a bar, gas station or ATM. Call him and visit the marker north of Gullet Marsh at night. Follow the drone and inspect the claw marks and carcass. Pays $500 and remains available later.'],
  ['kirk-trees','Search for Tree Effigies','完成上一任务后等 Kirk 短信。Gullet Marsh 的三个地点分别在 KK 标记正北的水中树丛、东北方向河对岸的小树林边、搜索区域西北两河交汇前瞭望台南边。拍照提交三个地点。','Wait for Kirk’s message after the first mission. Search the trees surrounded by water north of KK, the small grove across the river to the northeast, and south of the lookout near the northwestern river junction. Photograph all three.']
+);
+side.push(
+ ['kyle-farm','Check Out McKittrick Farm','第二章在新秀汽车旅馆外读凯尔传单，前往麦基特里克农场。按提示驾驶农业飞机起飞、沿田地完成喷洒目标后在跑道降落，再找凯尔。参考报酬400美元。','Read Kyle’s flyer outside Starlet Motel, visit McKittrick Farm, complete the crop-duster flight, land on the runway and speak to Kyle. Reported $400 reward.'],
+ ['kyle-chemicals','Collect Chemicals for Kyle','完成农场任务后等凯尔短信，去伦纳德郡标记仓库。检查厢式车内货物并完成交付，可获得1,000美元及农场活动。','After the first farm task, wait for Kyle’s text and visit the marked warehouse in Leonard County. Inspect the van cargo and deliver it. Reported $1,000 reward and a farm activity.'],
+ ['kyle-buddy','Buddy?','完成收集化学品后等待异常短信，回麦基特里克农场调查。结尾有两种选择，其中协助警方最高参考奖励5,000美元；两种均可结束本支线。','After the chemical delivery, wait for the unusual message and return to the farm. Both outcomes complete the chain; helping the police has a reported $5,000 reward.']
+);
+side.push(
+ ['yago-start','Join a Street Race','第三章毒贩之选后用杰森等待曼努埃尔群聊消息，去萨尔顿参加街头赛车。租车约600至900美元，第一名参考奖励3,000美元。比赛后认识亚戈。','After Dealer’s Choice, wait for Manuel’s group message as Jason and join the Salton street race. Rentals cost about $600–900; first place pays a reported $3,000. Meet Yago after the race.'],
+ ['yago-mentor','Bumper to Bumper','首次街头赛事后等亚戈短信，用杰森去小古巴他的餐厅。前往改装店完成指定套件和氮气加速改装，参加比赛并摆脱通缉后会合。参考奖励500美元。','Wait for Yago’s message and visit his Little Cuba restaurant as Jason. Fit the requested professional build and nitrous, complete the race and regroup after clearing the pursuit. Reported reward $500.'],
+ ['yago-brother','Brother to Brother','完成指导亚戈系列并等后续电话，用杰森到小古巴餐厅后门触发。依次抵达交接地点、跟随队友、取包及撤离。完成后可获得亚戈车辆。','After Yago’s earlier jobs, wait for his message as Jason and use the restaurant’s rear entrance in Little Cuba. Follow the meeting and collection objectives and regroup. The reward includes Yago’s car.']
 );
 const hunting = [
  ['unlock','狩猎解锁 / Hunting unlock','第二章 Coffee Break 后接 Veteran Hunted，独自用 Jason 赴约。完成后可向 Bret 交猎物。双摇杆专注模式追踪足迹，用望远镜或瞄具研究动物，根据游戏图鉴选择武器。','After Coffee Break, complete Veteran Hunted alone as Jason. Use both sticks for Focus to track animals, study them through optics and select the recommended weapon from the animal guide.'],

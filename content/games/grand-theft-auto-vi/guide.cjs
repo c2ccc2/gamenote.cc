@@ -1,6 +1,19 @@
 // Story mode, PS5 / Xbox Series X|S. Public walkthroughs reviewed 2026-12-19.
 // VGC includes the prologue and groups errands differently from AllThingsHow.
 exports.sources = {
+  'Book swaps': 'https://www.powerpyx.com/gta-6-all-book-swap-locations/',
+  'Yago questline': 'https://www.powerpyx.com/gta-6-join-a-street-race-walkthrough/',
+  'Main story walkthroughs': 'https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/',
+  'Airport heist': 'https://www.powerpyx.com/gta-6-vcia-takedown-walkthrough/',
+  'Publications': 'https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/',
+  'Motel collectibles': 'https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/',
+  'Moses vehicle drop-offs': 'https://www.pushsquare.com/guides/gta-6-moses-vehicle-drop-off-locations',
+  'Randy wish list': 'https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/',
+  'Vehicle locations': 'https://www.videogameschronicle.com/guide/gta-6-randys-wish-list-car-locations/',
+  '武器名称与资料': 'https://www.antwen.cn/gta6/weapons/fortune-and-son-moreland-850',
+  '载具名称与资料': 'https://www.antwen.cn/gta6/vehicles/fathoms-fr36',
+  '中文任务名参考（游侠网）': 'https://3g.ali213.net/gl/html/1827085.html',
+  '中文任务图鉴（Antwen）': 'https://www.antwen.cn/gta6/missions/coffee-break',
   '1010 murals': 'https://www.powerpyx.com/gta-6-all-1010-mural-locations/',
   'Peewees billboards': 'https://www.powerpyx.com/gta-6-all-peewees-billboard-locations/',
   'WAiNK sites': 'https://gtaplaybook.com/gta6/answers/waink-locations/',
@@ -42,3 +55,12 @@ exports.missions = [
   ['home','Home Sweet Home','紧接上一任务。用 Lucia 进屋保护 Jason 的藏物，绕开起火区域，击退蒙面人后尽快撤离。','Immediately afterwards, enter the house as Lucia. Keep the masked intruders away from Jason’s stash, circle around burning rooms and leave quickly.'],
   ['discharge','Discharge Time','在医院找 203 室。轮椅移动时优先查看两边门口，用专注模式处理连续出现的敌人。撤离后前往 Port Gellhorn 的汽车旅馆。','Locate room 203. During the wheelchair section, watch doorways on both sides and use Focus when several enemies appear together. Continue to the motel in Port Gellhorn.']
 ];
+
+const additionalChapterOne = [
+ ['deposit','Deposit Cash Into BuckMe','完成元交后前往任意自动取款机，选择存款并将现金存入活期账户。手机银行可核对余额。','After Buck Me, deposit cash into the checking account at an ATM and verify the balance in the phone app.'],
+ ['savings','Save for the Future','开户后在手机元交界面将活期资金转入家庭储蓄，首个目标为5,000美元。后续目标随剧情逐步解锁，存款前确认用途。','After opening the account, transfer checking funds to Family Savings. The first milestone is $5,000; later goals unlock with story progress.'],
+ ['building-life','Building a Life','朗朗晴空结束后自动进入家中剧情，帮助露西亚装茶几。按提示拧入螺钉并修正装配次序，再从她身后的纸箱取玻璃桌面放好。','Immediately after Clear Skies, help Lucia assemble the coffee table. Follow the screw prompts and correct the assembly order, then retrieve the glass top from the box behind her.']
+];
+const first=exports.missions;
+first.splice(first.findIndex(row=>row[0]==='earth')+1,0,...additionalChapterOne.slice(0,2));
+first.splice(first.findIndex(row=>row[0]==='skies')+1,0,additionalChapterOne[2]);

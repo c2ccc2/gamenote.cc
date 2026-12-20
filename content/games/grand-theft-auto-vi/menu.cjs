@@ -10,12 +10,12 @@ const extra = [
   ['driving','驾驶与交通','Driving & transport',[beginner[2],practice('scratch'),practice('gone-fishing')]],
   ['money','金钱与资源','Money & resources',[beginner[1],practice('bank'),practice('lab')]],
 ];
-const available = new Map([...content,...extra,...require('./chapters.cjs'),...require('./priority.cjs'),require('./completion.cjs').page,require('./meditations.cjs').page,...require('./underwater.cjs').pages,...require('./waink.cjs'),...require('./waink-extras.cjs')].map(page => [page[0],page]));
+const available = new Map([...content,...extra,...require('./chapters.cjs'),...require('./priority.cjs'),require('./completion.cjs').page,require('./meditations.cjs').page,...require('./underwater.cjs').pages,...require('./waink.cjs'),...require('./waink-extras.cjs'),require('./randy.cjs'),require('./moses.cjs'),...require('./chapter-collectibles.cjs'),require('./book-swaps.cjs')].map(page => [page[0],page]));
 // Ordered bilingual routes shared by the planned menu and the published menu.
 const layout = [
   ['主线流程','Story',[
     ['story','主线总览','Story overview'],
-    ['missions','第一章流程','Chapter 1 walkthrough'],
+    ['missions','第一章','Chapter 1'],
     ['chapter-2','第二章','Chapter 2'],
     ['chapter-3','第三章','Chapter 3'],
     ['chapter-4','第四章','Chapter 4'],
@@ -40,7 +40,12 @@ const layout = [
   ]],
   ['支线与收集','Side content & collectibles',[
     ['side-missions','支线任务','Side missions'],
+    ['moses-dropoffs','摩西车辆交付','Moses vehicle drop-offs'],
+    ['randy','兰迪愿望清单','Randy’s Wish List'],
     ['events','随机事件与活动','Events & activities'],
+    ['books','书刊与漫画','Magazines, books and comics'],
+    ['book-swaps','街边换书','Book swaps'],
+    ['cards','章节收藏卡','Chapter collectible cards'],
     ['collectibles','地标扫描','Landmark scans'],
     ['waink-curiosities','奇观扫描','Curiosity scans'],
     ['waink-sculptures','雕塑扫描','Sculpture scans'],

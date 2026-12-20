@@ -31,8 +31,8 @@
       "Ai4",
       "磁力",
       "Magnet",
-      "扩大拾取光球的范围。",
-      "Attract orbs from farther away.",
+      "扩大光球吸附范围 → 从更远处吸引光球。",
+      "Attract orbs from farther away → extend the attraction range again.",
       "从精灵之刃树往上走，检查右上角。",
       "Climb above the Spirit Edge tree to the upper right."
     ],
@@ -130,8 +130,8 @@
       "Al1",
       "超级猛击",
       "Ultra Bash",
-      "猛击造成伤害。",
-      "Deal damage with Bash.",
+      "猛击造成伤害 → 提高伤害并将目标推得更远。",
+      "Bash deals damage → deal more damage and knock the target farther away.",
       "光之池第一口井往西，潜入水下支路。",
       "Dive west of the first Luma Pools well."
     ],
@@ -166,8 +166,8 @@
       "Ab3",
       "催化",
       "Catalyst",
-      "近战命中回能。",
-      "Melee hits restore energy.",
+      "近战命中恢复能量 → 每次命中恢复更多能量。",
+      "Melee hits restore energy → recover more energy per hit.",
       "雪山往林地的路上，点灯后向西游。",
       "Light the lantern on the return to the Glades and swim west."
     ],
