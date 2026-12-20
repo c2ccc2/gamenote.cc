@@ -22,7 +22,8 @@ for (const line of plan.split(/\r?\n/)) {
 }
 assert.equal(sections.length,10);
 assert.equal(sections[0].pages[0].id,'home');
-assert(plan.includes('共 '+routes.size+' 组中英文页面，其中 '+totals.已有+' 组已有正文、'+totals.续写+' 组需要续写、'+totals.规划+' 组待建。全部完成后共 '+routes.size*2+' 个语言页面'));
+assert(plan.includes('共 '+routes.size+' 组中英文页面，其中 '+totals.已有+' 组已有正文、'+totals.续写+' 组需要续写、'+totals.规划+' 组待建。共 '+routes.size*2+' 个语言页面'));
+assert(plan.includes('目录完成度为 '+Number((100*totals.已有/routes.size).toFixed(1))+'%'));
 for (const [lang,prefix] of ['','/en'].entries()) {
   const base = prefix+'/games/'+slug;
   const href = id=>base+(id==='home'?'':'/'+id)+'.html';

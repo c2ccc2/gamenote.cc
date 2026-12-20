@@ -32,6 +32,6 @@ const extraAnimals=[
  ['red-iguana','红色鬣蜥 / Super red iguana','Key Leonida 南侧岛屿，普通绿鬣蜥附近。W-22。','Search green iguana habitats on islands south of Key Leonida. W-22.'],
  ['softshell','软壳龟 / Softshell turtle','Watson Bay 东南小岛及 Waxman Island 水岸。W-22。','Search the island southeast of Watson Bay and Waxman Island shores. W-22.'],
  ['piebald-buck','花斑白尾雄鹿 / Piebald buck','Manatee Hotel 附近、LTF Airfield 北侧林地，或 Corsair Key。SM-69。','Search near Manatee Hotel north of LTF Airfield or Corsair Key. SM-69.'],
- ['soot-rabbit','烟斑棉尾兔 / Soot-spotted cottontail','Draper Island 有玩家记录，具体位置随刷新变化。W-22。','Player sightings on Draper Island; exact spawn varies. W-22.'],
+ ['soot-rabbit','烟斑棉尾兔 / Soot-spotted cottontail','先查咽喉沼泽至鹈鹕河沿路草地，再查沼泽密林。W-22。','Check roadside grass between Gullet Marsh and Pelican River, then dense woods in the marsh. W-22.'],
 ];
 module.exports={deckTargets,extraAnimals};

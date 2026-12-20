@@ -7,7 +7,8 @@
   function update() {
     for (const counter of counters) {
       const group = boxes.filter(box => box.dataset.gtaGroup === counter.dataset.gtaCount);
-      counter.textContent = group.filter(box => box.checked).length + ' / ' + group.length;
+      const goal = Number(counter.dataset.gtaGoal) || group.length;
+      counter.textContent = Math.min(goal, group.filter(box => box.checked).length) + ' / ' + goal;
     }
   }
 

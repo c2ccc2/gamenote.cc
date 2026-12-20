@@ -26,6 +26,6 @@ const murals=[
  ['theater','Compliance Theater','Downtown 剧院屋顶，搭电梯或直升机抵达，登南侧天线俯拍。','Reach the theater roof by lift or helicopter, then climb the southern antenna to photograph the roof below.'],
  ['extraction','Extraction Service','Downtown New Quay Plaza，乘电梯登楼，从屋顶西北角拍西侧下方屋面。','Use the lift at New Quay Plaza and photograph the lower western roof from the northwest corner.'],
  ['privatized','Privatized Pains Socialized Gains','Ocean Beach 的 Effluvia Bar 西北人行道，拍摄东南停车楼下的画作。','Stand northwest of Effluvia Bar and photograph the artwork beneath the parking garage to the southeast.'],
- ['terms','You Signed the Terms & Conditions','Crosstown Mule City Line 站南侧人行道，等带图画的列车进站再拍摄。','Wait on the pavement south of Crosstown Mule City Line until the painted train arrives.']
+ ['terms','You Signed the Terms & Conditions','Crosstown Mule City Line 站南侧人行道，等彩绘列车停稳后再拍。若提示重试，留在站南侧等下一趟彩绘列车，空站台不计数。','Wait on the pavement south of Crosstown Mule City Line until the painted train stops. If prompted to retry, wait for the next painted train. An empty platform does not count.']
 ];
 module.exports=[['waink-billboards','Peewees 广告牌','Peewees billboards',billboards],['waink-tags','No Flusher 涂鸦','No Flusher tags',tags],['murals','1010 壁画与跑车','1010 murals and car',murals]];

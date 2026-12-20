@@ -74,5 +74,6 @@
 .ori-tick input{width:19px;height:19px;vertical-align:middle;accent-color:#156865}
 [data-tracker] section:target .ori-note{outline:2px solid #bf8134}
 .ori-cart{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:8px}
-.ori-cart label{cursor:pointer;padding:7px;background:#e7f3f2}
-#ori-budget .ori-cart input{width:18px;height:18px;vertical-align:middle}
+.ori-cart>div{padding:7px;background:#e7f3f2}
+.ori-cart label{cursor:pointer;display:block;margin:4px 0}
+#ori-budget .ori-cart input[type=checkbox]{width:18px;height:18px;vertical-align:middle}

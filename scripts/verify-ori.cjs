@@ -38,7 +38,7 @@ const delay=ms=>new Promise(resolve=>setTimeout(resolve,ms));
   for(const width of process.argv.includes('--focused')?[]:[1280,768,390]){
    await send('Emulation.setDeviceMetricsOverride',{width,height:850,deviceScaleFactor:1,mobile:false});
    for(const locale of ['','/en'])for(const [slug,count] of guidePages){
-    if(process.argv.includes('--shards')&&!['/shards','/twillen','/shard-upgrades'].includes(slug))continue;
+    if(process.argv.includes('--shards')&&!['/shards','/twillen','/shard-upgrades','/spirit-trials'].includes(slug))continue;
     if(process.argv.includes('--collections')&&!Object.hasOwn(require('./lib/ori-collections.cjs').counts,slug.slice(1)))continue;
     if(process.argv.includes('--completion')&&!['/completion','/achievements','/secrets',''].includes(slug))continue;
     const url='http://127.0.0.1:'+server.address().port+locale+'/games/ori-and-the-will-of-the-wisps'+slug+'.html';
@@ -61,6 +61,8 @@ const delay=ms=>new Promise(resolve=>setTimeout(resolve,ms));
     if(slug==='/spirit-trials'){
       const races=await send('Runtime.evaluate',{expression:'[...document.querySelectorAll(".ori-race")].filter(r=>r.textContent.length>30&&r.previousElementSibling.querySelectorAll("a").length===2).length',returnByValue:true});
       assert.equal(races.result.value,8);
+      const demos=await send('Runtime.evaluate',{expression:'[...document.querySelectorAll(".ori-trial-demo")].map(a=>a.closest("section").id+new URL(a.href).search).sort()',returnByValue:true});
+      assert.deepEqual(demos.result.value,['Rb1a?p=8','Rd1a?p=6','Ri1a?p=1','Rk1a?p=2','Rl1a?p=7','Rs1a?p=4','Rt1a?p=5','Rw1a?p=3']);
     }
     if(slug==='/spirit-wells'){
       const trips=await send('Runtime.evaluate',{expression:'document.querySelectorAll(".ori-well-trip + p a").length',returnByValue:true});
@@ -75,6 +77,18 @@ const delay=ms=>new Promise(resolve=>setTimeout(resolve,ms));
       assert.equal(hollow.result.value,14);
       const glades=await send('Runtime.evaluate',{expression:'[...document.querySelectorAll(".ori-glades-groups a")].filter(a=>document.getElementById(a.hash.slice(1))?.querySelector(".ori-glades-check a[href*=point]")).map(a=>a.hash)',returnByValue:true});
       assert.equal(new Set(glades.result.value).size,18);
+      const mill=await send('Runtime.evaluate',{expression:'[...document.querySelectorAll(".ori-mill-groups a")].filter(a=>document.getElementById(a.hash.slice(1))?.querySelector(".ori-mill-check a[href*=point]")).map(a=>a.hash)',returnByValue:true});
+      assert.equal(new Set(mill.result.value).size,16);
+      const woods=await send('Runtime.evaluate',{expression:'[...document.querySelectorAll(".ori-woods-groups a")].filter(a=>document.getElementById(a.hash.slice(1))?.querySelector(".ori-woods-check a[href*=point]")).map(a=>a.hash)',returnByValue:true});
+      assert.equal(new Set(woods.result.value).size,15);
+      const pools=await send('Runtime.evaluate',{expression:'[...document.querySelectorAll(".ori-pools-groups a")].filter(a=>document.getElementById(a.hash.slice(1))?.querySelector(".ori-pools-check a[href*=point]")).map(a=>a.hash)',returnByValue:true});
+      assert.equal(new Set(pools.result.value).size,18);
+      const reach=await send('Runtime.evaluate',{expression:'[...document.querySelectorAll(".ori-reach-groups a")].filter(a=>document.getElementById(a.hash.slice(1))?.querySelector(".ori-reach-check a[href*=point]")).map(a=>a.hash)',returnByValue:true});
+      assert.equal(new Set(reach.result.value).size,20);
+      const checks=await send('Runtime.evaluate',{expression:'[...document.querySelectorAll("section p[class$=-check]")].filter(p=>p.textContent.length>25&&p.querySelector("a[href*=point]")).map(p=>p.closest("section").id)',returnByValue:true});
+      assert.equal(new Set(checks.result.value).size,149);
+      const extra=await send('Runtime.evaluate',{expression:'[...document.querySelectorAll(".ori-extra-groups a")].filter(a=>document.getElementById(a.hash.slice(1))?.querySelector(".ori-landmark-check")).map(a=>a.hash)',returnByValue:true});
+      assert.equal(new Set(extra.result.value).size,32);
       const millWell=await send('Runtime.evaluate',{expression:'document.getElementById("Sg18").querySelector("a[href*=spirit-wells]").hash',returnByValue:true});
       assert.equal(millWell.result.value,'#Tw1');
       const routes=await send('Runtime.evaluate',{expression:'[...document.querySelectorAll(".ori-light-route")].filter(r=>r.textContent.length>35 && [...r.querySelectorAll("a")].every(a=>document.getElementById(a.hash.slice(1))?.querySelector("h3 a")?.textContent.startsWith(a.textContent))).length',returnByValue:true});
@@ -97,6 +111,8 @@ const delay=ms=>new Promise(resolve=>setTimeout(resolve,ms));
   assert.equal(await evaluate('document.querySelectorAll("[data-buy]").length'),8);
   await evaluate('document.querySelectorAll("[data-buy]").forEach(el=>el.click())');
   assert.equal(await evaluate('document.querySelector("#ori-budget output").textContent'),'初购 3850');
+  await evaluate('const price=document.querySelector("[data-price]");price.value=250;price.dispatchEvent(new Event("input",{bubbles:true}))');
+  assert.equal(await evaluate('document.querySelector("#ori-budget output").textContent'),'初购 3900');
   assert(await evaluate('document.documentElement.scrollWidth<=innerWidth'));
   for(const locale of ['','/en']){
     const url='http://127.0.0.1:'+server.address().port+locale+'/games/ori-and-the-will-of-the-wisps/shard-upgrades.html';
@@ -108,7 +124,8 @@ const delay=ms=>new Promise(resolve=>setTimeout(resolve,ms));
     assert.equal(await evaluate('document.querySelectorAll("#ori-budget fieldset input").length'),22);
     await evaluate('window.fillBudget=(el,v)=>{el.value=v;el.dispatchEvent(new Event("input",{bubbles:true}))};window.budget=document.querySelector("#ori-budget")');
     if(!locale){
-      await evaluate('fillBudget(budget.querySelector("input"),50);fillBudget(budget.querySelector("fieldset input"),125)');
+      assert.equal(await evaluate('budget.querySelector("[data-price]").value'),'250');
+      await evaluate('fillBudget(budget.querySelector("[data-price]"),"");fillBudget(budget.querySelector("input"),50);fillBudget(budget.querySelector("fieldset input"),125)');
       assert.match(await evaluate('budget.querySelector("output").textContent'),/待填 21 项.*已知合计 3975.*至少还差 3925/);
     }else{
       assert.match(await evaluate('budget.querySelector("output").textContent'),/Unpriced 21.*Known total 3975.*Need at least 3925/);
@@ -131,7 +148,7 @@ const delay=ms=>new Promise(resolve=>setTimeout(resolve,ms));
       if(key==='spirit-trials'){
         assert.equal(await evaluate('document.querySelectorAll(".ori-times:not([hidden])").length'),8);
         if(!locale){
-          await evaluate('document.querySelector(".ori-times").querySelectorAll("input").forEach((el,i)=>{el.value=i?"31.999":"32";el.oninput()})');
+          await evaluate('document.querySelector(".ori-times").querySelectorAll("input").forEach((el,i)=>{el.value=i?"61.999":"1:02.000";el.oninput()})');
         }
         assert.equal(await evaluate('document.querySelector(".ori-times output").textContent'),locale?'Ahead by 0.001 s':'领先 0.001 秒');
         assert(await evaluate('document.documentElement.scrollWidth<=innerWidth'));
@@ -144,6 +161,12 @@ const delay=ms=>new Promise(resolve=>setTimeout(resolve,ms));
           assert.equal(await evaluate('document.querySelectorAll(".ori-hollow-groups [data-light]").length'),14);
           await evaluate('document.querySelector("#Sk1 input").click()');
           await evaluate('document.querySelector("#Sg18 input").click()');
+          await evaluate('document.querySelector("#Ss9 input").click()');
+          await evaluate('document.querySelector("#Sl3 input").click()');
+          await evaluate('document.querySelector("#Sb18 input").click()');
+          assert.equal(await evaluate('[...document.querySelectorAll("[data-light][hidden]")].filter(a=>a.hash==="#Sb18").length'),2);
+          assert.equal(await evaluate('[...document.querySelectorAll("[data-light][hidden]")].filter(a=>a.hash==="#Sl3").length'),2);
+          assert.equal(await evaluate('[...document.querySelectorAll("[data-light][hidden]")].filter(a=>a.hash==="#Ss9").length'),2);
           assert.equal(await evaluate('[...document.querySelectorAll("[data-light][hidden]")].filter(a=>a.hash==="#Sg18").length'),2);
           assert.equal(await evaluate('[...document.querySelectorAll("[data-light][hidden]")].filter(a=>a.hash==="#Sk1").length'),2);
         }

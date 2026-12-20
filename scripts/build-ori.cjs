@@ -138,11 +138,14 @@ for (const en of [false, true]) {
     write(url.slice(1),html);
     urls.push(origin+url);
   }
-  for (const file of [prefix.slice(1)+(en?'/':'')+'index.html',prefix.slice(1)+(en?'/':'')+'games/index.html']) {
+  for (const file of (en?['en.html','en/index.html','en/games.html','en/games/index.html']:['index.html','games.html','games/index.html'])) {
     const html = fs.readFileSync(file,'utf8');
     const href = prefix+route('');
-    const card = '<article class="game-card"><a class="game-cover-link" href="'+href+'"><img src="/assets/catalog/ori-and-the-will-of-the-wisps.jpg" alt="'+game+'" loading="lazy"></a><div class="game-copy"><div class="card-topline"><span class="status status--progress">'+t('更新中','In progress')+'</span></div><h3><a href="'+href+'">'+game+'</a></h3><p>'+t('水墨沼泽开局、豪尔战与二段跳。','Inkwater Marsh, Howl and Double Jump.')+'</p><a class="text-link" href="'+href+'">'+t('打开攻略档案','Open guide')+' →</a></div></article>';
-    if(!html.includes(href)) write(file,html.replace('<article class="game-card">',card+'<article class="game-card">'));
+    const card = '<article class="game-card"><a class="game-cover-link" href="'+href+'"><img src="/assets/catalog/ori-and-the-will-of-the-wisps.jpg" alt="'+game+'" loading="lazy"></a><div class="game-copy"><div class="card-topline"><span class="status status--complete">'+t('已完成','Complete')+'</span></div><h3><a href="'+href+'">'+game+'</a></h3><p>'+t('主线与支线全流程、首领打法、交互地图和全收集清单。','Story and side quests, boss strategies, an interactive map and collectible checklists.')+'</p><a class="text-link" href="'+href+'">'+t('打开攻略档案','Open guide')+' →</a></div></article>';
+    const cards=html.match(/<article class="game-card">[\s\S]*?<\/article>/g)||[];
+    const old=cards.find(c=>c.includes('href="'+href+'"'));
+    if(old && old!==card)write(file,html.replace(old,()=>card));
+    if(!old && cards.length)write(file,html.replace(cards[0],()=>card+cards[0]));
   }
 }
 const sitemap = fs.readFileSync("sitemap.xml","utf8");

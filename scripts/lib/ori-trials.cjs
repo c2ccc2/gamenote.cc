@@ -8,6 +8,8 @@ const runs={
  Rd1a:['终点在东侧。连续抓叶时先看第二片的位置，第一片拉开后就转向下一片。撞刺时先练准离叶角度，再加冲刺。','Aim east. Locate the second leaf before pulling the first, then turn toward it immediately. If you hit spikes, practice the release angle before adding Dash.'],
  Rt1a:['向东北上升。入沙后先调方向再加速，瞄准下一颗沙球中心。若擦边掉下，下一趟提前在沙内转向。','Climb northeast. Steer inside the sand before accelerating toward the center of the next sandball. If you skim its edge, turn earlier underground.']
 };
-module.exports=(id,t)=>'<p class="ori-race">'+t(...runs[id])+'</p><div class="ori-times" hidden>'+
- [t('目标秒数','Target seconds'),t('个人最佳（秒）','Best seconds')].map(label=>'<label>'+label+' <input type="number" min="0.001" step="0.001" inputmode="decimal"></label>').join('')+
+const parts={Ri1a:1,Rk1a:2,Rw1a:3,Rs1a:4,Rt1a:5,Rd1a:6,Rl1a:7,Rb1a:8};
+module.exports=(id,t)=>'<p class="ori-race">'+t(...runs[id])+'</p>'+
+ '<p><a class="ori-trial-demo" href="https://www.bilibili.com/video/BV1W7411f7Gs/?p='+parts[id]+'">'+t('查看本赛道通关演示','Watch this course (Chinese)')+' · P'+parts[id]+'</a></p><div class="ori-times" hidden>'+
+ [t('紫色影子','Purple ghost'),t('个人最佳','Personal best')].map(label=>'<label>'+label+' <input type="text" maxlength="12" placeholder="0:32.450" autocomplete="off"></label>').join('')+
  '<output aria-live="polite"></output></div>';

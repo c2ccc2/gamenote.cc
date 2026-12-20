@@ -5,11 +5,13 @@
   const groups=[...root.querySelectorAll('fieldset')];
   const cash=root.querySelector('input');
   const cart=[...root.querySelectorAll('[data-buy]')];
-  const fields=[cash,...cart,...root.querySelectorAll('fieldset select,fieldset input')];
+  const prices=new Map([...root.querySelectorAll('[data-price]')].map(el=>[el.dataset.price,el]));
+  const fields=[cash,...cart,...prices.values(),...root.querySelectorAll('fieldset select,fieldset input')];
   const key='ori-shard-costs-v1:';
   function name(el){
     if(el===cash)return key+'cash';
     if(el.dataset.buy)return key+'buy:'+el.dataset.buy;
+    if(el.dataset.price)return key+'price:'+el.dataset.price;
     const group=el.closest('fieldset');
     return key+group.dataset.shard+':'+[...group.querySelectorAll('select,input')].indexOf(el);
   }
@@ -30,7 +32,12 @@
     }
     let text=en?'Upgrades left '+left+' · Known cost '+total+' · Unpriced '+missing:
       '剩余 '+left+' 次 · 已知费用 '+total+' · 待填 '+missing+' 项';
-    const buy=cart.reduce((n,el)=>n+(el.checked?Number(el.value):0),0);
+    const buy=cart.reduce((n,el)=>{
+      if(!el.checked)return n;
+      const price=prices.get(el.dataset.buy);
+      if(!price.validity.valid){missing++;return n}
+      return n+Number(price.value||el.value);
+    },0);
     total+=buy;
     if(!groups.length)text=en?'Purchases '+buy:'初购 '+buy;
     else if(buy)text+=(en?' · Purchases '+buy+' · Known total ':' · 初购 '+buy+' · 已知合计 ')+total;

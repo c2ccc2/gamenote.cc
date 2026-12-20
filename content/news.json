@@ -1,5 +1,39 @@
 [
   {
+    "slug": "ori-and-the-will-of-the-wisps-guide-library-note",
+    "type": "note",
+    "date": "2026-12-20",
+    "game": "ori-and-the-will-of-the-wisps",
+    "zh": {
+      "title": "《奥日与萤火意志》攻略完篇，跟着交互地图查漏",
+      "summary": "从水墨沼泽到柳树尽头，主线、支线和全收集攻略已整理完成。388 个地图点位可直达对应攻略。",
+      "body": [
+        "光之池西井旁有三枚精灵之光，地图缩小时几乎叠在一起。走到井边，先查井台，再从水面冲出，接二段跳找上方的暗格。井下那枚可以等学会挖掘再回来拿。",
+        "这类上下层交错的地方，最容易让人多跑一趟。我们给 149 个精灵之光点位逐一补了地标和小图。点编号能在交互地图上定位，点地图标记也能回到攻略。"
+      ],
+      "bulletPoints": [
+        "第一次游玩，按主线流程找能力树、机关解法和首领打法。",
+        "回访旧区域，按精灵之井查找收集点，勾选后用“只看未完成”筛选。",
+        "准备全成就，按清单核对支线、精灵试炼和战斗神殿。"
+      ],
+      "afterPoints": ["攻略提供中英文两个版本。在同一浏览器里切换语言，清单会保留勾选进度。"]
+    },
+    "en": {
+      "title": "Ori and the Will of the Wisps guide complete: find missing pickups on the map",
+      "summary": "Follow the story from Inkwater Marsh to Willow’s End, finish side quests and track collectibles with 388 map pins linked to the guide.",
+      "body": [
+        "Three Spirit Light markers almost overlap at the western well in Luma Pools. Check the ledge first. Then Swim Dash out of the water and double jump into the recess overhead. Save the pickup below the well for when you have Burrow.",
+        "To help separate pickups on different levels, we added landmarks and map close-ups for all 149 Spirit Light locations. Select a number to open its map pin, or follow a pin back to the guide."
+      ],
+      "bulletPoints": [
+        "On a first playthrough, follow the story for ability trees, puzzle solutions and boss strategies.",
+        "When revisiting an area, start at a Spirit Well, check off pickups and select “Show unfinished”.",
+        "For achievements, review the checklists for side quests, Spirit Trials and Combat Shrines."
+      ],
+      "afterPoints": ["The English and Chinese guides share checklist progress in the same browser."]
+    }
+  },
+  {
     "slug": "belmonts-curse-demo",
     "type": "news",
     "date": "2026-10-01",

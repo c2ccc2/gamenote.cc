@@ -142,6 +142,7 @@ function render(key,t,url,go){
   const [,,,kind,,zh,en]=info.get(key);
   const list=rows(kind);
   let html='<p>'+t(zh,en)+'</p>';
+  if(kind==='R')html+='<p>'+t('首次挑战时认准默认紫色影子。记录目标时间时，别抄排行榜玩家、自己上次的成绩或演示视频时长。下方链接直达各赛道的通关演示。','Look for the default purple ghost on your first attempt. Keep its time separate from leaderboard entries, your previous run and video lengths. Each course links to its own demonstration.')+' <a href="https://trophieshunter.com/games/ori-and-the-will-of-the-wisps-steam/achievements/speed-demon">Speed Demon</a></p>';
   if(kind==='H')html+='<p>'+t('初始 3 个碎片槽，五座首胜后共 8 个。水墨沼泽有两座，I56 在豪尔巢穴，I57 在奥菲尔下方。若只差一槽，先核对这两处。','Start with three slots and reach eight after five first clears. If you are one short, check both marsh shrines first. I56 is in Howl’s Den and I57 is below Opher.')+'</p><p>'+t('参考','References')+' · <a href="https://gamerwalkthroughs.com/ori-and-the-will-of-the-wisps/inkwater-marsh/">Gamer Walkthroughs · I57</a> · <a href="https://video-game-guide-walkthrough.supersoluce.com/solution/ori-and-the-will-of-the-wisps-guide-walkthrough/spirit-shrines/">Game of Guides · Spirit Shrines</a></p>';
   if(kind==='R')html+='<p>'+t('共 8 项。以游戏内默认竞速影子的成绩为目标，跑得更快才算胜出。首胜每项奖励 1,000 精灵之光。先跟跑认路，再比较自己从哪个落点开始落后。','There are eight trials. Beat the default ghost for 1,000 Spirit Light on your first win per course. Follow it once to learn the turns, then find the first landing where you lose ground.')+' <a href="https://www.bilibili.com/video/BV1W7411f7Gs/">'+t('八区跑法演示','Eight course demos (Chinese)')+'</a></p>';
   if(kind==='Q'){
@@ -251,6 +252,11 @@ function render(key,t,url,go){
         if(r.code==='i')body=require('./ori-marsh-light.cjs')(id,index,point,t)+body;
         if(r.code==='k')body=require('./ori-hollow-light.cjs')(id,index,point,t)+body;
         if(r.code==='g')body=require('./ori-glades-light.cjs').card(id,index,point,t)+body;
+        if(r.code==='w')body=require('./ori-mill-light.cjs').card(id,index,point,t)+body;
+        if(r.code==='s')body=require('./ori-woods-light.cjs').card(id,index,point,t)+body;
+        if(r.code==='l')body=require('./ori-pools-light.cjs').card(id,index,point,t)+body;
+        if(r.code==='b')body=require('./ori-reach-light.cjs').card(id,index,point,t)+body;
+        if('mdte'.includes(r.code))body=require('./ori-light-checks.cjs').card(id,index,point,t)+body;
         const stacked=items.filter(n=>n!==m&&Math.abs(n.px-m.px)<25&&Math.abs(n.py-m.py)>15);
         if(stacked.length)body+='<p>'+t('同列查漏','Check nearby levels')+' · '+stacked.map(n=>
           (n.py<m.py?t('上方','Above'):t('下方','Below'))+' <a href="#'+ids(n)+'">'+n.num+'</a>').join(' · ')+'</p>';

@@ -12,9 +12,17 @@ const books=[
 const cards=[
  ['vicki','Vicki','第二章新秀汽车旅馆办公室内卫生间，马桶旁地面。后续北南区平屋顶有替代位置。','Floor by the toilet in the office bathroom at Starlet Motel. An alternate is on a flat roof in northern Southside.'],
  ['victor','Victor Maravilla','新秀汽车旅馆厨房冰箱上。另一张可在安布罗西亚小型棒球场休息区找到。','On the Starlet Motel kitchen fridge. Another is at the small baseball field’s dugout in Ambrosia.'],
- ['bryson','Bryson Powers','停车区进入洗衣房，检查洗衣机上方；建议退房前收集。后续替代点待核。','Enter the motel laundry room from the parking area and check the top of the washing machine before Checking Out. Alternate location remains unverified.']
+ ['bryson','Bryson Powers','停车区进入洗衣房，检查洗衣机上方；建议退房前收集。退房后可去华盛顿海滩，进入靠近海岸线的救生亭，翻看亭内杂志找普通版卡片。','Enter the motel laundry room from the parking area and check the top of the washing machine before Checking Out. After moving out, look inside the magazine in the lifeguard booth by the shoreline at Washington Beach for the standard card.']
 ];
 books[8][2]=books[8][2].replace("其他副本位置待核。","错过后去卡普里西北道路旁住宅，二层右侧卧室床上。");
 books[8][3]=books[8][3].replace("alternate locations remain unverified.","an alternate is on a bed in the upstairs right bedroom of a house off the northwest road in Capri.");
+for (const [id,zh,en] of [
+ ['pricks','安迪第一趟配送时，也可在衰沙镇马梅环路的后院读书会桌上阅读。','Another copy is on the backyard book club table on Mamey Circle during Andy’s first delivery.'],
+ ['help','安迪第三趟配送前，也可在她家车库的包裹旁阅读。','Another copy is beside the parcel in Andy’s garage before the third delivery.']
+]) {
+ const book=books.find(row=>row[0]===id);
+ book[2]+=zh;
+ book[3]+=' '+en;
+}
 books.push(...require("./publications-more.cjs"));
 module.exports=[['books','书刊与漫画','Magazines, books and comics',books],['cards','章节收藏卡','Chapter collectible cards',cards]];

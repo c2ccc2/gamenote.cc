@@ -80,9 +80,17 @@ function render(key,entries,t,go,url,maps,pages){
     '<a href="#'+entries[idx][0]+'">'+t(['水墨沼泽','夸洛克地穴','泉源林地','泉源','寂静森林','午夜地牢','光之池','鲍尔之触','沃林深处','风袭废墟','商店'][i],['Marsh','Hollow','Glades','Mill','Woods','Burrows','Pools','Mountain','Depths','Wastes','Shop'][i])+'</a>').join(' · ')+'</nav>':
     table?'':'<nav>'+entries.map(anchor).join(' · ')+'</nav>';
   let body=nav+(note?'<p>'+note+'</p>':'');
+  if(key==='shard-upgrades'){
+    body+='<h2>'+t('全强化要留多少精灵之光？','How much should I save?')+'</h2><p>'+
+      t('全强化可先按约 <strong>13,000</strong> 精灵之光规划。来源未列难度和逐级报价，预算表只累计实际填写的费用。','Use roughly <strong>13,000</strong> Spirit Light as a planning estimate for all upgrades. The source gives no difficulty or itemized prices. Only entered fees count toward your upgrade budget.')+
+      ' <a href="https://gamefaqs.gamespot.com/xboxone/211254-ori-and-the-will-of-the-wisps/faqs/78217/upgrades-spirit-shards">GameFAQs · Spirit Shards</a></p>'+
+      '<p>'+t('若只为强化买齐前置碎片，先买生命、能量、巧劲和光芒收割。四件初购共 850，其他四件商店碎片无法强化。','For the upgradeable shop shards, buy Vitality, Energy, Finesse and Light Harvest for 850 total. The other four purchases have no upgrades.')+' '+go('twillen')+'</p>'+
+      '<p>'+t('八场试炼全部首胜可得 8,000。若全用于强化，按上述估算还差约 5,000。已领过的奖励不能重复计入。','Eight first wins yield 8,000. Spending it all on upgrades leaves about 5,000 to earn against that estimate. Count each reward only once.')+' '+go('spirit-trials')+'</p>';
+  }
   const number='<input type="number" min="0" max="99999999" step="1" inputmode="numeric">';
-  const cart=()=>'<p>'+t('只勾选准备购买的碎片，买完后取消勾选。购物清单和持有金额在本浏览器的商店与强化页共用。','Select only planned purchases. Uncheck each shard after buying it. Both pages share this list and your balance in this browser.')+'</p><div class="ori-cart">'+
-    records.twillen.filter(([id])=>stock[id]).map(([id,a,b])=>'<label><input type="checkbox" data-buy="'+id+'" value="'+stock[id][0]+'"> '+t(a,b)+' · '+stock[id][0]+'</label>').join('')+'</div>';
+  const cart=()=>'<p>'+t('勾选准备购买的碎片。单价留空时使用参考价，可按存档改价。买完后取消勾选。购物清单、改价和持有金额在本浏览器的商店与强化页共用。','Select planned purchases. Enter a price from your save or leave it blank to use the reference price. Uncheck purchases once made. Both pages share selections, overrides and balance in this browser.')+'</p><div class="ori-cart">'+
+    records.twillen.filter(([id])=>stock[id]).map(([id,a,b])=>'<div><label><input type="checkbox" data-buy="'+id+'" value="'+stock[id][0]+'"> '+t(a,b)+' · '+stock[id][0]+'</label><label>'+t('单价','Price')+' <input type="number" inputmode="numeric" min="0" max="99999999" data-price="'+id+'" placeholder="'+stock[id][0]+'" aria-label="'+t(a+'单价',b+' price')+'"></label></div>').join('')+'</div>';
+  if(['shards','shard-upgrades','twillen'].includes(key))body+='<p>'+t('初购金额和合计均按参考价计算。三段跳在普通难度下为 2,200 精灵之光，精灵试炼中无法使用。其他难度请核对商店报价。','Purchase amounts and totals use reference prices. Triple Jump costs 2,200 Spirit Light on Normal and is disabled during Spirit Trials. Check the shop on other difficulties.')+' <a href="https://console.inven.co.kr/oatwotw/guide/242805">Inven · Triple Jump</a></p>';
   if(key==='twillen'){
     body+='<p>'+t('首次见面在水墨沼泽通往夸洛克地穴的交界。回访时传送到林地井 G32，向西进入村庄左侧洞穴。井未修好时，先找格罗姆交一块矿石。','Meet Twillen at the crossing from Inkwater Marsh into Kwolok’s Hollow. On return, warp to G32 and enter the cave on the west side of the village. Give Grom one ore to repair the well if needed.')+' <a href="'+url('spirit-wells')+'#Tg1">G32</a> · '+go('kwoloks-hollow')+'</p>';
     body+='<h2>'+t('强化栏 · 14 种','Upgrade menu · 14 shards')+'</h2><p>'+records['shard-upgrades'].map(([id,a,b])=>'<a href="'+url('shard-upgrades')+'#'+id+'">'+t(a,b)+'</a>').join(' · ')+'</p>';

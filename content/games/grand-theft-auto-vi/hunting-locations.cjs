@@ -8,7 +8,7 @@ const animals = [
   ['red-fox','赤狐','American Red Fox','Millport 西侧山林 / woodland west of Millport','Mediator'],
   ['gray-fox','灰狐','Gray Fox','Bobcat Key 主岛 / main island of Bobcat Key','Mediator'],
   ['black-fox','黑狐','Black Fox','Port Gellhorn 警局东侧山顶 / hill east of Port Gellhorn police station','Mediator','rare'],
-  ['golden-fox','金狐','Golden Fox','Hog House Bar 东北乡野 / countryside northeast of Hog House Bar','Mediator','rare'],
+  ['golden-fox','金狐','Golden Fox','Hog House Bar 东北乡野 / countryside northeast of Hog House Bar','W-22','rare'],
   ['bobcat','短尾猫','Leonida Bobcat','Bobcat Key 林地 / Bobcat Key woodland','Mediator','night'],
   ['black-bobcat','黑色短尾猫','Leonida Black Bobcat','Bobcat Key 环岛公路北部 / north of Bobcat Key loop road','Mediator','rare'],
   ['coyote','郊狼','Northern Coyote','Lummox 乡野 / rural Lummox','Mediator'],
@@ -39,8 +39,8 @@ const unique=[
  ['unique-buck','特殊雄鹿 / Snapmatic Buck','Grayson 东北海岸','northeast coast of Grayson'],
  ['unique-croc','特殊美洲鳄 / Snapmatic Crocodile','Wetman Bay 东南、Cottonmouth Lake 西侧岛屿','island between Wetman Bay and Cottonmouth Lake'],
  ['unique-bear','特殊黑熊 / Snapmatic Black Bear','Hamlet 南缘','southern edge of Hamlet'],
- ['unique-coyote','特殊郊狼 / Snapmatic Coyote','Belville 北部农田','farmland north of Belville'],
- ['unique-fox','特殊白狐 / Snapmatic White Fox','Emerald Springs 北侧 Howe Dairy 周边','near Howe Dairy north of Emerald Springs'],
- ['unique-panther','特殊美洲豹 / Snapmatic Panther','Capri 西侧 Belpoint Island','Belpoint Island west of Capri']
-].map(([id,name,zh,en])=>[id,name,zh+'。收到 Bret 的线索后出发，选择晴天并研究猎物确认名称。',en+'. Wait for Bret’s clue, visit in dry weather and study the target to confirm its name.']);
+ ['unique-coyote','特殊郊狼 / Snapmatic Coyote','Belville 北部大宅区以北的农田东侧排水沟','ditch east of the fields beyond the large houses north of Belville'],
+ ['unique-fox','特殊白狐 / Snapmatic White Fox','高速公路和翡翠泉游乐园之间的小池塘','ponds between the highway and Emerald Springs amusement park'],
+ ['unique-panther','特殊美洲豹 / Snapmatic Panther','卡普里西侧贝尔波因特岛中央主路','central road on Belpoint Island west of Capri']
+].map(([id,name,zh,en])=>[id,name,zh+'。收到 Bret 的线索后出发，研究猎物确认名称。',en+'. Wait for Bret’s clue, then study the target to confirm its name.']);
 module.exports = [...commonRows,...unique];

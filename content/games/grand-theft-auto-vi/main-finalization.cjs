@@ -14,6 +14,6 @@ module.exports={
  ],
  'chapter-5':[
  ['honest','Honest Abe','野性荣耀行动结束后首次离开顶层公寓会触发。前往罪恶城市中心亚伯的事务所完成会谈，走出后恢复自由探索。','After Operation Savage Glory, leave the penthouse and visit Abe’s office Downtown. Finish the conversation and free roaming reopens.'],
- ['unfinished','Unfinished Business','诚实的亚伯结束后可自由活动。通过元交向事务所支付15万美元的律师费，再等待后续联系。最终行动前保留独立存档；暂缓选项可继续收集。','After Honest Abe, pay the $150,000 legal fee through BuckMe and wait for the follow-up. Preserve a separate save; postponing the finale keeps exploration available.']
+ ['unfinished','Unfinished Business','诚实的亚伯结束后可自由活动。通过元交向事务所支付15万美元的律师费，再等待后续联系。最终行动前保留独立存档；选“推迟”可继续收集。','After Honest Abe, pay the $150,000 legal fee through BuckMe and wait for the follow-up. Preserve a separate save; postponing the finale keeps exploration available.']
  ]
 };

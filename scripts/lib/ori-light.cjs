@@ -23,6 +23,6 @@ module.exports=function lightRoute(code,items,t){
   const hollow=code==='k'?'<p>'+t('按地标分段查漏。方向来自底图，机关走法是沿途提示，部分编号与实际入口仍待实机核对。','Check by landmark. Directions follow the map. The puzzle tips cover the surrounding route. Some entrances still need in-game checks against the pins.')+'</p><ul class="ori-light ori-hollow-groups">'+
     [['推石与降水','Boulder and drainage',[1,2]],['冲刺树与回程','Dash and return climb',[6,5,4,3]],['井与矿石','Well and ore',[7,8]],['猛击树与上层','Bash and upper passages',[11,9,10,12]],['夸洛克附近','Near Kwolok',[13,14]]].map(([a,b,nums])=>'<li>'+t(a,b)+' · '+nums.map(n=>link(items.find(m=>m.id==='m_Sk'+n),true)).join(' ')+'</li>').join('')+
     '</ul><p><a href="https://www.neoseeker.com/ori-and-the-will-of-the-wisps/Kwolok%27s_Hollow">Neoseeker</a> · <a href="https://gamerwalkthroughs.com/ori-and-the-will-of-the-wisps/kwoloks-hollow/">Gamer Walkthroughs</a></p>':'';
-  const glades=code==='g'?require('./ori-glades-light.cjs').route(items,link,t):'';
-  return '<div class="ori-light-route"><p><strong>'+t('建议回收顺序','Suggested sweep')+'</strong> · '+t(...tips[code])+'</p><p>'+t('本区点位边界','Outer pins')+' · '+limits+'</p></div>'+marsh+hollow+glades;
+  const area={g:require('./ori-glades-light.cjs'),w:require('./ori-mill-light.cjs'),s:require('./ori-woods-light.cjs'),l:require('./ori-pools-light.cjs'),b:require('./ori-reach-light.cjs')}[code];
+  return '<div class="ori-light-route"><p><strong>'+t('建议回收顺序','Suggested sweep')+'</strong> · '+t(...tips[code])+'</p><p>'+t('本区点位边界','Outer pins')+' · '+limits+'</p></div>'+marsh+hollow+(area?area.route(items,link,t):require('./ori-light-checks.cjs').route(code,items,link,t));
 };
