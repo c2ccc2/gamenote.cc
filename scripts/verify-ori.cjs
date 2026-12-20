@@ -8,6 +8,9 @@ for(const [key,,,entries] of Object.values(require('./lib/ori-progression.cjs').
 for(const [key,rows] of Object.entries(require('./lib/ori-field.cjs').records)){
   if(key!=='hand-to-hand')guidePages.push(['/'+key,rows.length]);
 }
+require('./lib/ori-maps.cjs');
+for(const [key,count] of Object.entries(require('./lib/ori-collections.cjs').counts))guidePages.push(['/'+key,count]);
+for(const [key,count] of Object.entries(require('./lib/ori-completion.cjs').counts))guidePages.push(['/'+key,count]);
 require('./verify-ori-plan.cjs');
 require('./lib/verify-ori-links.cjs')(guidePages);
 if(process.argv.includes('--static'))process.exit(0);
@@ -35,6 +38,7 @@ const delay=ms=>new Promise(resolve=>setTimeout(resolve,ms));
   for(const width of process.argv.includes('--focused')?[]:[1280,768,390]){
    await send('Emulation.setDeviceMetricsOverride',{width,height:850,deviceScaleFactor:1,mobile:false});
    for(const locale of ['','/en'])for(const [slug,count] of guidePages){
+    if(process.argv.includes('--completion')&&!['/completion','/achievements','/secrets',''].includes(slug))continue;
     const url='http://127.0.0.1:'+server.address().port+locale+'/games/ori-and-the-will-of-the-wisps'+slug+'.html';
     await send('Page.navigate',{url});await delay(200);
     const result=await send('Runtime.evaluate',{expression:'({title:document.title,width:document.documentElement.scrollWidth,entries:document.querySelectorAll("main .ori-note,main .ori-table tbody tr").length,links:document.querySelectorAll("main a").length,ready:document.readyState})',returnByValue:true});
@@ -47,6 +51,25 @@ const delay=ms=>new Promise(resolve=>setTimeout(resolve,ms));
   }
   await send('Emulation.setScriptExecutionDisabled',{value:false});
   const evaluate=async expression=>(await send('Runtime.evaluate',{expression,returnByValue:true})).result.value;
+  for(const [key,count] of Object.entries({...require('./lib/ori-completion.cjs').counts,...require('./lib/ori-collections.cjs').counts})){
+    if(key==='quest-rewards')continue;
+    for(const locale of ['','/en']){
+      const page='http://127.0.0.1:'+server.address().port+locale+'/games/ori-and-the-will-of-the-wisps/'+key+'.html';
+      await send('Page.navigate',{url:page});await delay(400);
+      assert.equal(await evaluate('document.querySelectorAll(".ori-tick input").length'),count);
+      if(!locale){
+        await evaluate('document.querySelector(".ori-tick input").click();document.querySelector(".ori-progress button").click()');
+        assert.equal(await evaluate('document.querySelectorAll("[data-tracker] section[hidden]").length'),1);
+        if(key==='life-cells'){
+          assert.match(await evaluate('document.querySelector("[data-area-count]").textContent'),/^1 \/ /);
+          await evaluate('document.querySelector(".ori-points").querySelectorAll("input:not(:checked)").forEach(b=>b.click())');
+          assert(await evaluate('document.querySelector(".ori-points").offsetHeight===0'));
+          await evaluate('document.querySelector("#areas a").click()');
+          assert(await evaluate('document.querySelector(".ori-points").offsetHeight>0'));
+        }
+      }else assert.equal(await evaluate('document.querySelector(".ori-tick input").checked'),true);
+    }
+  }
   for(const width of [1280,390]){
     const mobile=width===390;
     await send('Emulation.setDeviceMetricsOverride',{width,height:850,deviceScaleFactor:mobile?2:1,mobile});

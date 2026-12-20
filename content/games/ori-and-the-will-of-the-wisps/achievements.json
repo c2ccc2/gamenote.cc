@@ -1,0 +1,291 @@
+[
+  [
+    "开档前与限时挑战",
+    "Run planning and timed challenges",
+    [
+      [
+        "High and Dry",
+        "避开污水",
+        "净水前不要碰到污水。沼泽和水磨优先走上层，水下收集留到逃生后。",
+        "Avoid all corrupted water. Stay on upper ledges and leave dives until the mill is clear.",
+        "mill-escape"
+      ],
+      [
+        "Untouchable",
+        "莫拉无伤",
+        "整场不受伤。进场先放下蓝花，转场前清小蜘蛛，黑暗阶段留能量开闪光。",
+        "Beat Mora without damage. Free the flower, clear spiderlings and reserve energy for Flash.",
+        "mora"
+      ],
+      [
+        "Timely Demise",
+        "速胜夸洛克",
+        "两分钟内击败夸洛克。开战前补满能量，远处反弹吐弹，水涨后冲出水面接光矛。",
+        "Beat Kwolok in under two minutes. Reflect shots at range and launch out of the flood to throw Spike.",
+        "kwolok"
+      ],
+      [
+        "Hardcore Fan",
+        "困难通关",
+        "以困难模式完成剧情。建议单独练习，避免同时限制商店和碎片。",
+        "Finish on Hard. Keep shops and shards available while practicing this run.",
+        "shard-builds"
+      ],
+      [
+        "Shardless",
+        "不装备碎片",
+        "全程不把碎片装进槽位。可以拾取，打开菜单时避免误装。",
+        "Finish without ever equipping a shard. Collecting one is fine. Leave the slots empty.",
+        "abilities"
+      ],
+      [
+        "Lightless",
+        "不花精灵之光",
+        "全程不消费精灵之光。跳过买图、招式、碎片和强化，用免费能力推进。",
+        "Finish without spending Spirit Light. Skip maps, purchased skills, shards and upgrades.",
+        "ability-order"
+      ],
+      [
+        "Look at the Time",
+        "四小时内通关",
+        "用时必须少于四小时。先跑熟水磨和沙虫，跳过非必要回收，利用精灵之井减少折返。",
+        "Finish in less than four hours. Rehearse the mill and worm, skip detours and warp between wells.",
+        "chases"
+      ],
+      [
+        "Immortal",
+        "零死亡通关",
+        "在无死亡的存档完成剧情。用另一存档练追逐，途中找莫泰核对死亡数。",
+        "Finish with zero deaths. Practice escapes on another file and check the death count with Motay.",
+        "motay"
+      ]
+    ]
+  ],
+  [
+    "战斗技巧",
+    "Combat feats",
+    [
+      [
+        "Did I Do That?",
+        "借环境击败十敌",
+        "让尖刺等环境伤害完成十次击杀。先削弱敌人，再用猛击把它们送向尖刺。",
+        "Get ten environmental kills. Weaken enemies and Bash them into spikes for the finishing blow.",
+        "combat"
+      ],
+      [
+        "Juggling Act",
+        "空中控弹",
+        "让至少三枚弹丸同时在空中超过五秒。在连续发射的炮台旁用猛击把弹丸往上送。",
+        "Keep at least three projectiles airborne together for over five seconds. Redirect a turret’s shots upward with Bash.",
+        "bash"
+      ],
+      [
+        "Bring it On",
+        "空中连杀",
+        "不落地击败五名敌人。找飞虫巢，保留巢穴，用猛击借力再挥刃。",
+        "Defeat five enemies without landing. Leave a hive intact and alternate Bash with airborne sword attacks.",
+        "movement"
+      ],
+      [
+        "Damage Spike",
+        "一矛三敌",
+        "把三只小怪引到一起，先削血，最后用同一次光矛攻击击败三只。爆炸强化更容易覆盖整群。",
+        "Kill three foes with one Spike. Gather weakened enemies and aim an upgraded explosive shot into the group.",
+        "weapon-upgrades"
+      ]
+    ]
+  ],
+  [
+    "剧情与首领 · 含剧透",
+    "Story and bosses · Spoilers",
+    [
+      [
+        "Close Call",
+        "击退豪尔",
+        "追逐末尾拿火把，等撕咬落空再反击，直到豪尔退走。",
+        "Repel Howl with the torch at the end of the chase. Strike after each missed bite.",
+        "howl"
+      ],
+      [
+        "Take the Bug by the Horn",
+        "角甲虫",
+        "在地穴击败角甲虫。等它跳起再冲到背后攻击发光处。",
+        "Defeat the Horn Beetle. Dash under its leap to reach the glowing back.",
+        "horn-beetle"
+      ],
+      [
+        "Home Sweet Home",
+        "抵达林地",
+        "与夸洛克交谈后从战场左上出口出去，借炮弹破墙进入泉源林地。",
+        "Reach Wellspring Glades through the upper-left arena exit and the cracked wall.",
+        "wellspring-glades"
+      ],
+      [
+        "Let the Waters Flow",
+        "恢复清水",
+        "疏通水磨并完成最后的逃生段，确认水质已经恢复。",
+        "Restore the mill and finish its escape sequence to clear the water.",
+        "mill-escape"
+      ],
+      [
+        "Icy Escape",
+        "雪崩脱险",
+        "拿到雪山灵光后逃过雪崩，落坡后及时收起羽毛。",
+        "Escape the avalanche after taking the mountain wisp. Stop gliding when you land.",
+        "mountain-escape"
+      ],
+      [
+        "Guardian's Rest",
+        "夸洛克安息",
+        "完成光之池首领战。涨水前先治疗，战后沿藤蔓向上对话。",
+        "Defeat Kwolok in the pools. Heal before the flood and follow the vines after the fight.",
+        "kwolok"
+      ],
+      [
+        "Dark Triumph",
+        "击退莫拉",
+        "打完蛛茧前后的两个战场，最后一次熄灯时借发光虫换边。",
+        "Overcome Mora across both arenas. Use the luminous insects to change sides in the dark.",
+        "mora"
+      ],
+      [
+        "Quick Sand",
+        "沙虫脱险",
+        "穿过风蚀遗迹，逃离沙虫。钻出前就要对准下一颗沙球。",
+        "Escape the ruins and the sandworm. Line up the next sandball before emerging.",
+        "windtorn-ruins"
+      ],
+      [
+        "Laser Brain",
+        "击破石甲光球",
+        "在柳树尽头击败 Willow Stone，借传送门躲旋转光束。地图七个脓包之外另查此战。",
+        "Defeat the Willow Stone using the portals to dodge lasers. Check this arena separately from the seven growths.",
+        "willows-end"
+      ],
+      [
+        "Stone Cold",
+        "击败史雷克",
+        "地面消失后用猛击弹雨保持高度，击败最终首领。",
+        "Defeat Shriek. Bash off incoming shots to stay airborne once the floor disappears.",
+        "shriek"
+      ],
+      [
+        "Destiny",
+        "完成故事",
+        "完成终战后继续到结局，和击败史雷克分开核对。",
+        "Finish the story after the final fight. Check this separately from defeating Shriek.",
+        "finale"
+      ]
+    ]
+  ],
+  [
+    "探索、建设与交易",
+    "Exploration, projects and trades",
+    [
+      [
+        "Shrine Bright",
+        "清完战斗神殿",
+        "检查五座神殿，逐座打完全部波次。水墨沼泽有两座。",
+        "Clear every combat shrine. Count both marsh arenas among the five.",
+        "combat-shrines"
+      ],
+      [
+        "Fully Slotted",
+        "扩满碎片槽",
+        "完成各座神殿后检查槽位是否全部解锁。购买碎片不会增加槽位。",
+        "Unlock every shard slot through shrine clears. Buying shards does not add slots.",
+        "combat-shrines"
+      ],
+      [
+        "Speed Demon",
+        "跑完精灵试炼",
+        "八条路线都要完成计时挑战。逐区检查成绩，别把起终点算成两条。",
+        "Complete all eight timed courses. Check each result and count the two endpoints only once.",
+        "spirit-trials"
+      ],
+      [
+        "Mark of the Trader",
+        "完成交换链",
+        "从地穴莫基的地图换到地图石碎片，最后在遗迹祭坛西侧嵌入。",
+        "Trade the Moki map all the way to the fragment and install it west of the shrine in the ruins.",
+        "hand-to-hand"
+      ],
+      [
+        "Cartographer's Protégé",
+        "购齐地图",
+        "核对制图师各区地图购买状态，记得午夜地牢。交换链揭示图标不能代替购买。",
+        "Buy all of Lupo’s maps, including Midnight Burrows. Revealing icons through trades does not replace purchases.",
+        "lupo"
+      ],
+      [
+        "Fixer Upper",
+        "林地工程",
+        "完成格罗姆的全部工程。七项共需四十块矿石，最后核对装饰项目。",
+        "Finish Grom’s projects in the Glades. Budget forty ore and remember the final decoration.",
+        "grom"
+      ],
+      [
+        "Completionist",
+        "完成全部支线",
+        "按委托人查十二项支线。回访林地交付，种子要种下，护符要送回地穴。",
+        "Finish every side quest. Plant the seeds, return the amulet and check all hand-ins in the Glades.",
+        "quests"
+      ],
+      [
+        "Lost and Found",
+        "找齐收集品",
+        "完成交换链后逐区查看遗留图标，再查隐藏墙和跨区点位。",
+        "Find all collectibles. Use the trade reward to locate remaining icons and inspect hidden walls and border areas.",
+        "completion"
+      ]
+    ]
+  ],
+  [
+    "能力、碎片与上限",
+    "Abilities, shards and capacity",
+    [
+      [
+        "Tools of the Trade",
+        "解锁全部能力",
+        "沿技能树路线逐项核对，回奥菲尔处补买未学能力，包括水下呼吸。",
+        "Unlock every ability. Check the trees and return to Opher for missing purchases including Water Breath.",
+        "ability-index"
+      ],
+      [
+        "Mad Skills",
+        "强化全部能力",
+        "先买基础招式再逐一强化。检查五项战斗招式的升级栏。",
+        "Upgrade every ability. Buy the base skills first and check all five combat upgrades.",
+        "weapon-upgrades"
+      ],
+      [
+        "Healthy",
+        "生命上限",
+        "检查二十四个生命碎片点位。生命碎片装备提供的临时格数不算永久提升。",
+        "Maximize permanent health. Check the 24 fragment pins without counting Vitality’s temporary cells.",
+        "life-cells"
+      ],
+      [
+        "Powerful",
+        "能量上限",
+        "沿区域清单收集能量核心碎片，别把补给水晶当成永久上限。",
+        "Maximize energy with cell fragments. Refill crystals do not increase capacity.",
+        "energy-cells"
+      ],
+      [
+        "Shard Hunter",
+        "收齐精灵碎片",
+        "核对三十一枚碎片。商店八枚之外，记得交出沙地宝石换奥秘。",
+        "Collect all 31 shards. Include the eight shop purchases and trade the gem for Secret.",
+        "shards"
+      ],
+      [
+        "Shard Specialist",
+        "强化全部碎片",
+        "在碎片商人处逐项检查已拥有碎片的剩余等级，买齐后再扫一次强化栏。",
+        "Upgrade every eligible shard at Twillen’s shop. Check again after buying the last missing shard.",
+        "shard-upgrades"
+      ]
+    ]
+  ]
+]

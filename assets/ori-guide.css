@@ -48,3 +48,15 @@
  .ori-shell .classic-sidebar{order:2}
  .ori-shell main{order:1}
 }
+.ori-points{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin:12px 0}
+.ori-points[hidden],[data-tracker] [hidden]{display:none!important}
+.ori-points h3{font-size:16px;color:#163e54;margin:0 0 6px}
+.ori-points .ori-note{padding:10px;font-size:15px}
+.ori-points p{margin:6px 0}
+.ori-points svg{display:block;width:100%;background:#05070a}
+.ori-points section:target .ori-note{outline:3px solid #bf8134}
+.ori-progress{padding:10px 14px;border:1px solid #a2b5bf;background:#e7f3f2;margin:12px 0}
+.ori-progress button{margin:4px 8px;padding:6px 10px;cursor:pointer}
+.ori-tick:not([hidden]){display:block;cursor:pointer;border-top:1px solid #c5d8dc;margin-top:10px;padding-top:8px}
+.ori-tick input{width:19px;height:19px;vertical-align:middle;accent-color:#156865}
+[data-tracker] section:target .ori-note{outline:2px solid #bf8134}

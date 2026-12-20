@@ -10,12 +10,11 @@ const extra = [
   ['driving','驾驶与交通','Driving & transport',[beginner[2],practice('scratch'),practice('gone-fishing')]],
   ['money','金钱与资源','Money & resources',[beginner[1],practice('bank'),practice('lab')]],
 ];
-const available = new Map([...content,...extra,...require('./chapters.cjs'),...require('./priority.cjs')].map(page => [page[0],page]));
+const available = new Map([...content,...extra,...require('./chapters.cjs'),...require('./priority.cjs'),require('./completion.cjs').page,require('./meditations.cjs').page,...require('./underwater.cjs').pages,...require('./waink.cjs'),...require('./waink-extras.cjs')].map(page => [page[0],page]));
 // Ordered bilingual routes shared by the planned menu and the published menu.
 const layout = [
   ['主线流程','Story',[
     ['story','主线总览','Story overview'],
-    ['missables','章节结束前必做','Before each chapter ends'],
     ['missions','第一章流程','Chapter 1 walkthrough'],
     ['chapter-2','第二章','Chapter 2'],
     ['chapter-3','第三章','Chapter 3'],
@@ -43,6 +42,14 @@ const layout = [
     ['side-missions','支线任务','Side missions'],
     ['events','随机事件与活动','Events & activities'],
     ['collectibles','地标扫描','Landmark scans'],
+    ['waink-curiosities','奇观扫描','Curiosity scans'],
+    ['waink-sculptures','雕塑扫描','Sculpture scans'],
+    ['waink-billboards','Peewees 广告牌','Peewees billboards'],
+    ['waink-tags','No Flusher 涂鸦','No Flusher tags'],
+    ['murals','1010 壁画与跑车','1010 murals and car'],
+    ['meditations','冥想位置','Meditation locations'],
+    ['underwater','水下探索','Underwater discoveries'],
+    ['kenton','Kenton 寻宝','Kenton treasure sets'],
     ['hunting','捕猎位置','Hunting locations'],
     ['hunting-decks','Bret 狩猎委托','Bret hunting decks'],
     ['completion','成就与完成度','Achievements & completion'],

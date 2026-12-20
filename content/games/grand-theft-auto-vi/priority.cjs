@@ -6,11 +6,21 @@ const checklists = [
  ['chapter-5','第五章 · Unfinished Business / Chapter 5 · Unfinished Business','接受 Abe 的最终行动前检查关系状态、犯罪档案、家庭储蓄及装备。选 Postpone 可继续自由活动。保留一个通关前独立存档。','Review relationship, criminal profiles, family savings and equipment before accepting Abe’s finale. Choose Postpone to keep exploring and preserve a separate pre-finale save.']
 ];
 const side = [
- ['shirley','Get Shirley’s Rum / Steal the Scooter','第一章 Pipework 时留意 Key Lento 的 Shirley。先完成送酒，再做踏板车任务，Tourist Trap 前处理。','Watch for Shirley during Pipework in Key Lento. Finish the rum errand and then the scooter errand before Tourist Trap.'],
+ ['shirley','Get Shirley’s Rum / Steal the Scooter','第一章 Pipework 时留意 Key Lento 的 Shirley。到 Key Lento 南部 Three Sheets Liquor，向店员询问并取走朗姆酒，送回 Shirley 可提升 Focus。Tourist Trap 前处理。','Watch for Shirley during Pipework in Key Lento. Ask the clerk at Three Sheets Liquor for the rum, then deliver it for a Focus boost before Tourist Trap.'],
  ['ring','Ring the Bell!','第一章 Swamped 前收到 Cal 短信时先去 Rusty Anchor 酒吧。','Visit the Rusty Anchor when Cal texts before Swamped.'],
  ['yago','Race Against Yago','第三章 Bumper to Bumper 后等带沙漏邀请，优先参加，奖励约 $3,800。','After Bumper to Bumper, respond to the timed invitation promptly; the prize is about $3,800.'],
  ['bret','Veteran Hunted','第二章 Coffee Break 后单独操控 Jason，查看 Bret 短信，前往 Lummox County 北部、Mount Kalaga National Park 附近。完成教学即可开始向 Bret 提交猎物。','After Coffee Break, play as Jason alone and check Bret’s text. Meet him in northern Lummox County near Mount Kalaga National Park to unlock hunting deliveries.']
 ];
+side.push(
+ ['felipe','Bad Driver! / Collect Felipe’s Gift','第四章 Party Hard 后若 Andrea 来电，去 Millport 酒吧找 Felipe，追到林地。Power Play 前完成。选择击杀获得 $20,000，放过则可在 Lost Heaven 墓地附近教堂领取 Impaler。','After Party Hard, if Andrea calls, find Felipe at the Millport bar and follow him into the woods. Finish before Power Play. Killing pays $20,000; sparing unlocks an Impaler pickup near Lost Heaven cemetery.'],
+ ['shayna','This Is a Free Call From…','用 Lucia 在 Hamlet 附近活动，收到 Shayna 求助后立即前往接人，留意限时标记。','Explore near Hamlet as Lucia and respond immediately to Shayna’s request. Watch the time-sensitive marker.'],
+ ['halifax','Halifax · Dubious Provenance','第三章雕像鉴定时接受 Halifax 的提议，若拒绝需在该章结束前回电。后续可解锁 ’32 Hustler。','Accept Halifax’s statue appraisal in Chapter 3 or call back before the chapter ends to unlock the ’32 Hustler follow-up.']
+);
+side.push(
+ ['scooter','Steal the Scooter','送酒后隔几天观察 Shirley 与邻居交谈，再等待邀约。去邻居屋前楼梯下骑走代步车，送回 Shirley 家内。第一章限时。','After the rum errand, watch Shirley speak with her neighbour and wait for another request. Find the scooter at the foot of the neighbour’s stairs and deliver it inside Shirley’s home. Chapter 1 only.'],
+ ['kirk-ape','Search for the Skunk Ape','加油站、酒吧或 ATM 附近留意传单。读后打电话给 Kirk，夜间前往 Gullet Marsh 北面标记，跟随无人机并调查树上爪印与动物遗体。奖励 $500，可通关后补做。','Find Kirk’s flyer at a bar, gas station or ATM. Call him and visit the marker north of Gullet Marsh at night. Follow the drone and inspect the claw marks and carcass. Pays $500 and remains available later.'],
+ ['kirk-trees','Search for Tree Effigies','完成上一任务后等 Kirk 短信。Gullet Marsh 的三个地点分别在 KK 标记正北的水中树丛、东北方向河对岸的小树林边、搜索区域西北两河交汇前瞭望台南边。拍照提交三个地点。','Wait for Kirk’s message after the first mission. Search the trees surrounded by water north of KK, the small grove across the river to the northeast, and south of the lookout near the northwestern river junction. Photograph all three.']
+);
 const hunting = [
  ['unlock','狩猎解锁 / Hunting unlock','第二章 Coffee Break 后接 Veteran Hunted，独自用 Jason 赴约。完成后可向 Bret 交猎物。双摇杆专注模式追踪足迹，用望远镜或瞄具研究动物，根据游戏图鉴选择武器。','After Coffee Break, complete Veteran Hunted alone as Jason. Use both sticks for Focus to track animals, study them through optics and select the recommended weapon from the animal guide.'],
  ['deer','白尾鹿 / Whitetail Deer','Port Gellhorn 周边乡野及 Gloriana Key。重点查草地与林缘，使用专注模式跟踪。','Search rural terrain around Port Gellhorn and Gloriana Key, especially grassland and woodland edges. Track with Focus.'],

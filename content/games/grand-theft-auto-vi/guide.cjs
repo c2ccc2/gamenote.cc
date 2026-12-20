@@ -1,6 +1,13 @@
 // Story mode, PS5 / Xbox Series X|S. Public walkthroughs reviewed 2026-12-19.
 // VGC includes the prologue and groups errands differently from AllThingsHow.
 exports.sources = {
+  '1010 murals': 'https://www.powerpyx.com/gta-6-all-1010-mural-locations/',
+  'Peewees billboards': 'https://www.powerpyx.com/gta-6-all-peewees-billboard-locations/',
+  'WAiNK sites': 'https://gtaplaybook.com/gta6/answers/waink-locations/',
+  'Underwater discoveries': 'https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/',
+  'Kenton sets': 'https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/',
+  'Dive site directions': 'https://gtaculture.com/collectibles/gta-6-underwater-discoveries',
+  'Meditation locations': 'https://www.powerpyx.com/gta-6-all-meditation-spot-locations/',
   'Chapter checklists': 'https://openleonida.com/guides/gta-vi-missables-points-of-no-return/',
   'Hunting guide': 'https://gta6guides.cc/guides/gta-6-hunting/',
   'Snapmatic animals': 'https://www.gtabase.com/gta-6/strangers/snapmatic-animals',

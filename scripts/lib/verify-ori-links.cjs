@@ -31,6 +31,15 @@ module.exports = function verifyLinks(guidePages) {
       }
     }
     const routes = points.filter(m=>m.guide);
+    assert.equal(routes.length,points.length,'Every marker must lead to a static entry');
+    const collectionKeys={'life-cells':'L','energy-cells':'E','spirit-light':'S','gorlek-ore':'G',
+      seeds:'D',keystones:'IJ','spirit-trials':'R','combat-shrines':'H','spirit-wells':'T','wisp-index':'W'};
+    for(const [key,layers] of Object.entries(collectionKeys)){
+      const page=docs.get(base+'/'+key+'.html');
+      const pins=new Set(page('.ori-points a[href*="#point="]').map((_,el)=>page(el).attr('href').split('#point=')[1]).get());
+      for(const m of points.filter(m=>layers.includes(m.layer)))assert(pins.has(m.num),key+' missing '+m.num);
+    }
+    assert(points.filter(m=>m.layer==='H').every(m=>m.label.en==='Combat Shrine'));
     for (const m of routes) {
       const [key,id] = m.guide.split('#');
       const q = docs.get(base+'/'+key+'.html');

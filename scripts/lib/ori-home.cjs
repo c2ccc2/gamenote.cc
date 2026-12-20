@@ -1,7 +1,7 @@
 const update = {
-  date:'2026-12-19',
-  summary:['重排主线，新增碎片图鉴与支线索引。','New route, shard guide and quest index.'],
-  details:['主线分成五段，可从当前区域继续。新增能力、武器和 31 枚碎片的图鉴，补齐物品交换链。碎片商店单价和逐级费用仍在核对。','The story now has five starting points by region. The field guide covers abilities, weapons, 31 shards and the full trade chain. Shard shop and upgrade prices are still being checked.']
+  date:'2026-12-20',
+  summary:['新增查漏清单和 37 项成就攻略。','New area checklist and 37 achievements.'],
+  details:['新增隐藏区域、全收集与成就清单，支持本机勾选。新增地图局部图、楔石配对与试炼起终点。部分点位的实际路径仍在核对。碎片商店单价和逐级费用仍在核对。','Added local checklists for secrets, area progress and achievements, plus detail maps, gate pairs and trial endpoints. Some routes still need verification. Shard shop and upgrade prices are still being checked.']
 };
 const stages=[
   ['水墨沼泽与夸洛克地穴','Marsh and Hollow','inkwater-marsh'],
@@ -30,7 +30,7 @@ module.exports=function home({game,t,go,groups,sequence,cover,credits}){
     <p>${t('编号按推荐阅读顺序排列。拿到羽毛后，雪山、光之池与沃林深处可自由选择先后。','Numbers suggest a reading order. After obtaining the feather, visit the mountain, pools and depths in any order.')}</p>
     <div class="ori-stages">${rows}</div>
     ${heading('02',t('攻略手册','Field guide'))}<div class="ori-library">${library}</div>
-    <section id="update"><h3>${t('专题更新','Guide update')} · ${update.date}</h3><p>${t(...update.details)}</p><p>${go('shards')} · ${go('hand-to-hand')} · ${go('quests')}</p></section>
+    <section id="update"><h3>${t('专题更新','Guide update')} · ${update.date}</h3><p>${t(...update.details)}</p><p>${go('secrets')} · ${go('completion')} · ${go('achievements')}</p></section>
     ${heading('03',t('游戏资料','Game information'))}
     <dl>${[[t('开发商','Developer'),'Moon Studios'],[t('发行商','Publisher'),'Xbox Game Studios'],[t('首发日期','Launch date'),'2020-03-11'],[t('平台','Platforms'),'Xbox One · Xbox Series X|S · PC · Nintendo Switch']].map(([a,b])=>'<div><dt>'+a+'</dt><dd>'+b+'</dd></div>').join('')}</dl>
     <footer><p><a href="https://news.xbox.com/en-us/2020/03/11/ori-and-the-will-of-the-wisps-available-now/">Xbox Wire</a> · <a href="https://store.steampowered.com/app/1057090/">Steam</a></p>${credits}</footer></div>`;
