@@ -17,6 +17,7 @@ const chapters = [
     ['heders','Meet The Heders','在公寓卧室与衣物包互动开启晚餐，去 Vice City 东边餐厅顶层。点 Surf N Turf 可改善关系。后续码头任务会给切割工具，可永久开启黄色 SCOOP 箱。','Interact with the clothing bag in the apartment before visiting the rooftop restaurant. Order Surf N Turf for a relationship bonus. The subsequent dock job grants a permanent cutter for yellow SCOOP containers.']
   ]],
   ['chapter-4','第四章流程','Chapter 4 walkthrough',[
+    ['pool-day','Pool Day','完成《恍若隔世》后，在酒店房间的阳台找露西亚，答应一起去泳池。若刚才拒绝了，回阳台再交谈即可。','After Another Life, join Lucia on the hotel balcony and agree to visit the pool. If you declined earlier, speak to her again on the balcony.'],
     ['ocean','Ocean Beach','完成 The Cartel Heist 后返回 Bayside 公寓打包。按导航前往 Vice Beach 的 Y Hotel，停车后从正门进入，新的安全屋在此。','After The Cartel Heist, pack up at the Bayside apartment and drive to the beachfront Y Hotel. Leave the car with the valet and enter the new safehouse.']
   ]],
   ['chapter-5','第五章流程','Chapter 5 walkthrough',[
@@ -37,7 +38,7 @@ for(const page of chapters)if(more[page[0]])page[3].push(...more[page[0]]);
 const followups=require('./main-followups.cjs');
 const chapterOrder={
  'chapter-2':['bag','nurse','overnight','moved','girls','moses','look','supplier','ambulance','daily-driver','breakfast','coffee','thrill','twist','prepare','afternoon','checkout'],
- 'chapter-4':['ocean','another','company','lawyer','party','heavy','gainz','baggage','watch','amateur','cash','dirty','babysitting','fresh','child','power','surveillance','delivery','building','catered','headliners','vcia','sunset','zero']
+ 'chapter-4':['ocean','another','pool-day','company','lawyer','party','heavy','gainz','baggage','watch','amateur','cash','dirty','babysitting','fresh','child','power','surveillance','delivery','building','catered','headliners','vcia','sunset','zero']
 };
 for(const page of chapters){
  if(!followups[page[0]])continue;

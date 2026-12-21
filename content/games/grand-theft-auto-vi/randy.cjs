@@ -4,7 +4,7 @@ const cars=[
  ['infernus','Pegassi Infernus','跨城区警方停车楼，南侧楼梯门输入5270，登至七层，在楼梯附近找车。约15,600美元。','Enter the south stairwell at the Crosstown impound using 5270 and check level seven near the stairs. About $15,600.'],
  ['windsor','Buckingham Windsor Drop','傍湾区 Dynamix 健身房西侧汽车展厅，优先检查东北角。约7,100美元。','Search the dealership west of Dynamix Fitness in Bayside, especially its northeast corner. About $7,100.'],
  ['toros','Pegassi Toros','南区东北的三座六边形展厅，查看中间一座。约13,250美元。','Check the centre of the three hexagonal showrooms in northeast Southside. About $13,250.'],
- ['tempesta','Pegassi Tempesta','威斯普奇岛中央道路向北第四栋住宅车道。另有塔拉洛科湖岸的任务点。约16,300美元。','Search the fourth residential driveway north of Vespucci Island’s central road; a mission location is also near Lake Tallaloko. About $16,300.'],
+ ['tempesta','Pegassi Tempesta','威斯普奇岛中央道路向北第四栋住宅车道。另有塔拉洛科湖岸的任务点。这辆是清单交付用车，参考报酬16,300美元。送货日后另有一辆奖励车。','Search the fourth residential driveway north of Vespucci Island’s central road; a mission location is also near Lake Tallaloko. This list delivery pays about $16,300. The reward car comes separately after Delivery Day.'],
  ['paragon','Ascot Paragon','傍湾区 Dynamix 健身房西侧展厅南角；收到兰迪线索后亦可找贝尔维尔北部豪宅车库。约14,755美元。','Check the south corner of the Bayside showroom west of Dynamix Fitness, or the northern Belville mansion garage after Randy’s tip. About $14,755.'],
  ['jugular','Ocelot Jugular','贝尔维尔北部住宅旁车库内，特殊无血扼喉可交付。','Search the garage beside a house in northern Belville; the Bloodless variant is accepted.'],
  ['jubilee','Buckingham Jubilee','同一处贝尔维尔住宅车库外，检查车道。','Check the driveway of the same northern Belville property.'],
@@ -19,7 +19,7 @@ const cars=[
  ['cypher','Ubermacht Cypher','南区罗恩便利店以南的绝品汽车经销点外。','Check outside the Ubermacht dealership south of the Southside Ron gas station.'],
  ['carbonizzare','Grotti Carbonizzare','特奎斯塔科技商店 Tech Point 附近。','Look around the Tech Point store in Tequesta.'],
  ['neon','Pfister Neon','贝尔维尔塞西莉亚的豪宅前；完成安迪系列任务可减少守卫阻拦。','Check Cecilia’s Belville mansion driveway; finishing Andy’s questline helps with security.'],
- ['mamba','Declasse Mamba GT','最后追加委托之一。绿叶高尔夫球场庄园，主屋内桌面有车钥匙，按任务提示取车。','One of the final requests, at the Leaf Links estate. Locate the key on a table in the main house and retrieve the car.'],
+ ['mamba','Declasse Mamba GT','第四章且已交付约五辆车后留意兰迪的来电。去绿叶高尔夫球场南端庄园，在客厅沙发后的红色托盘里找钥匙，再回主屋前右侧车道取车。','Watch for Randy’s call around Chapter 4 after about five deliveries. At the south end of Leaf Links, check the red tray behind the living room couch for the key. Return to the driveway on the right before the main house.'],
  ['thrax','Truffade Thrax','道尔顿岛俱乐部，从瓦克斯曼岛搭渡轮。目标在水疗区停车场西南角，仅该委托期间出现。','Reach Dalton Island Club via the Waxman Island ferry. Search the southwest spa parking area during the request.']
 ];
 module.exports=['randy','兰迪愿望清单','Randy’s Wish List',cars];

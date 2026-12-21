@@ -16,6 +16,7 @@ function indexFiles(dir) {
 
 const pages = ['catalog','news','games','notes','updates','about','search','en']
   .flatMap(dir => indexFiles(path.join(root, dir)))
+  .filter(file => !process.argv.includes('--blasphemous') || /[\\/]games[\\/]blasphemous[\\/]/.test(file))
   .filter(file => !process.argv.includes('--gta6') || file.includes('grand-theft-auto-vi') || ['games/index.html','en/index.html','en/games/index.html'].includes(path.relative(root,file).split(path.sep).join('/')))
   .filter(file => !process.argv.includes('--islets') || /[\\/]games[\\/]islets[\\/]/.test(file))
   .map(file => {
@@ -104,7 +105,7 @@ function publish({file, route, $}) {
 
 for (const page of pages.filter(({file}) => !process.argv.includes('--bloodstained') || file.includes('bloodstained-ritual-of-the-night') || ['games/index.html','en/index.html','en/games/index.html','catalog/index.html','en/catalog/index.html'].includes(path.relative(root,file).split(path.sep).join('/')))) publish(page);
 const homepage = path.join(root, 'index.html');
-if (!process.argv.includes('--islets')) publish({file: homepage, route: '/', $: cheerio.load(fs.readFileSync(homepage, 'utf8'))});
+if (!process.argv.includes('--islets') && !process.argv.includes('--blasphemous')) publish({file: homepage, route: '/', $: cheerio.load(fs.readFileSync(homepage, 'utf8'))});
 
 const sitemap = path.join(root, 'sitemap.xml');
 const xml = cheerio.load(fs.readFileSync(sitemap, 'utf8'), {xmlMode: true});

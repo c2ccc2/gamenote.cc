@@ -10,7 +10,7 @@ const extra = [
   ['driving','驾驶与交通','Driving & transport',[beginner[2],practice('scratch'),practice('gone-fishing')]],
   ['money','金钱与资源','Money & resources',[beginner[1],practice('bank'),practice('lab')]],
 ];
-const available = new Map([...content,...extra,...require('./chapters.cjs'),...require('./priority.cjs'),require('./completion.cjs').page,require('./meditations.cjs').page,...require('./underwater.cjs').pages,...require('./waink.cjs'),...require('./waink-extras.cjs'),require('./randy.cjs'),require('./moses.cjs'),...require('./chapter-collectibles.cjs'),require('./book-swaps.cjs')].map(page => [page[0],page]));
+const available = new Map([...content,...extra,...require('./chapters.cjs'),...require('./priority.cjs'),require('./completion.cjs').page,require('./meditations.cjs').page,...require('./underwater.cjs').pages,...require('./waink.cjs'),...require('./waink-extras.cjs'),require('./randy.cjs'),require('./moses.cjs'),...require('./chapter-collectibles.cjs'),require('./fishing.cjs'),require('./fish.cjs'),require('./book-swaps.cjs')].map(page => [page[0],page]));
 // Ordered bilingual routes shared by the planned menu and the published menu.
 const layout = [
   ['主线流程','Story',[
@@ -55,6 +55,8 @@ const layout = [
     ['meditations','冥想位置','Meditation locations'],
     ['underwater','水下探索','Underwater discoveries'],
     ['kenton','Kenton 寻宝','Kenton treasure sets'],
+    ['fishing','钓鱼位置与鱼饵','Fishing spots and bait'],
+    ['fish','鱼类图鉴','Fish guide'],
     ['hunting','捕猎位置','Hunting locations'],
     ['hunting-decks','Bret 狩猎委托','Bret hunting decks'],
     ['completion','成就与完成度','Achievements & completion'],

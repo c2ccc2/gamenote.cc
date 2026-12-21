@@ -375,6 +375,15 @@ function shardArchive(en,demons,guideRows,path,map,translations){
       html=html.replace('</div></section>',mapLink+'</div></section>')
     }
     if(matches.length){
+      const areas=new Set()
+      for(const source of matches){
+        const demon=map.demons.find(entry=>entry.number===Number(source.id))
+        for(const areaId of demon?.areas||[]){
+          const region=map.areas.find(area=>area.id===areaId)?.name.en
+          if(region)areas.add(t(translations.areas[region]||region,region))
+        }
+      }
+      if(areas.size)html=html.replace('</div></section>','<dl class="record-field"><dt>'+t('掉落怪物出没区域','Demon locations')+'</dt><dd>'+escape([...areas].join(en?', ':'、'))+'</dd></dl></div></section>')
       const links=matches.map(source=>'<a href="'+path('demons')+'#demon-'+source.id+'">'+escape(source.id+' '+localize(source.name,en))+' · '+source.rate+'</a>').join('<br>')
       html=html.replace('</div></section>','<dl class="record-field"><dt>'+t('掉落来源','Demon drops')+'</dt><dd>'+links+'</dd></dl></div></section>')
     }
@@ -432,6 +441,11 @@ function itemArchive(en,map,translations,path){
     ]
     let html=card(label,fields)
     let extra=''
+    if(item.quest?.npc){
+      const quest=item.quest.npc.toLowerCase()
+      const npc={lindsay:'琳赛',abigail:'阿比盖尔',susie:'苏西'}[quest]
+      if(npc)extra+='<p><a href="'+path('quest-'+quest)+'">'+t(npc+'的任务奖励',item.quest.npc+' quest reward')+'</a>'+(item.quest.quantity?' ×'+item.quest.quantity:'')+'</p>'
+    }
     if(item.demons?.length){
       const drops=item.demons.map(drop=>{
         const enemy=monsters.get(drop.id)
@@ -455,6 +469,8 @@ function itemArchive(en,map,translations,path){
   return [...groups].map(([category,items])=>section(t(categories[category]||categories.Nonexistent,category)+' · '+items.length,items.join(''))).join('')
 }
 function addCraftingRecipes(kind,source,normalize,equipment){
+  const map=require('../content/games/bloodstained-ritual-of-the-night/map-upstream.json')
+  const books=new Map(map.items.filter(i=>i.alchemy?.recipe).map(i=>[normalize(i.name.en),i.alchemy.recipe]))
   const recipes=require('./bloodstained-crafting-additions.cjs')[kind]
   const translations=require('../content/games/bloodstained-ritual-of-the-night/map-translations.zh.json').items
   const names=new Map(Object.entries(translations).map(([en,zh])=>[normalize(en),zh]))
@@ -465,7 +481,11 @@ function addCraftingRecipes(kind,source,normalize,equipment){
     const entry=Object.entries(recipes).find(([name])=>normalize(name)===key)
     if(!entry)continue
     const materials=Object.entries(entry[1])
-    source.set(key,{group:[null,null,'在阿文特村炼成，具体装备配方书解锁条件待核对。','Craft at Johannes’s workshop. The exact recipe-book requirement needs confirmation.'],row:[item.name_zh,item.name_en,materials.map(([name,n])=>zhName(name)+' ×'+n).join('、'),materials.map(([name,n])=>name+' ×'+n).join(' + ')]})
+    const book=books.get(key)
+    const unlock=book
+      ? ['取得《'+translations[book]+'》后，回阿文特村找约翰内斯炼成。','Obtain '+book+', then craft with Johannes in Arvantville.']
+      : ['在阿文特村炼成，具体装备配方书解锁条件待核对。','Craft at Johannes’s workshop. The exact recipe-book requirement needs confirmation.']
+    source.set(key,{group:[null,null,...unlock],row:[item.name_zh,item.name_en,materials.map(([name,n])=>zhName(name)+' ×'+n).join('、'),materials.map(([name,n])=>name+' ×'+n).join(' + ')]})
   }
 }
 function armorArchive(en,recipes,ingredients){

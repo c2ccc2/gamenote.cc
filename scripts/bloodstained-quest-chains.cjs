@@ -37,7 +37,9 @@ function render(key,en,card,field,escape,path){
      const title=t('讨伐 '+(i+1)+' · '+zh.demons[demon.name.en],'Bounty '+(i+1)+' · '+demon.name.en)
      const regions=demon.areas.map(id=>map.areas.find(x=>x.id===id)?.name.en).filter(Boolean).map(n=>t(zh.areas[n]||n,n))
      const content=card(title,[field(t('目标','Target'),t(zh.demons[demon.name.en],demon.name.en)+' ×'+count),field(t('出现区域','Regions'),regions),field(t('奖励','Reward'),name(reward)+' ×'+quantity)])
-     return content.replace('</div></section>','<p>'+link(path('demons')+'#demon-'+idText,t('怪物图鉴与地图','Demon archive and map'))+' · '+link(itemLink(reward),t('奖励资料','Reward details'))+'</p></div></section>')
+     const mapLink=demon.rooms?.length?' · <a target="_blank" rel="noopener noreferrer" href="'+path('interactive-map')+'?entry=demon-'+id+'">'+t('定位讨伐目标','Locate target')+'</a>':''
+     return content.replace('<section class="local-entry">','<section class="local-entry" id="bounty-'+idText+'">')
+       .replace('</div></section>','<p>'+link(path('demons')+'#demon-'+idText,t('怪物图鉴','Demon archive'))+mapLink+' · '+link(itemLink(reward),t('奖励资料','Reward details'))+'</p></div></section>')
    }).join('')
  }else{
    cards=memorials.map(([person,cn,item,reward,quantity],i)=>{

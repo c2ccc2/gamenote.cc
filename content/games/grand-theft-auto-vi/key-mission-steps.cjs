@@ -274,3 +274,62 @@ module.exports['safe-word'] = [
  ['完成一次开锁练习','Complete a practice attempt','按屏幕提示开锁，成功后检查吉尔的卡林加 .50 和1,500美元奖励。可以重复练习，熟悉章末行动的开锁操作。','Follow the prompts to open the safe. Check for Gil’s Kalinga .50 and $1,500 on success. Repeat the practice if you want to rehearse for the heist.'],
  ['当时拒绝了怎么办','If you declined','第三章内仍可回策划室找保险柜练习目标。建议在启动《抢劫贩毒集团》前完成，跨章后无法再靠这项练习拿枪。','Return to the planning room during Chapter 3 and select the practice objective. Finish before starting The Cartel Heist to be safe. The practice weapon becomes unavailable after Chapter 3.']
 ];
+
+module.exports['randy-mamba'] = [
+ ['先找钥匙','Find the key first','进入绿叶高尔夫球场南端庄园。主屋前右侧车道能看到目标车，先去客厅，在沙发后面的红托盘里拿钥匙。','At the south end of Leaf Links, note the car in the driveway to the right of the main house. Go inside and take the key from the red tray behind the living room sofa.'],
+ ['交车后留意来电','Check for a follow-up call','回车道取车并按标记交付。基础报酬约12,110美元，车况另有加成。之后接听兰迪来电，解锁带高级追踪器车辆的登记与出售。','Return to the driveway and follow the delivery marker. Base pay is about $12,110 plus a condition bonus. Randy’s follow-up call unlocks registration and sale of cars with advanced trackers.']
+];
+module.exports['randy-thrax'] = [
+ ['上岛后先看照片','Check Randy’s photo','从瓦克斯曼岛搭渡轮前往道尔顿岛。收到照片后到俱乐部西侧找水疗区拱门，检查停车场西南角。','Take the ferry from Waxman Island to Dalton Island. Check Randy’s photo, find the SPA SPLENDIDO arch on the west side of the club and search the southwest corner of the parking lot.'],
+ ['从北侧码头返程','Return via the northern ferry','把目标车开到岛北的渡轮码头，回到陆地后按任务标记交付。不要把海星岛涂鸦线索解锁的蓝色特拉克斯当成这次的目标。','Drive to the ferry terminal on the north side of the island. After crossing, follow the delivery marker. The blue Thrax from the Starfish Island tag hunt is a different car.']
+];
+module.exports['randy-delivery'] = [
+ ['选车跟随兰迪','Choose a car','到展厅后跟兰迪出门，在曼巴和特拉克斯之间任选一辆。另一位主角会和兰迪乘另一辆车。','Follow Randy outside the showroom. Choose the Mamba or the Thrax. Your partner rides in the other car with Randy.'],
+ ['完成港口护送','Finish the port escort','途中会切换到兰迪车里的角色。保护车队抵达港口，核对报酬和成就提示。奖励跑车需要等下一次联络后另行领取。','Control switches to the passenger riding with Randy. Protect the convoy until it reaches the port. Check the payout and Supply & Demand achievement, then wait for the separate reward message.']
+];
+module.exports['randy-reward'] = [
+ ['核对奖励车库','Check the reward garage','去巴尔塞罗地图标记处领取车辆，同时解锁一个单车位车库。没有出现领取目标时，先确认已护送车队到港口。','Collect the car at the marked garage in Balsero. You also unlock one parking space at Domestic Timbers Garage. If the marker is missing, check that the convoy reached the port.'],
+ ['保留或出售','Keep or sell','想保留就预留11,600美元登记费。若选择出售，车况良好时参考售价约27,150美元。领取奖励不增加愿望清单的交车数。','Set aside $11,600 to register the car. Selling it in good condition brings about $27,150 instead. Collecting it does not add another wish list delivery.']
+];
+
+module.exports['spin-on-this'] = [
+ ['寻找旅馆入口','Locate the motel entrance','前往餐厅东面的旅馆。泰龙与前台交谈时，从左侧楼梯下去，过绿色门，调查地面的大木门。','Head east to the motel. While Tyrone talks to the clerk, take the left stairs down, enter the green door and inspect the wooden floor hatch.'],
+ ['按目标取钥匙','Follow the key objective','如果出现返回泰龙身边的提示，先回去会合。若提示搜查前台人员，穿过厨房上楼取钥匙，再回到木门处。','Regroup with Tyrone if prompted. If the objective says to search the clerk, go upstairs through the kitchen for the key and return to the hatch.'],
+ ['别漏掉上层目标','Check both upper objectives','进入地下区域后跟随泰龙的指示，确认上层两个标记都已完成。等入口方向的战斗结束，再下楼找管道旁的泰龙。','Follow Tyrone’s instructions below ground. Check both upper-level markers, then finish the encounter at the entrance and meet him downstairs by the pipe.'],
+ ['返回餐厅结算','Finish at the diner','从管道出口追上洛基，处理完追逐目标后主动靠近泰龙。回到餐厅再核对报酬和成就。','Follow Rocky out through the pipe. After the chase, approach Tyrone to return to the diner and check the payout and achievement.']
+];
+
+module.exports['pool-day'] = [
+ ['去吧台取饮料','Collect the drink','在池边坐下后起身，沿泳池右侧走到吧台，点一杯龙舌兰日出。艾迪会主动搭话，当场婉拒也不会错过之后的短信邀约。','Leave the cabana and walk past the pool on the right. Order a Tequila Sunrise at the bar. Eddie approaches you here. Declining his invitation in person still allows his later text.'],
+ ['依次观察三组客人','Find the three groups','把饮料交给露西亚，坐下后先看火烈鸟泳圈上的男子，再看左边坐着的几个人，最后看右边池沿戴宽檐帽的女士。每次等对话结束再移动视角。','Give Lucia her drink. Look first at the man on the inflatable flamingo, then the seated group on the left and finally the woman in a wide hat at the right edge of the pool. Let each conversation finish.'],
+ ['跟到海滩','Walk to the beach','露西亚起身后跟她走到海滩，接听瓦伦蒂娜的来电。地图随后会标出《公务车》和《请个律师》的目标。','Follow Lucia to the beach and take Valentina’s call. Check the map for Company Cars and Lawyer Up.']
+];
+module.exports['eddie-party'] = [
+ ['大堂没有人怎么办','If the lobby is empty','先确认已收到派对短信，且另一位主角没有同行。进入标记大楼的大堂会自动拨号，在电梯旁等艾迪下来，再跟他上楼。','Check for the invitation text and make sure your partner is not accompanying you. Enter the Heathcliff Heights lobby to call Eddie automatically. Wait by the elevator and ride up with him.'],
+ ['付款前看清结果','Compare the outcomes','如果只想完成任务，直接在对话中拒绝付款。支付5万美元会让艾迪开门，但手机收到的只有一张没有转售价值的图片。','Decline the payment in dialogue to keep your money. Paying $50,000 opens the door but earns only a picture on your phone with no resale value.'],
+ ['拒付后从屋顶离开','Leave the roof without paying','骑上屋顶的自行车，留出直线加速距离。把倾斜的太阳能板当作跳台，全速冲到相邻屋顶，使用那边的电梯下楼。','Take the rooftop bicycle and leave room for a straight run-up. Ride at full speed up the angled solar panels to jump to the neighbouring roof. Use the elevator there to descend.'],
+ ['核对成就进度','Check achievement eligibility','回到大堂后若艾迪仍在，可以再交谈。这是一次性支线，不计入陌生人与怪咖系列成就。','If Eddie is still in the lobby, you can talk to him again. This standalone job does not count toward the Strangers & Freaks achievement.']
+];
+
+for(const [id,,,,steps] of require('./stunts.cjs').missions) if(steps.length) module.exports[id]=steps;
+
+module.exports['cal-fish'] = [
+ ['搬家后去哪里找船','Find a boat after moving','第一章可以从杰森家码头出发。搬离后若原船不在，去生锈船锚酒吧附近码头找渔船，再按短信中的标记前往甘比特湾。','Use Jason’s dock in Chapter 1. If the boat is gone after moving, look for fishing boats near the Rusty Anchor docks and follow Cal’s marker to Gambit Bay.'],
+ ['先下锚再选饵','Anchor before casting','进入紫色区域后在载具菜单下锚，离开驾驶位。从武器轮盘右下方切出钓竿，选小型海水拟饵。','Anchor from the vehicle menu inside the purple area. Leave the helm, select the rod in the lower right of the weapon wheel and equip a Small Saltwater Lure.'],
+ ['鱼挣扎时暂停收线','Pause when the fish fights','咬钩后用左摇杆轻轻向鱼游动的反方向施力。强烈震动停止后再用右摇杆收线。若操作吃力，可在游戏设置的钓鱼选项里换成按住或点按。','Gently move the left stick against the fish’s direction. Reel with the right stick when strong vibrations subside. For easier controls, try Hold or Tap under Settings → Gameplay → Fishing.'],
+ ['检查重量并发送','Check the weight and send','起鱼后核对鱼种和单条重量。若正好2磅或钓到其他鱼，继续抛竿。符合条件时按提示发给卡尔，确认目标消失再离开。','Check the species and weight of the catch. Cast again for a different species or a fish weighing exactly 2 lb. When eligible, send the result to Cal and check that the objective clears.']
+];
+
+module.exports['cal-reward'] = [
+ ['没有取车短信时','If the pickup text is missing','先核对第五轮军曹鱼的结果是否已经发给卡尔。鱼类图鉴登记、钓点打卡和挑战交付各自独立。若还在等下一轮邀约，先用杰森继续其他活动。','Verify that you sent Cal the final cobia result. Discovering a species or visiting a fishing spot does not submit a challenge. If still waiting for a new dare, continue other activities as Jason.'],
+ ['在店外院子找车','Check the yard','到海岸汽车护理店先和乔伊交谈，再到院子找红色火鸟。坐进驾驶位后查看卡尔后续短信，按地址核对伦托岛的奖励车库。','Speak to Joey at Coastal Auto Care before looking for the red Phoenix in the yard. Get behind the wheel and check Cal’s next text for the Scuttlebutt Drive Garage in Key Lento.']
+];
+
+module.exports['mind-maze'] = [
+ ['沿湖找橙色集装箱','Locate the orange container','到塔拉洛科湖东南岸，在米尔波特北面的工地找敞开的橙色集装箱。走进去，和桌上标有三个问号的物品互动。','Follow the southeast shore of Lake Tallaloko to the construction site north of Millport. Enter the open orange shipping container and interact with the item marked ??? on the table.'],
+ ['尽头拉杆，原路折返','Pull the lever and turn back','直走到死路，拉动墙上的拉杆。转身走向另一头，穿过悬挂的原木。贴近对面墙壁后右转，进入粉色灯光的通道。','Walk to the dead end and pull the wall lever. Double back, push past the hanging logs and turn right at the far wall into the pink passage.'],
+ ['在暗处找红色走廊','Look right before the dark stretch','前方变暗时停下，向右看。沿红色走廊走到尽头，从半开的门进入高大的集装箱房间。','When the passage darkens ahead, look right. Follow the red corridor to the partly open door leading into the tall container room.'],
+ ['先找蓝光，再找出口牌','Use the blue light, then the exit sign','从房间中央的集装箱往上爬，沿悬浮物跳到蓝光照着的墙洞。穿过去会再次回到大房间。继续跳过集装箱后左转，朝出口牌前进。','Climb the central stack and cross the floating objects to the blue-lit wall opening. Returning to the large room is expected. Cross the next containers and turn left toward the exit sign.'],
+ ['沿水道找红绿闪灯','Surface at the flashing lights','落水后先向下潜，再沿隧道游。此段不消耗氧气，可以停下来辨认方向。看到红绿交替闪烁的灯就上浮，爬上平台沿路离开。','Dive down and follow the flooded tunnel. Breath is unlimited in this section, so pause to get your bearings. Surface at the flashing red and green lights, climb out and follow the passage outside.'],
+ ['去纹身店核对奖励','Check the tattoo shop','完成后当前角色的体力上限永久提升。到纹身店打开左腿分类，查找心灵迷宫奖励图案。解锁后仍需购买才会显示在角色身上。','Your active character gains permanent maximum stamina. At a tattoo parlour, look under left leg for Mind Maze Left Leg Award. Buy the unlocked design to wear it.']
+];

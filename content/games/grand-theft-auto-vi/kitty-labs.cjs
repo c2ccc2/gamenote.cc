@@ -1,0 +1,22 @@
+module.exports = [
+ ['salton-flat','萨尔顿公寓','Salton condo','顶层第二扇门旁，绕到右侧找绿色垃圾箱上方的开窗。','Check the second top-floor unit. Look above the green dumpster on the right for an open window.'],
+ ['salton-garage','萨尔顿车库','Salton lockup','认准停着两辆洗衣车的停车区，进门左转，查看车旁卷帘门。','Find the lot with two laundry vans. Turn left through the gate toward the shutter beside a van.'],
+ ['tequesta','特科斯塔公寓','Tequesta condo','到东侧旅馆楼，从洗衣车右边的楼梯上去，查看楼梯顶端的门。','At the eastern motel block, climb the stairs right of the laundry van and check the door at the top.'],
+ ['vice-dale','罪恶戴尔拖车','Vice-Dale trailer','停车处旁的白色拖车东侧有开窗。检查设备旁台面上的名片。','Find the white trailer beside the parked car. Use the east window and inspect the business card on the counter.'],
+ ['cross-n-flat','跨城区北部公寓','North Crosstown condo','从停车场上二楼，查看最右边的白门。','Take the parking lot stairs to the second floor and check the rightmost white door.'],
+ ['cross-flat','跨城区103室','Crosstown unit 103','广场南入口有洗衣车，上楼找门口堆着紫色容器的103室。','Start at the van near the south plaza entrance. Look upstairs for purple containers by unit 103.'],
+ ['cross-n-garage','跨城区北部车库','North Crosstown lockup','洗衣车正对的大卷帘门，别走到旁边公寓楼上。','Check the large shutter facing the laundry van at street level.'],
+ ['cross-central','跨城区中部车库','Central Crosstown lockup','从纹身店停车场绕到店后，找棕色卷帘门。','Circle behind the tattoo shop from its lot and look for the brown shutter.'],
+ ['balsero-s','巴尔塞罗南部车库','South Balsero lockup','从巷内围栏旁的洗衣车向里走，查看猫咪图案左侧。进门先查左侧纸张。','Follow the alley fence past the van. Look left of the cat mural and inspect the paper just inside.'],
+ ['balsero-n','巴尔塞罗北部车库','North Balsero lockup','洗衣车旁有密码键盘，附近广告牌提示1999。进门后查左后方柜台收据。','The billboard gives code 1999 for the garage beside the van. Check the receipt on the back-left counter.'],
+ ['balsero-trailer','巴尔塞罗拖车','Balsero trailer','从东南入口左转，找绿色包边、冒紫烟的拖车。','Turn left at the southeast entrance and look for purple smoke above a green-trimmed trailer.'],
+ ['ridge-flat','岩岭区5号公寓','Rockridge unit 5','在停车场入口找洗衣车，沿右侧楼梯上楼，查看中间灰门。','From the van at the lot entrance, take the right stairs to the middle grey door of unit 5.'],
+ ['ridge-central','岩岭区中部车库','Central Rockridge lockup','从停车场绕到建筑右侧，在巷内找棕色车库门。','Walk around the right side of the building from the lot to the brown shutter in the alley.'],
+ ['ridge-shop','岩岭区修车厂','Rockridge auto shop','到彼得森修车厂，移开挡在门前的洗衣车后查看卷帘门。','At Peterson’s Autoshop, move the laundry van to reveal the shutter.'],
+ ['ridge-east','岩岭区东部公寓','East Rockridge condo','从住宅外的洗衣车绕到楼侧，入口是一楼白门。','Walk from the van outside the houses to the white ground-floor door on the side.'],
+ ['perle-west','拉佩尔西部拖车','West La Perle trailer','从东侧双开门进入营地，沿右侧走到最后一辆拖车。','Enter the park through the east double gates and check the last trailer on the right.'],
+ ['perle-east','拉佩尔东部拖车','East La Perle trailer','从西北绿门进入后右转，过白色厢式车左转，找冒紫烟的绿色房屋。','Turn right inside the northwest green gate, then left past the white van to the green house with purple smoke.'],
+ ['hidden','罪恶城隐蔽车库','Vice City hidden lockup','沿洗衣车旁的小巷找一排黄色卷帘门，目标紧邻猫咪图案。','Follow the alley beside the van to the yellow shutters. Check the one next to the cat mural.'],
+ ['cuba','小古巴公寓','Little Cuba condo','到搜索区中央的长楼，从洗衣车旁进楼，检查左手第二扇门。','Enter the long central building beside the van and check the second door on the left.'],
+ ['decor','装饰区车库','Decor District lockup','从停车场南侧进入，往西北角高速公路旁的车库走。','Enter the lot from the south and head northwest toward the garage beside the highway.']
+];

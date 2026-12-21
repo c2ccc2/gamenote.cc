@@ -61,6 +61,7 @@ const demons = pages.find(page=>page[0]==='demons')[3]
 const mapSource=JSON.parse(read('content/games/'+slug+'/map-upstream.json'))
 const mapZh=JSON.parse(read('content/games/'+slug+'/map-translations.zh.json'))
 const locations=new Map(mapSource.demons.map(demon=>[String(demon.number).padStart(3,'0'),demon]))
+const bountyTargets=new Map(require('./bloodstained-quest-chains.cjs').bounties.map(([id,count])=>[id,count]))
 const mapAreas=new Map(mapSource.areas.map(area=>[area.id,area.name.en]))
 for(const group of demons){
  if(group[5]==='boss') continue
@@ -109,11 +110,13 @@ for(const en of [false,true]){
  }
  function entry(a,b,c,d,e,f){
    const demon=key==='demons'?locations.get(b.slice(0,3)):null
+   const count=bountyTargets.get(demon?.number)
+   const bounty=count?'<br><a href="'+p+path('quest-lindsay')+'#bounty-'+b.slice(0,3)+'">'+t('讨伐任务','Bounty')+' ×'+count+'</a>':''
    const areaNames=(demon?.areas||[]).map(id=>mapAreas.get(id)).filter(Boolean)
    const areaText=areaNames.map(name=>en?name:(mapZh.areas[name]||name)).join(en?', ':'、')
    const mapCell=demon?'<td>'+escape(areaText||t('未记录','Unrecorded'))+'<br><a target="_blank" rel="noopener noreferrer" href="'+p+path('interactive-map')+'?entry=demon-'+demon.number+'">'+t('地图标记','Map markers')+' ('+(demon.rooms||[]).length+')</a></td>':''
    const attrs=key==='demons'?' id="demon-'+b.slice(0,3)+'" data-alias="'+escape([a,b,c,d,e,f,areaText,...areaNames].join(' '))+'"':''
-   return '<tr'+attrs+'><td>'+t(a,b)+'</td>'+mapCell+'<td>'+(recipePage?ingredients(c,d):t(c,d))+'</td><td>'+t(e,f)+'</td></tr>'
+   return '<tr'+attrs+'><td>'+t(a,b)+bounty+'</td>'+mapCell+'<td>'+(recipePage?ingredients(c,d):t(c,d))+'</td><td>'+t(e,f)+'</td></tr>'
  }
  const hint=recipePage?'<p>'+t('材料旁的编号和百分比表示一种获取来源及其基础掉率。点击材料可查看怪物所在区域。','Each linked ingredient shows one demon ID and its base drop rate. Follow the link to see where to farm it.')+'</p>':''
  const areaIndex=local.areas.findIndex(page=>page[0]===key)

@@ -159,7 +159,6 @@
   function popupHtml(marker) {
     var facts = data.entries[marker.entry] || {};
     var html = '<div class="bsmap-popup"><h3>' + escapeHtml(labelOf(marker.entry)) + '</h3>';
-    if (facts.nameEn) html += '<p class="bsmap-popup-en">' + escapeHtml(facts.nameEn) + '</p>';
     var rows = [];
     if (facts.kind === 'demon' && facts.number) {
       rows.push([strings.number, String(facts.number).padStart(3, '0')]);
@@ -177,7 +176,8 @@
     });
     html += '</dl>';
     if (facts.guide) {
-      html += '<p class="bsmap-popup-link"><a href="' + escapeHtml(facts.guide) + '" target="_blank" rel="noopener noreferrer">' +
+      var guideUrl = locale === 'en' ? facts.guide.replace(/^\/games\//, '/en/games/') : facts.guide;
+      html += '<p class="bsmap-popup-link"><a href="' + escapeHtml(guideUrl) + '" target="_blank" rel="noopener noreferrer">' +
         escapeHtml(strings.guide) + ' ↗</a></p>';
     }
     html += '</div>';
