@@ -1,0 +1,182 @@
+const fs=require('node:fs'),{load}=require('cheerio')
+const routes={
+1:`asylum burg parish parish_int|敲响上钟|The upper bell|第一次遇见不死院魔人，走左门拿装备，再从高台落下攻击。到祭祀场后沿崖边石阶上行，别先闯墓地。击败牛头恶魔后，从飞龙桥中段下楼踢落梯子。沿桥下进入教区，先开教堂电梯，再找安德烈把普通武器强化到 +5。屋顶第二只石像鬼落地时集中打掉第一只，爬塔拉杆。|Escape left past the Asylum Demon, collect your gear and plunge from above. Climb the cliff stairs at Firelink. After Taurus, descend halfway across the drake bridge and kick down the ladder. Take the underside to the Parish, start the church lift and upgrade a regular weapon to +5 at Andre. Finish the wounded Gargoyle first, then climb the tower and pull the lever.
+lowerburg depths blight_u blight_s quelaag|下层钥匙与第二口钟|The lower bell|在教区铁闸附近捡下层钥匙，回飞龙桥靠太阳骑士的一端开门。羊头恶魔房内冲上左侧楼梯，先清狗。用胜利取得的钥匙进入底层，在屠夫旁开箱拿大块余烬。打倒贪食魔龙后从商人旁的大门进病村，沿火把找梯子。沼泽石洞休整后去白色蛛巢，避开熔岩打克拉格，穿过战场敲钟。|Loot the Basement Key near the Parish portcullis. Unlock the bridge door by Solaire. Run up the left stairs in Capra’s arena and kill the dogs. Use his key to enter the Depths and take the Large Ember by the butcher. Defeat the Gaping Dragon, open the gate near the merchant and follow torches down ladders. Rest in the swamp tunnel, cross to the white nest and fight Quelaag on dry ground. Ring the bell beyond her.
+sens_u sens_r anor anor_c|古城机关与王器|Sen’s Fortress and the Lordvessel|从安德烈楼上过桥。站在摆斧间的安全缝隙观察下一组节奏，沿滚石坡逆行前等石头过去。屋顶从断墙落到篝火，先清投火罐的巨人再挑战钢铁巨偶。调查光环抵达王城，走飞扶壁进教堂横梁。双人战绕柱隔开两人，优先击杀冲到面前的翁斯坦。乘升降机见公主取得王器，回祭祀场找芙拉姆特放置。|Cross from Andre. Pause between blades and follow a passing boulder uphill. Drop through the broken rooftop parapet to the bonfire. Kill the firebomb giant before fighting the Iron Golem. Touch the ring of light and climb a flying buttress to the rafters. Use pillars to separate the duo and punish Ornstein’s charges first. Ride the lift to the princess, then return to Frampt to place the Lordvessel.
+garden newlondo the_abyss|小隆德排水与四王|Draining New Londo|向安德烈购买徽章开启森林封门，穿过树林击败希夫。带暂时诅咒进入小隆德以便攻击幽灵，从幽灵屋壁炉内的梯子上屋顶找英果德拿钥匙。打开封印转动机关排水。下螺旋梯前戴上亚尔特留斯契约戒指，战斗结束前不要摘。贴身连续输出，尽量在下一王出现前解决当前目标。|Buy the crest from Andre and defeat Sif beyond the sealed forest door. Use a Transient Curse to hit ghosts. Climb the fireplace ladder in the ghost house and speak to Ingward on the roof. Unlock the seal and turn the wheel. Equip the Covenant of Artorias before dropping from the spiral staircase and keep it on. Stay close and race each king before the next spawns.
+archives crystal catacombs tomb|白龙与墓王|Seath and Nito|从王城首个篝火往巨人守卫方向进入书库。首次见白龙前先花掉魂，败后隔栏杀守卫取钥匙。逃出监牢，在书架暗门后下梯去结晶洞穴。观察雪花落点过隐形桥，打碎场地深处的结晶再攻击白龙。另一路从祭祀场墓地向下，优先击杀死灵法师。击败三贴家族后带照明进入巨人墓地，尼特战留在落点附近，避免引来大型骷髅。|From the first Anor Londo bonfire head past the sentinels. Spend souls before the scripted loss to Seath. Kill the guard through the bars for the key. Escape and descend behind the sliding bookcase. Follow falling flakes across invisible paths and break the rear crystal before attacking Seath. For Nito descend from Firelink graveyard, killing necromancers first. Bring light beyond Pinwheel. Fight near the landing to avoid waking the giant skeletons.
+demons izalith kiln|混沌温床与最终选择|Bed of Chaos and the finale|从第二口钟往下，击败持续溃烂的生物让熔岩退去。经恶魔火焰司祭、百足恶魔取得焦黑橘黄戒指，戴上穿越岩浆。混沌温床先破两侧核心，死亡也保留进度。中央地面塌陷后落到树根，翻滚穿过树枝打虫。四份王魂交齐前先完成想玩的支线。打败葛温后点火或走出场地都会进入下一周目。|Descend below the second bell and kill Ceaseless Discharge to drain lava. Pass Demon Firesage and defeat Centipede Demon for the Orange Charred Ring. Wear it across lava. Break both side cores of the Bed of Chaos, which persist through death. Drop onto the central root and roll through branches to the bug. Offer all four souls at the vessel. Finish side trips before Gwyn. Lighting the fire or leaving the arena starts the next cycle.
+basin sanctuary_garden royal_wood oolacile_township chasm_of_the_abyss|进入乌拉席露 DLC|Accessing Oolacile|击杀盆地七头蛇，重新加载后沿湖左岸到尽头，打金色结晶怪救幽暗。到公爵书库入口电梯上方杀蓝色结晶怪取得破碎项链，回救人处调查黑色漩涡。击败圣兽后穿过御苑，打亚尔特留斯时趁蓄力打断强化，再从市镇一路下行至马努斯。|Kill the Basin Hydra, reload and hug the left shore to the golden golem. Free Dusk. Kill the blue golem above the Archives entrance lift for the Broken Pendant. Return to the rescue site and touch the vortex. Pass the Guardian and Royal Wood. Stagger Artorias as he charges his buff, then descend through the Township to Manus.`,
+3:`FS HWL US RS|高墙与不死聚落|High Wall to the Settlement|拔剑挑战古达，变身时用火焰壶。把螺旋剑插入祭祀场中央，传送高墙。教堂向艾玛拿小环旗，打冷冽谷的玻尔多时贴后腿，连续冲锋结束再喝药。崖边举旗到聚落。在巨人塔启动升降机后跳开，等另一层平台下来，乘下行平台经冰骑士抵达活祭品之路。|Pull the sword from Gundyr and save firebombs for the transformation. Plant the sword at Firelink and warp to the High Wall. Take Emma’s banner in the chapel. Stay behind Vordt and heal after the charge sequence. Raise the banner outside. At the giant’s tower swap lift platforms by stepping on and off, then ride down past the Outrider Knight to the Road.
+RS CD FK|小人偶与三座烽火|Small Doll and three flames|从磔罚森林分两路。先沿废墟打结晶老者，追踪发射紫色法术的本体。经墓地到幽邃教堂，打开净身小教会两侧捷径。主教群先打红光附身者，第二阶段集中攻击大主教，拿到小人偶。回森林从两名流放者身后下梯，循高塔找三处石台熄火。大门开启后打深渊监视者，红眼个体出现时先让他们互斗。|Split at Crucifixion Woods. Follow the ruins to the Crystal Sage and track the purple spells to the real caster. Cross the graveyard and open both Cleansing Chapel shortcuts. Target the red aura among the Deacons, then focus the Archdeacon for the Small Doll. Return to the woods and descend behind the two Exiles. Find the three raised altars under towers and extinguish each flame. Beyond the gate let the red-eyed Watcher distract the others.
+CC IBV AL|地下墓地到吞噬神明者|Catacombs to Aldrich|监视者战场后下楼，过吊桥后触碰杯子。沃尼尔战优先打他单独佩戴一只手镯的手，再破另两只，别追进黑雾。带小人偶过桥到冷冽谷，从离街废屋附近的水域进下水道，经厨房回城。开教宗门前电梯捷径，分身出现时观察它预演的招式。战后穿过巨人庭院、屋顶和旋梯到亚诺尔隆德。艾尔德利奇二阶段放箭时持续绕场跑。|Descend behind the Watchers and touch the goblet past the bridge. Break Wolnir’s lone bracelet first, then the pair. Stay out of the fog. Cross into Irithyll with the doll. Enter the sewer near Distant Manor and pass the kitchen. Unlock the shortcut before Pontiff and watch his phantom preview attacks. Cross the giant courtyard and rooftops to the rotating stairs. At Aldrich keep running through the second phase arrow rain.
+ID PC|地下监牢与巨人尤姆|Dungeon and Yhorm|回离街废屋沿楼梯下行。用墙角切断狱卒视线，等生命上限恢复再补血。过巨人脚边通道，经狱卒大厅外的石桥进入罪业之都。爬下篝火塔楼，顺桥进王座厅。冲到王座旁捡风暴管束者，双持按住战技键蓄满，再接重攻击释放，趁尤姆跪倒继续蓄力。|Descend from Distant Manor. Break the jailers’ line of sight and wait for maximum HP to recover before healing. Pass the giant and cross the bridge beyond the jailer hall. Descend the bonfire tower and follow the bridge into the throne room. Grab Storm Ruler by the throne. Two-hand it, hold the skill until charged, then use a heavy attack. Charge again while Yhorm kneels.
+LC GA FS|舞娘、双王子与初火|Dancer, Princes and the Flame|三位薪王倒下后回高墙教堂，取得水盆放到雕像前。舞娘拔第二把剑时退到柱后等连转结束。上梯直行进城，过双龙桥击败猎龙铠甲，在大书库门口拿钥匙。浸蜡穿过书架手臂，过屋顶开电梯。双王子二阶段绕后同时砍到背上的弟弟，复活时先打弟弟再躲光爆。回祭祀场归还柴薪，与防火女交谈并在篝火休息，前往初始火炉击败薪王们的化身。|After three Lords return to the High Wall chapel and place the basin. Wait behind a pillar through the Dancer’s spinning combo. Climb straight into the castle, pass the dragons and defeat Dragonslayer Armour. Take the Archives key outside. Dip in wax to pass cursed hands and unlock the lift beyond the roofs. Hit both Princes from behind. Punish Lothric during revival and dodge the blast. Return the cinders to their thrones, speak to the Fire Keeper and rest to reach the Kiln and Soul of Cinder.
+CKG UG AP ID|隐藏区域与灭火结局|Hidden zones and the End of Fire|舞娘梯顶左转进妖王庭院，击败妖王后拾取踏上古龙道路动作。击打尽头宝箱后墙进入无主墓地。打败英雄古达，在黑暗祭祀场伊莉娜原位置的幻墙后取防火女眼眸。交给防火女并同意灭火，最终战后用篝火旁召唤符等待结束。另可在监牢面朝群山的龙人雕像旁使用动作，保持姿势进入古龙顶端。|Turn left above the Dancer. Defeat Oceiros and collect Path of the Dragon. Strike the wall behind the chest for Untended Graves. Pass Champion Gundyr and reveal the wall at Irina’s usual spot in dark Firelink. Give the Eyes to the Fire Keeper and accept her proposal. After the final battle use her sign by the fire and wait. For Archdragon Peak hold the gesture beside the seated dragon figure overlooking the mountains in the dungeon.
+CD PWA DH RC|绘画世界与环印城 DLC|Painted World and Ringed City|净身小教会与盖尔交谈触摸画布。过吊桥开礼拜堂篝火，从鸦村绕上雪山，进苍蝇地下室转动机关，回礼拜堂挑战芙莉德。第二阶段集中打神父，留药应对第三阶段。胜利后从新篝火或从初始火炉旁传送到聚集地。恶魔王子战先盯燃烧的近战目标，击败后在崖边举小环旗进入环印城，利用墓碑躲箭，穿过沼泽和共用墓地，经教堂之枪抵达费莲诺尔寝室，触碰蛋壳前往盖尔战。|Touch the scrap with Gael at Cleansing Chapel. Cross the bridge, light the chapel fire and loop through Corvian Settlement and Snowy Mountain Pass. Turn the wheel in the fly basement. Return to Friede, focus Father Ariandel in phase two and save healing for phase three. Warp to the Dreg Heap after Friede or from the Kiln. Watch the burning melee demon first. After Demon Prince raise the banner at the cliff. Shelter behind graves, cross the swamp and Shared Grave, defeat the Spear and touch the shell in Filianore’s chamber to reach Gael.`
+}
+global.window={}
+const urls=[]
+for(const n of [1,3]){
+ require('../assets/soul'+n+'/maps-data.js')
+ const {maps,categories,game,gameZh}=window.MAPS_DATA
+ if(n===1){
+  const points=require('./lib/souls-lordran-points.cjs')
+  const remaining=new Set(Object.keys(points))
+  for(const m of maps)for(const o of m.markers){
+   if(!remaining.has(o.id))continue
+   const [x,y]=points[o.id]
+   if(x<0||x>=m.width||y<0||y>=m.height)throw Error('Outside map: '+o.id)
+   Object.assign(o,{x,y})
+   remaining.delete(o.id)
+  }
+  if(remaining.size)throw Error('Unmatched locations: '+[...remaining])
+ }
+ require('./lib/souls-map-zh.cjs')(n,maps,categories)
+ for(const en of [false,true]){
+ const t=(a,b)=>en?b:a, name=o=>t(o.nameZh,o.name),title=t(gameZh,game)
+ const prefix=t('','/en'),slug='dark-souls-'+n,root=prefix+'/games/'+slug
+ const url=k=>root+(k?'/'+k:'')+'.html'
+ const link=(k,l)=>`<a href="${url(k)}"${k==='world-map'?' target="_blank" rel="noopener"':''}>${l}</a>`
+ const atlas=maps.map(m=>['map-'+m.id,name(m)])
+ const steps=routes[n].split('\n').map((line,i)=>{
+ const [ids,z,e,zh,eng]=line.split('|')
+ return ['route-'+(i+1),t(z,e),t(zh,eng),ids.split(' ').map(id=>atlas.find(a=>a[0]==='map-'+id))]
+ })
+ const list=rows=>rows.map(([k,l])=>link(k,l)).join('')
+ const world=t('全域交互地图','World atlas')
+ const archive=t('交互地图','Interactive maps'),guide=t('主线与支线','Walkthrough'),home=t('攻略首页','Guide home')
+ const equipment=t('装备图鉴','Equipment')
+ const gear=[['weapons',t('武器','Weapons'),t('基础物理攻击 · 力量/敏捷 · 重量','Base physical attack · STR/DEX · Weight')],
+ ['shields',t('盾牌','Shields'),t('物理减伤 · 力量 · 重量','Physical block · STR · Weight')],
+ ['armor',t('防具套装','Armor sets'),t(n===1?'整套物防 · 强韧 · 重量':'整套物理减伤 · 强韧 · 重量',n===1?'Set defense · Poise · Weight':'Set absorption · Poise · Weight')],
+ ['rings',t('戒指','Rings'),t('佩戴效果','Effect')]]
+ if(n===3)gear.push(['boss-spells',t('首领法术','Boss spells'),t('智力 · 信仰 · 记忆空格','INT · FTH · Slots')])
+ const gearLinks=new Map()
+ const ringRanks=new Map()
+ const local=s=>s.split('/')[+en]
+ const normalize=s=>s.toLowerCase().replace(/[^a-z0-9]/g,'')
+ const manual=[['boss-souls',t('首领灵魂兑换','Boss soul exchange')],['upgrades',t('强化与质变','Upgrades and infusions')]]
+ const itemPages=new Map()
+ const recipes=require('./lib/souls-exchange.cjs')[n].split('\n').map(row=>{
+ const [area,z,e,...fields]=row.split('|')
+ const options=[]
+ const width=n===1?2:3
+ if(fields.length%width)throw Error(row)
+ for(let i=0;i<fields.length;i+=width){
+ options.push({zh:fields[i],en:fields[i+1],key:normalize(fields[i+1].split(' (')[0]),text:t(fields[i],fields[i+1]),cost:Number(fields[i+2])})
+ }
+ return {area,z,e,label:t(z,e),options,id:'soul-'+normalize(e)}
+ })
+ const groups=[...require('./lib/souls-gear.cjs')[n]]
+ if(n===3)groups.push('')
+ for(const row of require('./lib/souls-boss-items.cjs')[n].split('\n')){
+  const [category,english,stats,zhUse,enUse]=row.split('|')
+  const key=normalize(english)
+  const recipe=recipes.find(r=>r.options.some(o=>o.key===key))
+  if(!recipe||!enUse)throw Error(row)
+  const option=recipe.options.find(o=>o.key===key)
+  const zh=option.zh.split('（')[0]
+  const base=option.zh.slice(zh.length)
+  const source=n===1
+   ?`带${recipe.z}${recipe.area==='sens_r'?'':'的灵魂'}和${base.slice(1,-1)}${english.endsWith('Catalyst')?'':' +10'}到王城巨人铁匠处，支付 5000 魂。/At the Giant Blacksmith spend 5,000 souls and use ${recipe.area==='sens_r'?recipe.e:'the soul of '+recipe.e} with ${english.endsWith('Catalyst')?'':'a +10 '}${option.en.slice(english.length+2,-1)}.`
+   :`在传火祭祀场找鲁道斯炼成。灵魂来源为${recipe.z}，${option.cost?'另付 '+option.cost+' 魂':'无需额外支付'}。/Transpose at Ludleth in Firelink. Soul source: ${recipe.e}. ${option.cost?'Additional cost: '+option.cost+' souls.':'No extra souls required.'}`
+  groups[category]+=(groups[category]?'\n':'')+[recipe.area,zh,english,stats,zhUse+'/'+enUse,source].join('|')
+ }
+ if(n===3)groups[0]+="\nGA|双王子大剑|Twin Princes' Greatsword|126 · 22/14 · 9.5|另有火伤 83。架势轻击发出光束，重击释放火焰。/Adds 83 fire. Use the stance light attack for a beam or the heavy attack for flames.|带洛里安大剑和洛斯里克圣剑到鲁道斯处合成，两把剑都会消耗，无需再付魂。/Give Ludleth both Lorian’s Greatsword and Lothric’s Holy Sword. Both are consumed with no extra fee."
+ const books=groups.map((raw,i)=>raw.split('\n').map(row=>{
+ const [area,zh,english,value,use,location]=row.split('|')
+ const m=maps.find(m=>m.id===area)
+ if(!m||!location||[use,location,...(i===3?[value]:[])].some(s=>s.split('/').length!==2)) throw Error(row)
+ const matches=maps.filter(a=>a===m || (english==='Covetous Gold Serpent Ring' && a.id==='PC'))
+ .flatMap(a=>a.markers).filter(o=>o.title.split(' (')[0].split(/\+(?!\d)/).some(part=>normalize(part)===normalize(english)))
+ const marker=matches.find(o=>m.markers.includes(o))
+ const anchor=english.toLowerCase().replaceAll("'",'').replace(/[^a-z0-9]+/g,'-')
+ const href=url(gear[i][0])+'#'+anchor
+ if(n===3&&i===3)ringRanks.set(english,{href,label:t(zh,english),effect:local(value)})
+ if(itemPages.has(normalize(english)))throw Error(english)
+ itemPages.set(normalize(english),href)
+ const recipe=recipes.find(r=>r.options.some(o=>o.key===normalize(english))) || (english==="Twin Princes' Greatsword"&&recipes.find(r=>r.e==="Twin Princes"))
+ const back=recipe?' · <a href="'+url('boss-souls')+'#'+recipe.id+'">'+manual[0][1]+'</a>':''
+ for(const point of matches){
+ if(!gearLinks.has(point))gearLinks.set(point,[])
+ gearLinks.get(point).push({href,info:local(location),label:t(zh,english)})
+ }
+ const target=url('map-'+area)+(marker?'#'+marker.id:'')
+ return `<section class="gear-entry" data-keywords="${zh} ${english} ${m.nameZh} ${m.name}" id="${anchor}"><h2><a href="${href}">${t(zh,english)}</a></h2><div class="gear-stat">${gear[i][2]}<br><strong>${i===3?local(value):value}</strong></div><p>${local(use)}</p><p><b>${t('获取方式','Acquisition')}</b> · ${local(location)}</p><a href="${target}">${marker?t('定位到地图','Locate on map'):t('查看区域','Area map')} · ${name(m)} →</a>${back}</section>`
+ }))
+ const gearIndex='<div class="sgrid">'+gear.map(([k,l],i)=>link(k,l+' · '+books[i].length)).join('')+list(manual)+'</div>'
+ const nav=[[guide,steps],[equipment,[...gear,...manual]],[archive,[['world-map',world],['interactive-map',t('区域索引','Area index')],...atlas]]].map(([label,rows],i)=>`<section class="classic-nav-group"><div class="classic-nav-group-heading"><h2>${label}</h2><button class="classic-group-toggle" aria-expanded="true" aria-controls="group${i}" aria-label="${label}">−</button></div><div class="classic-nav-group-items" id="group${i}">${list(rows)}</div></section>`).join('')
+ const grid='<div class="sgrid">'+list(atlas)+'</div>'
+ const intro=t('按推荐顺序推进，点击章节查看关键道具、捷径与首领打法。','Follow the chapters for key items, shortcuts and boss tactics.')
+ function page(k,h,body,tool=false){
+ const path=root.slice(1)+(k?'/'+k:'')
+ const other=url(k).replace(prefix+'/games',t('/en','')+'/games')
+ const full='https://gamenote.cc'+url(k)
+ urls.push(full)
+ fs.mkdirSync(path,{recursive:true})
+ if(k==='world-map'){
+  fs.writeFileSync(path+'/index.html',require('./lib/souls-world.cjs')({n,t,title,maps,categories,name,gearLinks,url,other,full,steps}))
+  return
+ }
+ fs.writeFileSync(path+'/index.html',`<!doctype html><html data-theme="classic" lang="${t('zh-CN','en')}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${h} · ${title} | Game Note</title><link rel="canonical" href="${full}"><link rel="stylesheet" href="/assets/classic.css"><link rel="stylesheet" href="/assets/classic-menu.css"><link rel="stylesheet" href="/assets/soul3/leaflet/leaflet.css"><link rel="stylesheet" href="/assets/souls.css"><script defer src="/assets/classic.js"></script>${tool?'<script defer src="/assets/soul3/leaflet/leaflet.js"></script><script defer src="/assets/souls.js"></script>':''}</head><body class="classic"><div class="classic-shell"><aside class="classic-sidebar"><a class="classic-brand" href="${prefix}/">GAME NOTE CLASSIC</a><details open><summary>${title}</summary><nav class="classic-nav"><div class="classic-nav-home">${link('',home)}<button class="classic-collapse-all" aria-expanded="true">${t('全部收起','Collapse all')}</button></div>${nav.replace('href="'+url(k)+'"','aria-current="page" href="'+url(k)+'"')}</nav></details></aside><main class="classic-main" id="main" data-pagefind-body><nav class="classic-crumb"><a href="${prefix}/games.html">Game Note</a> › ${link('',title)} · <a href="${other}">${t('English','简体中文')}</a></nav><article class="souls"><h1>${h}</h1>${body}</article></main></div></body></html>`)
+ }
+ const exchangeIntro=n===1?t('前往亚诺尔隆德双人战大厅侧门下方的巨人铁匠处，选择变更装备。每次消耗一枚对应灵魂、下列普通 +10 胚子和 5000 魂。法杖无需强化。先确认成品预览，回退无法取回灵魂。','Visit the Giant Blacksmith downstairs beside the Anor Londo boss hall and choose Modify Equipment. Each recipe consumes one matching soul, the listed standard +10 base and 5,000 souls. Catalysts need no upgrades. Check the preview because reversal will not refund the soul.'):t('在不死聚落击败咒蚀大树，把冶炼炉交给传火祭祀场王座上的鲁道斯。每次消耗一枚对应灵魂，数字为额外支付的魂量，0 表示不加收。无需武器胚子。','Defeat the Curse-rotted Greatwood in the Settlement. Give the Transposing Kiln to Ludleth on his throne in Firelink. Each choice consumes the listed soul. Numbers are additional soul costs. Zero means no surcharge. No base weapon is required.')
+ const warning=n===1?t('王城双人战只给最后击败者的灵魂。希夫的三种成品各用一枚灵魂，单人自行收集需三个周目。葛温战后直接进入下一周目，需再次抵达王城。','The Anor Londo duo drops only the soul of the last opponent defeated. Crafting all three Sif items solo takes three cycles. Defeating Gwyn starts the next cycle, so revisit Anor Londo to use his soul.'):t('狼血灵魂只能换一把剑。双王子大剑另需同时交出洛里安大剑与洛斯里克圣剑，不另收费，两把原武器都会消失。自行收集需两个周目。罗莎莉亚的灵魂也可用于复活她。','One Blood of the Wolf buys one sword. Combining Lorian’s Greatsword and Lothric’s Holy Sword consumes both to make the Twin Princes’ Greatsword at no extra cost. Collecting both solo takes two cycles. Rosaria’s soul can instead revive her.')
+ function nearby(area){
+ const a=atlas.find(([key])=>key==='map-'+area)
+ const step=steps.find(s=>s[3].includes(a))
+ return link(...a)+(step?' · '+link(...step):'')
+ }
+ const exchangeRows=recipes.map(({area,label,options,id})=>{
+ const items=options.map(({key,text,cost})=>{
+ const href=itemPages.get(key)
+ if(!href)throw Error("Missing exchange item "+key)
+ return '<li><a href="'+href+'">'+text+'</a>'+(n===3?' · '+cost.toLocaleString('en-US')+t(' 魂',' souls'):'')+'</li>'
+ })
+ if(id==='soul-twinprinces')items.push(`<li><a href="${itemPages.get('twinprincesgreatsword')}">${t('双王子大剑','Twin Princes’ Greatsword')}</a> · ${t('另行合成，消耗以上两把剑','Separate combination using both swords above')}</li>`)
+ return `<section class="gear-entry" id="${id}"><h2>${label}</h2><ul>${items.join('')}</ul>${nearby(area)}</section>`
+ })
+ page(...manual[0],'<p>'+exchangeIntro+'</p><p>'+warning+'</p>'+gearIndex+exchangeRows.join(''))
+ const upgrades=require('./lib/souls-upgrades.cjs')[n].split('\n').map(row=>{
+ const [area,zh,eng,body,english]=row.split('|')
+ return `<section class="gear-entry"><h2>${t(zh,eng)}</h2><p>${t(body,english)}</p>${nearby(area)}</section>`
+ })
+ page(...manual[1],gearIndex+upgrades.join(''))
+ gear.forEach(([k,l],i)=>{
+ const note=[
+ t('未强化、无质变的基础值，不含属性补正。力敏为单手要求。','Unupgraded base values before scaling or infusion. Requirements assume one hand.'),
+ t('按未强化盾牌列出。物理减伤 100% 仍会消耗精力，元素攻击另算。','Base shields. Blocking 100% physical damage still costs stamina. Elemental damage is separate.'),
+ n===1?t('按未强化整套合计。普通防具用楔形石强化。','Totals for unupgraded sets. Standard armor uses titanite.'):t('按整套穿戴时的减伤率比较，不能直接相加。防具无法强化。','Compare full-set absorption, which is not additive. Armor cannot be reinforced.'),
+ t(n===1?'可装备两枚戒指，挑战四王时预留一个位置。':'可装备四枚戒指，同名不同等级不能同时佩戴。',n===1?'Two ring slots. Reserve one for the Four Kings.':'Four ring slots. Different ranks of the same ring cannot stack.'),
+ t('在篝火记忆法术。魔法用法杖，奇迹用护符或圣铃，咒术用咒术之火。横线表示该项没有最低要求。','Attune at a bonfire. Use a staff for sorceries, a talisman or chime for miracles and a flame for pyromancies. A dash means no minimum.')
+ ][i]
+ const upgrade=i<2?(n===1?t('普通路线从 +0 到 +5 共需 9 块楔形石碎片。交给安德烈大块余烬后可进阶到 +6，特种强化另计。','Standard +0 to +5 costs nine Titanite Shards. Give Andre the Large Ember to ascend to +6. Special upgrades differ.'):t('普通路线强化至 +10 共需碎片、大碎片、石块各 12 块及原盘 1 块。特殊装备使用其他材料。','Standard +10 requires 12 each of Titanite Shards, Large Shards and Chunks plus one Slab. Special equipment uses other materials.')):''
+ const search=`<div hidden class="gear-search"><label>${t('查找装备','Find gear')} <input type="search" placeholder="${t('名称、区域、效果','Name, area, effect')}"></label> <output aria-live="polite"></output></div><script defer src="/assets/souls-gear.js"></script>`
+ const mode=i===3?t(' 数值以对战普通敌人为准，玩家对战时可能不同。',' Values refer to PvE and may differ in PvP.'):''
+ const ranks=n===3&&i===3?require('./lib/souls-ring-ranks.cjs')(ringRanks,t):''
+ page(k,l,'<p>'+note+mode+' '+upgrade+'</p>'+gearIndex+ranks+'<p>'+t('精选条目','Selected entries')+' · '+books[i].length+'</p>'+search+books[i].join(''))
+ })
+ page('',title+' '+t('攻略','Guide'),`<p>FromSoftware · Action RPG · PC / PS4 / Xbox One${n===1?' / Switch · 2018-05-24':' · 2016-04-12'} · <a href="https://store.steampowered.com/app/${n===1?570940:374320}/">Steam</a> · <a href="https://www.darksouls.jp/">Dark Souls</a></p><h2>${link('world-map',world+' ↗')} · ${link('interactive-map',t('区域索引','Area index'))} · ${maps.length}</h2><h2>${guide}</h2><p>${intro}</p><ol>${steps.map(([k,l,,a])=>'<li>'+link(k,l)+'<br><small>'+a.map(x=>x[1]).join(' → ')+'</small></li>').join('')}</ol><h2>${equipment}</h2>${gearIndex}<hr><p><a href="https://darksouls${n===3?'3':''}.wikidot.com/${n===3?'soul-transposition':'boss-soul-items'}">${manual[0][1]}</a> · <a href="https://darksouls${n===3?'3':''}.wikidot.com/${n===3?'infusion':'upgrade'}">${manual[1][1]}</a> · <a href="https://darksouls${n===3?'3':''}.wikidot.com/rings">Dark Souls Wiki · ${t('装备资料','Equipment reference')}</a></p><p>${t('地图来源','Map credits')} · ${n===1?'Dark Souls Wiki / kouryakubo.com':'Br00ty / DS3_AP_Maptracker · PSN Tracker'} · © BANDAI NAMCO Entertainment / FromSoftware</p>`)
+ steps.forEach(([k,l,p,a],i)=>page(k,l,'<ol>'+p.split(en?/(?<=\.) /:/。/).filter(Boolean).map(s=>'<li>'+s+t('。','')+'</li>').join('')+'</ol><h2>'+archive+'</h2><div class="sgrid">'+list(a)+'</div><hr>'+list([steps[i-1],steps[i+1]].filter(Boolean)).replace('</a><a','</a> · <a')))
+ const note=n===1?t('点击带有坐标的条目可在图上定位。其余条目仅标明所在区域。','Select a mapped entry to locate it. Other entries identify the area only.'):t('点击清单定位。每个标记独立显示。','Select an entry to locate its individual marker.')
+ page('world-map',world,'')
+ page('interactive-map',archive,'<h2>'+link('world-map',world+' ↗')+'</h2><p>'+note+'</p>'+grid)
+ maps.forEach((m,i)=>{
+ const src='/assets/soul'+n+'/'+m.image.slice(7)
+ const points=m.markers.map(o=>{
+ const c=categories[o.categoryId],item=gearLinks.get(o)
+ return `<li id="${o.id}" data-x="${o.x??''}" data-y="${o.y??''}" data-color="${c.color}" data-type="${name(c)}"><span>${name(c)} · ${item&&!o.title.includes('Divine Tome')?item.map(x=>x.label).join(' + '):(en?o.title:o.titleZh||o.title)}</span>${item?item.map(x=>`<a href="${x.href}" data-info="${x.info}">${t('装备详情','Gear details')} · ${x.label}</a>`).join(''):''}</li>`
+ }).join('')
+ page(...atlas[i],`<p><a href="${url('world-map')}?map=${m.id}" target="_blank" rel="noopener">${world} ↗</a> · ${link('interactive-map',archive)} · <a href="${src}">${t('查看原图','Full image')}</a> · ${list(steps.filter(s=>s[3].includes(atlas[i]))).replaceAll('</a><a','</a> / <a')}</p><p>${note}</p><div class="workspace"><div id="atlas" data-w="${m.width}" data-h="${m.height}"><img src="${src}" alt="${name(m)}">${en?"":m.zhLayer}</div><section><h2>${t('区域清单','Area checklist')} (${m.markers.length})</h2><div hidden id="filters">${en?"":'<label><input type="checkbox" checked id="translate">中文标注</label>'}<input type="search" placeholder="${t('搜索','Search')}"><select aria-label="${t('类别','Category')}"><option value="">${t('全部','All')}</option></select><button id="fit">${t('复位','Reset view')}</button></div><ul id="spots">${points||t('仅底图','Map only')}</ul></section></div>`,true)
+ })
+ const file=prefix.slice(1)+(en?'/':'')+'games/index.html'
+ const $=load(fs.readFileSync(file,'utf8'))
+ if(!$('.game-card a[href="'+url('')+'"]').length){
+ $('.game-card').first().before(`<article class="game-card"><a class="game-cover-link" href="${url('')}"><img loading="lazy" src="/assets/soul${n}/${maps[0].image.slice(7)}" alt="${title}"></a><div class="game-copy"><h3>${link('',title)}</h3><p>${intro}</p>${link('interactive-map',archive)}</div></article>`)
+ fs.writeFileSync(file,$.html())
+ }
+ }
+}
+const xml=fs.readFileSync('sitemap.xml','utf8')
+fs.writeFileSync('sitemap.xml',xml.replace('</urlset>',urls.filter(u=>!xml.includes('>'+u+'<')).map(u=>'<url><loc>'+u+'</loc></url>\n').join('')+'</urlset>'))

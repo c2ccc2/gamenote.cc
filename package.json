@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "build:blasphemous": "node scripts/build-blasphemous.cjs && node scripts/build-html-routes.cjs --blasphemous",
-    "build": "node scripts/build-ssmap.cjs && node scripts/build-classic.cjs && node scripts/build-locales.cjs && node scripts/build-updates.cjs && node scripts/build-catalog.cjs && node scripts/build-khazan.cjs && node scripts/build-astlibra.cjs && node scripts/build-phantom-blade-zero.cjs && node scripts/build-salt-and-sanctuary.cjs && node scripts/build-dragon-quest-builders-2.cjs && node scripts/build-lies-of-p.cjs && node scripts/build-hollow-knight-silksong.cjs && node scripts/build-islets.cjs && node scripts/build-bloodstained.cjs && node scripts/build-bloodstained-map.cjs && node scripts/build-tunic.cjs && node scripts/build-ori.cjs && node scripts/build-grand-theft-auto-vi.cjs && node scripts/build-blasphemous.cjs && node scripts/build-news.cjs && node scripts/build-navigation.cjs && node scripts/build-editorial.cjs && node scripts/build-analytics.cjs",
+    "build": "node scripts/build-ssmap.cjs && node scripts/build-classic.cjs && node scripts/build-locales.cjs && node scripts/build-updates.cjs && node scripts/build-catalog.cjs && node scripts/build-khazan.cjs && node scripts/build-astlibra.cjs && node scripts/build-phantom-blade-zero.cjs && node scripts/build-salt-and-sanctuary.cjs && node scripts/build-dragon-quest-builders-2.cjs && node scripts/build-lies-of-p.cjs && node scripts/build-hollow-knight-silksong.cjs && node scripts/build-islets.cjs && node scripts/build-bloodstained.cjs && node scripts/build-bloodstained-map.cjs && node scripts/build-tunic.cjs && node scripts/build-ori.cjs && node scripts/build-grand-theft-auto-vi.cjs && node scripts/build-blasphemous.cjs && node scripts/build-souls.cjs && node scripts/build-news.cjs && node scripts/build-navigation.cjs && node scripts/build-editorial.cjs && node scripts/build-analytics.cjs",
     "build:islets": "node scripts/build-islets.cjs && node scripts/build-html-routes.cjs --islets && node scripts/build-search.cjs && node scripts/verify-islets.cjs",
     "build:astlibra": "node scripts/build-astlibra.cjs && node scripts/build-catalog.cjs --game astlibra-revision && node scripts/build-navigation.cjs --astlibra && node scripts/build-analytics.cjs --astlibra && node scripts/build-html-routes.cjs && node scripts/verify-astlibra.cjs && node scripts/build-search.cjs",
     "postbuild": "node scripts/build-html-routes.cjs && node scripts/build-search.cjs && node scripts/build-atom.cjs",
@@ -20,4 +20,3 @@
     "pagefind": "1.5.2"
   }
 }
-

@@ -1,0 +1,85 @@
+[
+  ["holy_line","route-brotherhood",[
+    ["EV11","D01Z01S01","持刀朝圣者","Knife pilgrim","留在平地等它贴近，格挡短刀后反击。","Parry the knife on level ground and counter."],
+    ["EV10","D01Z01S01","持轮朝圣者","Wheel pilgrim","看清手中的车轮，等重击砸空再上前。","Look for the wheel. Step back from the heavy swing and punish the recovery."],
+    ["EV08","D01Z01S02","泥地爬行者","Mud crawler","检查泥坑里的低矮目标，蹲下挥剑。","Crouch and slash low targets in the mud."]
+  ]],
+  ["wasteland","route-brotherhood",[
+    ["EN05","D01Z03S01","投石者","Stone thrower","盯住石块来向，越过前排后优先解决。","Follow the stones back to the thrower behind the front line."],
+    ["EN13","D01Z03S01","背十字架者","Cross bearer","别直接跳过地上的十字架，退开等它移动。","Wait for the cross on the ground to move before closing in."],
+    ["EN15","D01Z03S01","巨裙守卫","Guardainfante","遇到占满通道的高大敌人，先清远处投石者再单挑。","Clear ranged attackers before duelling the towering figure in the passage."],
+    ["EN24","D01Z03S02","持盾女卫","Shieldmaiden","正面举盾时停手，诱出攻击再绕背。","Bait a strike and get behind the raised shield."]
+  ]],
+  ["mercy","route-mercy",[
+    ["EN01","D01Z04S05","鞭笞者","Flagellant","等鞭子收回再贴近，另查雪山的变体。","Close in as the lash retracts. Check the mountain variant separately."],
+    ["EN02","D01Z04S05","重击侍僧","Acolyte","引出重砸，离开落点后反击。","Bait the overhead blow and step clear of the impact."],
+    ["EV03","D01Z04S06","游魂","Wraith","经过平台时先等幽灵显形，别在跳跃中硬接飞弹。","Wait for the apparition before jumping across a gap."],
+    ["EN14","D01Z04S06","教座长矛兵","Spear of the Cathedra","站在矛尖外侧，等直刺落空。","Stay just beyond the spear tip until the thrust misses."]
+  ]],
+  ["wither","route-peaks",[
+    ["EV01","D02Z01S02","剥皮鞭笞者","Flayed flagellant","在雪山重新击败这一型，别只勾慈悲梦境的鞭笞者。","Defeat this mountain variant even if you killed the flagellant in Mercy Dreams."],
+    ["EN28","D02Z01S06","地下潜行者","Restless Bones","看地面移动的痕迹，等它钻出再打。","Track movement underfoot and strike as it surfaces."],
+    ["EN32","D02Z01S03","投罐者","Bellido","沿投罐弧线反找高处敌人，别停在落点。","Trace the thrown jars back to the attacker and avoid the landing zone."],
+    ["EN04","D02Z01S05","持铃幽灵","Cimbalillo","见到铃形幽灵先找安全落脚点，再跳斩。","Secure a landing spot before jumping to hit the bell ghost."]
+  ]],
+  ["graveyard","route-peaks",[
+    ["EV15","D02Z02S04","雪壁伏兵","Snow wall ambusher","爬墙前等崖壁敌人探出，另查怨念之崖的同类。","Wait for the figure to emerge from the cliff. Check its counterpart in Grievance Ascends too."],
+    ["EV21","D02Z02S01","行走墓棺","Wandering Sepulchre","留出后退距离，把背棺敌人引离悬崖。","Draw the moving tomb away from the cliff before engaging."]
+  ]],
+  ["convent","route-convent",[
+    ["EN12","D02Z03S01","焦容修女","Sister of the Charred Visage","沿走廊接近，先观察远程攻击间隔。","Watch the interval between ranged attacks before approaching down the corridor."],
+    ["EV14","D02Z03S02","倾油修女","Cauldron novice","看上层容器，等倾倒结束再通过下方。","Watch the cauldron overhead and move underneath after the pour."],
+    ["EN21","D02Z03S05","喷火圣像","Blazing Icon","离开火焰覆盖范围，等攻击间隙贴近。","Stay outside the flame path and close in between bursts."],
+    ["EN27","D02Z03S06","蜡液贵妇","Wax Baroness","注意融蜡般的身影，在宽处迎战。","Look for the melting silhouette and fight in open space."],
+    ["EN22","D02Z03S02","跳跃者","Percheron","等它起跳后换边，回身打落点。","Cross underneath the leap and turn to strike on landing."]
+  ]],
+  ["cistern","route-cistern",[
+    ["EN18","D01Z05S02","摇铃领队","Bellman","先让随从靠近，确认也击败下方的 EN08 再清领队。","Let the followers approach and check EN08 before killing the leader."],
+    ["EN08","D01Z05S02","病弱随从","Lazarino","在摇铃领队附近找成群随从，单独斩杀一名。","Find the group near a Bellman and kill one follower directly."],
+    ["EV12","D01Z05S03","下水道爬行者","Sewer crawler","在水道低处蹲斩，圣途泥坑的同类另算。","Slash low in the sewer. The mud crawler on the Holy Line counts separately."]
+  ]],
+  ["mountains","route-jondo",[
+    ["EN20","D03Z01S01","冲撞铜牛","Phalaris","沿平地引出滚动冲撞，跳过后转身攻击。","Bait the rolling charge on flat ground, jump over and turn."],
+    ["EV17","D03Z01S01","飞头","Winged Face","在断桥边等它飞到头顶，向上挥剑。","Wait on solid ground by the broken bridge and strike upward."],
+    ["EN03","D03Z01S02","背钟者","Esquilón","留足越过冲锋的空间，别退到坑边。","Keep room to jump over the charge without backing into a pit."],
+    ["EN17","D03Z01S02","回旋刃投手","Aserrado","躲开去程后留意飞回的刀刃。","Dodge both the outward and returning blade."]
+  ]],
+  ["jondo","route-jondo",[
+    ["EV13","D03Z02S01","铜铃手","Brass Ringer","在洪多单独找摇铃敌人，与背钟冲撞者分开核对。","Check the bell ringer in Jondo separately from the charging bell carrier."]
+  ]],
+  ["grievance","route-grievance",[
+    ["EN11","D03Z03S01","岩壁伏兵","Wall ambusher","在竖井两侧检查墙洞，等目标露头再打。","Check recesses on both walls of the shaft and hit the exposed target."],
+    ["EN07","D03Z03S03","幽灵剑士","Tizona","出现时留意剑光，等突进结束再追。","Watch the sword as the apparition forms. Punish the end of its dash."]
+  ]],
+  ["patio","route-patio",[
+    ["EN29","D04Z01S01","伏击猎手","Monfrake","先清庭院平台上的干扰，再追会退开的目标。","Clear the platform before pursuing the retreating target."],
+    ["EN16","D04Z01S04","游行射手","Amargura","沿射线找远处本体，屋顶带翼型另算。","Follow the shot back to its source. The winged rooftop variant counts separately."]
+  ]],
+  ["mother","route-mother",[
+    ["EV02","D04Z02S02","大教堂侍僧","Cathedral acolyte","在万母之母再击败一次重击侍僧变体。","Defeat the heavy acolyte variant inside Mother of Mothers."],
+    ["EN26","D04Z02S05","彩窗守卫","Stained-glass guardian","穿过彩窗附近时提防突然冲刺，先让出直线。","Move off the line of the sudden dash near the stained glass."],
+    ["EV24","D04Z02S09","教堂跳跃者","Cathedral jumper","在教堂单独击杀跳跃型，等它落地再连斩。","Catch the cathedral variant on landing and follow up with a combo."]
+  ]],
+  ["library","route-library",[
+    ["EV22","D05Z01S02","图书馆回旋刃手","Library blade thrower","沿书架找投手，躲过回程再上梯。","Find the thrower among the shelves and wait for the return arc before climbing."],
+    ["EN09","D05Z01S02","无头侍从","Headless Chamberlain","先让它投出头颅，再分别击败头颅和本体。","Let it throw a head. Kill the head and the thrower separately."],
+    ["EN10","D05Z01S02","追踪头颅","Chasing head","普通投头者放出后，等头颅追近再挥剑。","Let the regular thrower release a head and slash it as it follows."],
+    ["EV05","D05Z01S06","爆炸头颅","Exploding head","另找会投爆炸头颅的侍从，尽量在头颅自爆前击破。","Find the explosive thrower and hit the head before it detonates."],
+    ["EV18","D05Z01S07","墨影书灵","Forsaken Words","在书架间注意墨色身影，先清近身敌人再接近。","Look for the ink figure among the shelves and clear nearby attackers first."]
+  ]],
+  ["canvas","route-canvas",[
+    ["EN23","D05Z02S01","画中囚徒","Captive in the Canvas","等画框内目标活动，向上攻击。","Wait for movement in the floating frame and strike upward."],
+    ["EV26","D05Z02S01","不眠墓棺","Sleepless Sepulchre","在画廊寻找墓棺型敌人，群峰墓地的行走墓棺另算。","Hunt the tomb in the gallery separately from the one in the Graveyard."]
+  ]],
+  ["rooftops","route-rooftops",[
+    ["EN34","D06Z01S16","圣膏军士兵","Anointed Legion soldier","清理屋顶外桥上的剑士，顺路收集庇护印记。","Defeat the soldiers on the outer bridges while collecting the Marks of Refuge."],
+    ["EV29","D06Z01S04","飞翼唱诗者","Winged Choir","找会远程射击的飞行目标，先躲飞弹再跳斩。","Look for the shooting flyer. Dodge the projectile before jumping to strike."],
+    ["EN31","D06Z01S06","持矛天使","Lance seraph","看长矛朝向，离开俯冲路径再还击。","Watch the spear and step out of the dive path before countering."],
+    ["EV27","D06Z01S07","锁链天使","Chained seraph","辨认锁链，别把它和持矛天使合算。","Identify this angel by its chains. Check the lance bearer separately."],
+    ["EV23","D06Z01S13","带翼射手","Winged Amargura","沿屋顶弹道找带翼射手，庭院的地面射手另算。","Trace the rooftop shots to the winged shooter. The Patio version is separate."]
+  ]],
+  ["prison","route-prison",[
+    ["EN33","D09Z01S02","狂奔囚徒","Lunatic","开门后退半步，给冲出的囚徒留出格挡距离。","Step back from the doorway and prepare for a rushing prisoner."],
+    ["EV19","D09Z01S07","狮首狱卒","Lion-headed gaoler","检查持烛巨人所在的牢房通道，逐个引出。","Check prison corridors for candle-bearing giants and draw them out one at a time."]
+  ]]
+]

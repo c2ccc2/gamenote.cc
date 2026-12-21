@@ -1,0 +1,33 @@
+// Original-image pixels, measured at the symbol rather than the text label.
+// Retain area-only entries when the sheet does not show an unambiguous point.
+module.exports = {
+  np_asylum_Oscar: [729, 377],
+  np_asylum_Snuggly_the_Crow: [317, 523],
+  bf_firelink_Firelink_Shrine: [333, 696],
+  np_firelink_Crestfallen_Warrior: [384, 659],
+  np_firelink_Anastacia_of_Astora: [272, 717],
+  np_firelink_Petrus_of_Thorolund: [610, 607],
+  bf_burg_Undead_Burg: [911, 500],
+  bf_parish_Undead_Parish: [1122, 449],
+  np_parish_Andre_of_Astora: [1209, 484],
+  bf_basin_Darkroot_Basin: [234, 499],
+  bf_quelaag_Daughter_of_Chaos: [525, 348],
+  bs_quelaag_Chaos_Witch_Quelaag: [366, 181],
+  np_quelaag_Quelaag_s_Sister: [506, 366],
+  bf_kiln_Firelink_Altar: [153, 413],
+  bs_kiln_Gwyn_Lord_of_Cinder: [822, 369],
+  bf_sanctuary_garden_Sanctuary_Garden: [352, 339],
+  bs_sanctuary_garden_Sanctuary_Guardian: [215, 145],
+  bf_oolacile_sanctuary_Oolacile_Sanctuary: [93, 101],
+  np_oolacile_sanctuary_Elizabeth: [113, 159],
+  bs_royal_wood_Artorias_the_Abysswalker: [548, 176],
+  bs_royal_wood_Black_Dragon_Kalameet: [649, 693],
+  np_royal_wood_Marvellous_Chester: [727, 93],
+  bf_oolacile_township_Oolacile_Township: [347, 68],
+  bf_oolacile_township_Oolacile_Township_Dungeon: [452, 579],
+  np_oolacile_township_Marvelous_Chester: [221, 211],
+  bf_chasm_of_the_abyss_Chasm_of_the_Abyss: [550, 411],
+  bs_chasm_of_the_abyss_Manus_Father_of_the_Abyss: [510, 378],
+  bf_the_abyss_The_Abyss: [160, 170],
+  bs_the_abyss_Four_Kings: [163, 77]
+}

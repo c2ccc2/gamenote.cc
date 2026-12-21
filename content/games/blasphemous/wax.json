@@ -1,0 +1,68 @@
+[
+  "wax",
+  "红蓝蜡珠与六处烛台",
+  "Wax Beads and Six Candles",
+  [
+    [
+      "慈悲梦境 · 第一支红烛",
+      "Mercy Dreams · first red candle",
+      "初探慈悲梦境就能取。找到吊灯和两段竖梯，下到中层砍开左墙，进房调查红烛。确认背包里有小型红蜡宝珠再去开传送门，暂时不用打沉眠神父。",
+      "During your first visit, descend the two ladders below the chandelier. Break the left wall on the middle landing and inspect the candle. Check for the Small Bead of Red Wax before opening the portal. Leave Ten Piedad for later.",
+      "mercy-check-2",
+      "secrets#step-6",
+      "route-mercy#step-3"
+    ],
+    [
+      "焦容圣母修道院 · 第一支蓝烛",
+      "Convent · first blue candle",
+      "从入口往东，找到升降机旁有幽灵修女的房间。等敌人显形后清掉，再沿平台往最右侧走廊走，调查蓝烛拿小型蓝蜡宝珠。",
+      "Head east to the ghostly nuns by the lift. Wait for them to appear, clear the platforms and take the far eastern corridor to the Small Bead of Blue Wax.",
+      "convent-check-4",
+      "route-convent#step-1"
+    ],
+    [
+      "焦容圣母修道院 · 下层红烛",
+      "Convent · lower red candle",
+      "启动升降机，回到第二座祈祷台，从下方通道找红烛。按本页顺序会得到中型红蜡宝珠。若刚从图书馆回来，检查是否已经升到大型。",
+      "Activate the lift and return to the second Prie Dieu. Check the passage below for a red candle. This gives Medium on the suggested route, or Big if you already visited the Library candle.",
+      "convent-check-3",
+      "route-convent#step-2"
+    ],
+    [
+      "兄弟会 · 尖刺房蓝烛",
+      "Brotherhood · spike room blue candle",
+      "从暮色群山回兄弟会下层，走瑞登托被石墙拦住的支路。穿过尖刺房，在尽头找蓝烛。拿过旅人的跖骨也要检查烛台，两者分别记录。",
+      "Return from the Mountains to the lower Brotherhood. Follow the detour around the wall blocking Redento. Cross the spike room and check the candle at the far end. The traveller’s bone and this candle have separate checkmarks.",
+      "brotherhood-bone-1",
+      "redento#step-2",
+      "bones#CO25"
+    ],
+    [
+      "慈悲梦境 · 画廊捷径蓝烛",
+      "Mercy Dreams · blue candle by the gallery shortcut",
+      "从沉睡的画布底层穿过画像和陷阱，往慈悲梦境方向走。看到笼子后向下找烛台，调查后往左开铁门。若只拿到中型，回查兄弟会尖刺房。",
+      "Follow the lower route from the Sleeping Canvases towards Mercy Dreams. Look below the cage for the candle, then open the iron gate to the left. If the bead is still Medium, revisit the Brotherhood spike room.",
+      "mercy-check-5",
+      "children",
+      "route-canvas"
+    ],
+    [
+      "禁书图书馆 · 画廊上方红烛",
+      "Library · red candle above the gallery",
+      "从沉睡的画布回到图书馆上层。打完弃婴可沿战后升降机返回，往右检查隐藏通路，滑过低矮处进入烛台房。若仍是中型，回修道院第二座祈祷台下方补红烛。",
+      "Return to the upper Library from the Sleeping Canvases. After Expósito, ride the lift back and check the passage to the right. Slide through the low gap to the candle room. If the bead remains Medium, revisit the Convent below the second shrine.",
+      "library-check-9",
+      "route-canvas#step-4"
+    ],
+    [
+      "沉睡的画布 · 双烛献血",
+      "Sleeping Canvases · blood offering",
+      "留出两个念珠槽，同时装备大型红蜡宝珠和大型蓝蜡宝珠。确认两侧画中的蜡烛都已点亮，站在中间的手掌画前，长按远程攻击键献血。进右侧暗门取热血之熔心。拿完即可换回战斗配装。",
+      "Equip both Big wax beads in two slots. Once the candles on both sides light up, stand before the hands in the centre and hold the ranged attack button to offer blood. Enter the door on the right for the Molten Heart of Boiling Blood, then restore your usual loadout.",
+      "canvas-check-3",
+      "knots",
+      "hearts",
+      "builds"
+    ]
+  ]
+]

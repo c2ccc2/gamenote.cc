@@ -1,0 +1,18 @@
+{
+  "brotherhood": ["回到开场尸堆上方。装备恒沙血和三结秘舌，向左攀至高处再打笼子。","Return above the starting room. Climb left with blood platforms and roots to reach the cage."],
+  "holy_line": ["抵达阿尔贝罗前的最后一间房，跳起向上挥剑。","Jump and slash upward in the final room before Albero."],
+  "albero": ["从群峰墓地开通升降机，乘梯接近笼子时出剑，也可以用范围祷文。","Unlock the lift from the Graveyard and attack as it passes the cage, or use an area prayer."],
+  "wasteland": ["沿主路和教堂上层各查一次。第二座教堂的岔路先向上，找剑心祭坛旁的笼子。","Sweep the main path and the upper church separately. At the second church climb to the cage near the sword heart."],
+  "mercy": ["先查第二间大厅。另一个在底部蓝蜡房，从沉睡的画布开通捷径后回来。","Check the second hall first. Return via the shortcut from The Sleeping Canvases for the blue candle room."],
+  "wither": ["树人西侧需要树根攀爬。低处的笼子可装备金丝布从上方落下，用远程攻击补足距离。","Climb the roots west of Gémino. Drop toward the lower cage wearing the Linen and use a ranged strike."],
+  "graveyard": ["从祈祷台右侧血台开始，沿岔路往上搜，最后查回村升降机下方。高处笼子可在下方施放祈姊篇。","Start on the red platforms east of the shrine, climb the branching paths and check under the lift to Albero. Cast Taranto from below high cages."],
+  "cistern": ["先查慈悲梦境入口长廊与梯顶，再看怨念之崖升降井两侧。带破土圣指跳出积水，深井处用金丝布控制下落路线。","Check the Mercy Dreams corridor, ladder tops and both sides of the lift from Grievance Ascends. Use the Nail in water and wear the Linen for shaft drops."],
+  "mountains": ["先启动横跨洪多的移动平台，站在平台上等笼子进入攻击范围。","Start the platform over Jondo and ride until the cage comes within reach."],
+  "jondo": ["从山脉两侧分别进入。启动平台后查左右两条雕像路线，尖刺通道的笼子可用祷文从下方打。","Approach from both sides of the mountains. Check both statue routes after starting the platforms. Cast upward beneath the spike tunnel."],
+  "grievance": ["毒雾竖井顺路拿镀银肺，长廊尽头找熔化的金币。最下面的笼子可以拿到三结秘舌后再回来。","Check the mist shaft near the lung and the corridor by the Melted Golden Coins. Return for the lowest cage after acquiring roots."],
+  "patio": ["从大桥进来先看第一间房左下角，第三间房抬头检查右上角。","From the bridge, check low on the left in room one and high on the right in room three."],
+  "mother": ["入口上方的笼子可从高层折返。另一处从巨大香炉所在大厅往左穿过两间房。","Double back from above for the entrance cage. For the other, head two rooms west of the censer hall."],
+  "library": ["离开管理员房间先抬头看。再查去画布前的高台，击败弃婴后从升降机回来，用恒沙血和三结秘舌补漏。","Look up after leaving Diosdado. Check the last ledges before the canvases, then return by lift after Expósito with blood platforms and roots."],
+  "rooftops": ["从最高处祈祷台往左，下梯子后沿西侧竖井寻找。","Go west from the highest shrine and descend the ladder into the western shaft."],
+  "prison": ["检查监狱外侧、东北上层铜锁牢房、东南底层银锁牢房。击败奎尔塞后再回战场上方检查最后一处。","Check outside, the upper bronze cell in the northeast and the lower silver cell in the southeast. Revisit the area above Quirce after the fight."]
+}

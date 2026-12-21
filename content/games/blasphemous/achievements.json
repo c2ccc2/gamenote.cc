@@ -1,0 +1,57 @@
+[
+  ["首领与结局","Bosses and endings",[
+    ["长路漫漫","A Long Path Ahead","离开起点前击败无言悲痛守望者。挑战安魂曲时从这场就要停用血瓶。","Defeat the Warden of the Silent Sorrow. Start your no-flask run in this first arena.",["warden","requiem"]],
+    ["直视她的眼睛","Look Her In The Eye","击败焦容圣母。瞄准额头，离场前给树人装好热油。","Strike Our Lady of the Charred Visage on the forehead. Fill the thimble before leaving.",["charred-visage","gemino"]],
+    ["毫不留情","No Mercy","交完热油再回慈悲梦境击败沉眠神父。","Deliver the oil before returning to Mercy Dreams to defeat Ten Piedad.",["ten-piedad"]],
+    ["死亡之舞","Danse Macabre","在怨念之崖击败三姐妹，优先保证有平台落脚。","Defeat Tres Angustias in Grievance Ascends. Pick a landing spot before attacking.",["tres-angustias"]],
+    ["妹妹","The Sister","暮色群山雷击树下击败佩佩塔。初遇前补满血，战败后补拿念珠不能代替胜利。","Win the first encounter with Perpetva at the lightning tree. Recovering her bead later does not count as a victory.",["route-jondo#step-1"]],
+    ["兄长","The Brother","过桥前跳过妹妹墓地的肩衣，亲手击败埃达斯。和平过桥会错过这项。","Skip the scapular and defeat Esdras on the bridge. A peaceful crossing misses this achievement.",["esdras","route-bridge"]],
+    ["盲目的天真","Blind Innocence","击败沉睡画布的弃婴。地面出现圆圈先滑出抓取范围。","Defeat Expósito in Sleeping Canvases. Slide out of the targeting circle before the grab.",["exposito"]],
+    ["珠宝圣人","The Bejeweled Saint","先拆托举手臂，等头部降下后击败掘墓大主教。","Break the supporting arms to lower the head and defeat Melquíades.",["melquiades"]],
+    ["尘归尘","Ashes to Ashes","在神圣禁忌之墙击败奎尔塞，躲开火柱再追击。","Defeat Quirce in the Wall of Holy Prohibitions. Wait for the flame pillars to clear.",["quirce"]],
+    ["信仰决斗","Duel of Faith","在大教堂屋顶击败克蕾莎，格挡后留意连续突刺。","Defeat Crisanta on the Rooftops. Watch for follow-up thrusts after a block.",["crisanta"]],
+    ["至高亵渎","Summa Blasphemia","在圣王回廊打完教皇和奇迹之子的连续战斗。","Finish both phases of the fight against Escribar and the Last Son of the Miracle.",["escribar"]],
+    ["不配者之路","The Path of the Unworthy","结局 B。至少留一场雕像挑战未完成，打完最终战登灰山。看完选继续。","For B, leave an arena unfinished and climb the ash mound after the final fight. Choose Continue afterwards.",["endings#step-1"]],
+    ["信徒之路","The Path of the Believer","结局 A。补完七场挑战，确认荆棘已进化，未取得克蕾莎圣痕时再打最终战登顶。","For A, finish all arenas and confirm the Thorn has fully evolved. Ascend after the final battle without Crisanta’s wound.",["endings","arenas"]]
+  ]],
+  ["支线与交易","Quests and trading",[
+    ["地中海饮食","Mediterranean Diet","救下所有吻伤者。首场指定首领战前交百里香，之后按交药表检查进度。","Keep every Kisser of Wounds alive. Deliver thyme before the first relevant boss and check the herb schedule before each subsequent fight.",["tirso"]],
+    ["腐化者的愿望","The Desire of the Corrupted","进入长裙夫人的墓室。建议见树人后直上修道院，交热油后继续完成献花。","Visit the Lady of the Tailed Gown’s tomb. Go straight to the Convent after meeting Gémino, then return the oil and offer the flowers.",["gemino"]],
+    ["最后一息","Dying Breath","五场可助战的战斗中让维里迪安娜协助取胜三次。第三次战后留在场内与她交谈。","Win three of the five eligible fights with Viridiana. Stay in the third arena to witness her final moments.",["viridiana"]],
+    ["真正的圣殿","True Shrine","把特图狄拉的三件遗体部件交给阿尔贝罗教堂窗口的神父，领取神光天降。","Take all three remains of Tentudía to Lvdovico at the Albero church window for Debla of the Lights.",["tentudia","prayers"]],
+    ["温暖柔软","Warm and Soft","在怨念之崖献上三件祭品取得卵，放入暮色群山的雷击树，离开再回来取卵。","Offer three gifts to Altasgracias. Place the egg in the lightning tree, leave the room and return for the hatched egg.",["altasgracias"]],
+    ["以至高意志之名","In the name of the High Wills","向村中喷泉的盐岸神佑领主交出亚麻布、孵化后的卵和断手。","Offer the linen cloth, hatched egg and severed hand to the Lord of the Salty Shores through the Albero fountain.",["blessings"]],
+    ["灵魂交际","Crossing Souls","把瑞登托留在静步庭院。克莱奥法斯坠落后，在遗体旁和瑞登托对话。","Keep Redento in the Patio. After Cleofás falls, talk to Redento beside the body.",["crossing-souls#step-4"]],
+    ["重生","Rebirth","与灵魂交际分开做。在悬崖交出绳索，回阿尔贝罗教堂长椅找克莱奥法斯。","On a separate route from Crossing Souls, give Cleofás the cord on the ledge and meet him inside the church.",["crossing-souls#step-3","cleofas"]],
+    ["朝圣终点","Ultreia Et Suseia","帮助瑞登托抵达万母之母。装备三枚石灰岩脚趾打开密室，离开再进入。","Guide Redento to Mother of Mothers. Wear all three limestone toes at the statue and revisit the hidden room.",["redento"]],
+    ["跳蚤市场","Flea Market","买空三处商店的九件商品，共需 32,899 赎罪之泪。","Buy all nine items across Candelaria’s three shops for 32,899 Tears.",["shops"]]
+  ]],
+  ["收集与探索","Collecting and exploration",[
+    ["公牛与月亮","The Bull and the Moon","击碎全部 38 个笼子。按地区回查，远处目标可用远程攻击。","Free all 38 Children of Moonlight. Check each region and use ranged attacks on distant cages.",["children"]],
+    ["最后的言语","Last Words","装备幻罪布巾，与本体 26 具能交谈的遗体互动。拾取遗骨另算。","Equip the Shroud of Dreamt Sins and hear the 26 original corpses. Bone pickups count separately.",["last-words","relics#step-2","blessings"]],
+    ["亵圣试炼","Detestatio Sacrorum","佩戴如山罪愆，进入七座雕像的红圈并清完所有波次。先留一场看结局 B。","Wear Weight of True Guilt and clear all waves in seven portals. Save one until after Ending B.",["arenas"]],
+    ["坚定的虔诚","Unwavering Devotion","取得 13 个原版祷文。优先核对修女、克莱奥法斯和教堂窗口的奖励。","Obtain the 13 original prayers. Check rewards from Viridiana, Cleofás and the church window first.",["prayers","viridiana","cleofas"]],
+    ["皮与骨","Skin and Bones","收齐七件圣物。缺少水中行动能力时回查瑞登托的密室。","Collect all seven relics. If movement in water is still restricted, revisit Redento’s secret chamber.",["relics","redento"]],
+    ["光之奥秘","Mysteria Lucis","收齐 30 颗原版念珠。图鉴另列变化阶段及追加内容，不能按总条目数判断。","Collect the 30 original rosary beads. The catalogue also lists transformations and later additions.",["beads"]],
+    ["藏骨堂守望者","Warden of the Ossuary","收集 44 件遗骨，到阿尔贝罗地下藏骨堂核对空位。","Find all 44 bones and check for gaps in the Ossuary below Albero.",["bones"]],
+    ["碎心者","Heartbreaker","取得九枚原版剑心。完成第二场雕像挑战后检查是否取得孤音之心。","Obtain the nine original sword hearts. Check for Heart of the Single Tone after your second arena.",["hearts","arenas"]],
+    ["库斯托迪亚的朝圣者","Cvstodia's Pilgrim","走进本体各主要区域。对照区域索引检查漏访地点。","Enter the main regions of Cvstodia. Compare your map with the area index for missed destinations.",["atlas"]]
+  ]],
+  ["强化与技能","Upgrades and skills",[
+    ["六次刺痛","Six Stinging Pains","找到六处生命上限提升点。","Visit all six health upgrades.",["health"]],
+    ["信仰洗礼","Baptism of Faith","在六处热情上限提升点完成互动。","Visit all six Fervour upgrades.",["fervour"]],
+    ["孽刃","Mea Culpa","逐一参拜七座孽刃祭坛，把武器升到七级。","Visit all seven Mea Culpa shrines to reach sword level seven.",["shrines"]],
+    ["生命之泉","The Fountain of Life","捡齐八个空血瓶，逐个到血泉付费灌装。水银强化会减少持瓶数，建议先做容量成就。","Fill all eight empty vessels at blood fountains. Finish this before spending flasks on Quicksilver upgrades to simplify tracking.",["vessels","quicksilver"]],
+    ["恩歌拉夏","Engracia","收集六个念珠绳结，交给兄弟会的修女，开满念珠槽。","Deliver all six knots to the sister in the Brotherhood to unlock every bead slot.",["knots"]],
+    ["血与泪","Blood and Tears","在祭坛买齐五条分支的 15 个技能，共需 101,500 赎罪之泪。","Spend 101,500 Tears at the shrines to buy all 15 techniques across five branches.",["skills"]]
+  ]],
+  ["战斗与挑战","Combat and challenges",[
+    ["宗教裁判","Inquisition","对五种不同的敌人完成处决。敌人出现处决提示时靠近互动，别用普通攻击补刀。","Execute five different enemy types. Move close and use the execution prompt instead of finishing with a regular hit.",["tips"]],
+    ["释放力量","Power Unleashed","成功格挡后，在自动反击即将命中时再按攻击，累计完成五次正义反击。","After a parry, press attack just before the counter lands. Perform five Righteous Ripostes.",["tips"]],
+    ["怪物图鉴","Bestiary","击败本体 51 种敌人。回访时重点检查曾绕开的远程敌人和重甲守卫。","Defeat 51 original enemy types. Revisit areas where you ran past ranged enemies or armoured guards.",["bestiary","atlas"]],
+    ["野兽之数","The Number of the Beasts","累计击杀 666 名敌人。可在祈祷台附近反复清理熟悉的房间。","Reach 666 kills. Revisit familiar rooms near a Prie Dieu if needed.",["tips"]],
+    ["安魂曲","Requiem Aeternam","从守望者到最终战，击败本体首领时不使用血瓶。必须与埃达斯决斗。","Beat the original bosses without drinking in their arenas. You must fight Esdras.",["requiem"]],
+    ["不死之铜","Bronze Medal","开局不到三小时穿过桥上青铜门，进入静步庭院。","Reach the Patio through the bronze door in under three hours from the start.",["bronze-medal"]],
+    ["见证奇迹","Witness of The Miracle","让存档完成度达到 100%。先核对地图缺口、收集与强化，再查雕像挑战和结局 A。","Reach 100% on the save file. Audit map gaps, collectibles and upgrades, then check the arenas and Ending A.",["completion","atlas","arenas","endings"]]
+  ]]
+]

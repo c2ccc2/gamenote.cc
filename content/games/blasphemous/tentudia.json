@@ -1,0 +1,53 @@
+[
+  "tentudia",
+  "特图狄拉与神光天降",
+  "Tentudía and Debla of the Lights",
+  [
+    [
+      "阿尔贝罗 · 教堂外接任务",
+      "Albero · speak through the church window",
+      "从救济所往右走，调查教堂外的小窗，听神父说明安葬委托。三件遗体可以分次交。想在打弃婴前拿到神光天降，建议开完慈悲梦境传送门后取恒沙血，爬雪山时捡遗发，拿到三结秘舌再回群峰墓地。",
+      "Walk east from the hospice and interact with the small window outside the church. Lvdovico accepts the remains in separate visits. To get Debla before Expósito, collect Blood Perpetuated in Sand after opening the Mercy Dreams portal, pick up the hair on the mountain and revisit the Graveyard with Three Gnarled Tongues.",
+      "albero-check-1",
+      "route-mercy#step-4",
+      "relics#step-4"
+    ],
+    [
+      "荒野断桥 · 特图狄拉的遗骸",
+      "Broken bridge · Tentudía’s Carnal Remains",
+      "从阿尔贝罗向右回到荒野，在通往慈悲梦境的岔路下行。到石桥下方的竖井后先别进慈悲梦境。装备恒沙血，沿右侧红色平台跳进岩壁凹槽。没看到平台就检查圣物栏。任务物品 QI06，房间 D01Z03S05。",
+      "Go east from Albero and descend at the Mercy Dreams fork. Stop in the shaft below the stone bridge before entering Mercy Dreams. Equip Blood Perpetuated in Sand, then jump up the red platforms on the right into the recess. Check your equipped relics if the platforms are missing. QI06 · D01Z03S05.",
+      "wasteland-check-2",
+      "relics#step-1",
+      "keys#step-1"
+    ],
+    [
+      "橄榄树枯萎之地 · 特图狄拉的遗发",
+      "Where Olive Trees Wither · Remains of Tentudía’s Hair",
+      "接下树人的委托后，走到群峰墓地入口前，先往下绕到崖底。沿最下层走到右端，在冰洞尽头拾取。这里不用等树根长出。拿到后继续上山打焦容圣母，送完热油再回村交付。任务物品 QI07，房间 D02Z01S05。",
+      "After speaking to Gémino, descend just before the Graveyard entrance. Follow the lowest path right to the end of the icy recess. No root bridges are needed. Continue to Our Lady and return the hot oil before heading back to the village. QI07 · D02Z01S05.",
+      "wither-check-4",
+      "gemino",
+      "route-peaks"
+    ],
+    [
+      "群峰墓地 · 特图狄拉的遗骨",
+      "Graveyard of the Peaks · Tentudía’s Skeletal Remains",
+      "缺三结秘舌时，先把畸形之卵放在暮色群山的雷击树上孵化，再带回阿尔贝罗喷泉赐福。回到墓地，同时装备三结秘舌和恒沙血。从通往修道院的中央通道往右上方走，沿树根和红色平台到血桥尽头。这件任务遗骨不占藏骨堂的 44 个位置。任务物品 QI08，房间 D02Z02S03。",
+      "Hatch the egg at the lightning tree in the Mountains, then have it blessed at the Albero fountain. Return with both Three Gnarled Tongues and Blood Perpetuated in Sand. Branch northeast from the central ascent to the Convent and follow the roots and blood platforms to the far end. This quest item is separate from the 44 Ossuary bones. QI08 · D02Z02S03.",
+      "graveyard-check-4",
+      "altasgracias#step-5",
+      "blessings#step-3"
+    ],
+    [
+      "交齐三件 · 真正的圣殿",
+      "Hand in all three · True Shrine",
+      "回阿尔贝罗教堂外的小窗逐件交付。第一件给 500 赎罪之泪，第二件给 1,000，第三件给祷文神光天降并完成「真正的圣殿」。教堂内的捐款箱另算。若同时做「灵魂交际」，建议在初见克莱奥法斯前完成交付，避免提前领到绳索。",
+      "Return to the church window in Albero. The first hand-in gives 500 Tears, the second gives 1,000 and the third awards Debla of the Lights and completes True Shrine. Church donations are separate. For Crossing Souls, finish these deliveries before meeting Cleofás to avoid receiving the cord early.",
+      "albero-check-1",
+      "crossing-souls#step-4",
+      "builds#step-5",
+      "achievements"
+    ]
+  ]
+]

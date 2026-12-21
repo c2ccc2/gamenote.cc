@@ -39,13 +39,13 @@ const altasgracias=['altasgracias','三件祭品与孵化','Altasgracias and the
 
 const redento=['redento','瑞登托的朝圣之路','Redento’s Pilgrimage',[
  ['暮色群山 · 启动平台','Mountains · start the platforms',
- '在洪多上方的缺口与瑞登托交谈。下到洪多，绕到缺口另一侧，启动让平台往返的机关。回去与他交谈，拿到石灰岩第四趾。每次清路后都要回头和他说话。','Speak to Redento at the gap above Jondo. Descend into Jondo and loop around to the opposite side. Activate the moving platforms, then speak to him again for the Fourth Toe Made of Limestone. Return to him after clearing each obstacle.','mountains-check-2'],
+ '在洪多上方的缺口与瑞登托交谈。下到洪多，绕到缺口另一侧，启动让平台往返的机关。回去与他交谈，拿到石灰岩第四趾。想拿「灵魂交际」，到静步庭院时要暂缓对话。','Speak to Redento at the gap above Jondo. Descend into Jondo and loop around to the opposite side. Activate the moving platforms, then speak to him again for the Fourth Toe Made of Limestone. For Crossing Souls, delay speaking to him once he reaches the Patio.','mountains-check-2'],
  ['兄弟会 · 绕开石墙','Brotherhood · clear the wall',
  '从暮色群山一侧回到兄弟会下层，找到被墙拦住的瑞登托。从旁边的门绕过尖刺房，到墙的另一面将它打破，再回来对话。','Enter the lower Brotherhood from the mountains. Redento is blocked by a wall. Take the nearby doorway through the spike room, break the wall from the far side and speak to him.','brotherhood'],
  ['荒野 · 铺出通路','Wasteland · bridge the gaps',
  '在通往大桥的路上找瑞登托。砍倒坑边的枯木，让树干横跨缺口。把这段路上的缺口都铺好，再找他领取石灰岩小趾。','Look for Redento on the approach to the bridge. Strike the dead trees beside the pits so their trunks span the gaps. Clear the whole route and speak to him for the Little Toe Made of Limestone.','wasteland-check-1'],
  ['静步庭院 · 清除守卫','Patio · defeat the guard',
- '过桥后沿静步庭院走向万母之母，在入口附近击败拦路的巨敌。回到瑞登托身边对话，取得石灰岩大趾。','After the bridge, follow the Patio of the Silent Steps toward Mother of Mothers. Defeat the large enemy guarding the entrance. Return to Redento for the Big Toe Made of Limestone.','patio-check-2'],
+ '过桥后沿静步庭院走向万母之母，在入口附近击败拦路的巨敌。想拿「灵魂交际」，等克莱奥法斯坠落再与瑞登托交谈。其他路线可直接领取石灰岩大趾。','After the bridge, follow the Patio of the Silent Steps toward Mother of Mothers. Defeat the large enemy guarding the entrance. For Crossing Souls, wait until Cleofás falls before speaking to Redento. Otherwise collect the Big Toe immediately.','patio-check-2','crossing-souls'],
  ['万母之母 · 移动雕像','Mother of Mothers · move the statue',
  '到朝圣者雕像前，把第四趾、小趾和大趾同时装进念珠栏。若槽位不足，先找兄弟会的修女用念珠绳结扩充。雕像移开后进入暗室拿破土圣指，出门再进一次完成支线。','At the pilgrim statue, equip the Fourth, Little and Big Toe beads together. If you lack slots, bring a Knot of Rosary Rope to the sister in the Brotherhood. Enter the revealed room for the Nail Uprooted from Dirt. Leave and re-enter to finish the quest.','mother-check-1','relics#step-6','blessings#step-3']
 ]];
