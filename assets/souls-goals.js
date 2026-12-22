@@ -3,7 +3,8 @@
  const filter=bar.querySelector('input')
  const zh=document.documentElement.lang.startsWith('zh')
  let saved=true
- const entries=Array.from(document.querySelectorAll('.gear-entry'),section=>{
+ const scope=bar.closest('[data-goal-list]')||document
+ const entries=Array.from(scope.querySelectorAll('.gear-entry'),section=>{
   const title=section.querySelector('h2')
   const box=document.createElement('input')
   box.type='checkbox'

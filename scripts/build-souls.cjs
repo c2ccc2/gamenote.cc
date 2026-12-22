@@ -60,7 +60,9 @@ for(const n of [1,3]){
  const ringRanks=new Map()
  const local=s=>s.split('/')[+en]
  const normalize=s=>s.toLowerCase().replace(/[^a-z0-9]/g,'')
- const manual=[['boss-souls',t('首领灵魂兑换','Boss soul exchange')],['upgrades',t('强化与质变','Upgrades and infusions')]]
+ const manual=[['boss-souls',n===1?t('首领武器获取说明','Boss weapon crafting'):t('首领灵魂兑换','Boss soul exchange')],['upgrades',n===1?t('强化与余烬规则','Upgrade and ember rules'):t('强化与质变','Upgrades and infusions')]]
+ const honor=require('./lib/souls-lordran-honor.cjs')
+ const honorItems=new Map()
  const itemPages=new Map()
  manual.push(['achievements',t('全成就攻略','Achievements')])
  const recipes=require('./lib/souls-exchange.cjs')[n].split('\n').map(row=>{
@@ -103,7 +105,7 @@ for(const n of [1,3]){
  const swordItems=[]
  if(n===1)groups[0]+='\n'+swords.rows
  const books=groups.map((raw,i)=>raw.split('\n').map(row=>{
- let [area,zh,english,value,use,location]=row.split('|')
+ let [area,zh,english,value,use,location,...alternatives]=row.split('|')
  if(gear[i][0]==='spells'){
   const [z,e]=[['魔法','Sorcery'],['奇迹','Miracle'],['咒术','Pyromancy']][spellGroup(english)]
   const [a,b]=use.split('/')
@@ -111,7 +113,7 @@ for(const n of [1,3]){
   use=pack+z+' · '+a+'/'+pack+e+' · '+b
  }
  const m=maps.find(m=>m.id===area)
- if(!m||!location||[use,location,...(i===3?[value]:[])].some(s=>s.split('/').length!==2)) throw Error(row)
+ if(!m||!location||[use,location,...alternatives,...(i===3?[value]:[])].some(s=>s.split('/').length!==2)) throw Error(row)
  const mapName=english==="Gough's Greatbow"?'Hawkeye Gough':english
  const matches=maps.filter(a=>a===m || (english==='Covetous Gold Serpent Ring' && a.id==='PC'))
  .flatMap(a=>a.markers).filter(o=>o.title.split(' (')[0].split(/\+(?!\d)/).some(part=>normalize(part)===normalize(mapName)))
@@ -130,20 +132,36 @@ for(const n of [1,3]){
  if(itemPages.has(normalize(english)))throw Error(english)
  itemPages.set(normalize(english),href)
  const recipe=recipes.find(r=>r.options.some(o=>o.key===normalize(english))) || (english==="Twin Princes' Greatsword"&&recipes.find(r=>r.e==="Twin Princes"))
+ const tracked=n===1&&honor.required.has(anchor)
  const back=recipe?' · <a href="'+url('boss-souls')+'#'+recipe.id+'">'+manual[0][1]+'</a>':''
+ if(tracked)honorItems.set(anchor,{name:t(zh,english),href,routes:[location,...alternatives].map(local),back})
  for(const point of matches){
  if(!gearLinks.has(point))gearLinks.set(point,[])
- gearLinks.get(point).push({href,info:local(location),label:t(zh,english)})
+ gearLinks.get(point).push({href,info:[location,...alternatives].map(local).join(" "),label:t(zh,english)})
  }
  const target=url('map-'+area)+(marker?'#'+marker.id:'')
+ const quest=n===1&&({'dingy-set':'lautrec#orb','set-of-favor':'lautrec#armor','ring-of-favor-and-protection':'lautrec#invade','iron-flesh':'pyromancers#shop','flash-sweat':'pyromancers#shop','fire-tempest':'pyromancers#tempest',replenishment:'reah#pit','great-heal':'reah#miracles','wrath-of-the-gods':'reah#miracles','magic-barrier':'reah#miracles','emit-force':'siegmeyer#force','pierce-shield':'siegmeyer#moss','tiny-beings-ring':'siegmeyer#knights','speckled-stoneplate-ring':'siegmeyer#pit','white-dragon-breath':'logan#breath','big-hats-set':'logan#chest','sunlight-maggot':'solaire#bug','iron-and-sun-set':'solaire#reunion'})[anchor]
  const sword=n===1&&i===0?swords.family.get(english):null
  if(sword)swordItems.push({key:sword,href,name:t(zh,english)})
  const ranged=/Greatbow$/i.test(english)?'greatbow':/(Crossbow|Arbalest|Avelyn)$/i.test(english)?'crossbow':/bow$|^Black Bow of Pharis$/i.test(english)?'bow':''
- return `<section class="gear-entry"${sword?' data-sword="'+sword+'"':''}${n===1&&gear[i][0]==='spells'?' data-school="'+spellGroup(english)+'" data-pack="'+(lordran.dlc.has(english)?'dlc':'base')+'"':''}${i===0&&ranged?' data-ranged="'+ranged+'"':''} data-keywords="${zh} ${english} ${m.nameZh} ${m.name}" id="${anchor}"><h2><a href="${href}">${t(zh,english)}</a></h2><div class="soul-card"><div class="gear-stat">${gear[i][2]}<br><strong>${i===3?local(value):value}</strong></div>${shieldInfo}<p>${local(use)}</p><p><b>${t('获取方式','Acquisition')}</b> · ${local(location)}</p><a href="${target}" target="_blank" rel="noopener">${marker&&mapName!==english?t('查看角色清单','View NPC entry'):marker?t('定位到地图','Locate on map'):t('查看区域','Area map')} · ${name(m)} →</a>${back}</div></section>`
+ return `<section class="gear-entry"${sword?' data-sword="'+sword+'"':''}${n===1&&gear[i][0]==='spells'?' data-school="'+spellGroup(english)+'" data-pack="'+(lordran.dlc.has(english)?'dlc':'base')+'"':''}${i===0&&ranged?' data-ranged="'+ranged+'"':''} data-keywords="${zh} ${english} ${m.nameZh} ${m.name}" id="${anchor}"><h2><a href="${href}">${t(zh,english)}</a></h2><div class="soul-card"><div class="gear-stat">${gear[i][2]}<br><strong>${i===3?local(value):value}</strong></div>${shieldInfo}${n===1&&gear[i][0]==='armor'?require('./lib/souls-lordran-armor.cjs')(english,value,t):''}<p>${local(use)}</p><p><b>${t('获取方式','Acquisition')}</b> ${alternatives.length?'':'· '+local(location)}</p>${alternatives.length?'<ul>'+[location,...alternatives].map(s=>'<li>'+local(s)+'</li>').join('')+'</ul>':''}<a href="${target}" target="_blank" rel="noopener">${marker&&mapName!==english?t('查看角色清单','View NPC entry'):marker?t('定位到地图','Locate on map'):t('查看区域','Area map')} · ${name(m)} →</a>${back}${quest?' · <a href="'+url("npc-"+quest.split("#")[0])+"#"+quest.split("#")[1]+'">'+t("人物支线","NPC quest")+"</a>":""}${tracked?' · <a href="'+url('knights-honor')+'#'+anchor+'">'+t('骑士的名誉','Knight’s Honor')+'</a>':''}${n===1&&['Crown of Dusk','Crown of the Dark Sun',"Pharis's Hat"].includes(english)?' · <a href="'+url('armor')+'#'+(english==="Pharis's Hat"?'hunter-set':english==='Crown of Dusk'?'antiquated-set':'moonlight-set')+'">'+t('整套属性','Full set stats')+'</a>':''}${n===1&&english.endsWith('Catalyst')?' · <a href="'+url('casting-tools')+'#'+anchor+'">'+t('施法属性','Casting stats')+'</a>':''}</div></section>`
  }))
- const gearIndex='<div class="sgrid">'+gear.map(([k,l],i)=>link(k,l+' · '+books[i].length)).join('')+list(manual)+'</div>'
+ if(n===1)manual.push(['casting-tools',t('施法工具','Casting tools')])
+ if(n===1)manual.push(['knights-honor',t('骑士的名誉收集清单','Knight’s Honor checklist')])
+ const forgeLabel=t('强化与质变','Upgrades and infusions')
+ const forgePages=[manual[1],['embers',t('铁匠与余烬','Blacksmiths and embers')],['materials',t('强化石获取方式','Upgrade material sources')],['slabs',t('九块原盘收集路线','Nine slab routes')],manual[0],['magic-upgrades',t('魔法武器强化','Magic weapon upgrades')],['pyromancy-upgrades',t('咒术强化','Pyromancy upgrades')]]
+ const forgeIndex=n===1?'<div class="sgrid">'+list(forgePages)+'</div>':''
+ const merchantPage=['merchants',t('商人','Merchants')]
+ const manualOrder=n===1?[manual[3],merchantPage,manual[2],manual[4]]:manual
+ const gearIndex='<div class="sgrid">'+gear.map(([k,l],i)=>link(k,l+' · '+books[i].length)).join('')+list(manualOrder)+'</div>'
  const ordered=[...new Set([...steps.flatMap(s=>s[3]),...atlas])]
- const nav=[[guide,steps],[t('地图','Maps'),[['interactive-map',t('区域地图','Regional maps')],...ordered,['world-map',t('交互地图 ↗','Interactive map ↗')]]],[equipment,[...gear,...manual]]].map(([label,rows],i)=>`<section class="classic-nav-group"><div class="classic-nav-group-heading"><h2>${label}</h2><button class="classic-group-toggle" aria-expanded="true" aria-controls="group${i}" aria-label="${label}">−</button></div><div class="classic-nav-group-items" id="group${i}">${list(rows)}</div></section>`).join('')
+ const quests=n===1?require('./lib/souls-lordran-quests.cjs')({t,url,name,maps}):[]
+ const questLabel=t('人物支线','NPC quests')
+ const questGrid=areas=>{
+  const matches=areas?quests.filter(q=>areas.some(([k])=>q[3].has(k))):quests
+  return matches.length?'<h2>'+questLabel+'</h2><div class="sgrid">'+list(matches)+'</div>':''
+ }
+ const nav=[[guide,steps],...(quests.length?[[questLabel,quests]]:[]),[t('地图','Maps'),[['interactive-map',t('区域地图','Regional maps')],...ordered,['world-map',t('交互地图 ↗','Interactive map ↗')]]],...(n===1?[[forgeLabel,forgePages]]:[]),[equipment,[...gear,...manualOrder]]].map(([label,rows],i)=>`<section class="classic-nav-group"><div class="classic-nav-group-heading"><h2>${label}</h2><button class="classic-group-toggle" aria-expanded="true" aria-controls="group${i}" aria-label="${label}">−</button></div><div class="classic-nav-group-items" id="group${i}">${list(rows)}</div></section>`).join('')
  const grid='<div class="sgrid">'+list(ordered)+'</div>'
  const card=window.GAMENOTE_CONTENT.games.find(g=>g.id===slug)
  const intro=t(card.description,card.cardSummaryEn)
@@ -179,24 +197,31 @@ for(const n of [1,3]){
  if(id==='soul-twinprinces')items.push(`<li><a href="${itemPages.get('twinprincesgreatsword')}">${t('双王子大剑','Twin Princes’ Greatsword')}</a> · ${t('另行合成，消耗以上两把剑','Separate combination using both swords above')}</li>`)
  return `<section class="gear-entry" id="${id}"><h2>${label}</h2><ul>${items.join('')}</ul>${nearby(area)}</section>`
  })
- page(...manual[0],'<p>'+exchangeIntro+'</p><p>'+warning+'</p>'+gearIndex+exchangeRows.join(''))
+ const forge=n===1?require('./lib/souls-lordran-forge.cjs')({t,url,maps,name,recipes,itemPages}):null
+ if(forge){
+  for(const [k,l] of forgePages)if(k in forge)page(k,l,forge[k])
+  page(...merchantPage,require('./lib/souls-lordran-merchants.cjs')({t,url,map:forge.map,smiths:forge.smiths}))
+ }
+ page(...manual[0],'<p>'+exchangeIntro+'</p><p>'+warning+'</p>'+(forge?forge.boss:gearIndex)+exchangeRows.join(''))
  const upgrades=require('./lib/souls-upgrades.cjs')[n].split('\n').map(row=>{
  const [area,zh,eng,body,english]=row.split('|')
  return `<section class="gear-entry"><h2>${t(zh,eng)}</h2><p>${t(body,english)}</p>${nearby(area)}</section>`
  })
- page(...manual[1],gearIndex+upgrades.join(''))
+ page(...manual[1],(forge?forge.limits+forge.rules+forgeIndex:gearIndex)+(n===1?require('./lib/souls-lordran-upgrade-goals.cjs')({library,t,url,maps,name}):'')+upgrades.join(''))
  const objectives=library.achievements.split('\n').map((row,i)=>{
   const [k,z,e,desc]=row.split('|')
-  const dest=n===1&&k==='spells'?'<a href="'+url(k)+'#'+['soul-arrow','fireball','heal'][i-4]+'">'+t('查看对应法术','View spell list')+'</a>':k.startsWith('map-')?nearby(k.slice(4)):k==='achievements'?'':link(k,[...gear,...manual].find(a=>a[0]===k)[1])
-  return `<section class="gear-entry" id="goal-${i+1}"><h2>${i+1}. ${t(z,e)}</h2><p>${local(desc)}</p>${dest}</section>`
+  const dest=n===1&&k==='upgrades'?'<a href="'+url(k)+'#goal-'+(i+1)+'">'+t('强化路线与材料','Upgrade path and materials')+'</a>':n===1&&k==='spells'?'<a href="'+url(k)+'#'+['soul-arrow','fireball','heal'][i-4]+'">'+t('查看对应法术','View spell list')+'</a>':k.startsWith('map-')?nearby(k.slice(4)):k==='achievements'?'':link(k,[...gear,...manual].find(a=>a[0]===k)[1])
+  return `<section class="gear-entry" id="goal-${i+1}"><h2>${i+1}. ${t(z,e)}</h2><p>${local(desc)}</p>${dest}${n===1&&e==="Knight's Honor"?' · '+link(...manual[4]):''}</section>`
  })
  page(...manual[2],gearIndex+'<p>'+t('共 '+objectives.length+' 项。下文包含结局与隐藏首领剧透，收集类请使用同一角色。',objectives.length+' objectives. Ending and hidden boss spoilers follow. Keep collections on one character.')+'</p>'+
  `<div class="gear-search" hidden data-goals="ds${n}"><label><input type="checkbox"> ${t('只看未完成','Only unfinished')}</label> <output aria-live="polite"></output></div><script defer src="/assets/souls-goals.js"></script>`+objectives.join(''))
+ if(n===1)page(...manual[4],honor.render(honorItems,t,url))
+ if(n===1)page(...manual[3],require('./lib/souls-lordran-tools.cjs')({t,url,local,maps,name}))
  gear.forEach(([k,l],i)=>{
- const note=k==='headgear'?t('仅列单件属性，套装数据见防具套装。','Individual headpieces. See Armor sets for complete outfits.'):k==='spells'?t('在篝火记忆法术。魔法用法杖，奇迹用护符'+(n===3?'或圣铃':'')+'，咒术用咒术之火。横线表示无需求。','Attune at a bonfire. Use a staff for sorcery, a talisman for miracles and a flame for pyromancy. A dash means no requirement.'):[
+ const note=k==='headgear'?(n===1?t('收录 11 件独立头饰，另列法里斯帽与两顶施法头冠。','Includes 11 standalone headpieces, Pharis’s Hat and two spellcasting crowns.')+' · '+link('armor',t('防具套装','Armor sets')):t('仅列单件属性，套装数据见防具套装。','Individual headpieces. See Armor sets for complete outfits.')):k==='spells'?t('在篝火记忆法术。魔法用法杖，奇迹用护符'+(n===3?'或圣铃':'')+'，咒术用咒术之火。横线表示无需求。','Attune at a bonfire. Use a staff for sorcery, a talisman for miracles and a flame for pyromancy. A dash means no requirement.'):[
  t('未强化、无质变的基础值，不含属性补正。力敏按面板需求列出。弓需双手持握，普通弓用箭，大弓用大箭，弩用弩箭。远程武器的攻击值不含弹药。','Unupgraded base stats before scaling or infusion. STR and DEX follow the equipment screen. Use bows two-handed. Match arrows to bows, greatarrows to greatbows and bolts to crossbows. Attack values exclude ammunition.'),
  t('按未强化盾牌列出。物理减伤 100% 仍会消耗精力，元素攻击另算。','Base shields. Blocking 100% physical damage still costs stamina. Elemental damage is separate.'),
- n===1?t('按未强化整套合计。普通防具用楔形石强化。','Totals for unupgraded sets. Standard armor uses titanite.'):t('按整套穿戴时的减伤率比较，不能直接相加。防具无法强化。','Compare full-set absorption, which is not additive. Armor cannot be reinforced.'),
+ n===1?t('按未强化数值合计。猎人套装不含头饰，三套活尸防具不含手甲。','Unupgraded totals exclude headgear for the Hunter and gloves for the three Hollow sets.'):t('按整套穿戴时的减伤率比较，不能直接相加。防具无法强化。','Compare full-set absorption, which is not additive. Armor cannot be reinforced.'),
  t(n===1?'可装备两枚戒指，挑战四王时预留一个位置。':'可装备四枚戒指，同名不同等级不能同时佩戴。',n===1?'Two ring slots. Reserve one for the Four Kings.':'Four ring slots. Different ranks of the same ring cannot stack.'),
  t('在篝火记忆法术。魔法用法杖，奇迹用护符或圣铃，咒术用咒术之火。横线表示该项没有最低要求。','Attune at a bonfire. Use a staff for sorceries, a talisman or chime for miracles and a flame for pyromancies. A dash means no minimum.')
  ][i]
@@ -210,9 +235,10 @@ for(const n of [1,3]){
  page(k,l,'<p>'+note+mode+' '+upgrade+'</p>'+gearIndex+ranks+'<p>'+(n===1&&k==='spells'?t('法术总数','Total spells'):n===1&&i===1?t('盾牌总数','Total shields'):t('精选条目','Selected entries'))+' · '+books[i].length+'</p>'+spellNav+search+checklist+books[i].join(''))
  })
  const hero=`<header class="soul-hero"><div><h1>${title}</h1><p>${intro}</p>${link(steps[0][0],t('开始攻略','Start walkthrough')+' →')}</div><img src="${card.cover}" alt=""></header>
- <p class="soul-update">${t('编写中','In progress')} · <time>${card.lastUpdated}</time> · ${n===1?t('八类刀剑索引与获取路线','Eight blade classes and acquisition routes'):t('补充探索魔法、奇迹与咒术路线','Added sorceries, miracles and pyromancies')} · <a href="#changes">${t('更新详情','Update details')}</a></p><h2>${t('游戏资料','Game details')}</h2>`
- page('',title+t('攻略',' Guide'),hero+`<p>FromSoftware · ${t('动作角色扮演','Action RPG')} · PC / PS4 / Xbox One${n===1?' / Switch · 2018-05-24':' · 2016-04-12'} · <a href="https://store.steampowered.com/app/${n===1?570940:374320}/">Steam</a> · <a href="https://www.darksouls.jp/">Dark Souls</a></p><h2>${link('world-map',world+' ↗')} · ${link('interactive-map',t('区域索引','Area index'))} · ${maps.length}</h2><h2>${guide}</h2><ol>${steps.map(([k,l,,a])=>'<li>'+link(k,l)+'<br><small>'+a.map(x=>x[1]).join(' → ')+'</small></li>').join('')}</ol><h2>${equipment}</h2>${gearIndex}<h2 id="changes">${t('更新详情','Update details')}</h2><p>${card.lastUpdated} · ${link('spells',n===1?t('全法术图鉴','All spells'):t('常用法术','Core spells'))} · ${n===1?link('shields',''+t('盾牌','Shields'))+' · ':''}${n===1?t('新增 18 件匕首、刺剑、曲剑、曲刃大剑和刀，八类刀剑合计 56 件。新增 22 面盾牌，可对比四类减伤、抵挡力和装备需求。补齐 71 个法术，区分本篇成就和 DLC，支持记录收集进度。','Added 18 weapons across five categories, bringing the blade index to 56. Added 22 shields and a defensive stat comparison. All 71 spells now include routes and collection tracking, with DLC separated from achievement requirements.'):t('新增引诱、光明照耀、隐形身躯和'+(n===1?'控制坠落':'密探')+'，另补雷枪、巨雷枪、大引燃等七项法术的获取路线。装备、法术图鉴仍在补充。','Added Aural Decoy, Cast Light, Hidden Body and '+(n===1?'Fall Control':'Spook')+', plus routes for seven more spells including Lightning Spear and Great Combustion. Equipment and spell coverage is partial.')}</p><hr><p><a href="https://darksouls${n===3?'3':''}.wikidot.com/${n===3?'soul-transposition':'boss-soul-items'}">${manual[0][1]}</a> · <a href="https://darksouls${n===3?'3':''}.wikidot.com/${n===3?'infusion':'upgrade'}">${manual[1][1]}</a> · <a href="https://darksouls${n===3?'3':''}.wikidot.com/rings">Dark Souls Wiki · ${t('装备资料','Equipment reference')}</a></p><p>${t('地图来源','Map credits')} · ${n===1?'Dark Souls Wiki / kouryakubo.com':'Br00ty / DS3_AP_Maptracker · PSN Tracker'} · © BANDAI NAMCO Entertainment / FromSoftware</p>`)
- steps.forEach(([k,l,p,a],i)=>page(k,l,'<ol>'+p.split(en?/(?<=\.) /:/。/).filter(Boolean).map(s=>'<li>'+s+t('。','')+'</li>').join('')+'</ol><h2>'+archive+'</h2><div class="sgrid">'+list(a)+'</div><hr>'+list([steps[i-1],steps[i+1]].filter(Boolean)).replace('</a><a','</a> · <a')))
+ <p class="soul-update">${t('编写中','In progress')} · <time>${card.lastUpdated}</time> · ${n===1?t('防火女、咒术师与圣女蕾雅支线','Fire Keeper, pyromancer and Reah quests'):t('补充探索魔法、奇迹与咒术路线','Added sorceries, miracles and pyromancies')} · <a href="#changes">${t('更新详情','Update details')}</a></p><h2>${t('游戏资料','Game details')}</h2>`
+ page('',title+t('攻略',' Guide'),hero+`<p>FromSoftware · ${t('动作角色扮演','Action RPG')} · PC / PS4 / Xbox One${n===1?' / Switch · 2018-05-24':' · 2016-04-12'} · <a href="https://store.steampowered.com/app/${n===1?570940:374320}/">Steam</a> · <a href="https://www.darksouls.jp/">Dark Souls</a></p><h2>${link('world-map',world+' ↗')} · ${link('interactive-map',t('区域索引','Area index'))} · ${maps.length}</h2><h2>${guide}</h2><ol>${steps.map(([k,l,,a])=>'<li>'+link(k,l)+'<br><small>'+a.map(x=>x[1]).join(' → ')+'</small></li>').join('')}</ol>${questGrid()}${n===1?'<h2>'+forgeLabel+'</h2>'+forgeIndex:''}<h2>${equipment}</h2>${gearIndex}<h2 id="changes">${t('更新详情','Update details')}</h2><p>${card.lastUpdated} · ${link('spells',n===1?t('全法术图鉴','All spells'):t('常用法术','Core spells'))} · ${n===1?link('shields',''+t('盾牌','Shields'))+' · ':''}${n===1?t('补充强化石逐级用量，单列转换消耗。新增魔法武器与咒术强化页，按铁匠整理武器分支与余烬。拆分七项强化指南，新增九块原盘逐步路线和 23 位商人的商品与库存。整理六条人物支线与分步进度。补充十项强化成就的材料用量与九块原盘路线。新增骑士的名誉三周目路线与 47 件收集清单。新增 17 套防具与 10 件头饰，现有 56 套防具、220 个部位条目。整理 11 根法杖、7 枚护符和咒术之火的两个阶段。新增 19 件近战武器，补充断尾和入侵条件。新增 21 件斧锤，标注铁匠掉落和断尾条件。新增 18 件匕首、刺剑、曲剑、曲刃大剑和刀，八类刀剑合计 56 件。新增 22 面盾牌，可对比四类减伤、抵挡力和装备需求。补齐 71 个法术，区分本篇成就和 DLC，支持记录收集进度。','Listed per-level costs separately from branch conversions. Added magic weapon and pyromancy upgrades. Grouped weapon paths and embers by blacksmith. Added seven upgrade guides, nine slab routes and inventories for 23 merchants. Added six NPC quests with progress tracking. Added material budgets for ten upgrade achievements and locations for nine slabs. Added a three-cycle Knight’s Honor route and 47-item checklist. Added 17 sets and 10 headpieces. The guide covers 56 sets with 220 slot entries. Added 11 catalysts, 7 talismans and both flame stages. Added 19 melee weapons with tail cuts and invasion conditions. Added 21 axes and hammers with blacksmith and tail-cut notes. Added 18 weapons across five categories, bringing the blade index to 56. Added 22 shields and a defensive stat comparison. All 71 spells now include routes and collection tracking, with DLC separated from achievement requirements.'):t('新增引诱、光明照耀、隐形身躯和'+(n===1?'控制坠落':'密探')+'，另补雷枪、巨雷枪、大引燃等七项法术的获取路线。装备、法术图鉴仍在补充。','Added Aural Decoy, Cast Light, Hidden Body and '+(n===1?'Fall Control':'Spook')+', plus routes for seven more spells including Lightning Spear and Great Combustion. Equipment and spell coverage is partial.')}</p><hr><p><a href="https://darksouls${n===3?'3':''}.wikidot.com/${n===3?'soul-transposition':'boss-soul-items'}">${manual[0][1]}</a> · <a href="https://darksouls${n===3?'3':''}.wikidot.com/${n===3?'infusion':'upgrade'}">${manual[1][1]}</a> · <a href="https://darksouls${n===3?'3':''}.wikidot.com/rings">Dark Souls Wiki · ${t('装备资料','Equipment reference')}</a></p><p>${t('地图来源','Map credits')} · ${n===1?'Dark Souls Wiki / kouryakubo.com':'Br00ty / DS3_AP_Maptracker · PSN Tracker'} · © BANDAI NAMCO Entertainment / FromSoftware</p>`)
+ quests.forEach(([k,l,body])=>page(k,l,body))
+ steps.forEach(([k,l,p,a],i)=>page(k,l,'<ol>'+p.split(en?/(?<=\.) /:/。/).filter(Boolean).map(s=>'<li>'+s+t('。','')+'</li>').join('')+'</ol><h2>'+archive+'</h2><div class="sgrid">'+list(a)+'</div>'+questGrid(a)+'<hr>'+list([steps[i-1],steps[i+1]].filter(Boolean)).replace('</a><a','</a> · <a')))
  const note=n===1?t('点击带有坐标的条目可在图上定位。其余条目仅标明所在区域。','Select a mapped entry to locate it. Other entries identify the area only.'):t('点击清单定位。每个标记独立显示。','Select an entry to locate its individual marker.')
  page('world-map',world,'')
  page('interactive-map',archive,'<h2>'+link('world-map',world+' ↗')+'</h2><p>'+note+'</p>'+grid)

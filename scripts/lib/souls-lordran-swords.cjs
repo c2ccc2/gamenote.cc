@@ -36,6 +36,14 @@ curvedGreat|blight_s|献祭刀|Server|107 · 24/13 · 10|命中敌人可少量�
 katana|blight_u|居合刀|Iaito|88 · 14/20 · 5|重击向前踏步斩击，适合追击后撤的敌人。/The advancing heavy slash catches retreating enemies.|由底层进入病村上层，沿木架找到通往上层篝火前的高台，卸下重装助跑跳向对面有拾取光点的木台。/Enter upper Blighttown from the Depths. Before the upper bonfire, line up a running jump from the high scaffolding to the isolated wooden platform with the item glow.
 katana|blight_s|晾衣长刀|Washing Pole|90 · 20/16 · 8|攻击距离长，耐久仅 60。长途探索带上修理光粉。/Long reach but only 60 durability. Carry Repair Powder on extended trips.|在黑森林庭院加入森林狩猎者，与白猫屋外的芝交谈，保持誓约到病村水车下向他购买。/Join the Forest Hunters and speak to Shiva outside Alvina’s ruins. Remain in the covenant and buy from him beneath the Blighttown waterwheel.`
 const types=[
+ ['spear','枪','Spears',['Moonlight Butterfly Horn','Dragonslayer Spear']],
+ ['halberd','戟与镰刀','Halberds and scythes',['Halberd','Black Knight Halberd','Great Scythe','Lifehunt Scythe']],
+ ['whip','鞭','Whips',[]],
+ ['fist','拳套与爪','Fist weapons',['Dragon Bone Fist']],
+ ['axe','斧','Axes',['Battle Axe','Golem Axe']],
+ ['greataxe','大斧','Greataxes',[]],
+ ['hammer','锤','Hammers',['Mace','Reinforced Club']],
+ ['greatHammer','大锤','Great hammers',["Smough's Hammer"]],
  ['dagger','匕首','Daggers',[]],
  ['thrust','刺剑','Thrusting swords',['Estoc','Rapier']],
  ['curved','曲剑','Curved swords',['Scimitar','Falchion',"Quelaag's Furysword"]],
@@ -49,13 +57,13 @@ const family=new Map()
 for(const [key,,,names] of types)for(const name of names)family.set(name,key)
 for(const [key,names] of Object.entries({"straight":["Straight Sword Hilt","Broken Straight Sword","Shortsword","Sunlight Straight Sword","Barbed Straight Sword","Crystal Straight Sword","Silver Knight Straight Sword","Dark Sword"],"great":["Bastard Sword","Crystal Greatsword","Flamberge","Man Serpent Greatsword","Stone Greatsword","Moonlight Greatsword","Obsidian Greatsword"],"ultra":["Black Knight Greatsword","Demon Great Machete","Dragon Greatsword","Greatsword"]}))for(const name of names)family.set(name,key)
 function index(items,t){
- return '<h2>'+t('刀剑速查','Blade index')+'</h2><div class="sgrid">'+types.map(([key,z,e])=>'<a href="#type-'+key+'">'+t(z,e)+'</a>').join('')+'</div><p>'+t('希夫灵魂每次只能合成一件。普通 +10 直剑的柄或已折断的直剑用于神圣版，普通 +10 长剑可做咒版。确认预览后再交给巨人铁匠。','Each Sif soul crafts one item. Use a standard +10 Straight Sword Hilt or Broken Straight Sword for the divine version, or a standard +10 Longsword for the cursed one. Check the preview at the Giant Blacksmith.')+'</p>'+
+ return '<h2>'+t('近战武器速查','Melee weapon index')+'</h2><div class="sgrid">'+types.map(([key,z,e])=>'<a href="#type-'+key+'">'+t(z,e)+'</a>').join('')+'</div><p>'+t('希夫灵魂每次只能合成一件。普通 +10 直剑的柄或已折断的直剑用于神圣版，普通 +10 长剑可做咒版。确认预览后再交给巨人铁匠。','Each Sif soul crafts one item. Use a standard +10 Straight Sword Hilt or Broken Straight Sword for the divine version, or a standard +10 Longsword for the cursed one. Check the preview at the Giant Blacksmith.')+'</p>'+
  types.map(([key,z,e])=>{
   const group=items.filter(x=>x.key===key)
   return '<h3 id="type-'+key+'">'+t(z,e)+' · '+group.length+'</h3><div class="sgrid">'+group.map(x=>'<a href="'+x.href+'">'+x.name+'</a>').join('')+'</div>'
  }).join('')
 }
-const extra=additions.split('\n').map(line=>{
+const extra=(additions+"\n"+require("./souls-lordran-axes.cjs")+"\n"+require("./souls-lordran-polearms.cjs")).split('\n').map(line=>{
  const [key,...item]=line.split('|')
  family.set(item[2],key)
  return item.join('|')

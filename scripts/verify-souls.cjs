@@ -25,11 +25,31 @@ for (const game of [1, 3]) {
       }
       const $ = read(file)
       const directory = read(file.slice(0,-5) + '/index.html')
+      if(game===1&&file.endsWith('/armor.html')){
+        assert.equal($('.gear-entry table.armor-parts').length,56,file)
+        assert.equal($('.armor-parts tbody tr').length,220,file)
+        const english=file.includes('en/games/')
+        assert.equal($('#hunter-set tbody th').text(),english?'ChestHandsLegs':'胸手腿',file)
+        for(const id of ['hollow-soldier-set','hollow-thiefs-set','hollow-warrior-set']){
+          assert.equal($('#'+id+' tbody th').text(),english?'HeadChestLegs':'头胸腿',file)
+        }
+      }
+      if(game===1&&file.endsWith('/headgear.html')){
+        assert.equal($('.gear-entry').length,14,file)
+        assert.equal($('.gear-entry a[href*="armor.html#"]').length,3,file)
+      }
+      if(game===1&&file.endsWith('/casting-tools.html')){
+        assert.equal($('.gear-entry').length,20,file)
+        assert.equal($('.gear-entry .gear-stat strong').length,20,file)
+        assert.equal($('.gear-entry a[href*="weapons.html#"]').length,2,file)
+        assert.equal($('#flame-route').length,1,file)
+      }
       if(game===1&&file.endsWith('/weapons.html')){
-        for(const [type,count] of Object.entries({straight:13,great:13,ultra:5,dagger:6,thrust:5,curved:7,curvedGreat:3,katana:4})){
+        for(const [type,count] of Object.entries({spear:10,halberd:9,whip:3,fist:4,axe:6,greataxe:5,hammer:9,greatHammer:6,straight:13,great:13,ultra:5,dagger:6,thrust:5,curved:7,curvedGreat:3,katana:4})){
           assert.equal($('[data-sword="'+type+'"]').length,count,file)
         }
-        assert.equal($('[data-sword] .soul-card p').length,112,file)
+        assert.equal($('[data-sword]').length,108,file)
+        $('[data-sword]').each((_,el)=>assert.equal($(el).find('.soul-card p').length,2,el.attribs.id))
       }
       if(game===1&&file.endsWith('/shields.html')){
         const tables=$('.shield-scroll tbody')
@@ -52,6 +72,73 @@ for (const game of [1, 3]) {
         }
         assert.equal($('.gear-entry .gear-stat strong').length,71)
         assert.equal($('.gear-entry .soul-card p').length,142)
+      }
+      if(game===1&&file.endsWith('/knights-honor.html')){
+        assert.equal($('.gear-entry').length,47,file)
+        assert.equal($('.gear-entry .soul-card > a:first-of-type').length,47,file)
+        assert.equal($('.gear-entry a[href*="boss-souls.html#"]').length,15,file)
+        assert.equal($('.gear-entry li:first-child').length,47,file)
+      }
+      if(game===1&&file.includes('/npc-')){
+        const quest=file.split('/npc-')[1].slice(0,-5)
+        const expectedSteps={lautrec:6,pyromancers:5,reah:4,solaire:6,siegmeyer:7,logan:6}[quest]
+        assert.equal($('.gear-entry').length,expectedSteps,file)
+        assert.equal($('.gear-entry .soul-card p').length,expectedSteps,file)
+        assert.equal($('.gear-entry:has(a[target="_blank"][href*="/map-"])').length,expectedSteps,file)
+        assert.equal($('[data-goals]').attr('data-goals'),'ds1-npc-'+quest,file)
+      }
+      if(game===1&&file.endsWith('/magic-upgrades.html'))assert.equal($('#buffs tbody tr').length,3,file)
+      if(game===1&&file.endsWith('/pyromancy-upgrades.html'))assert.equal($('.armor-parts tbody td').last().text(),'340,500',file)
+      if(game===1&&file.endsWith('/upgrades.html')){
+        assert.equal($('article h1 + #weapon-limits').length,1,file)
+        assert.equal($('article input[type="checkbox"], [data-goals], script[src$="souls-goals.js"]').length,0,file)
+        assert.equal($('#weapon-limits li').length,11,file)
+        assert.equal($('#weapon-limits a[href^="#goal-"]').length,10,file)
+        assert.equal($('#group3 a').length,7,file)
+        assert.equal($('[data-goal-list] .gear-entry').length,10,file)
+        assert.equal($('[data-goal-list] a[href*="achievements.html#goal-"]').length,10,file)
+        assert.equal($('[data-goal-list] a[href*="slabs.html#pickup-"]').length,9,file)
+        assert.equal($('a[id^="slab-"]').length,4,file)
+      }
+      if(game===1&&file.endsWith('/embers.html')){
+        for(const [smith,count] of Object.entries({'andre-of-astora':5,'rickert-of-vinheim':2,vamos:2,'giant-blacksmith':1})){
+          assert.equal($('#'+smith+' .gear-entry h4').length,count,file)
+          assert.equal($('#'+smith+' a[href$="merchants.html#'+smith+'"]').length,1,file)
+        }
+        assert.equal($('.smith a[href*="upgrades.html#goal-"]').length,10,file)
+        assert.equal($('#giant-blacksmith li a:not([href*="boss-souls.html"])').length,17,file)
+      }
+      if(game===1&&file.endsWith('/merchants.html')){
+        assert.equal($('.shop').length,23,file)
+        assert.equal($('.shop tbody tr').length,311,file)
+        assert.equal($('.shop tbody td').length,933,file)
+      }
+      if(game===1&&file.endsWith('/slabs.html')){
+        assert.equal($('.gear-entry').length,9,file)
+        assert.equal($('.gear-entry li').length,27,file)
+      }
+      if(game===1&&file.endsWith('/materials.html')){
+        const costs=['11223','11223','11223','11223','11223','11223',...Array(9).fill('1123'),'11224','11224','11224']
+        assert.equal($('.stone-costs').length,costs.length,file)
+        $('.stone-costs').each((i,table)=>{
+          let sum=0
+          const rows=$(table).find('tbody tr')
+          assert.equal(rows.length,costs[i].length,file)
+          rows.each((j,row)=>{
+            const cost=Number(costs[i][j])
+            sum+=cost
+            assert.equal($(row).find('td').first().text(),String(cost),file)
+            assert.equal($(row).find('td').last().text(),String(sum),file)
+          })
+        })
+        assert.equal($('.stone-path strong').length,9,file)
+        assert.equal($('#slab-uses tbody').length,4,file)
+        assert.equal($('#slab-uses tbody tr').length,9,file)
+        assert.equal($('#slab-uses + #farm-chunks').length,1,file)
+        assert.equal($('article h2').last().attr('id'),'farm-chunks',file)
+      }
+      if(game===1&&/\/(embers|materials)\.html$/.test(file)){
+        assert.equal($('.gear-entry').length,10,file)
       }
       if(file.endsWith('/achievements.html')){
         assert.equal($('.gear-entry h2').length,game===1?41:43)
