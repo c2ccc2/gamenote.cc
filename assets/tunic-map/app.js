@@ -139,11 +139,15 @@
   }
 
   function clusterIcon(g) {
-    var n = g.getChildCount();
-    var size = Math.max(touchPins.matches ? 48 : 40, n < 10 ? 36 : n < 100 ? 42 : 48);
+    var children = g.getAllChildMarkers();
+    var front = children[0].options.icon.options.html;
+    var other = children.find(function(child){ return child.options.icon.options.html !== front; });
+    var back = other ? other.options.icon.options.html : front;
+    var size = touchPins.matches ? 48 : 40;
+    var label = children.length + (en ? ' markers. Zoom in' : ' 个标记，点击展开');
     return L.divIcon({
-      className: '',
-      html: '<div class="clu" style="--clu:' + (g.options.color || '#2b7be4') + '">' + n + '</div>',
+      className: 'tunic-cluster',
+      html: '<div class="clu" title="' + label + '">' + back + front + '</div>',
       iconSize: [size, size],
       iconAnchor: [size / 2, size / 2]
     });

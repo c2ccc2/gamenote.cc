@@ -26,7 +26,7 @@ window.SS_MAP_LOCALE = {
     labels:'Region Names', borders:'Region Borders', close:'Close Details',
     help:'Scroll to zoom · Drag to pan · Click markers for details · Press 0 to fit',
     legend:'Legend', legendMarker:'Markers show points of interest',
-    legendCluster:'Click a numbered cluster to zoom in', category:'Category', group:'Group', tags:'Tags',
+    legendCluster:'Click stacked icons to zoom in', category:'Category', group:'Group', tags:'Tags',
     locate:'Locate', matches:' results', noMatches:'No results', unnamed:'Unnamed', zoom:'Zoom',
     zoomUnits:' px/unit', tiles:'Tiles'
   }

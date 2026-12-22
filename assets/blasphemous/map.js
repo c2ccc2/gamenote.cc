@@ -104,7 +104,22 @@ function addExitLabels(id){
 let image,bounds,data,exitLabels;
 const region=$('#region'), layers=$('#layers'),hits=$('#hits');
 for(const [id,z,e] of areas)region.add(new Option(t(z,e),id));
-layers.innerHTML=cats.map((c,i)=>'<label style="--c:'+c.color+'"><input type="checkbox" checked><span>'+(i+1)+' · '+t(labels[i],c.name)+'</span><b></b></label>').join('');
+// 96px white glyphs in the local atlas, seven columns per row.
+const glyphs={check:4,cherub:3,rosary:28,boss:1,prayer:22,amanecida:33,font:30};
+function symbol(id){
+ const key=id.slice(4);
+ if(key==='shrine'||key==='heart'){
+  const path=key==='shrine'?'M12 2v5M6 6h12M10 7v9l2 3 2-3V7M5 21h14':'M12 21L3 12C-2 4 8 1 12 7C16 1 26 4 21 12ZM12 10v6M9 12h6';
+  return '<svg aria-hidden="true" class="map-symbol" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linejoin="round"><path d="'+path+'"/></svg>';
+ }
+ if(key==='bone'||key==='shop'){
+  const path=key==='bone'?'M4 15a3 3 0 1 0 2 5 3 3 0 0 0 5-3l6-6a3 3 0 0 0 3-5 3 3 0 1 0-5-2 3 3 0 0 0-2 4l-6 6a3 3 0 0 0-3 1Z':'M3 9l2-6h14l2 6q-2 4-6 1-3 3-6 0-4 3-6-1M5 13v8h14v-8M10 21v-6h4v6';
+  return '<svg aria-hidden="true" class="map-symbol" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linejoin="round"><path d="'+path+'"/></svg>';
+ }
+ const n=glyphs[key];
+ return '<i aria-hidden="true" class="map-symbol" style="background-position:'+100*(n%7)*96/(738-96)+'% '+100*Math.floor(n/7)*96/(744-96)+'%"></i>';
+}
+layers.innerHTML=cats.map((c,i)=>'<label style="--c:'+c.color+'"><input type="checkbox" checked>'+symbol(c.id)+'<span>'+t(labels[i],c.name)+'</span><b></b></label>').join('');
 const boxes=[...layers.querySelectorAll('input')];
 function render(focus,focusPrimary=true){
  pins.clearLayers();
@@ -134,7 +149,7 @@ function render(focus,focusPrimary=true){
   const i=cats.findIndex(c=>c.id===category);
   const paired=offset&&selected.has(primary)&&selected.has(m.categoryId)&&
    (!$('#hide').checked||(!done.has(progressKey(m,true))&&!done.has(progressKey(m,false))));
-  const icon=L.divIcon({className:'pin',iconSize:[44,44],iconAnchor:[22-(paired?offset:0),22],popupAnchor:[paired?offset:0,-16],html:'<b style="--c:'+cats[i].color+'">'+(done.has(key)?'✓':i+1)+'</b>'});
+  const icon=L.divIcon({className:'pin',iconSize:[44,44],iconAnchor:[22-(paired?offset:0),22],popupAnchor:[paired?offset:0,-16],html:'<b style="--c:'+cats[i].color+'">'+symbol(category)+(done.has(key)?'<small>✓</small>':'')+'</b>'});
   const pin=L.marker([data.height-m.y,m.x],{icon,title,riseOnHover:true});
   pin.bindPopup(()=>{
    const el=document.createElement('div');
@@ -157,13 +172,18 @@ function render(focus,focusPrimary=true){
    add('p','');add('a',t('区域地图','Area maps')).href=guideBase+'atlas.html#'+region.value;
    return el;
   },{maxWidth:230});
-  pin.on('popupopen',()=>syncLanguageLinks(m,usePrimary));
-  pin.on('popupclose',()=>syncLanguageLinks());
+  pin.on('popupopen',()=>{pin.getElement().classList.add('active-pin');syncLanguageLinks(m,usePrimary)});
+  pin.on('popupclose',()=>{pin.getElement()?.classList.remove('active-pin');syncLanguageLinks()});
   pins.addLayer(pin);
   pin.getElement().setAttribute('aria-label',title);
   if(focused)target=pin;
  }
- if(target){map.setView(target.getLatLng(),4,{animate:false});target.openPopup()}
+ if(target){
+  const overview=map.getBoundsZoom(L.latLngBounds(bounds));
+  const zoom=region.value==='full'?Math.min(1,overview+1.75):Math.min(0,overview+0.75);
+  map.setView(target.getLatLng(),zoom,{animate:false});
+  target.setZIndexOffset(2000).openPopup();
+ }
  $('#progress').textContent=t('已选图层收集进度 ','Selected layers ')+shownDone+' / '+total;
 }
 let points=[];

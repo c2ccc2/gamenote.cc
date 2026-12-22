@@ -40,7 +40,7 @@ function interactivePage(prefix,en,head,language){
  const list=maps.map(map=>'<li><a href="'+mapUrl(prefix,map.id)+'">'+escape(mapName(map,en))+' ('+map.markers.length+')</a></li>').join('');
  const button=(id,zh,english,extra='')=>'<button id="'+id+'" type="button" '+extra+'>'+t(zh,english)+'</button>';
  return '<!doctype html><html lang="'+t('zh-CN','en')+'"><head>'+head+
- '<link rel="stylesheet" href="'+assets+'vendor/leaflet/leaflet.css"><link rel="stylesheet" href="'+assets+'vendor/leaflet/MarkerCluster.css"><link rel="stylesheet" href="'+assets+'style.css?v=reference-maps-1"><link rel="stylesheet" href="/assets/classic-language.css"></head><body><div class="app">'+
+ '<link rel="stylesheet" href="'+assets+'vendor/leaflet/leaflet.css"><link rel="stylesheet" href="'+assets+'vendor/leaflet/MarkerCluster.css"><link rel="stylesheet" href="'+assets+'style.css?v=stacked-icons-2"><link rel="stylesheet" href="/assets/classic-language.css"></head><body><div class="app">'+
  '<aside id="side" class="side" aria-label="'+t('地图搜索与图层','Map search and layers')+'">'+
  '<header class="side-h"><h1>TUNIC</h1><nav class="map-nav" aria-label="'+t('攻略导航','Guide navigation')+'"><a href="'+prefix+'/games/tunic.html">'+t('攻略主页','Guide home')+'</a><a href="'+prefix+'/">'+t('网站主页','Site home')+'</a></nav>'+language+'</header>'+
  '<div class="side-sec"><label class="lab" for="map-sel">'+t('区域','Area')+'</label><select id="map-sel" class="sel">'+options+'</select></div>'+
@@ -53,8 +53,8 @@ function interactivePage(prefix,en,head,language){
  button('zoom-in','＋','＋','aria-label="'+t('放大','Zoom in')+'"')+
  button('zoom-out','−','−','aria-label="'+t('缩小','Zoom out')+'"')+
  button('fit-map','适应窗口','Fit map')+button('fullscreen','全屏','Fullscreen','aria-pressed="false"')+'</div>'+
- '<div class="map-legend"><strong>'+t('图例','Legend')+'</strong><div><span class="legend-pin"></span>'+t('标记','Marker')+'</div><div><span class="legend-cluster">3</span>'+t('聚合标记','Marker cluster')+'</div></div>'+
+ '<div class="map-legend"><strong>'+t('图例','Legend')+'</strong><div><span class="legend-pin"></span>'+t('标记','Marker')+'</div><div><span class="legend-cluster"></span>'+t('聚合标记','Marker cluster')+'</div></div>'+
  '<div class="status" id="status" role="status">'+t('加载地图…','Loading map…')+'</div><noscript><div class="map-fallback"><h2>'+title+'</h2><p>'+t('无需 JavaScript 即可阅读所有区域地图和标记清单。','Read every area map and marker list without JavaScript.')+'</p><a class="fallback-home" href="'+prefix+'/games/tunic.html">'+t('返回攻略主页','Return to guide')+'</a><ul>'+list+'</ul></div></noscript></main></div>'+
- '<script src="'+assets+'vendor/leaflet/leaflet.js"></script><script src="'+assets+'vendor/leaflet/markercluster.js"></script><script src="'+assets+'data.js"></script><script src="'+assets+'supplemental.js"></script><script src="'+assets+'markers.zh.js"></script><script>window.TUNIC_MAP_LABELS='+JSON.stringify({names,categories,markerGuides})+'</script><script src="'+assets+'directions.js"></script><script src="'+assets+'app.js?v=reference-maps-1"></script></body></html>';
+ '<script src="'+assets+'vendor/leaflet/leaflet.js"></script><script src="'+assets+'vendor/leaflet/markercluster.js"></script><script src="'+assets+'data.js"></script><script src="'+assets+'supplemental.js"></script><script src="'+assets+'markers.zh.js"></script><script>window.TUNIC_MAP_LABELS='+JSON.stringify({names,categories,markerGuides})+'</script><script src="'+assets+'directions.js"></script><script src="'+assets+'app.js?v=stacked-icons-2"></script></body></html>';
 }
 module.exports={staticMap,interactivePage};

@@ -106,7 +106,8 @@
       const m=active?selected:items[0];
       const single=items.length===1||active;
       const label=single?m.num+' '+m.label[lang]:items.length+t(' 个标记',' markers');
-      const face=single?'<img alt="" src="/assets/ori-map/icons/'+m.icon+'.png">':items.length;
+      const image=item=>'<img alt="" src="/assets/ori-map/icons/'+item.icon+'.png">';
+      const face=single?image(m):image(items.find(item=>item.icon!==m.icon)||m)+image(m);
       const icon=L.divIcon({className:'pin'+(active?' active':'')+(single?' single':''),
         iconSize:[hit,hit],html:'<span style="--size:'+size+'px">'+face+'</span>'});
       const pin=L.marker(pos(m),{icon,title:label,zIndexOffset:active?2000:0}).addTo(pins);
@@ -116,7 +117,7 @@
       if(img)img.onerror=()=>{img.parentElement.textContent='◆'};
       pin.on('click',()=>expand(items));
     }
-    $('legend').textContent=visible.length+' / '+markers.length+' · '+t('数字表示附近标记数，点击展开','Select a numbered cluster to expand');
+    $('legend').textContent=visible.length+' / '+markers.length+' · '+t('叠放图标表示多个地点，点击展开','Select stacked icons to expand');
   }
   function sync(){
     document.querySelectorAll('[data-layer]').forEach(b=>b.setAttribute('aria-pressed',enabled.has(b.dataset.layer)));

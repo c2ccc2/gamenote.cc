@@ -9,8 +9,8 @@
   let shown=0
   for(const [el,text] of entries){
    const type=category?.value
-   const matches=!type||(type==='all'?!!el.dataset.ranged:el.dataset.ranged===type)
-   el.hidden=!matches||(rank?!el.querySelector('h2').textContent.trim().endsWith(query):!text.includes(query))
+   const matches=!type||(type==='all'?!!el.dataset.ranged:el.dataset.ranged===type||el.dataset.sword===type)
+   el.hidden=el.dataset.collected==='hide'||!matches||(rank?!el.querySelector('h2').textContent.trim().endsWith(query):!text.includes(query))
    if(!el.hidden)shown++
   }
   bar.querySelector('output').textContent=shown+' / '+entries.length

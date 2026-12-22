@@ -1,0 +1,8 @@
+.oss-scroll{overflow-x:auto;max-width:100%;border-radius:8px}
+.oss-wall{position:relative;min-width:850px;aspect-ratio:3653/1931;background:#21191d url(ossuary.png) center/100% 100% no-repeat}
+.oss-wall a{position:absolute;transform:translate(-50%,-50%);margin-top:3.45%;display:grid;place-items:center;width:30px;height:22px;border-radius:5px;border:1px solid #d9b66b;color:#ffe8b1!important;background:#211710f5;box-shadow:0 2px 5px #000;text-decoration:none!important;font:bold 14px/1 monospace}
+.oss-wall a::before{content:"";position:absolute;inset:-5px 0}
+.oss-wall a.checked{background:#174438;border-color:#87dab5}
+.oss-wall a.checked:after{content:'✓';position:absolute;right:-6px;bottom:-3px;background:#185643;color:white;border-radius:50%;padding:1px}
+.oss-wall a:is(:hover,:focus,[aria-current]){background:#ffda84;color:#211710!important;outline:2px solid white;z-index:1}
+#oss-detail:not(:empty),.collect-list li:target{padding:12px;border-left:4px solid #bc9144;background:#b8914120;margin:12px 0}

@@ -36,6 +36,22 @@ function index(maps,guides){
  assert.equal(new Set(records.bones.map(r=>r.id)).size,44);
  return pairs;
 }
+function wall(rows,t,areas,escape){
+ const slots=require('../../content/games/blasphemous/ossuary.json');
+ assert.equal(slots.length,44);
+ assert.equal(new Set(slots.map(a=>a[0])).size,44);
+ const pins=slots.map(([id,x,y])=>{
+  const r=rows.find(a=>a.id===id);
+  const [,z,e]=areas.find(a=>a[0]===r.area);
+  const title=escape(id+' · '+t(r.zh,r.en)+' · '+t(z,e));
+  // Scene coordinates in level1436, projected onto the 3653 x 1931 reference.
+  const left=(490+192*x)/36.53,top=(1045-192*y)/19.31;
+  return `<a href="#${id}" title="${title}" aria-label="${title}" style="left:${left.toFixed(2)}%;top:${top.toFixed(2)}%">${id.slice(2)}</a>`;
+ }).join('');
+ return `<link rel="stylesheet" href="/assets/blasphemous/ossuary.css"><h2 id="ossuary">${t('藏骨堂空位查找','Find an empty niche')}</h2>
+ <p>${t('对照游戏里的空格，点同一位置的编号查看取法。双格柜左右分开选。底图仅供对照，绿色勾表示本机已标记。小屏可横向滑动。','Select the number over the empty spot in your game. Each double niche has two targets. The background is a reference. Green ticks show local progress. Swipe sideways on small screens.')}</p>
+ <div class="oss-scroll"><div class="oss-wall">${pins}</div></div><div id="oss-detail" aria-live="polite"></div>`;
+}
 function render(key,t,href,areas,escape){
  const rows=records[key];
  if(!rows)return '';
@@ -56,7 +72,7 @@ function render(key,t,href,areas,escape){
   return [`<a href="#${area}">${label}</a>`,`<h2 id="${area}">${label}</h2><div class="classic-entry">${route}<ul class="collect-list">${cards}</ul></div>`];
  });
  return `<p>${intro}</p><p>${map(reward.split('-')[0],reward,t('领奖位置','Reward location'))} · <a href="${href(kids?'prayers':'isidora')}${kids?'#PR05':''}">${kids?t('祷文效果','Prayer stats'):t('伊西多拉打法','Isidora tactics')}</a></p>
- <p id="collect-count" aria-live="polite"></p><nav>${groups.map(g=>g[0]).join(' · ')}</nav>${groups.map(g=>g[1]).join('')}
+ <p id="collect-count" aria-live="polite"></p>${kids?'':wall(rows,t,areas,escape)}<nav>${groups.map(g=>g[0]).join(' · ')}</nav>${groups.map(g=>g[1]).join('')}
  <script src="/assets/blasphemous/checklist.js" defer></script>`;
 }
 module.exports={pages,index,render};

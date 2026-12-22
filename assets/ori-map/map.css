@@ -34,6 +34,10 @@ main{position:relative;flex:1;min-width:0;min-height:0}
 .pin{display:grid;place-items:center;background:none;border:none;padding:0}
 .pin:hover,.pin:focus-visible{background:none}
 .pin span{display:grid;place-items:center;width:var(--size);height:var(--size);border-radius:50%;background:#102738;border:1px solid #98d5ed;color:white;font:bold 14px system-ui;box-shadow:0 1px 6px #000}
+.pin:not(.single) span{position:relative;border:0;background:none;box-shadow:none}
+.pin:not(.single) img{position:absolute;width:88%;height:88%;background:#102738;border:1px solid #98d5ed;border-radius:50%;box-shadow:0 1px 5px #000;box-sizing:border-box}
+.pin:not(.single) img:first-child{right:-8%;top:-8%}
+.pin:not(.single) img:last-child{left:-8%;bottom:-8%}
 .pin img{width:100%;height:100%;object-fit:contain}
 .pin.active span,.pin:hover span{outline:3px solid #ffd883}
 .pin.single span{border:0;background:#07121d99}

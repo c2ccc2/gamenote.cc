@@ -1,6 +1,7 @@
 /* English metadata overlays the shared records, preserving IDs and associations. */
 (()=>{
  const c=window.GAMENOTE_CONTENT;
+ if(!c)return;
  for(const g of c.games.filter(g=>/^dark-souls-[13]$/.test(g.id))){g.description=g.cardSummaryEn;g.guideUrl='/en'+g.guideUrl}
  const games={
   'grand-theft-auto-vi':['GTA 6','Switch between Jason and Lucia as they race through the streets of Vice City and along the coast of Leonida after a heist goes wrong.'],
