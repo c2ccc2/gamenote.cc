@@ -1,6 +1,9 @@
 // Story mode, PS5 / Xbox Series X|S. Public walkthroughs reviewed 2026-12-19.
 // VGC includes the prologue and groups errands differently from AllThingsHow.
 exports.sources = {
+  'Coffee Break': 'https://www.powerpyx.com/gta-6-coffee-break-walkthrough/',
+  'Prepare for Vice City': 'https://www.powerpyx.com/gta-6-prepare-for-vice-city-walkthrough/',
+  'Veteran Hunted': 'https://www.powerpyx.com/gta-6-veteran-hunted-meet-bret-walkthrough/',
   'Mind Maze route': 'https://www.powerpyx.com/gta-6-mushroom-easter-egg/',
   'Mind Maze stamina': 'https://www.gtaboom.com/gta-6-mushroom-trip-location-and-rewards-how-to-get-a-permanent-stamina-boost-467c',
   'Mind Maze tattoo': 'https://www.gtabase.com/gta-6/strangers/mushroom-trip',

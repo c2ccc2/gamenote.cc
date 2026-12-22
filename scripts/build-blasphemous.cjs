@@ -169,6 +169,11 @@ for(const [chapter,step,index] of [
 enemyGroups.forEach(([,chapter],i)=>connect(chapter,[2,4,1,1,3,1,3,1,3,1,1,2,1,1,2,1][i],'bestiary#step-'+(i+1)));
 connect('route-jondo',1,'achievements');
 connect('route-brotherhood',1,'achievements','bronze-medal','requiem');
+connect('route-brotherhood',1,'route-mercy#step-4','relics#step-4');
+connect('route-brotherhood',2,'quicksilver#step-1','bones#CO04');
+connect('route-brotherhood',3,'bones#CO43','bones#CO16');
+connect('route-brotherhood',4,'bones#CO14','bones#CO36','gemino');
+connect('route-mercy',2,'shops','fountains#step-1','skills');
 connect('route-mercy',3,'bronze-medal#step-2');
 connect('route-grievance',4,'bronze-medal#step-5','requiem#step-3');
 connect('route-bridge',1,'requiem#step-3');
@@ -257,7 +262,11 @@ connect('route-jondo',2,'vessels#step-4','shrines#step-3');
 connect('route-jondo',3,'knots#step-2','quicksilver#step-2');
 connect('route-grievance',1,'knots#step-3','fervour#step-3');
 connect('route-bridge',4,'quicksilver#step-3');
-connect('route-patio',2,'quicksilver#step-4');
+connect('route-patio',1,'quicksilver#step-4','relics#step-4');
+connect('route-canvas',4,'children');
+connect('route-rooftops',1,'cleofas#step-3');
+connect('route-eyes',1,'relics#step-7','blessings#step-3');
+connect('route-summit',1,'last-words#step-27');
 connect('route-library',4,'vessels#step-6','health#step-5');
 connect('route-canvas',2,'quicksilver#step-5','vessels#step-7');
 connect('route-canvas',4,'shrines#step-4');
@@ -312,8 +321,8 @@ function renderAchievements(t,related){
  const lead=t('按 Steam 本体 45 项整理，中文小标题便于查找，英文名用于对照。开局先决定是否挑战安魂曲和不死之铜。过桥前留意佩佩塔与埃达斯，进庭院后先决定瑞登托是否留步。','All 45 Steam achievements. Decide on Requiem Aeternam and Bronze Medal at the start. Plan for Perpetva and Esdras before the bridge, then decide whether to keep Redento in the Patio.');
  const nav=achievementGroups.map(([z,e,list],i)=>'<a href="#group-'+i+'">'+t(z,e)+' ('+list.length+')</a>').join(' · ');
  return '<p>'+lead+'</p><p>'+['requiem','bronze-medal','crossing-souls'].map(related).join(' · ')+'</p><nav>'+nav+'</nav>'+achievementGroups.map(([z,e,list],i)=>
-  '<h2 id="group-'+i+'">'+t(z,e)+'</h2>'+list.map(([a,b,c,d,targets])=>
-   '<h3>'+escape(t(a+' · '+b,b))+'</h3><div class="classic-entry"><p>'+escape(t(c,d))+'</p><p>'+targets.map(related).join(' · ')+'</p></div>'
+  '<h2 id="group-'+i+'">'+t(z,e)+'</h2>'+list.map(([a,b,c,d,targets],j)=>
+   '<h3 id="achievement-'+i+'-'+j+'">'+escape(t(a+' · '+b,b))+'</h3><div class="classic-entry"><p>'+escape(t(c,d))+'</p><p>'+targets.map(related).join(' · ')+'</p></div>'
   ).join('')).join('')+'<p><a href="https://steamcommunity.com/stats/774361/achievements/">'+t('对照 Steam 成就列表','Compare with Steam achievements')+'</a></p>';
 }
 const statues=arenas[3].slice(0,7).map(row=>row[4]);
@@ -371,6 +380,24 @@ for(const [area,data] of Object.entries(window.MAPS_DATA)){
   else if(!pairs[m.id]||pairs[m.id][4])throw Error('Missing Chinese map text '+m.id);
  }
 }
+// Generic skill shop names repeat across seven distinct shrines.
+for(const [i,region] of ['brotherhood','cistern','mother','library','rooftops','convent','albero'].entries()){
+ const [,name]=areas.find(a=>a[0]===region);
+ const row=upgrades.find(a=>a[0]==='shrines')[5].find(a=>a[4]===region+'-shrine-1');
+ for(const id of [region+'-shop-1','full-shop-'+(i+1)]){
+  markerZh[id]=[name+' · 孽刃技能商店',row[2]];
+ }
+}
+for(const [region,data] of Object.entries(window.MAPS_DATA)){
+ const seen=new Set();
+ for(const m of data.markers){
+  if(seen.has(m.id)||!(m.x>=0&&m.x<=data.width&&m.y>=0&&m.y<=data.height))throw Error('Invalid map pin '+m.id);
+  seen.add(m.id);
+  const pair=pairs[m.id];
+  const [name,desc]=markerZh[m.id]||[pair?.[2],pair?.[5]];
+  if(![name,desc].every(v=>v&&/[一-龥]/.test(v)))throw Error('Incomplete Chinese pin '+m.id);
+ }
+}
 write('assets/blasphemous/areas.js','window.areas='+JSON.stringify(areas)+';\nwindow.markerGuides='+JSON.stringify(guides)+';\nwindow.markerPairs='+JSON.stringify(pairs)+';\nwindow.markerZh='+JSON.stringify(markerZh)+';\nwindow.candlePeers='+JSON.stringify(candlePeers)+';\nwindow.fountainPeers='+JSON.stringify(fountainPeers)+';\nwindow.fountainPins='+JSON.stringify(fountainPins)+';\n');
 for(const en of [false,true]){
  const prefix=en?'/en':'', t=(a,b)=>en?b:a, game=t('神之亵渎','Blasphemous');
@@ -418,6 +445,9 @@ for(const en of [false,true]){
  };
  function entry([z,e,c,d,id,...targets],n){
   const links=targets.map(related);
+  if((key==='route-convent'&&n===0)||(key==='route-grievance'&&n===3)){
+   links.push('<a href="'+href('hearts')+'#HE03">'+t('硝石血心','Heart of Saltpeter Blood')+'</a>');
+  }
   if(key==='builds'){
    return '<h2 id="step-'+(n+1)+'">'+t(z,e)+'</h2><div class="classic-entry"><p>'+t(c,d)+'</p>'+equipment.renderBuild(id,t,href,escape)+'<p>'+links.join(' · ')+'</p></div>';
   }
@@ -452,7 +482,7 @@ for(const en of [false,true]){
  const contents=key==='secrets'?secretIndex(t):key==='last-words'?'<nav>'+wordRows.map(([z,e,,,id],i)=>i&&wordRows[i-1][4]===id?'':'<a href="#step-'+(i+1)+'">'+t(z,e).split(' · ')[0]+'</a>').filter(Boolean).join(' · ')+'</nav>':upgrades.some(p=>p[0]===key)||key.startsWith('route-')||['fountains','wax','tentudia','builds','bestiary','bronze-medal','requiem','crossing-souls','arenas','viridiana','keys','relics','tips','puzzles','tirso','gemino','cleofas'].includes(key)?'<nav>'+rows.map(([z,e],n)=>'<a href="#step-'+(n+1)+'">'+t(z,e)+'</a>').join(' · ')+'</nav>':'';
  const chapterIndex=detailed.findIndex(p=>p[0]===key);
  const chapterNav=chapterIndex<0?'':'<p>'+t('第 '+(chapterIndex+1)+' 章，共 16 章','Chapter '+(chapterIndex+1)+' of 16')+' · '+related(quick[chapterIndex<1?0:chapterIndex<9?1:2][0])+'</p>';
- const body=!key?home:'<h1>'+title+'</h1>'+chapterNav+intro+upgradeIntro(key,t,related)+economy.summary(key,t,href)+contents+(key==='completion'?require('./lib/blasphemous-review.cjs').render(t,related,pairs):key==='achievements'?renderAchievements(t,related):rows?rows.map(entry).join(''):equipment.render(key,t,href,areas,escape)||collections.render(key,t,href,areas,escape)||atlas)+'<nav class="classic-pager">'+[pages[i-1],pages[i+1]].filter(Boolean).map(link).join('')+'</nav>';
+ const body=!key?home:'<h1>'+title+'</h1>'+chapterNav+intro+upgradeIntro(key,t,related)+economy.summary(key,t,href)+contents+(key==='completion'?require('./lib/blasphemous-review.cjs').render(t,related,pairs):key==='achievements'?renderAchievements(t,related):rows?rows.map(entry).join(''):equipment.render(key,t,href,areas,escape)||collections.render(key,t,href,areas,escape)||atlas)+require('./lib/blasphemous-field.cjs').render(key,t,related,href)+'<nav class="classic-pager">'+[pages[i-1],pages[i+1]].filter(Boolean).map(link).join('')+'</nav>';
  const lang=language(route(key),en);
  const html=key==='interactive-map'?head+`
  <link rel="stylesheet" href="${base}leaflet/leaflet.css"><link rel="stylesheet" href="${base}map.css"></head><body>

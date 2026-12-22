@@ -31,11 +31,11 @@ for (const en of [false, true]) {
     const crumbs = [{label:'GAME NOTE',href:prefix+'/'},{label:t('攻略','Guides'),href:prefix+'/games.html'},{label:'GTA 6',href:prefix+route('')}];
     if (key) crumbs.push({label:title,href:url});
     crumbs.at(-1).current = true;
-    const description = key ? t('GTA 6 '+title+'攻略，任务流程、位置与完成方法。','GTA 6 '+title+' guide with objectives, locations and walkthroughs.') : t('查阅五章主线流程、关键任务提示、载具获取与地标扫描位置。','Find story objectives across five chapters, mission hints, vehicles and landmark scans.');
+    const description = key ? t('GTA 6 '+title+'攻略，任务流程、位置与完成方法。','GTA 6 '+title+' guide with objectives, locations and walkthroughs.') : t('一场劫案失手后，杰森和露西亚踏上逃亡之路。从罪恶城霓虹闪烁的街头到雷奥奈达州的滨海小镇，切换两人的视角，驾车探索、联手行动，在追捕中寻找出路。','A heist gone wrong puts Jason and Lucia on the run. Switch between them as you drive from the neon streets of Vice City to the coastal towns of Leonida, take on jobs together and stay ahead of the pursuit.');
     const heading = text => '<h2 class="classic-heading">'+escape(text)+'</h2>';
     const list = items => '<ul class="classic-links">'+items.map(item=>'<li>'+item+'</li>').join('')+'</ul>';
     const home = `<header class="gta-hero"><div><h1>Grand Theft Auto VI</h1><p>${description}</p><a class="gta-start" href="${prefix+route('missions')}#prologue">${t('从序章开始','Start the prologue')} →</a></div><img src="/assets/gta6-cover.svg" alt="GTA 6" width="400" height="540"></header>
-      <div class="gta-status"><strong>${t('攻略整理中','Guide in progress')}</strong><time datetime="2026-12-19">2026-12-19</time><span>${t('补充第四章泳池时光与艾迪派对屋顶路线','Added Pool Day and Eddie’s rooftop escape route')}</span><a href="#update">${t('更新详情','Update details')} →</a></div>
+      <div class="gta-status"><strong>${t('攻略整理中','Guide in progress')}</strong><time datetime="2026-12-19">2026-12-19</time><span>${t('补充第二章筹钱、退房前检查与老兵猎手教学','Added Chapter 2 fundraising, motel checks and Veteran Hunted steps')}</span><a href="#update">${t('更新详情','Update details')} →</a></div>
       ${heading(t('主线流程','Story walkthrough'))}
       <div class="gta-chapters">${groups[0][2].map(([id,a,b,rows])=>'<a href="'+prefix+route(id)+'"><strong>'+escape(t(a,b))+'</strong><span>'+(id.startsWith('chapter-')?t('部分收录 · ','Partial coverage · '):'')+rows.length+' '+(id==='missables'?t('章清单','chapter checklists'):t('个流程节点','story objectives'))+'</span></a>').join('')}</div>
       ${heading(t('攻略手册','Field guide'))}
@@ -62,6 +62,7 @@ for (const en of [false, true]) {
       const animalDeck = key==='hunting' && pages.find(p=>p[0]==='hunting-decks')[3].find(row=>row[5].includes(id));
       const dares = require('../content/games/grand-theft-auto-vi/cal-fishing.cjs');
       const detailLinks = {
+        'chapter-2':{coffee:['side-missions','bret']},
         missions:{feng:['side-missions','cal-fish'],cal:['fishing','gambit','lento']},
         fish:{...Object.fromEntries(dares.map(([fish])=>[fish,['side-missions','cal-fish']])),'great-barracuda':['fishing','lento'],'atlantic-tarpon':['fishing','draper'],'yellowfin-tuna':['fishing','belpoint'],'mahi-mahi':['fishing','goose'],'candy-fish':['fishing','lake']},
         fishing:{lake:['fish','candy-fish','salt-fish'],goose:['fish','mahi-mahi'],draper:['fish','atlantic-tarpon'],belpoint:['fish','yellowfin-tuna'],gambit:['side-missions','cal-fish'],lento:['books','hook']},
@@ -106,7 +107,7 @@ for (const en of [false, true]) {
       }[key]?.[id];
       const related = key==='side-missions' && id==='cal-fish'
         ? checkLinks(detailLinks)+checkLinks(['side-missions','cal-reward'])
-        : key==='chapter-3' && id==='cartel'
+        : (key==='chapter-2' && id==='prepare') || (key==='chapter-3' && id==='cartel')
         ? '<p><a href="#before-end">'+t('行动前核对本章清单','Review the chapter checklist before starting')+'</a></p>'
         : key==='side-missions' && id==='andy-deliveries'
         ? checkLinks(['books','pricks','help'])+checkLinks(['book-swaps','outback'])+checkLinks(detailLinks)

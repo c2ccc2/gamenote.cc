@@ -333,3 +333,20 @@ module.exports['mind-maze'] = [
  ['沿水道找红绿闪灯','Surface at the flashing lights','落水后先向下潜，再沿隧道游。此段不消耗氧气，可以停下来辨认方向。看到红绿交替闪烁的灯就上浮，爬上平台沿路离开。','Dive down and follow the flooded tunnel. Breath is unlimited in this section, so pause to get your bearings. Surface at the flashing red and green lights, climb out and follow the passage outside.'],
  ['去纹身店核对奖励','Check the tattoo shop','完成后当前角色的体力上限永久提升。到纹身店打开左腿分类，查找心灵迷宫奖励图案。解锁后仍需购买才会显示在角色身上。','Your active character gains permanent maximum stamina. At a tattoo parlour, look under left leg for Mind Maze Left Leg Award. Buy the unlocked design to wear it.']
 ];
+
+module.exports.coffee = [
+ ['去旅馆南角','Find the kitchen','上一段剧情结束后，带露西亚走向旅馆院子南角的厨房。等她在桌边坐下，再去操作咖啡机。','From the motel courtyard, walk with Lucia to the kitchen in the south corner. Wait for her to sit down before using the coffee machine.'],
+ ['花2美元买咖啡','Buy a $2 coffee','买咖啡后两人会商量筹钱计划。这里选的是先去哪一站，其他差事也会在地图上标出。','Purchase the coffee to start the planning scene. Your choice sets the first stop. The other jobs will also appear on the map.'],
+ ['回车旁切换角色','Switch at the car','回到车旁，长按方向键右打开同伴菜单，按提示切换角色。想先去打猎，就切到杰森，等布雷特发来短信后独自赴约。','Return to the car and hold right on the D-pad. Use the switch prompt in the partner menu. To start hunting, play as Jason and visit Bret alone once his text arrives.']
+];
+module.exports.prepare = [
+ ['先查剧情进度','Check story progress','打开地图的剧情列表，查看还有哪些主线没完成。筹钱期间可以顺路做这些任务，不用守在旅馆等标记。','Open Story on the map and check for unfinished missions. Work through them while raising the money instead of waiting at the motel.'],
+ ['钱够了还没标记','If you have $15,000 but no marker','筹够15,000美元后再核对一次剧情列表。若还有任务，先去完成。两项条件都满足后稍等，目标会指向旅馆房间。','Once you have $15,000, check Story again and finish any outstanding objectives. Allow a little time for the room marker to appear after both conditions are met.'],
+ ['进房前绕一圈','Before entering the room','先查办公室浴室地面和厨房冰箱里的卡片，再去食堂和前台拿杂志。另存一档后再回房触发退房。','Check the office bathroom floor and kitchen fridge for cards, then collect the magazines in the dining area and at reception. Make a separate save before returning to the room for Checking Out.']
+];
+module.exports.bret = [
+ ['有标记却开不了任务','If the marker does not start the hunt','只有杰森会收到布雷特的短信。若露西亚还在同行，先结束同行，再由杰森独自去北部木屋。','Only Jason receives the invitation. If Lucia is still with him, split up and approach the northern cabin as Jason alone.'],
+ ['沿白线追踪','Follow the scent','拿到猎枪后开皮卡到林中标记处。下车同时按下左右摇杆，沿白色气味线走。线变黄时鹿就在附近，停下来观察。','Take the rifle and drive the truck to the forest marker. Press both sticks in to reveal the white trail. Stop and look for the deer when the trail turns yellow.'],
+ ['先观察再开枪','Study before shooting','用望远镜或狙击镜对准鹿，按住观察键完成研究。换回猎枪，等头部或心脏露出再射击，补枪会降低猎物品质。','Use binoculars or a scope and hold the study prompt on the deer. Switch to the hunting rifle and wait for a clear shot at the head or heart. Extra shots reduce quality.'],
+ ['把鹿送进加工区','Deliver the deer','扛起鹿等布雷特把车开来，放进后车厢。回到木屋后还要卸车，把鹿搬进敞开的加工区放下，随后就能接狩猎委托。','Carry the deer to the truck when Bret pulls up. Load it in the bed and drive back. Unload the deer and set it down inside the open processing shed to unlock hunting jobs.']
+];

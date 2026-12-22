@@ -40,7 +40,7 @@ function build(root) {
       '<section class="classic-nav-group"><h2>'+menuLink(scaleLinks[0])+'</h2><div class="classic-nav-group-items">'+
       scaleLinks.slice(1).map(menuLink).join('')+'</div></section>';
     const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>${escape(title)} | GAME NOTE</title><meta name="description" content="${escape(title)} for ASTLIBRA Revision.">
+<title>${escape(title)}${id ? " | ASTLIBRA Revision" : ""} | GAME NOTE</title><meta name="description" content="${escape(title)} for ASTLIBRA Revision.">
 <link rel="canonical" href="${origin + enRoute}"><link rel="alternate" hreflang="zh-CN" href="${origin + route}"><link rel="alternate" hreflang="en" href="${origin + enRoute}">
 <link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/assets/classic.css"><link rel="stylesheet" href="/assets/classic-language.css"><link rel="stylesheet" href="/assets/khazan.css"><link rel="stylesheet" href="/assets/astlibra.css"></head>
 <body class="khazan-classic astlibra-classic" data-theme="classic"><a class="classic-skip" href="#main">Skip to content</a><div class="classic-shell khazan-classic-shell">

@@ -15,7 +15,8 @@ LC GA FS|舞娘、双王子与初火|Dancer, Princes and the Flame|三位薪王�
 CKG UG AP ID|隐藏区域与灭火结局|Hidden zones and the End of Fire|舞娘梯顶左转进妖王庭院，击败妖王后拾取踏上古龙道路动作。击打尽头宝箱后墙进入无主墓地。打败英雄古达，在黑暗祭祀场伊莉娜原位置的幻墙后取防火女眼眸。交给防火女并同意灭火，最终战后用篝火旁召唤符等待结束。另可在监牢面朝群山的龙人雕像旁使用动作，保持姿势进入古龙顶端。|Turn left above the Dancer. Defeat Oceiros and collect Path of the Dragon. Strike the wall behind the chest for Untended Graves. Pass Champion Gundyr and reveal the wall at Irina’s usual spot in dark Firelink. Give the Eyes to the Fire Keeper and accept her proposal. After the final battle use her sign by the fire and wait. For Archdragon Peak hold the gesture beside the seated dragon figure overlooking the mountains in the dungeon.
 CD PWA DH RC|绘画世界与环印城 DLC|Painted World and Ringed City|净身小教会与盖尔交谈触摸画布。过吊桥开礼拜堂篝火，从鸦村绕上雪山，进苍蝇地下室转动机关，回礼拜堂挑战芙莉德。第二阶段集中打神父，留药应对第三阶段。胜利后从新篝火或从初始火炉旁传送到聚集地。恶魔王子战先盯燃烧的近战目标，击败后在崖边举小环旗进入环印城，利用墓碑躲箭，穿过沼泽和共用墓地，经教堂之枪抵达费莲诺尔寝室，触碰蛋壳前往盖尔战。|Touch the scrap with Gael at Cleansing Chapel. Cross the bridge, light the chapel fire and loop through Corvian Settlement and Snowy Mountain Pass. Turn the wheel in the fly basement. Return to Friede, focus Father Ariandel in phase two and save healing for phase three. Warp to the Dreg Heap after Friede or from the Kiln. Watch the burning melee demon first. After Demon Prince raise the banner at the cliff. Shelter behind graves, cross the swamp and Shared Grave, defeat the Spear and touch the shell in Filianore’s chamber to reach Gael.`
 }
-global.window={}
+global.window={GAMENOTE_ROUTES:require('../assets/routes.js')}
+require('../assets/content.js')
 const urls=[]
 for(const n of [1,3]){
  require('../assets/soul'+n+'/maps-data.js')
@@ -53,11 +54,15 @@ for(const n of [1,3]){
  ['rings',t('戒指','Rings'),t('佩戴效果','Effect')]]
  if(n===3)gear.push(['boss-spells',t('首领法术','Boss spells'),t('智力 · 信仰 · 记忆空格','INT · FTH · Slots')])
  const gearLinks=new Map()
+ const library=require('./lib/souls-library.cjs')[n]
+ gear.push(['headgear',t('头部散件','Headgear'),t(n===1?'物防 · 强韧 · 重量':'物理减伤 · 强韧 · 重量',n===1?'Defense · Poise · Weight':'Absorption · Poise · Weight')],
+ ['spells',t('常用法术','Core spells'),t('智力 · 信仰 · 空格 · '+(n===1?'使用次数':'专注值'),'INT · FTH · Slots · '+(n===1?'Casts':'FP'))])
  const ringRanks=new Map()
  const local=s=>s.split('/')[+en]
  const normalize=s=>s.toLowerCase().replace(/[^a-z0-9]/g,'')
  const manual=[['boss-souls',t('首领灵魂兑换','Boss soul exchange')],['upgrades',t('强化与质变','Upgrades and infusions')]]
  const itemPages=new Map()
+ manual.push(['achievements',t('全成就攻略','Achievements')])
  const recipes=require('./lib/souls-exchange.cjs')[n].split('\n').map(row=>{
  const [area,z,e,...fields]=row.split('|')
  const options=[]
@@ -70,6 +75,9 @@ for(const n of [1,3]){
  })
  const groups=[...require('./lib/souls-gear.cjs')[n]]
  if(n===3)groups.push('')
+ groups[0]+='\n'+library.gear[0]
+ groups[1]+='\n'+library.gear[1]
+ groups.push(library.gear[2],library.spells)
  for(const row of require('./lib/souls-boss-items.cjs')[n].split('\n')){
   const [category,english,stats,zhUse,enUse]=row.split('|')
   const key=normalize(english)
@@ -85,11 +93,17 @@ for(const n of [1,3]){
  }
  if(n===3)groups[0]+="\nGA|双王子大剑|Twin Princes' Greatsword|126 · 22/14 · 9.5|另有火伤 83。架势轻击发出光束，重击释放火焰。/Adds 83 fire. Use the stance light attack for a beam or the heavy attack for flames.|带洛里安大剑和洛斯里克圣剑到鲁道斯处合成，两把剑都会消耗，无需再付魂。/Give Ludleth both Lorian’s Greatsword and Lothric’s Holy Sword. Both are consumed with no extra fee."
  const books=groups.map((raw,i)=>raw.split('\n').map(row=>{
- const [area,zh,english,value,use,location]=row.split('|')
+ let [area,zh,english,value,use,location]=row.split('|')
+ if(gear[i][0]==='spells'){
+  const [z,e]=['Fireball','Fire Orb','Flash Sweat'].includes(english)?['咒术','Pyromancy']:['Heal','Homeward'].includes(english)?['奇迹','Miracle']:['魔法','Sorcery']
+  const [a,b]=use.split('/')
+  use=z+' · '+a+'/'+e+' · '+b
+ }
  const m=maps.find(m=>m.id===area)
  if(!m||!location||[use,location,...(i===3?[value]:[])].some(s=>s.split('/').length!==2)) throw Error(row)
+ const mapName=english==="Gough's Greatbow"?'Hawkeye Gough':english
  const matches=maps.filter(a=>a===m || (english==='Covetous Gold Serpent Ring' && a.id==='PC'))
- .flatMap(a=>a.markers).filter(o=>o.title.split(' (')[0].split(/\+(?!\d)/).some(part=>normalize(part)===normalize(english)))
+ .flatMap(a=>a.markers).filter(o=>o.title.split(' (')[0].split(/\+(?!\d)/).some(part=>normalize(part)===normalize(mapName)))
  const marker=matches.find(o=>m.markers.includes(o))
  const anchor=english.toLowerCase().replaceAll("'",'').replace(/[^a-z0-9]+/g,'-')
  const href=url(gear[i][0])+'#'+anchor
@@ -103,23 +117,30 @@ for(const n of [1,3]){
  gearLinks.get(point).push({href,info:local(location),label:t(zh,english)})
  }
  const target=url('map-'+area)+(marker?'#'+marker.id:'')
- return `<section class="gear-entry" data-keywords="${zh} ${english} ${m.nameZh} ${m.name}" id="${anchor}"><h2><a href="${href}">${t(zh,english)}</a></h2><div class="gear-stat">${gear[i][2]}<br><strong>${i===3?local(value):value}</strong></div><p>${local(use)}</p><p><b>${t('获取方式','Acquisition')}</b> · ${local(location)}</p><a href="${target}">${marker?t('定位到地图','Locate on map'):t('查看区域','Area map')} · ${name(m)} →</a>${back}</section>`
+ const ranged=/Greatbow$/i.test(english)?'greatbow':/(Crossbow|Arbalest|Avelyn)$/i.test(english)?'crossbow':/bow$|^Black Bow of Pharis$/i.test(english)?'bow':''
+ return `<section class="gear-entry"${i===0&&ranged?' data-ranged="'+ranged+'"':''} data-keywords="${zh} ${english} ${m.nameZh} ${m.name}" id="${anchor}"><h2><a href="${href}">${t(zh,english)}</a></h2><div class="soul-card"><div class="gear-stat">${gear[i][2]}<br><strong>${i===3?local(value):value}</strong></div><p>${local(use)}</p><p><b>${t('获取方式','Acquisition')}</b> · ${local(location)}</p><a href="${target}" target="_blank" rel="noopener">${marker&&mapName!==english?t('查看角色清单','View NPC entry'):marker?t('定位到地图','Locate on map'):t('查看区域','Area map')} · ${name(m)} →</a>${back}</div></section>`
  }))
  const gearIndex='<div class="sgrid">'+gear.map(([k,l],i)=>link(k,l+' · '+books[i].length)).join('')+list(manual)+'</div>'
- const nav=[[guide,steps],[equipment,[...gear,...manual]],[archive,[['world-map',world],['interactive-map',t('区域索引','Area index')],...atlas]]].map(([label,rows],i)=>`<section class="classic-nav-group"><div class="classic-nav-group-heading"><h2>${label}</h2><button class="classic-group-toggle" aria-expanded="true" aria-controls="group${i}" aria-label="${label}">−</button></div><div class="classic-nav-group-items" id="group${i}">${list(rows)}</div></section>`).join('')
+ const ordered=[...new Set([...steps.flatMap(s=>s[3]),...atlas])]
+ const nav=[[guide,steps],[t('地图','Maps'),[['interactive-map',t('区域地图','Regional maps')],...ordered,['world-map',t('交互地图 ↗','Interactive map ↗')]]],[equipment,[...gear,...manual]]].map(([label,rows],i)=>`<section class="classic-nav-group"><div class="classic-nav-group-heading"><h2>${label}</h2><button class="classic-group-toggle" aria-expanded="true" aria-controls="group${i}" aria-label="${label}">−</button></div><div class="classic-nav-group-items" id="group${i}">${list(rows)}</div></section>`).join('')
  const grid='<div class="sgrid">'+list(atlas)+'</div>'
- const intro=t('按推荐顺序推进，点击章节查看关键道具、捷径与首领打法。','Follow the chapters for key items, shortcuts and boss tactics.')
+ const card=window.GAMENOTE_CONTENT.games.find(g=>g.id===slug)
+ const intro=t(card.description,card.cardSummaryEn)
  function page(k,h,body,tool=false){
  const path=root.slice(1)+(k?'/'+k:'')
  const other=url(k).replace(prefix+'/games',t('/en','')+'/games')
  const full='https://gamenote.cc'+url(k)
+ const route=url(k).replace(/^\/en\//,'/')
+ const origin='https://gamenote.cc'
+ const meta=['zh-CN','en'].map(lang=>`<link rel="alternate" hreflang="${lang}" href="${origin}${lang==='en'?'/en':''}${route}">`).join('')+
+ '<script type="application/ld+json">'+JSON.stringify({'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[[t('攻略','Guides'),origin+prefix+'/games.html'],[title,origin+url('')],...(k?[[h,full]]:[])].map(([name,item],i)=>({'@type':'ListItem',position:i+1,name,item}))})+'</script>'
  urls.push(full)
  fs.mkdirSync(path,{recursive:true})
  if(k==='world-map'){
-  fs.writeFileSync(path+'/index.html',require('./lib/souls-world.cjs')({n,t,title,maps,categories,name,gearLinks,url,other,full,steps}))
+  fs.writeFileSync(path+'/index.html',require('./lib/souls-world.cjs')({meta,n,t,title,maps,categories,name,gearLinks,url,other,full,steps}))
   return
  }
- fs.writeFileSync(path+'/index.html',`<!doctype html><html data-theme="classic" lang="${t('zh-CN','en')}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${h} · ${title} | Game Note</title><link rel="canonical" href="${full}"><link rel="stylesheet" href="/assets/classic.css"><link rel="stylesheet" href="/assets/classic-menu.css"><link rel="stylesheet" href="/assets/soul3/leaflet/leaflet.css"><link rel="stylesheet" href="/assets/souls.css"><script defer src="/assets/classic.js"></script>${tool?'<script defer src="/assets/soul3/leaflet/leaflet.js"></script><script defer src="/assets/souls.js"></script>':''}</head><body class="classic"><div class="classic-shell"><aside class="classic-sidebar"><a class="classic-brand" href="${prefix}/">GAME NOTE CLASSIC</a><details open><summary>${title}</summary><nav class="classic-nav"><div class="classic-nav-home">${link('',home)}<button class="classic-collapse-all" aria-expanded="true">${t('全部收起','Collapse all')}</button></div>${nav.replace('href="'+url(k)+'"','aria-current="page" href="'+url(k)+'"')}</nav></details></aside><main class="classic-main" id="main" data-pagefind-body><nav class="classic-crumb"><a href="${prefix}/games.html">Game Note</a> › ${link('',title)} · <a href="${other}">${t('English','简体中文')}</a></nav><article class="souls"><h1>${h}</h1>${body}</article></main></div></body></html>`)
+ fs.writeFileSync(path+'/index.html',`<!doctype html><html data-theme="classic" lang="${t('zh-CN','en')}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${k?h+' | '+title:h} | GAME NOTE</title>${meta}<link rel="stylesheet" href="/assets/classic-language.css"><script defer src="/assets/souls-language.js"></script><link rel="canonical" href="${full}"><link rel="stylesheet" href="/assets/classic.css"><link rel="stylesheet" href="/assets/classic-menu.css"><link rel="stylesheet" href="/assets/soul3/leaflet/leaflet.css"><link rel="stylesheet" href="/assets/souls.css"><script defer src="/assets/classic.js"></script>${tool?'<script defer src="/assets/soul3/leaflet/leaflet.js"></script><script defer src="/assets/souls.js"></script>':''}</head><body class="classic"><div class="classic-shell"><aside class="classic-sidebar"><a class="classic-brand" href="${prefix}/">GAME NOTE CLASSIC</a><details open><summary>${title}</summary><nav class="classic-nav"><div class="classic-nav-home">${k?link('',home):link('',home).replace('<a ','<a aria-current="page" ')}<button class="classic-collapse-all" aria-expanded="true">${t('全部收起','Collapse all')}</button></div>${nav.replace('href="'+url(k)+'"','aria-current="page" href="'+url(k)+'"')}</nav></details></aside><main class="classic-main" id="main" data-pagefind-body><nav class="classic-crumb"><a href="${prefix}/games.html">Game Note</a> › ${link('',title)}</nav>${require('./lib/classic-language.cjs')(route,en)}<article class="souls">${k?'<h1>'+h+'</h1>':''}${body}</article></main></div></body></html>`)
  }
  const exchangeIntro=n===1?t('前往亚诺尔隆德双人战大厅侧门下方的巨人铁匠处，选择变更装备。每次消耗一枚对应灵魂、下列普通 +10 胚子和 5000 魂。法杖无需强化。先确认成品预览，回退无法取回灵魂。','Visit the Giant Blacksmith downstairs beside the Anor Londo boss hall and choose Modify Equipment. Each recipe consumes one matching soul, the listed standard +10 base and 5,000 souls. Catalysts need no upgrades. Check the preview because reversal will not refund the soul.'):t('在不死聚落击败咒蚀大树，把冶炼炉交给传火祭祀场王座上的鲁道斯。每次消耗一枚对应灵魂，数字为额外支付的魂量，0 表示不加收。无需武器胚子。','Defeat the Curse-rotted Greatwood in the Settlement. Give the Transposing Kiln to Ludleth on his throne in Firelink. Each choice consumes the listed soul. Numbers are additional soul costs. Zero means no surcharge. No base weapon is required.')
  const warning=n===1?t('王城双人战只给最后击败者的灵魂。希夫的三种成品各用一枚灵魂，单人自行收集需三个周目。葛温战后直接进入下一周目，需再次抵达王城。','The Anor Londo duo drops only the soul of the last opponent defeated. Crafting all three Sif items solo takes three cycles. Defeating Gwyn starts the next cycle, so revisit Anor Londo to use his soul.'):t('狼血灵魂只能换一把剑。双王子大剑另需同时交出洛里安大剑与洛斯里克圣剑，不另收费，两把原武器都会消失。自行收集需两个周目。罗莎莉亚的灵魂也可用于复活她。','One Blood of the Wolf buys one sword. Combining Lorian’s Greatsword and Lothric’s Holy Sword consumes both to make the Twin Princes’ Greatsword at no extra cost. Collecting both solo takes two cycles. Rosaria’s soul can instead revive her.')
@@ -143,21 +164,31 @@ for(const n of [1,3]){
  return `<section class="gear-entry"><h2>${t(zh,eng)}</h2><p>${t(body,english)}</p>${nearby(area)}</section>`
  })
  page(...manual[1],gearIndex+upgrades.join(''))
+ const objectives=library.achievements.split('\n').map((row,i)=>{
+  const [k,z,e,desc]=row.split('|')
+  const dest=k.startsWith('map-')?nearby(k.slice(4)):k==='achievements'?'':link(k,[...gear,...manual].find(a=>a[0]===k)[1])
+  return `<section class="gear-entry" id="goal-${i+1}"><h2>${i+1}. ${t(z,e)}</h2><p>${local(desc)}</p>${dest}</section>`
+ })
+ page(...manual[2],gearIndex+'<p>'+t('共 '+objectives.length+' 项。下文包含结局与隐藏首领剧透，收集类请使用同一角色。',objectives.length+' objectives. Ending and hidden boss spoilers follow. Keep collections on one character.')+'</p>'+
+ `<div class="gear-search" hidden data-goals="ds${n}"><label><input type="checkbox"> ${t('只看未完成','Only unfinished')}</label> <output aria-live="polite"></output></div><script defer src="/assets/souls-goals.js"></script>`+objectives.join(''))
  gear.forEach(([k,l],i)=>{
- const note=[
- t('未强化、无质变的基础值，不含属性补正。力敏为单手要求。','Unupgraded base values before scaling or infusion. Requirements assume one hand.'),
+ const note=k==='headgear'?t('仅列单件属性，套装数据见防具套装。','Individual headpieces. See Armor sets for complete outfits.'):k==='spells'?t('在篝火记忆法术。魔法用法杖，奇迹用护符'+(n===3?'或圣铃':'')+'，咒术用咒术之火。横线表示无需求。','Attune at a bonfire. Use a staff for sorcery, a talisman for miracles and a flame for pyromancy. A dash means no requirement.'):[
+ t('未强化、无质变的基础值，不含属性补正。力敏按面板需求列出。弓需双手持握，普通弓用箭，大弓用大箭，弩用弩箭。远程武器的攻击值不含弹药。','Unupgraded base stats before scaling or infusion. STR and DEX follow the equipment screen. Use bows two-handed. Match arrows to bows, greatarrows to greatbows and bolts to crossbows. Attack values exclude ammunition.'),
  t('按未强化盾牌列出。物理减伤 100% 仍会消耗精力，元素攻击另算。','Base shields. Blocking 100% physical damage still costs stamina. Elemental damage is separate.'),
  n===1?t('按未强化整套合计。普通防具用楔形石强化。','Totals for unupgraded sets. Standard armor uses titanite.'):t('按整套穿戴时的减伤率比较，不能直接相加。防具无法强化。','Compare full-set absorption, which is not additive. Armor cannot be reinforced.'),
  t(n===1?'可装备两枚戒指，挑战四王时预留一个位置。':'可装备四枚戒指，同名不同等级不能同时佩戴。',n===1?'Two ring slots. Reserve one for the Four Kings.':'Four ring slots. Different ranks of the same ring cannot stack.'),
  t('在篝火记忆法术。魔法用法杖，奇迹用护符或圣铃，咒术用咒术之火。横线表示该项没有最低要求。','Attune at a bonfire. Use a staff for sorceries, a talisman or chime for miracles and a flame for pyromancies. A dash means no minimum.')
  ][i]
  const upgrade=i<2?(n===1?t('普通路线从 +0 到 +5 共需 9 块楔形石碎片。交给安德烈大块余烬后可进阶到 +6，特种强化另计。','Standard +0 to +5 costs nine Titanite Shards. Give Andre the Large Ember to ascend to +6. Special upgrades differ.'):t('普通路线强化至 +10 共需碎片、大碎片、石块各 12 块及原盘 1 块。特殊装备使用其他材料。','Standard +10 requires 12 each of Titanite Shards, Large Shards and Chunks plus one Slab. Special equipment uses other materials.')):''
- const search=`<div hidden class="gear-search"><label>${t('查找装备','Find gear')} <input type="search" placeholder="${t('名称、区域、效果','Name, area, effect')}"></label> <output aria-live="polite"></output></div><script defer src="/assets/souls-gear.js"></script>`
+ const weaponFilter=i===0?`<select aria-label="${t('武器类别','Weapon category')}"><option value="">${t('全部武器','All weapons')}</option><option value="all">${t('全部弓弩','All bows and crossbows')}</option><option value="bow">${t('普通弓','Bows')}</option><option value="greatbow">${t('大弓','Greatbows')}</option><option value="crossbow">${t('弩','Crossbows')}</option></select>`:''
+ const search=`<div hidden class="gear-search"><label>${t('查找装备','Find gear')} <input type="search" placeholder="${t('名称、区域、效果','Name, area, effect')}"></label> ${weaponFilter} <output aria-live="polite"></output></div><script defer src="/assets/souls-gear.js"></script>`
  const mode=i===3?t(' 数值以对战普通敌人为准，玩家对战时可能不同。',' Values refer to PvE and may differ in PvP.'):''
  const ranks=n===3&&i===3?require('./lib/souls-ring-ranks.cjs')(ringRanks,t):''
  page(k,l,'<p>'+note+mode+' '+upgrade+'</p>'+gearIndex+ranks+'<p>'+t('精选条目','Selected entries')+' · '+books[i].length+'</p>'+search+books[i].join(''))
  })
- page('',title+' '+t('攻略','Guide'),`<p>FromSoftware · Action RPG · PC / PS4 / Xbox One${n===1?' / Switch · 2018-05-24':' · 2016-04-12'} · <a href="https://store.steampowered.com/app/${n===1?570940:374320}/">Steam</a> · <a href="https://www.darksouls.jp/">Dark Souls</a></p><h2>${link('world-map',world+' ↗')} · ${link('interactive-map',t('区域索引','Area index'))} · ${maps.length}</h2><h2>${guide}</h2><p>${intro}</p><ol>${steps.map(([k,l,,a])=>'<li>'+link(k,l)+'<br><small>'+a.map(x=>x[1]).join(' → ')+'</small></li>').join('')}</ol><h2>${equipment}</h2>${gearIndex}<hr><p><a href="https://darksouls${n===3?'3':''}.wikidot.com/${n===3?'soul-transposition':'boss-soul-items'}">${manual[0][1]}</a> · <a href="https://darksouls${n===3?'3':''}.wikidot.com/${n===3?'infusion':'upgrade'}">${manual[1][1]}</a> · <a href="https://darksouls${n===3?'3':''}.wikidot.com/rings">Dark Souls Wiki · ${t('装备资料','Equipment reference')}</a></p><p>${t('地图来源','Map credits')} · ${n===1?'Dark Souls Wiki / kouryakubo.com':'Br00ty / DS3_AP_Maptracker · PSN Tracker'} · © BANDAI NAMCO Entertainment / FromSoftware</p>`)
+ const hero=`<header class="soul-hero"><div><h1>${title}</h1><p>${intro}</p>${link(steps[0][0],t('开始攻略','Start walkthrough')+' →')}</div><img src="${card.cover}" alt=""></header>
+ <p class="soul-update">${t('编写中','In progress')} · <time>${card.lastUpdated}</time> · ${t('新增探索魔法与获取路线','Added exploration sorceries and routes')} · <a href="#changes">${t('更新详情','Update details')}</a></p><h2>${t('游戏资料','Game details')}</h2>`
+ page('',title+t('攻略',' Guide'),hero+`<p>FromSoftware · ${t('动作角色扮演','Action RPG')} · PC / PS4 / Xbox One${n===1?' / Switch · 2018-05-24':' · 2016-04-12'} · <a href="https://store.steampowered.com/app/${n===1?570940:374320}/">Steam</a> · <a href="https://www.darksouls.jp/">Dark Souls</a></p><h2>${link('world-map',world+' ↗')} · ${link('interactive-map',t('区域索引','Area index'))} · ${maps.length}</h2><h2>${guide}</h2><ol>${steps.map(([k,l,,a])=>'<li>'+link(k,l)+'<br><small>'+a.map(x=>x[1]).join(' → ')+'</small></li>').join('')}</ol><h2>${equipment}</h2>${gearIndex}<h2 id="changes">${t('更新详情','Update details')}</h2><p>${card.lastUpdated} · ${link('spells',t('常用法术','Core spells'))} · ${t('新增引诱、光明照耀、隐形身躯和'+(n===1?'控制坠落':'密探')+'，补充施法需求和购买条件。装备、法术图鉴仍在补充。','Added Aural Decoy, Cast Light, Hidden Body and '+(n===1?'Fall Control':'Spook')+' with requirements and vendors. Equipment and spell coverage is partial.')}</p><hr><p><a href="https://darksouls${n===3?'3':''}.wikidot.com/${n===3?'soul-transposition':'boss-soul-items'}">${manual[0][1]}</a> · <a href="https://darksouls${n===3?'3':''}.wikidot.com/${n===3?'infusion':'upgrade'}">${manual[1][1]}</a> · <a href="https://darksouls${n===3?'3':''}.wikidot.com/rings">Dark Souls Wiki · ${t('装备资料','Equipment reference')}</a></p><p>${t('地图来源','Map credits')} · ${n===1?'Dark Souls Wiki / kouryakubo.com':'Br00ty / DS3_AP_Maptracker · PSN Tracker'} · © BANDAI NAMCO Entertainment / FromSoftware</p>`)
  steps.forEach(([k,l,p,a],i)=>page(k,l,'<ol>'+p.split(en?/(?<=\.) /:/。/).filter(Boolean).map(s=>'<li>'+s+t('。','')+'</li>').join('')+'</ol><h2>'+archive+'</h2><div class="sgrid">'+list(a)+'</div><hr>'+list([steps[i-1],steps[i+1]].filter(Boolean)).replace('</a><a','</a> · <a')))
  const note=n===1?t('点击带有坐标的条目可在图上定位。其余条目仅标明所在区域。','Select a mapped entry to locate it. Other entries identify the area only.'):t('点击清单定位。每个标记独立显示。','Select an entry to locate its individual marker.')
  page('world-map',world,'')
@@ -170,10 +201,13 @@ for(const n of [1,3]){
  }).join('')
  page(...atlas[i],`<p><a href="${url('world-map')}?map=${m.id}" target="_blank" rel="noopener">${world} ↗</a> · ${link('interactive-map',archive)} · <a href="${src}">${t('查看原图','Full image')}</a> · ${list(steps.filter(s=>s[3].includes(atlas[i]))).replaceAll('</a><a','</a> / <a')}</p><p>${note}</p><div class="workspace"><div id="atlas" data-w="${m.width}" data-h="${m.height}"><img src="${src}" alt="${name(m)}">${en?"":m.zhLayer}</div><section><h2>${t('区域清单','Area checklist')} (${m.markers.length})</h2><div hidden id="filters">${en?"":'<label><input type="checkbox" checked id="translate">中文标注</label>'}<input type="search" placeholder="${t('搜索','Search')}"><select aria-label="${t('类别','Category')}"><option value="">${t('全部','All')}</option></select><button id="fit">${t('复位','Reset view')}</button></div><ul id="spots">${points||t('仅底图','Map only')}</ul></section></div>`,true)
  })
- const file=prefix.slice(1)+(en?'/':'')+'games/index.html'
+ for(const file of [en?'en/index.html':'index.html',en?'en/games/index.html':'games/index.html']){
  const $=load(fs.readFileSync(file,'utf8'))
- if(!$('.game-card a[href="'+url('')+'"]').length){
- $('.game-card').first().before(`<article class="game-card"><a class="game-cover-link" href="${url('')}"><img loading="lazy" src="/assets/soul${n}/${maps[0].image.slice(7)}" alt="${title}"></a><div class="game-copy"><h3>${link('',title)}</h3><p>${intro}</p>${link('interactive-map',archive)}</div></article>`)
+ $('.game-card a[href="'+url('')+'"]').closest('.game-card').remove()
+ const item=`<article class="game-card"><a class="game-cover-link" href="${url('')}"><img loading="lazy" src="${card.cover}" alt="${title}"></a><div class="game-copy"><div class="card-topline"><span class="status status--ongoing">${t('编写中','In progress')}</span></div><h3>${link('',title)}</h3><p>${intro}</p><a class="text-link" href="${url('')}">${t('打开攻略档案','Open guide')} →</a></div></article>`
+ const first=$('.game-card').first()
+ if(n===3&&first.find('a[href$="/dark-souls-1.html"]').length)first.after(item)
+ else first.before(item)
  fs.writeFileSync(file,$.html())
  }
  }

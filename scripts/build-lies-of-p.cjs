@@ -167,7 +167,7 @@ for (const p of pages) {
 }
 const oldBossErgo = base + 'equipment/boss-ergo';
 const mergedWeapons = base + 'collectibles/weapons.html';
-const redirect = `<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>普通武器 / 首领自我素兑换 | GAME NOTE</title><link rel="canonical" href="${origin + mergedWeapons}"><meta name="robots" content="noindex,follow"><meta http-equiv="refresh" content="0; url=${mergedWeapons}"></head><body><main><p><a href="${mergedWeapons}">查看普通武器 / 首领自我素兑换</a></p></main></body></html>\n`;
+const redirect = `<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>普通武器 / 首领自我素兑换 | 匹诺曹的谎言 | GAME NOTE</title><link rel="canonical" href="${origin + mergedWeapons}"><meta name="robots" content="noindex,follow"><meta http-equiv="refresh" content="0; url=${mergedWeapons}"></head><body><main><p><a href="${mergedWeapons}">查看普通武器 / 首领自我素兑换</a></p></main></body></html>\n`;
 write(path.join(root, oldBossErgo, 'index.html'), redirect);
 write(path.join(root, oldBossErgo + '.html'), redirect);
 const sitemap = path.join(root, 'sitemap.xml');

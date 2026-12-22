@@ -342,7 +342,7 @@ for (const en of [false, true]) {
         '</li></ul>' + lookupLinks + '<p><a href="' + game.store + '">' + (en ? 'Steam store' : 'Steam 商店') + '</a> · <a href="' + prefix + '/catalog/' + slug + '/">' + (en ? 'Game profile' : '游戏图鉴') + '</a></p><footer class="classic-footer"><p>' + (en ? 'Acknowledgment: some maps and recipe checklists were compiled with reference to 肝帝七叶’s DQB2 guides.' : '资料致谢：部分地图、配方与收集清单参考肝帝七叶的 DQB2 攻略。') + '</p></footer>';
     const html = `<!doctype html>
 <html lang="${en ? 'en' : 'zh-CN'}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>${escape(title)} | GAME NOTE</title><meta name="description" content="${escape(intro)}">
+<title>${escape(key ? title + " | " + name : name)} | GAME NOTE</title><meta name="description" content="${escape(intro)}">
 <link rel="canonical" href="https://gamenote.cc${prefix + route}">
 <link rel="alternate" hreflang="zh-CN" href="https://gamenote.cc${route}">
 <link rel="alternate" hreflang="en" href="https://gamenote.cc/en${route}">

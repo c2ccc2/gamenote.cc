@@ -22,10 +22,13 @@ function render(t,related,pairs){
  const intro=t('「见证奇迹」看标题画面的存档完成度。地图百分比只反映探索进度，Steam 成就另行统计。以下是本体一周目排查顺序，勾选表示已核对，不会读取游戏存档或计算游戏百分比。','For Witness of the Miracle, check your save at the title screen. Map coverage and Steam achievements are separate. Use this first-run checklist to track what you have checked. It cannot read your save or calculate its percentage.');
  const nav=checks.map(([z,e],i)=>'<a href="#group-'+i+'">'+t(z,e)+'</a>').join(' · ');
  const sections=checks.map(([z,e,rows],i)=>'<h2 id="group-'+i+'">'+t(z,e)+'</h2><div class="classic-entry"><ul class="collect-list">'+rows.map(([id,a,b,c,d,...targets])=>{
+  const groups=require('../../content/games/blasphemous/achievements.json');
+  const matches={map:['atlas'],stats:['health','fervour','vessels'],slots:['knots'],ending:['endings','completion']}[id]||[id];
+  const badges=groups.flatMap((g,i)=>g[2].flatMap(([zh,en,,,refs],j)=>matches.includes(refs[0])?['<a href="achievements.html#achievement-'+i+'-'+j+'">'+t(zh,en)+'</a>']:[]));
   const layer={bones:'cat-bone',children:'cat-cherub'}[id];
   const pins=layer?Object.entries(pairs).filter(([pin,v])=>pin.startsWith('full-')&&v[1]===layer).map(([pin,[other,,,,prefix]])=>prefix+pin+','+prefix+other).join(' '):'';
   const count=pins?'<p data-pairs="'+pins+'"></p>':'';
-  return '<li id="'+id+'"><label><input type="checkbox" data-review="'+id+'"> <strong>'+t(a,b)+'</strong></label><p>'+t(c,d)+'</p>'+count+'<p>'+targets.map(related).join(' · ')+'</p></li>';
+  return '<li id="'+id+'"><label><input type="checkbox" data-review="'+id+'"> <strong>'+t(a,b)+'</strong></label><p>'+t(c,d)+'</p>'+count+(badges.length?'<p>'+t('相关成就 · ','Achievements · ')+badges.join(' · ')+'</p>':'')+'<p>'+targets.map(related).join(' · ')+'</p></li>';
  }).join('')+'</ul></div>').join('');
  return '<p>'+intro+'</p><p>'+related('achievements')+'</p><nav>'+nav+'</nav><p id="review-count" aria-live="polite"></p>'+sections+'<script defer src="/assets/blasphemous/review.js"></script>';
 }

@@ -10,7 +10,7 @@ US RS CD PWA CKG
 SL FK CC IBV AL
 DH RC PC ID AP`
 }
-module.exports=function world({n,t,title,maps,categories,name,gearLinks,url,other,full,steps}){
+module.exports=function world({meta,n,t,title,maps,categories,name,gearLinks,url,other,full,steps}){
  const rows=layouts[n].split('\n').map(r=>r.split(' ').filter(x=>x!=='_'))
  const ids=rows.flat()
  if(ids.length!==maps.length||new Set(ids).size!==maps.length) throw Error('Invalid atlas layout')
@@ -32,7 +32,7 @@ module.exports=function world({n,t,title,maps,categories,name,gearLinks,url,othe
   }).join('')
   return `<section class="region" data-id="${m.id}" data-name="${esc(name(m))}" data-search="${esc(m.name+' '+m.nameZh)}" data-width="${m.width}" data-height="${m.height}" data-img="/assets/soul${n}/${m.image.slice(7)}">${t('<template>'+m.zhLayer+'</template>','')}<h3><a class="jump" href="${url('map-'+m.id)}">${name(m)}</a></h3><div class="links"><a href="${url('map-'+m.id)}">${t('区域原页','Area page')} ↗</a> ${step?`<a href="${url(step[0])}">${t('流程攻略','Walkthrough')} ↗</a>`:''}</div><ul>${entries}</ul></section>`
  }).join('')
- return `<!doctype html><html lang="${t('zh-CN','en')}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${title} · ${heading} | Game Note</title><link rel="canonical" href="${full}"><link rel="stylesheet" href="/assets/soul3/leaflet/leaflet.css"><link rel="stylesheet" href="/assets/tunic-map/style.css"><link rel="stylesheet" href="/assets/souls-world.css"><script defer src="/assets/soul3/leaflet/leaflet.js"></script><script defer src="/assets/souls-world.js"></script></head>
+ return `<!doctype html><html lang="${t('zh-CN','en')}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${heading} | ${title} | GAME NOTE</title>${meta}<link rel="canonical" href="${full}"><link rel="stylesheet" href="/assets/soul3/leaflet/leaflet.css"><link rel="stylesheet" href="/assets/tunic-map/style.css"><link rel="stylesheet" href="/assets/souls-world.css"><script defer src="/assets/soul3/leaflet/leaflet.js"></script><script defer src="/assets/souls-world.js"></script></head>
 <body><main class="app" data-game="${n}"><aside class="side"><header class="side-h"><h1>${title}</h1>
 <nav class="map-nav"><a href="${url('')}">${t('攻略主页','Guide home')}</a><a href="${t('/','/en/')}">${t('网站主页','Site home')}</a></nav>
 <details class="language-menu"><summary>◎ ${t('简体中文','English')}</summary><div class="language-menu-options"><a aria-current="page" href="${full}">${t('简体中文','English')}</a><a id="language" href="${other}">${t('English','简体中文')}</a></div></details></header>

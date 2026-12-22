@@ -247,7 +247,7 @@ document.querySelectorAll('a[hreflang]').forEach(a=>a.onclick=()=>a.hash=locatio
 for(const prefix of ['', 'en/']){
  const old=prefix+'games/'+slug+'/shards'
  const target='/'+prefix+'games/'+slug+'/shard-archive.html'
- const redirect='<html lang="'+(prefix?'en':'zh-CN')+'"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url='+target+'"><link rel="canonical" href="'+origin+target+'"></head><body><main><a href="'+target+'">'+(prefix?'Shard archive':'碎片图鉴')+'</a></main></body></html>'
+ const redirect='<html lang="'+(prefix?'en':'zh-CN')+'"><head><meta charset="utf-8"><title>'+(prefix?'Shard archive | Bloodstained: Ritual of the Night':'碎片图鉴 | 血污：夜之仪式')+' | GAME NOTE</title><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url='+target+'"><link rel="canonical" href="'+origin+target+'"></head><body><main><a href="'+target+'">'+(prefix?'Shard archive':'碎片图鉴')+'</a></main></body></html>'
  write(old+'.html',redirect)
  write(old+'/index.html',redirect)
 }

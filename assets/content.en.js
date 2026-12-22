@@ -1,8 +1,9 @@
 /* English metadata overlays the shared records, preserving IDs and associations. */
 (()=>{
  const c=window.GAMENOTE_CONTENT;
+ for(const g of c.games.filter(g=>/^dark-souls-[13]$/.test(g.id))){g.description=g.cardSummaryEn;g.guideUrl='/en'+g.guideUrl}
  const games={
-  'grand-theft-auto-vi':['GTA 6','Chapter 1, vehicles and landmark scans.'],
+  'grand-theft-auto-vi':['GTA 6','Switch between Jason and Lucia as they race through the streets of Vice City and along the coast of Leonida after a heist goes wrong.'],
   tunic:['TUNIC','Exploration, combat and manual puzzles.'],
   'bloodstained-ritual-of-the-night':['Bloodstained: Ritual of the Night','Explore the castle, collect shards to open new routes and uncover hidden rooms and the true ending.'],
   islets:['Islets','Travel between broken islands, find magnetic cores and reconnect the world.'],

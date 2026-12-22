@@ -25,10 +25,17 @@ for (const game of [1, 3]) {
       }
       const $ = read(file)
       const directory = read(file.slice(0,-5) + '/index.html')
+      if(file.endsWith('/achievements.html')){
+        assert.equal($('.gear-entry h2').length,game===1?41:43)
+        assert.equal($('.gear-entry p').length,game===1?41:43)
+      }
       assert.equal($('.souls').text(), directory('.souls').text(), file)
       assert.doesNotMatch($('.souls').text(), /undefined|NaN/, file)
       assert.ok($('.souls h1,.app h1').text().trim(), file)
       if (game===3 && file.endsWith('/rings.html')) {
+        const counts=[0,0,0,0]
+        $('.gear-entry h2').each((_,h)=>counts[Number($(h).text().match(/\+([123])$/)?.[1]||0)]++)
+        assert.deepEqual(counts,[71,20,16,9],file)
         const rows=$('#ring-ranks tbody tr')
         assert.equal(rows.length,9,file)
         rows.each((_,row)=>{

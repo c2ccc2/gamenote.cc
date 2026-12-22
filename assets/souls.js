@@ -35,7 +35,7 @@
  li.firstChild.replaceWith(button)
  return {li,pin}
  })
- const language=document.querySelector('.classic-crumb a:last-child')
+ const language=document.querySelector('.classic-language-switch a:not([aria-current])')
  const locate=()=>{
   language.hash=location.hash
   const target=document.getElementById(decodeURIComponent(location.hash.slice(1)))
