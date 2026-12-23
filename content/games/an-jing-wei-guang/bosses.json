@@ -1036,7 +1036,7 @@
   {
     "id": "dollmaker",
     "slug": "dollmaker",
-    "nameEn": "Dollmaker's Mirror / The Dollmaker",
+    "nameEn": "Dollmaker's Mirror",
     "nameZh": null,
     "description": "名称待进一步核验。",
     "confidence": "D",
@@ -1058,20 +1058,22 @@
     "images": [],
     "fields": {
       "nameEn": {
-        "value": "Dollmaker's Mirror / The Dollmaker",
-        "confidence": "D",
-        "verificationStatus": "unverified",
-        "publish": false,
+        "value": "Dollmaker's Mirror",
+        "confidence": "A",
+        "verificationStatus": "ingame-confirmed",
+        "publish": true,
         "sources": [
           {
-            "name": "用户提供的 V1 编辑资料清单",
+            "name": "Well Dweller 本地游戏文本 translations.ini（英文），2036=DOLLMAKER'S MIRROR",
             "url": null,
-            "type": "guide",
-            "accessedAt": "2026-09-27"
+            "type": "ingame",
+            "accessedAt": "2026-12-15"
           }
         ],
-        "notes": [],
-        "updatedAt": "2026-09-27",
+        "notes": [
+          "游戏文本编号 2036 明确标示 Dollmaker's Mirror。The Dollmaker 另见文本编号 1169 和 1306，作为角色名称处理。"
+        ],
+        "updatedAt": "2026-12-15",
         "videoSources": []
       },
       "nameZh": {
@@ -1097,8 +1099,8 @@
       "The Dollmaker"
     ],
     "directoryVisible": true,
-    "publish": false,
-    "contentStatus": "empty"
+    "publish": true,
+    "contentStatus": "partial"
   },
   {
     "id": "gravedigger",

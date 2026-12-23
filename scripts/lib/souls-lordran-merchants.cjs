@@ -354,7 +354,7 @@ eingyi|quelaag|蛋人恩吉|Eingyi|下钟下方打破幻墙，答应成为仆人
 毒雾|Poison Mist|10000|1|spells#poison-mist
 剧毒雾|Toxic Mist|25000|1|spells#toxic-mist
 
-ingward|newlondo firelink|英格瓦德|Ingward|小隆德幽灵屋壁炉内爬梯上屋顶。击败四王后再交谈，他会移往祭祀场。|Climb the chimney ladder in the New Londo ghost house. Speak again after defeating the Four Kings to move him to Firelink.
+ingward|newlondo firelink|英果德|Ingward|小隆德幽灵屋壁炉内爬梯上屋顶。击败四王后再交谈，他会移往祭祀场。|Climb the chimney ladder in the New Londo ghost house. Speak again after defeating the Four Kings to move him to Firelink.
 解除诅咒累积|Resist Curse|5000|1|spells#resist-curse
 暂时诅咒|Transient Curse|1000|∞|`
 const listings=data.split('\n\n').map(block=>block.split('\n').map(l=>l.split('|')))
@@ -362,6 +362,7 @@ module.exports=({t,url,map,smiths})=>{
  const shops=listings.map(block=>{
   const [[id,areas,z,e,a,b],...goods]=block
   const title=t(z,e)
+  const quest={ingward:'ingward','hawkeye-gough':'gough','marvellous-chester':'chester','griggs-of-vinheim':'griggs'}[id]
   const rows=goods.map(([cn,en,p,q,ref],i)=>{
    const [path,anchor]=ref.split('#')
    const label=t(cn,en)
@@ -369,7 +370,7 @@ module.exports=({t,url,map,smiths})=>{
    if(id==='domhnall-of-zena'&&i>=10)gate=t(['钢铁巨偶','翁斯坦最后倒下','斯摩最后倒下','葛温德林','亚尔特留斯','葛温（下周目）'],['Iron Golem','Ornstein last','Smough last','Gwyndolin','Artorias','Gwyn (next cycle)'])[Math.floor((i-10)/4)]
    return '<tr data-item="'+cn+' '+en+'"><td>'+(ref?'<a href="'+url(path)+'#'+anchor+'">'+label+'</a>':label)+(gate?'<br><small>'+t('击败后解锁 · ','Unlock · ')+gate+'</small>':'')+'</td><td>'+Number(p).toLocaleString('en-US')+'</td><td>'+q+'</td></tr>'
   }).join('')
-  return {id,title,body:'<section class="shop" id="'+id+'" data-shop="'+z+' '+e+'"><h2>'+title+'</h2><p>'+t(a,b)+'</p><p>'+areas.split(' ').map(map).join(' · ')+(smiths[id]?' · <a href="'+url('embers')+'#'+id+'">'+t('武器强化与余烬','Weapon paths and embers')+'</a>':'')+'</p><table class="armor-parts"><thead><tr><th scope="col">'+t('商品','Item')+'</th><th scope="col">'+t('单价（魂）','Souls each')+'</th><th scope="col">'+t('库存','Stock')+'</th></tr></thead><tbody>'+rows+'</tbody></table></section>'}
+  return {id,title,body:'<section class="shop" id="'+id+'" data-shop="'+z+' '+e+'"><h2>'+title+'</h2><p>'+t(a,b)+'</p><p>'+areas.split(' ').map(map).join(' · ')+(quest?' · <a href="'+url('npc-'+quest)+'">'+t('人物支线','NPC quest')+'</a>':'')+(smiths[id]?' · <a href="'+url('embers')+'#'+id+'">'+t('武器强化与余烬','Weapon paths and embers')+'</a>':'')+'</p><table class="armor-parts"><thead><tr><th scope="col">'+t('商品','Item')+'</th><th scope="col">'+t('单价（魂）','Souls each')+'</th><th scope="col">'+t('库存','Stock')+'</th></tr></thead><tbody>'+rows+'</tbody></table></section>'}
  })
  return '<p>'+t('库存按每周目可购买的数量计算。∞ 表示不限购，未注明限购的常规商品按不限购列出。法术按卷数计算，和每次休息后的施放次数无关。钥匙和工具购得后，其他商人可能不再出售同一件。','Stock is per game cycle. ∞ means unlimited, including regular goods with no listed limit. Spell stock counts copies, not casts. Buying a key or tool can remove it from other shops.')+'</p><div class="gear-search" hidden data-shops><label>'+t('查商人或商品','Find merchants or items')+' <input type="search"></label><output aria-live="polite"></output></div><div class="sgrid">'+shops.map(s=>'<a href="#'+s.id+'">'+s.title+'</a>').join('')+'</div><script defer src="/assets/souls-shops.js"></script>'+shops.map(s=>s.body).join('')
 }

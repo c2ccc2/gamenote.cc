@@ -96,7 +96,7 @@ function page(route,title,description,body,{parent,previous,next,status='draft',
  }).join('');
  const crumbs=[{label:'GAME NOTE',href:'/'},{label:'Games',href:'/games/'},{label:'黯井微光',href:base,current:!route},...(parent?[{label:parent[0],href:base+parent[1]+'/'}]:[]),...(route?[{label:title,href:url,current:true}]:[])];
  const html=`<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(full)}</title><meta name="description" content="${esc(description)}"><link rel="canonical" href="https://gamenote.cc${url}"><meta property="og:title" content="${esc(full)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="https://gamenote.cc${url}"><meta property="og:type" content="article">${noindex?'<meta name="robots" content="noindex,follow">':''}<link rel="stylesheet" href="/assets/classic.css"><link rel="stylesheet" href="/assets/classic-area-nav.css"><link rel="stylesheet" href="/assets/classic-menu.css"><link rel="stylesheet" href="/assets/classic-map.css">${entity?.fields.referenceDetailedRoute?'<link rel="stylesheet" href="/assets/classic-late-guide.css">':''}<script src="/assets/classic.js" defer></script><script type="application/ld+json" data-breadcrumb-schema>${routes.schema(crumbs)}</script></head><body class="classic" data-theme="classic"><a class="classic-skip" href="#main">跳到正文</a><div class="classic-shell"><aside class="classic-sidebar"><a class="classic-brand" href="/">GAME NOTE CLASSIC</a><details open><summary>攻略目录</summary><nav class="classic-nav" aria-label="攻略目录">${nav}</nav></details></aside><main class="classic-main" id="main">${routes.breadcrumb(crumbs,'classic')}<header><h1>${esc(title)}</h1><p class="classic-subtitle">${esc(states[status]||states.draft)} · 更新于 ${esc(updatedAt)}</p>${!route?'<div class="classic-banner"><div><small>GAME NOTE CLASSIC · 图文攻略专题</small><strong>黯井微光</strong></div><span>攻略整理中</span></div>':'<p class="classic-subtitle">GAME NOTE CLASSIC · 黯井微光</p>'}</header><article>${body}${areaNavigation(entity,route)}</article><nav class="classic-pager" aria-label="文章分页">${previous?link('← '+previous.title,base+previous.route):'<span>暂无上一页</span>'}${link('目录',base+(parent?parent[1]+'/':''))}${next?link(next.title+' →',base+next.route):'<span>暂无下一页</span>'}</nav><footer class="classic-footer">${link('返回 GAME NOTE','/')} · 本专题持续整理；未核实内容不作为游戏结论。</footer></main></div></body></html>`;
- const file=path.join(root,'games/an-jing-wei-guang',route,'index.html');fs.mkdirSync(path.dirname(file),{recursive:true});writeFile(file,html+'\n');if(!noindex)pages.push(url);
+ const file=path.join(root,'games/an-jing-wei-guang',route,'index.html');fs.mkdirSync(path.dirname(file),{recursive:true});writeFile(file,html.replace('<article>','<article'+(noindex?'':' data-pagefind-body')+'>')+'\n');if(!noindex)pages.push(url);
 }
 const game=data.game;
 
@@ -135,6 +135,7 @@ function facts(e,{map=false}={}){
  for(const [key,field] of Object.entries(e.fields)){
   if(e.fields.referenceDetailedRoute&&['referenceRoute','referenceOrientation'].includes(key))continue;
   if(!confirmed(field)||['nameEn','nameZh','description','descriptionEn','guide','mapGuide','previousAreas','nextAreas','referenceDetailedRoute'].includes(key))continue;
+  if(key==='acquisition'&&confirmed(e.fields.referenceAcquisition)&&field.value===e.fields.referenceAcquisition.value)continue;
   if(e.id==='dollmakers-house'&&key==='referencePuzzle'){
    out+=heading('从沼泽入口到救出玛格达','magda-route')+'<ol>'+field.value.map(step=>'<li>'+esc(step)+'</li>').join('')+'</ol>'+
     list([['玩偶师之镜打法',base+'bosses/dollmaker/'],['墙壁弹射',base+'abilities/wall-sling/']]);
@@ -205,6 +206,8 @@ function facts(e,{map=false}={}){
  out+=lateGuide.markup(e);
  out+=safeGuide(e);
  out+=safeGuide(e,'mapGuide');
+ const pendingFields=Object.entries(e.fields).filter(([key,field])=>field?.verificationStatus==='unverified'&&['type','acquisition','guide','strategy','reward','area','route','count','function','startNpc','steps','prerequisite','nameZh'].includes(key));
+ if(pendingFields.length)out+=heading('待确认')+'<p>以下资料仍需游戏内画面或可核对的来源确认：'+pendingFields.map(([key])=>esc(fieldTitles[key]||key)).join('、')+'。</p>';
  if(!canPublish(e))out+='<p class="classic-subtitle">当前保留名称目录；相关事实仍在核验。</p>';
  return out;
 }

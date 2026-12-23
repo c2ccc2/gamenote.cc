@@ -117,7 +117,7 @@ for(const en of [false,true]){
   const category=page?page[0]+'/':'';
   const tail=category+(entry?entry[0]+'/':''),url=base+tail,alt=(en?'':'/en')+'/games/'+slug+'/'+tail;
   const heading=entry?label(entry):page?label(page):title;
-  const lead=entry?heading:page?page[en?4:3]:en?'A wuxia guide in progress. Start with combat and weapons; mission routes and pickup locations will be added as verified.':'攻略整理中。先从攻防、兵器与探索入手，逐步补齐正式版主支线、首领招式和收集路线。';
+  const lead=entry?heading:page?page[en?4:3]:en?'Guide complete. Follow the main route and side quests by area, or look up boss attacks, weapon combinations and collectibles.':'攻略已完成。按区域查主线与支线，或从首领招式、兵器搭配和收集路线入手。';
   const directoryLabel=en?'Guide index':'攻略目录';
   const collapseLabel=en?'Collapse all':'全部收起';
   const menuId=key=>'pbz-menu-'+key;

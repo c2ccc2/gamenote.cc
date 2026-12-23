@@ -1,5 +1,621 @@
 [
   {
+    "slug": "astlibra-revision-guide-library-note",
+    "type": "note",
+    "date": "2026-12-23",
+    "game": "astlibra-revision",
+    "zh": {
+      "title": "《神之天平》攻略完篇，从天平洞窟到新章",
+      "summary": "主线八章、终章和新章都有独立流程。卡在机关时可以直接查当前章节，回收宝箱则按地图找。",
+      "body": [
+        "回到曾经走过的地方，最容易弄混的是这次该做什么。攻略把同一地点在不同时间的目标分开写，第一次进洞窟和新章重访可以从不同入口开始。"
+      ],
+      "showContents": false,
+      "sections": [
+        {
+          "heading": "按章节查主线图文流程",
+          "paragraphs": [
+            "从天平洞窟出发，经湿地、火山和渔村进入魔王城。后半程遇到时间分歧，先核对章节目标，再回看上一个触发事件。"
+          ],
+          "links": [
+            {
+              "label": "按章节查主线图文流程",
+              "href": "/games/astlibra-revision/walkthrough.html"
+            }
+          ]
+        },
+        {
+          "heading": "终章之后，从新章入口继续",
+          "paragraphs": [
+            "已经通关的玩家可以直接从新章开始。按重访区域查路线，避免把第一次到访时的机关解法套到后续流程。"
+          ],
+          "links": [
+            {
+              "label": "终章之后，从新章入口继续",
+              "href": "/games/astlibra-revision/walkthrough/postscript.html"
+            }
+          ]
+        },
+        {
+          "heading": "查嘉隆技能与搭配",
+          "paragraphs": [
+            "更换装备后，先核对想保留的嘉隆技能，再看剩余容量能否容纳整套搭配。专题首页还可以转到装备、道具和宝箱资料。"
+          ],
+          "links": [
+            {
+              "label": "查嘉隆技能与搭配",
+              "href": "/games/astlibra-revision/skills.html"
+            }
+          ]
+        }
+      ]
+    },
+    "en": {
+      "title": "ASTLIBRA Revision guide complete, from the Scale Cave to the Postscript",
+      "summary": "Jump to any of the eight chapters, the Final Chapter or the Postscript. Each route has its own walkthrough.",
+      "body": [
+        "Returning to a familiar location can make it hard to tell which objective is current. The guide separates your first visit from later trips through the same area."
+      ],
+      "showContents": false,
+      "sections": [
+        {
+          "heading": "Find your chapter",
+          "paragraphs": [
+            "Follow the Scale Cave, wetlands, volcano and fishing village to the castle. At a later time split, check the current objective and the event that triggered it."
+          ],
+          "links": [
+            {
+              "label": "Find your chapter",
+              "href": "/en/games/astlibra-revision/walkthrough.html"
+            }
+          ]
+        },
+        {
+          "heading": "Continue into the Postscript",
+          "paragraphs": [
+            "Start here after the Final Chapter. Match the area you are revisiting to the new objective before retracing an earlier route."
+          ],
+          "links": [
+            {
+              "label": "Continue into the Postscript",
+              "href": "/en/games/astlibra-revision/walkthrough/postscript.html"
+            }
+          ]
+        },
+        {
+          "heading": "Balance the Libra",
+          "paragraphs": [
+            "Compare both pans before changing several items at once. Check which effects cancel each other, then use the chapter examples to adjust your setup."
+          ],
+          "links": [
+            {
+              "label": "Balance the Libra",
+              "href": "/en/games/astlibra-revision/systems/libra.html"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "blasphemous-guide-library-note",
+    "type": "note",
+    "date": "2026-12-23",
+    "game": "blasphemous",
+    "zh": {
+      "title": "《神之亵渎》攻略完篇，通关与存档查漏分开走",
+      "summary": "第一次穿过大桥和回头补全存档，最需要留意的是不同的事。",
+      "body": [
+        "从默哀同道会一路推进到大教堂，沿路支线和结局条件交织在一起。想自己探索的玩家可以先看区域路线，把结局细节留到关键战前。"
+      ],
+      "showContents": false,
+      "sections": [
+        {
+          "heading": "结局 C 的关键节点",
+          "paragraphs": [
+            "准备过桥前先核对埃斯德拉斯相关事件。已经推进到后期，再按已见过的人物和取得的任务物品判断进度。"
+          ],
+          "links": [
+            {
+              "label": "结局 C 的关键节点",
+              "href": "/games/blasphemous/ending-c.html"
+            }
+          ]
+        },
+        {
+          "heading": "核对存档完成度",
+          "paragraphs": [
+            "地图上还没走过的房间和已经路过却漏拿的物品要分开查。先核对完成度项目，再用地图缩小范围。"
+          ],
+          "links": [
+            {
+              "label": "核对存档完成度",
+              "href": "/games/blasphemous/completion.html"
+            }
+          ]
+        }
+      ]
+    },
+    "en": {
+      "title": "Blasphemous guide complete, with separate routes for endings and cleanup",
+      "summary": "A first crossing of the bridge and a final sweep for collectibles call for different checks.",
+      "body": [
+        "The road from the Brotherhood to the cathedral crosses several quest lines. Follow the area guides first and save the ending details for the relevant boss fights."
+      ],
+      "showContents": false,
+      "sections": [
+        {
+          "heading": "Check Ending C requirements",
+          "paragraphs": [
+            "Check the events involving Esdras before crossing the bridge. Later, use the characters you have met and the items you hold to find your next step."
+          ],
+          "links": [
+            {
+              "label": "Check Ending C requirements",
+              "href": "/en/games/blasphemous/ending-c.html"
+            }
+          ]
+        },
+        {
+          "heading": "Review save completion",
+          "paragraphs": [
+            "Separate rooms you never entered from pickups you walked past. Start with the completion requirements and use the map to narrow the search."
+          ],
+          "links": [
+            {
+              "label": "Review save completion",
+              "href": "/en/games/blasphemous/completion.html"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "tunic-guide-library-note",
+    "type": "note",
+    "date": "2026-12-23",
+    "game": "tunic",
+    "zh": {
+      "title": "《TUNIC》攻略完篇，缺的那页说明书在哪？",
+      "summary": "沿主线找三枚钥匙，也可以按页码回收说明书，最后再解开山门。",
+      "body": [
+        "说明书既记录操作，也把下一段路藏在图画里。想保留解谜乐趣，可以只查漏掉的页码，拿到后先自己读图。"
+      ],
+      "showContents": false,
+      "sections": [
+        {
+          "heading": "按页码找说明书",
+          "paragraphs": [
+            "先翻到页码断开的地方，记下前后两页。回到对应区域后，再查附近能绕到的台阶和隐藏通道。"
+          ],
+          "links": [
+            {
+              "label": "按页码找说明书",
+              "href": "/games/tunic/manual-pages.html"
+            }
+          ]
+        },
+        {
+          "heading": "用交互地图标记回访点",
+          "paragraphs": [
+            "拿到新能力后，重新打开之前到不了的区域。筛出目标类别，逐个勾选已拿到的物品。"
+          ],
+          "links": [
+            {
+              "label": "用交互地图标记回访点",
+              "href": "/games/tunic/interactive-map.html"
+            }
+          ]
+        }
+      ]
+    },
+    "en": {
+      "title": "TUNIC guide complete. Which manual page are you missing?",
+      "summary": "Follow the three keys, recover missing manual pages and return to the Mountain Door.",
+      "body": [
+        "The manual teaches controls and hides routes in its illustrations. To keep the puzzles intact, look up only a missing page and study its diagram before reading ahead."
+      ],
+      "showContents": false,
+      "sections": [
+        {
+          "heading": "Find missing pages",
+          "paragraphs": [
+            "Find a gap in the page numbers and note the pages on either side. Return to that area and look for stairs or passages hidden by the camera angle."
+          ],
+          "links": [
+            {
+              "label": "Find missing pages",
+              "href": "/en/games/tunic/manual-pages.html"
+            }
+          ]
+        },
+        {
+          "heading": "Plan a return trip",
+          "paragraphs": [
+            "After gaining an ability, revisit places that were out of reach. Filter by category and check off each pickup as you go."
+          ],
+          "links": [
+            {
+              "label": "Plan a return trip",
+              "href": "/en/games/tunic/interactive-map.html"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "islets-guide-library-note",
+    "type": "note",
+    "date": "2026-12-23",
+    "game": "islets",
+    "zh": {
+      "title": "《Islets》攻略完篇，飞艇下一站飞往哪里？",
+      "summary": "七个流程章节串起五座岛屿，另有 16 场首领战和 60 项永久升级记录。",
+      "body": [
+        "磁力核心改变岛屿之间的连接，拿到能力也会改变旧路的走法。离开天空之城前，可以用最近打败的首领来定位章节。"
+      ],
+      "showContents": false,
+      "sections": [
+        {
+          "heading": "按画面和首领定位章节",
+          "paragraphs": [
+            "从飞艇残骸起步，途中若忘了下一站，先对照区域画面和本章目标，再看地图方向。"
+          ],
+          "links": [
+            {
+              "label": "按画面和首领定位章节",
+              "href": "/games/islets/walkthrough.html"
+            }
+          ]
+        },
+        {
+          "heading": "记录永久升级",
+          "paragraphs": [
+            "清单编号供个人记录，不对应游戏内固定位置。拾取时写下岛名和房间特征，最后查漏会更容易。"
+          ],
+          "links": [
+            {
+              "label": "记录永久升级",
+              "href": "/games/islets/upgrade-list.html"
+            }
+          ]
+        }
+      ]
+    },
+    "en": {
+      "title": "Islets guide complete. Where should the airship go next?",
+      "summary": "Seven chapters connect five islands, with 16 boss guides and a tracker for 60 permanent upgrades.",
+      "body": [
+        "Magnetic cores join the islands, and abilities open new paths through old rooms. Use the last boss you defeated to locate your chapter before leaving Sky City."
+      ],
+      "showContents": false,
+      "sections": [
+        {
+          "heading": "Match a landmark to a chapter",
+          "paragraphs": [
+            "Start at the wreck. If you lose the thread, compare the scenery and objective with the chapter notes before following the map directions."
+          ],
+          "links": [
+            {
+              "label": "Match a landmark to a chapter",
+              "href": "/en/games/islets/walkthrough.html"
+            }
+          ]
+        },
+        {
+          "heading": "Track permanent upgrades",
+          "paragraphs": [
+            "The numbers are personal checklist slots. Record the island and a distinctive room feature when you pick up an upgrade so you can retrace your route later."
+          ],
+          "links": [
+            {
+              "label": "Track permanent upgrades",
+              "href": "/en/games/islets/upgrade-list.html"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "ender-lilies-guide-library-note",
+    "type": "note",
+    "date": "2026-12-23",
+    "game": "ender-lilies",
+    "zh": {
+      "title": "《终焉之莉莉》攻略完篇，按房间找遗漏的收集物",
+      "summary": "从白教区到深渊，按区域推进、按房间查漏，结局条件单独查阅。",
+      "body": [
+        "有时房间里只剩一处高台够不到。先记下位置，拿到新的移动能力后再回来，比沿着同一条路反复绕行更省时。"
+      ],
+      "showContents": false,
+      "sections": [
+        {
+          "heading": "按 168 个房间查收集",
+          "paragraphs": [
+            "先用区域图认出当前房间，再对照房间编号逐项核对遗物、石板和强化材料。"
+          ],
+          "links": [
+            {
+              "label": "按 168 个房间查收集",
+              "href": "/games/ender-lilies/collection-guide.html"
+            }
+          ]
+        },
+        {
+          "heading": "进入最终战前核对结局",
+          "paragraphs": [
+            "准备挑战污秽之王时，先看石板收集和宝具装备状态，再决定这次要走的结局。"
+          ],
+          "links": [
+            {
+              "label": "进入最终战前核对结局",
+              "href": "/games/ender-lilies/endings.html"
+            }
+          ]
+        }
+      ]
+    },
+    "en": {
+      "title": "ENDER LILIES guide complete, with a room-by-room collection route",
+      "summary": "Follow the route from the White Parish to the Abyss, then check individual rooms and ending requirements.",
+      "body": [
+        "A single unreachable ledge can leave a room unfinished. Note its location and return after gaining a traversal ability instead of repeating the same circuit."
+      ],
+      "showContents": false,
+      "sections": [
+        {
+          "heading": "Check all 168 rooms",
+          "paragraphs": [
+            "Identify your room on the area map, then match its number to the relics, tablets and upgrade materials listed there."
+          ],
+          "links": [
+            {
+              "label": "Check all 168 rooms",
+              "href": "/games/ender-lilies/collection-guide.html?lang=en"
+            }
+          ]
+        },
+        {
+          "heading": "Check the endings before the final fight",
+          "paragraphs": [
+            "Before facing the Blighted Lord, check your tablets and equipped relics against the ending you want."
+          ],
+          "links": [
+            {
+              "label": "Check the endings before the final fight",
+              "href": "/games/ender-lilies/endings.html?lang=en"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "the-first-berserker-khazan-guide-library-note",
+    "type": "note",
+    "date": "2026-12-23",
+    "game": "the-first-berserker-khazan",
+    "zh": {
+      "title": "《第一狂战士：卡赞》攻略完篇，重返任务找漏收集",
+      "summary": "16 个主线任务和 24 个支线任务分别列出，重玩时可以直接查收集位置。",
+      "body": [
+        "重进任务只为补一件收集物，最有用的线索往往是上一个岔路。攻略按任务整理路线，方便从熟悉的地标接着找。"
+      ],
+      "showContents": false,
+      "sections": [
+        {
+          "heading": "从被流放的英雄开始",
+          "paragraphs": [
+            "首次推进可以按任务顺序看路线。在首领战前记下尚未走过的支路，方便回头补齐。"
+          ],
+          "links": [
+            {
+              "label": "从被流放的英雄开始",
+              "href": "/games/the-first-berserker-khazan/walkthrough.html"
+            }
+          ]
+        },
+        {
+          "heading": "按任务查收集",
+          "paragraphs": [
+            "对照当前任务的收集记录，先确定缺少的类型，再从附近的地标回溯。勾选进度保存在当前浏览器。"
+          ],
+          "links": [
+            {
+              "label": "按任务查收集",
+              "href": "/games/the-first-berserker-khazan/collectibles.html"
+            }
+          ]
+        }
+      ]
+    },
+    "en": {
+      "title": "The First Berserker: Khazan guide complete, with mission cleanup routes",
+      "summary": "The guide separates 16 main missions from 24 side missions and includes pickup locations for return visits.",
+      "body": [
+        "When you replay a mission for one pickup, the last fork is often the best clue. The guide groups routes by mission so you can start from a familiar landmark."
+      ],
+      "showContents": false,
+      "sections": [
+        {
+          "heading": "Start with Banished Hero",
+          "paragraphs": [
+            "Follow the missions in order on your first run. Before each boss, note any branches you skipped for a later sweep."
+          ],
+          "links": [
+            {
+              "label": "Start with Banished Hero",
+              "href": "/en/games/the-first-berserker-khazan/walkthrough.html"
+            }
+          ]
+        },
+        {
+          "heading": "Locate collectibles by mission",
+          "paragraphs": [
+            "Compare your mission record with the checklist, identify the missing category and work back from a nearby landmark. Checks are saved in the current browser."
+          ],
+          "links": [
+            {
+              "label": "Locate collectibles by mission",
+              "href": "/en/games/the-first-berserker-khazan/collectibles.html"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "dark-souls-1-guide-library-note",
+    "guideSlug": "dark-souls-1",
+    "type": "note",
+    "date": "2026-12-23",
+    "zh": {
+      "title": "《黑暗之魂（重制版）》攻略完篇，从双钟走到初始之火",
+      "summary": "罗德兰的两口钟、王器与王魂路线已串联，另有 26 场首领战和 14 篇人物支线。",
+      "body": [
+        "教区的电梯一开，传火祭祀场就成了回访的起点。攻略把捷径写在对应路段里，方便第一次探索时认路，也方便后期回来找人。"
+      ],
+      "showContents": false,
+      "sections": [
+        {
+          "heading": "敲响第一口钟",
+          "paragraphs": [
+            "从北方不死院到城外不死镇，再上教区。挑战钟楼石像鬼前先开通电梯，回祭祀场补给就近得多。"
+          ],
+          "links": [
+            {
+              "label": "敲响第一口钟",
+              "href": "/games/dark-souls-1/route-1.html"
+            }
+          ]
+        },
+        {
+          "heading": "规划成就周目",
+          "paragraphs": [
+            "准备收齐稀有武器时，把需要同一首领灵魂的几件武器列在一起，再决定本周目先做哪一件。"
+          ],
+          "links": [
+            {
+              "label": "规划成就周目",
+              "href": "/games/dark-souls-1/achievement-route.html"
+            }
+          ]
+        }
+      ]
+    },
+    "en": {
+      "title": "Dark Souls Remastered guide complete, from the bells to the First Flame",
+      "summary": "Trace the bells, Lordvessel and Lord Souls across Lordran, with 26 boss guides and 14 character quests.",
+      "body": [
+        "Once the Parish elevator opens, Firelink becomes a useful starting point for return visits. Each route notes its shortcuts so you can find your way back to quest characters."
+      ],
+      "showContents": false,
+      "sections": [
+        {
+          "heading": "Ring the first bell",
+          "paragraphs": [
+            "Travel from the Asylum through the Burg to the Parish. Open the elevator before fighting the Bell Gargoyles for a shorter trip back to Firelink."
+          ],
+          "links": [
+            {
+              "label": "Ring the first bell",
+              "href": "/en/games/dark-souls-1/route-1.html"
+            }
+          ]
+        },
+        {
+          "heading": "Plan achievement runs",
+          "paragraphs": [
+            "Group rare weapons that use the same boss soul before choosing what to forge this run. Keep the remaining recipes on your next-cycle checklist."
+          ],
+          "links": [
+            {
+              "label": "Plan achievement runs",
+              "href": "/en/games/dark-souls-1/achievement-route.html"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "dark-souls-3-guide-library-note",
+    "guideSlug": "dark-souls-3",
+    "type": "note",
+    "date": "2026-12-23",
+    "zh": {
+      "title": "《黑暗之魂 III》攻略完篇，传火路上如何安排强化？",
+      "summary": "从高墙到初始火炉，主线、隐藏区域与两段 DLC 路线都已开放。",
+      "body": [
+        "第一次拿到楔形石原盘，往往还在几把武器之间犹豫。可以先对照下一段路线，看看离下一块原盘还有多远，再决定把哪件武器升满。"
+      ],
+      "showContents": false,
+      "sections": [
+        {
+          "heading": "查十五块原盘路线",
+          "paragraphs": [
+            "先看当前区域能够取得的原盘，再区分需要回访、完成支线或进入 DLC 的位置。"
+          ],
+          "links": [
+            {
+              "label": "查十五块原盘路线",
+              "href": "/games/dark-souls-3/slabs.html"
+            }
+          ]
+        },
+        {
+          "heading": "从绘画世界到环印城",
+          "paragraphs": [
+            "从幽邃教堂进入绘画世界，后续沿聚集地前往环印城。遇到密集箭雨时，先找能遮住身体的墓碑。"
+          ],
+          "links": [
+            {
+              "label": "从绘画世界到环印城",
+              "href": "/games/dark-souls-3/route-7.html"
+            }
+          ]
+        }
+      ]
+    },
+    "en": {
+      "title": "Dark Souls III guide complete. When should you upgrade?",
+      "summary": "Follow the High Wall to the Kiln, with optional areas and routes through both expansions.",
+      "body": [
+        "Your first Titanite Slab may arrive while you are still comparing weapons. Check how far away the next slab is before committing to a final upgrade."
+      ],
+      "showContents": false,
+      "sections": [
+        {
+          "heading": "Locate the fifteen slabs",
+          "paragraphs": [
+            "Start with slabs available in your current area. Set aside locations that require a return trip, a quest or an expansion."
+          ],
+          "links": [
+            {
+              "label": "Locate the fifteen slabs",
+              "href": "/en/games/dark-souls-3/slabs.html"
+            }
+          ]
+        },
+        {
+          "heading": "From the Painted World to the Ringed City",
+          "paragraphs": [
+            "Enter the painting from the Cathedral of the Deep, then follow the Dreg Heap route to the Ringed City. Use the tall gravestones for cover when the arrows begin."
+          ],
+          "links": [
+            {
+              "label": "From the Painted World to the Ringed City",
+              "href": "/en/games/dark-souls-3/route-7.html"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
     "slug": "ori-and-the-will-of-the-wisps-guide-library-note",
     "type": "note",
     "date": "2026-12-20",

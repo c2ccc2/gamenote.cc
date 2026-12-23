@@ -120,23 +120,29 @@
     "fields": {
       "count": {
         "value": 23,
-        "confidence": "C",
-        "verificationStatus": "unverified",
+        "confidence": "B",
+        "verificationStatus": "source-confirmed",
         "publishStatus": "research",
         "sources": [
           {
-            "name": "用户提供的 V1 编辑资料清单",
-            "url": null,
+            "name": "Gamer Social Club · All Story Page Locations Guide",
+            "url": "https://gamersocialclub.ca/2026/09/21/well-dweller-all-story-page-locations-guide/",
             "type": "guide",
-            "accessedAt": "2026-09-27"
+            "accessedAt": "2026-12-23"
+          },
+          {
+            "name": "NoobFeed · All 23 Story Page Locations",
+            "url": "https://www.noobfeed.com/articles/well-dweller-guide-all-23-story-page-locations",
+            "type": "guide",
+            "accessedAt": "2026-12-23"
           }
         ],
         "notes": [
-          "社区资料约 23 个位置，不能作为最终总数。"
+          "公开攻略资料中的总数；游戏内计数页面尚待复核。"
         ],
-        "updatedAt": "2026-09-27",
+        "updatedAt": "2026-12-23",
         "videoSources": [],
-        "publish": false
+        "publish": true
       },
       "nameEn": {
         "value": "Story Pages",
@@ -519,23 +525,24 @@
     "fields": {
       "count": {
         "value": 7,
-        "confidence": "C",
-        "verificationStatus": "unverified",
+        "confidence": "A",
+        "verificationStatus": "ingame-confirmed",
         "publishStatus": "draft",
         "sources": [
           {
-            "name": "用户提供的 V1 编辑资料清单",
+            "name": "Well Dweller 本地游戏文本 translations.ini（英文）",
             "url": null,
-            "type": "guide",
-            "accessedAt": "2026-09-27"
+            "type": "ingame",
+            "accessedAt": "2026-12-15",
+            "reference": "1151: You have found all seven Golden Feathers"
           }
         ],
         "notes": [
-          "V1 单一编辑记录，非最终总数。"
+          "游戏英文文本明确给出总数，文本编号 1151。"
         ],
-        "updatedAt": "2026-09-27",
+        "updatedAt": "2026-12-15",
         "videoSources": [],
-        "publish": false
+        "publish": true
       },
       "nameEn": {
         "value": "Golden Feathers",
@@ -573,8 +580,8 @@
       }
     },
     "directoryVisible": true,
-    "publish": false,
-    "contentStatus": "empty"
+    "publish": true,
+    "contentStatus": "partial"
   },
   {
     "id": "elevator-parts",
@@ -602,23 +609,24 @@
     "fields": {
       "count": {
         "value": 3,
-        "confidence": "C",
-        "verificationStatus": "unverified",
+        "confidence": "A",
+        "verificationStatus": "ingame-confirmed",
         "publishStatus": "draft",
         "sources": [
           {
-            "name": "用户提供的 V1 编辑资料清单",
+            "name": "Well Dweller 本地游戏文本 translations.ini（英文）",
             "url": null,
-            "type": "guide",
-            "accessedAt": "2026-09-27"
+            "type": "ingame",
+            "accessedAt": "2026-12-15",
+            "reference": "1144: You have found all three elevator parts"
           }
         ],
         "notes": [
-          "V1 单一编辑记录，非最终总数。"
+          "游戏英文文本明确给出总数，文本编号 1144。"
         ],
-        "updatedAt": "2026-09-27",
+        "updatedAt": "2026-12-15",
         "videoSources": [],
-        "publish": false
+        "publish": true
       },
       "nameEn": {
         "value": "Elevator Parts",
@@ -656,8 +664,8 @@
       }
     },
     "directoryVisible": true,
-    "publish": false,
-    "contentStatus": "empty"
+    "publish": true,
+    "contentStatus": "partial"
   },
   {
     "id": "looter-parts",
@@ -685,23 +693,24 @@
     "fields": {
       "count": {
         "value": 4,
-        "confidence": "C",
-        "verificationStatus": "unverified",
+        "confidence": "A",
+        "verificationStatus": "ingame-confirmed",
         "publishStatus": "draft",
         "sources": [
           {
-            "name": "用户提供的 V1 编辑资料清单",
+            "name": "Well Dweller 本地游戏文本 translations.ini（英文）",
             "url": null,
-            "type": "guide",
-            "accessedAt": "2026-09-27"
+            "type": "ingame",
+            "accessedAt": "2026-12-15",
+            "reference": "1470: find all 4 parts of Looter"
           }
         ],
         "notes": [
-          "V1 单一编辑记录，非最终总数。"
+          "游戏英文文本明确给出总数，文本编号 1470。"
         ],
-        "updatedAt": "2026-09-27",
+        "updatedAt": "2026-12-15",
         "videoSources": [],
-        "publish": false
+        "publish": true
       },
       "nameEn": {
         "value": "Looter Parts",
@@ -739,8 +748,8 @@
       }
     },
     "directoryVisible": true,
-    "publish": false,
-    "contentStatus": "empty"
+    "publish": true,
+    "contentStatus": "partial"
   },
   {
     "id": "spirit-fragments",
@@ -768,23 +777,29 @@
     "fields": {
       "count": {
         "value": 5,
-        "confidence": "C",
-        "verificationStatus": "unverified",
+        "confidence": "B",
+        "verificationStatus": "source-confirmed",
         "publishStatus": "draft",
         "sources": [
           {
-            "name": "用户提供的 V1 编辑资料清单",
-            "url": null,
+            "name": "Gamer Social Club · 100% Collectibles Walkthrough",
+            "url": "https://gamersocialclub.ca/2026/09/22/well-dweller-100-collectibles-achievement-trophy-walkthrough/",
             "type": "guide",
-            "accessedAt": "2026-09-27"
+            "accessedAt": "2026-12-23"
+          },
+          {
+            "name": "Gamer Social Club · Together at Last Guide",
+            "url": "https://gamersocialclub.ca/2026/09/21/well-dweller-unlock-the-together-at-last-achievement-trophy/",
+            "type": "guide",
+            "accessedAt": "2026-12-23"
           }
         ],
         "notes": [
-          "V1 单一编辑记录，非最终总数。"
+          "公开攻略资料中的总数；游戏内计数页面尚待复核。"
         ],
-        "updatedAt": "2026-09-27",
+        "updatedAt": "2026-12-23",
         "videoSources": [],
-        "publish": false
+        "publish": true
       },
       "nameEn": {
         "value": "Spirit Fragments",
@@ -822,8 +837,8 @@
       }
     },
     "directoryVisible": true,
-    "publish": false,
-    "contentStatus": "empty"
+    "publish": true,
+    "contentStatus": "partial"
   },
   {
     "id": "key-items",

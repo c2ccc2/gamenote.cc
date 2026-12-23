@@ -9,7 +9,7 @@ const paths={
  Divine:['普通 +5 → 神圣 +5 → 神圣 +10','Standard +5 → Divine +5 → Divine +10','安德烈','Andre','神圣余烬、大块神圣余烬','Divine and Large Divine Embers','tomb','击败月光蝶后到桥对面塔顶拿第一块。第二块在巨人墓地的石棺坑里，先从上方引开巨型骷髅。','Collect the first atop the tower beyond Moonlight Butterfly. The second lies in the giant skeleton pit in the Tomb of the Giants. Lure the guards away from above.',2,7],
  Occult:['普通 +5 → 神圣 +5 → 邪教 +5','Standard +5 → Divine +5 → Occult +5','安德烈','Andre','神圣余烬、黑暗余烬','Divine and Dark Embers','painted','月光蝶桥对面塔顶拿神圣余烬。绘画世界地下拿别馆钥匙，开别馆门后直行到石化铁匠处拿黑暗余烬。','Collect the Divine Ember beyond Moonlight Butterfly. Retrieve the Annex Key underground in the Painted World. Enter the annex and go straight to the petrified smith for the Dark Ember.',2,8],
  Fire:['普通 +5 → 火焰 +5 → 火焰 +10','Standard +5 → Fire +5 → Fire +10','巴摩斯','Vamos','大块火焰余烬','Large Flame Ember','demons','恶魔遗迹前往恶魔火焰司祭雾门的路上向左走，穿过钻地虫伏击的通道，在尽头开箱。','Turn left on the approach to the Demon Firesage fog in Demon Ruins. Pass the burrowing worms and open the chest at the end.',3,7],
- Chaos:['普通 +5 → 火焰 +5 → 混沌 +5','Standard +5 → Fire +5 → Chaos +5','巴摩斯','Vamos','混沌火焰余烬','Chaos Flame Ember','demons','击败持续溃烂的生物使岩浆退去。到牛头恶魔群后方的岩浆中搜尸，戴焦黑橘色戒指再去更稳妥。','Defeat Ceaseless Discharge to lower the lava. Loot the body in lava behind the Taurus Demons. The Orange Charred Ring makes the crossing safer.',3,8]
+ Chaos:['普通 +5 → 火焰 +5 → 混沌 +5','Standard +5 → Fire +5 → Chaos +5','巴摩斯','Vamos','混沌火焰余烬','Chaos Flame Ember','demons','击败持续溃烂的生物使岩浆退去。到牛头恶魔群后方的岩浆中搜尸，戴焦黑橘黄戒指再去更稳妥。','Defeat Ceaseless Discharge to lower the lava. Loot the body in lava behind the Taurus Demons. The Orange Charred Ring makes the crossing safer.',3,8]
 }
 const slabs=[
  ['asylum','楔形石','Titanite'],

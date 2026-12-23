@@ -1,0 +1,185 @@
+《黯井微光》待核查与补充任务清单
+更新日期：2026-12-23
+依据：当前源数据中 verificationStatus 为 unverified 的记录。已有正式来源支持的字段已从清单移除。
+合计：73 项核查任务，涉及 43 个条目。
+
+【成就】22 个条目
+- 很久很久以前…… [once-upon-a-time]
+  □ 成就条件已记录为「收集一页故事」。补充可复现的解锁方法，写明前置条件、推荐地点或操作步骤、计数规则及何时弹出成就。若条件本身足够直接，至少核对触发时机及易漏注意事项。
+    源数据：content/games/an-jing-wei-guang/achievements.json
+- 暗之庭院 [dark-garden]
+  □ 成就条件已记录为「击败园丁」。补充可复现的解锁方法，写明前置条件、推荐地点或操作步骤、计数规则及何时弹出成就。若条件本身足够直接，至少核对触发时机及易漏注意事项。
+    源数据：content/games/an-jing-wei-guang/achievements.json
+- 被抓走 [snatched-up]
+  □ 成就条件已记录为「遇见猎人」。补充可复现的解锁方法，写明前置条件、推荐地点或操作步骤、计数规则及何时弹出成就。若条件本身足够直接，至少核对触发时机及易漏注意事项。
+    源数据：content/games/an-jing-wei-guang/achievements.json
+- 温暖篝火 [a-warm-fire]
+  □ 成就条件已记录为「和伊尔达一起露营」。补充可复现的解锁方法，写明前置条件、推荐地点或操作步骤、计数规则及何时弹出成就。若条件本身足够直接，至少核对触发时机及易漏注意事项。
+    源数据：content/games/an-jing-wei-guang/achievements.json
+- 十个槽位 [ten-slots]
+  □ 成就条件已记录为「收集10个饰物槽」。补充可复现的解锁方法，写明前置条件、推荐地点或操作步骤、计数规则及何时弹出成就。若条件本身足够直接，至少核对触发时机及易漏注意事项。
+    源数据：content/games/an-jing-wei-guang/achievements.json
+- 虫群麻烦 [buggy-business]
+  □ 成就条件已记录为「击败虫群」。补充可复现的解锁方法，写明前置条件、推荐地点或操作步骤、计数规则及何时弹出成就。若条件本身足够直接，至少核对触发时机及易漏注意事项。
+    源数据：content/games/an-jing-wei-guang/achievements.json
+- 顺流而下 [down-the-drain]
+  □ 成就条件已记录为「击败排水道女士」。补充可复现的解锁方法，写明前置条件、推荐地点或操作步骤、计数规则及何时弹出成就。若条件本身足够直接，至少核对触发时机及易漏注意事项。
+    源数据：content/games/an-jing-wei-guang/achievements.json
+- 最小的鸟 [littlest-bird]
+  □ 成就条件已记录为「找到艾格伯特」。补充可复现的解锁方法，写明前置条件、推荐地点或操作步骤、计数规则及何时弹出成就。若条件本身足够直接，至少核对触发时机及易漏注意事项。
+    源数据：content/games/an-jing-wei-guang/achievements.json
+- 捉迷藏 [hide-and-seek]
+  □ 成就条件已记录为「躲避女王」。补充可复现的解锁方法，写明前置条件、推荐地点或操作步骤、计数规则及何时弹出成就。若条件本身足够直接，至少核对触发时机及易漏注意事项。
+    源数据：content/games/an-jing-wei-guang/achievements.json
+- 纵火狂 [pyromaniac]
+  □ 成就条件已记录为「投掷100个焰瓶」。补充可复现的解锁方法，写明前置条件、推荐地点或操作步骤、计数规则及何时弹出成就。若条件本身足够直接，至少核对触发时机及易漏注意事项。
+    源数据：content/games/an-jing-wei-guang/achievements.json
+- 稍作休息 [taking-a-break]
+  □ 成就条件已记录为「造访水疗馆」。补充可复现的解锁方法，写明前置条件、推荐地点或操作步骤、计数规则及何时弹出成就。若条件本身足够直接，至少核对触发时机及易漏注意事项。
+    源数据：content/games/an-jing-wei-guang/achievements.json
+- 深入深渊 [into-the-deep]
+  □ 成就条件已记录为「获得水上载具使用权」。补充可复现的解锁方法，写明前置条件、推荐地点或操作步骤、计数规则及何时弹出成就。若条件本身足够直接，至少核对触发时机及易漏注意事项。
+    源数据：content/games/an-jing-wei-guang/achievements.json
+- 五十个槽位 [50-slots]
+  □ 成就条件已记录为「收集50个饰物槽」。补充可复现的解锁方法，写明前置条件、推荐地点或操作步骤、计数规则及何时弹出成就。若条件本身足够直接，至少核对触发时机及易漏注意事项。
+    源数据：content/games/an-jing-wei-guang/achievements.json
+- 王国之上 [above-the-kingdom]
+  □ 成就条件已记录为「收集《瞭望塔》的所有书页」。补充可复现的解锁方法，写明前置条件、推荐地点或操作步骤、计数规则及何时弹出成就。若条件本身足够直接，至少核对触发时机及易漏注意事项。
+    源数据：content/games/an-jing-wei-guang/achievements.json
+- 破旧玩偶 [the-tattered-doll]
+  □ 成就条件已记录为「收集《玩偶师之家》的所有书页」。补充可复现的解锁方法，写明前置条件、推荐地点或操作步骤、计数规则及何时弹出成就。若条件本身足够直接，至少核对触发时机及易漏注意事项。
+    源数据：content/games/an-jing-wei-guang/achievements.json
+- 长女 [the-first-born-daughter]
+  □ 成就条件已记录为「收集《女巫的交易》的所有书页」。补充可复现的解锁方法，写明前置条件、推荐地点或操作步骤、计数规则及何时弹出成就。若条件本身足够直接，至少核对触发时机及易漏注意事项。
+    源数据：content/games/an-jing-wei-guang/achievements.json
+- 高高飞起 [flying-high]
+  □ 成就条件已记录为「学会腾空」。补充可复现的解锁方法，写明前置条件、推荐地点或操作步骤、计数规则及何时弹出成就。若条件本身足够直接，至少核对触发时机及易漏注意事项。
+    源数据：content/games/an-jing-wei-guang/achievements.json
+- 终于团聚 [together-at-last]
+  □ 成就条件已记录为「让鸟群重聚」。补充可复现的解锁方法，写明前置条件、推荐地点或操作步骤、计数规则及何时弹出成就。若条件本身足够直接，至少核对触发时机及易漏注意事项。
+    源数据：content/games/an-jing-wei-guang/achievements.json
+- 满额备货 [fully-stocked]
+  □ 成就条件已记录为「将所有饰物升级到最高等级」。补充可复现的解锁方法，写明前置条件、推荐地点或操作步骤、计数规则及何时弹出成就。若条件本身足够直接，至少核对触发时机及易漏注意事项。
+    源数据：content/games/an-jing-wei-guang/achievements.json
+- 弹跳瓶 [bouncing-bottles]
+  □ 成就条件已记录为「让焰瓶在不碎裂的情况下弹跳10次」。补充可复现的解锁方法，写明前置条件、推荐地点或操作步骤、计数规则及何时弹出成就。若条件本身足够直接，至少核对触发时机及易漏注意事项。
+    源数据：content/games/an-jing-wei-guang/achievements.json
+
+- 热身 [warming-up]
+  □ 确认累计击杀 100 名敌人的计数范围、死亡或读档后的保留情况，以及第 100 次击杀后的成就触发画面；补充适合核查的敌人位置。
+    源数据：content/games/an-jing-wei-guang/achievements.json
+- 火力全开 [on-fire]
+  □ 确认累计击杀 500 名敌人是否跨存档、死亡或读档保留进度，哪些敌人计入击杀，以及第 500 次击杀后成就何时弹出；补充可复现的刷敌地点和计数证据。
+    源数据：content/games/an-jing-wei-guang/achievements.json
+
+【首领】3 个条目
+- 园丁 [the-groundskeeper]
+  □ 逐段复核现有打法「先避开落弹并观察地面；只在安全停顿靠近输出。出现环绕弹幕后保持侧面距离，不沿用前半段站位。」，确认攻击阶段、闪避方向和安全输出窗口，标出对应实机录像时间点。
+    当前待证内容：先避开落弹并观察地面；只在安全停顿靠近输出。出现环绕弹幕后保持侧面距离，不沿用前半段站位。
+    原有备注：关键帧初稿尚未逐段充分核验，不作为正式攻略。
+  □ 核对完成「园丁」后实际获得的奖励、出现位置和领取方式。若无独立奖励，也需用战后画面确认。
+    当前待证内容：录像显示战后可以继续进入猎人小屋；独立掉落奖励待确认。
+    原有备注：关键帧初稿尚未逐段充分核验，不作为正式攻略。
+    源数据：content/games/an-jing-wei-guang/bosses.json
+- The Colony [the-colony]
+  □ 确认「The Colony」首次遭遇的游戏内区域名称和具体入口。
+    原有备注：The Colony 区域归属待核验。
+    源数据：content/games/an-jing-wei-guang/bosses.json
+- Dollmaker's Mirror [dollmaker]
+  □ 核查条目整体身份及是否属于本分类，确认游戏内正式名称与来源。
+  □ 核对游戏是否提供「Dollmaker's Mirror」的官方中文名称。若没有，记录采用的译名及依据。
+    源数据：content/games/an-jing-wei-guang/bosses.json
+
+【计时挑战】10 个条目
+- Night Garden [time-trial-night-garden]
+  □ 核对完成「Night Garden」后实际获得的奖励、出现位置和领取方式。若无独立奖励，也需用战后画面确认。
+  □ 补充「Night Garden」计时挑战的起点帐篷或地标、赛道逐段走法、所需能力、计时条件和完成判定，并用实机录像核对。
+    源数据：content/games/an-jing-wei-guang/challenges.json
+- Desiccated Castle [time-trial-desiccated-castle]
+  □ 核对完成「Desiccated Castle」后实际获得的奖励、出现位置和领取方式。若无独立奖励，也需用战后画面确认。
+  □ 补充「Desiccated Castle」计时挑战的起点帐篷或地标、赛道逐段走法、所需能力、计时条件和完成判定，并用实机录像核对。
+    源数据：content/games/an-jing-wei-guang/challenges.json
+- Midnight Drench [time-trial-midnight-drench]
+  □ 核对完成「Midnight Drench」后实际获得的奖励、出现位置和领取方式。若无独立奖励，也需用战后画面确认。
+  □ 补充「Midnight Drench」计时挑战的起点帐篷或地标、赛道逐段走法、所需能力、计时条件和完成判定，并用实机录像核对。
+    源数据：content/games/an-jing-wei-guang/challenges.json
+- Hunter's Cabin [time-trial-hunters-cabin]
+  □ 核对完成「Hunter's Cabin」后实际获得的奖励、出现位置和领取方式。若无独立奖励，也需用战后画面确认。
+  □ 补充「Hunter's Cabin」计时挑战的起点帐篷或地标、赛道逐段走法、所需能力、计时条件和完成判定，并用实机录像核对。
+    源数据：content/games/an-jing-wei-guang/challenges.json
+- Autumn Forest [time-trial-autumn-forest]
+  □ 核对完成「Autumn Forest」后实际获得的奖励、出现位置和领取方式。若无独立奖励，也需用战后画面确认。
+  □ 补充「Autumn Forest」计时挑战的起点帐篷或地标、赛道逐段走法、所需能力、计时条件和完成判定，并用实机录像核对。
+    源数据：content/games/an-jing-wei-guang/challenges.json
+- The Docks [time-trial-the-docks]
+  □ 核对完成「The Docks」后实际获得的奖励、出现位置和领取方式。若无独立奖励，也需用战后画面确认。
+  □ 补充「The Docks」计时挑战的起点帐篷或地标、赛道逐段走法、所需能力、计时条件和完成判定，并用实机录像核对。
+    源数据：content/games/an-jing-wei-guang/challenges.json
+- The Bog [time-trial-the-bog]
+  □ 核对完成「The Bog」后实际获得的奖励、出现位置和领取方式。若无独立奖励，也需用战后画面确认。
+  □ 补充「The Bog」计时挑战的起点帐篷或地标、赛道逐段走法、所需能力、计时条件和完成判定，并用实机录像核对。
+    源数据：content/games/an-jing-wei-guang/challenges.json
+- Dollmaker's House [time-trial-dollmakers-house]
+  □ 核对完成「Dollmaker's House」后实际获得的奖励、出现位置和领取方式。若无独立奖励，也需用战后画面确认。
+  □ 补充「Dollmaker's House」计时挑战的起点帐篷或地标、赛道逐段走法、所需能力、计时条件和完成判定，并用实机录像核对。
+    源数据：content/games/an-jing-wei-guang/challenges.json
+- Graven Valley [time-trial-graven-valley]
+  □ 核对完成「Graven Valley」后实际获得的奖励、出现位置和领取方式。若无独立奖励，也需用战后画面确认。
+  □ 补充「Graven Valley」计时挑战的起点帐篷或地标、赛道逐段走法、所需能力、计时条件和完成判定，并用实机录像核对。
+    源数据：content/games/an-jing-wei-guang/challenges.json
+- The Drains [time-trial-the-drains]
+  □ 核对完成「The Drains」后实际获得的奖励、出现位置和领取方式。若无独立奖励，也需用战后画面确认。
+  □ 补充「The Drains」计时挑战的起点帐篷或地标、赛道逐段走法、所需能力、计时条件和完成判定，并用实机录像核对。
+    源数据：content/games/an-jing-wei-guang/challenges.json
+
+【收集品】0 个条目
+
+
+【关键物品】2 个条目
+
+
+- Spirit Fragments [spirit-fragments]
+  □ 核对「Spirit Fragments」取得后的实际作用，说明使用地点、触发方式、开放的路线或奖励，附游戏内说明或前后状态对照。
+    源数据：content/games/an-jing-wei-guang/keyItems.json
+- Festival Hat [festival-hat]
+  □ 核对「Festival Hat」取得后的实际作用，说明使用地点、触发方式、开放的路线或奖励，附游戏内说明或前后状态对照。
+    源数据：content/games/an-jing-wei-guang/keyItems.json
+
+【任务】6 个条目
+- Graven Valley Rescue [graven-valley-rescue]
+  □ 确认「Graven Valley Rescue」由哪个 NPC 或事件开启，标明首次对话地点和触发条件。
+  □ 写出「Graven Valley Rescue」从接取到完成的可操作步骤，至少包含关键地点、目标物、交互顺序及回报节点；逐步标注证据。
+  □ 核对完成「Graven Valley Rescue」后实际获得的奖励、出现位置和领取方式。若无独立奖励，也需用战后画面确认。
+  □ 确认开启「Graven Valley Rescue」之前必须完成的区域、能力、首领或其他任务。区分必要条件与推荐准备。
+    源数据：content/games/an-jing-wei-guang/quests.json
+- Repair the Elevator [repair-the-elevator]
+  □ 确认「Repair the Elevator」由哪个 NPC 或事件开启，标明首次对话地点和触发条件。
+  □ 写出「Repair the Elevator」从接取到完成的可操作步骤，至少包含关键地点、目标物、交互顺序及回报节点；逐步标注证据。
+  □ 核对完成「Repair the Elevator」后实际获得的奖励、出现位置和领取方式。若无独立奖励，也需用战后画面确认。
+  □ 确认开启「Repair the Elevator」之前必须完成的区域、能力、首领或其他任务。区分必要条件与推荐准备。
+    源数据：content/games/an-jing-wei-guang/quests.json
+- Missing Sailors [missing-sailors]
+  □ 确认「Missing Sailors」由哪个 NPC 或事件开启，标明首次对话地点和触发条件。
+  □ 写出「Missing Sailors」从接取到完成的可操作步骤，至少包含关键地点、目标物、交互顺序及回报节点；逐步标注证据。
+  □ 核对完成「Missing Sailors」后实际获得的奖励、出现位置和领取方式。若无独立奖励，也需用战后画面确认。
+  □ 确认开启「Missing Sailors」之前必须完成的区域、能力、首领或其他任务。区分必要条件与推荐准备。
+    源数据：content/games/an-jing-wei-guang/quests.json
+- A Ride to the Party [a-ride-to-the-party]
+  □ 确认「A Ride to the Party」由哪个 NPC 或事件开启，标明首次对话地点和触发条件。
+  □ 写出「A Ride to the Party」从接取到完成的可操作步骤，至少包含关键地点、目标物、交互顺序及回报节点；逐步标注证据。
+  □ 核对完成「A Ride to the Party」后实际获得的奖励、出现位置和领取方式。若无独立奖励，也需用战后画面确认。
+  □ 确认开启「A Ride to the Party」之前必须完成的区域、能力、首领或其他任务。区分必要条件与推荐准备。
+    源数据：content/games/an-jing-wei-guang/quests.json
+- The Castle Gate [the-castle-gate]
+  □ 确认「The Castle Gate」由哪个 NPC 或事件开启，标明首次对话地点和触发条件。
+  □ 写出「The Castle Gate」从接取到完成的可操作步骤，至少包含关键地点、目标物、交互顺序及回报节点；逐步标注证据。
+  □ 核对完成「The Castle Gate」后实际获得的奖励、出现位置和领取方式。若无独立奖励，也需用战后画面确认。
+  □ 确认开启「The Castle Gate」之前必须完成的区域、能力、首领或其他任务。区分必要条件与推荐准备。
+    源数据：content/games/an-jing-wei-guang/quests.json
+- The Queen's Chamber [the-queens-chamber]
+  □ 确认「The Queen's Chamber」由哪个 NPC 或事件开启，标明首次对话地点和触发条件。
+  □ 写出「The Queen's Chamber」从接取到完成的可操作步骤，至少包含关键地点、目标物、交互顺序及回报节点；逐步标注证据。
+  □ 核对完成「The Queen's Chamber」后实际获得的奖励、出现位置和领取方式。若无独立奖励，也需用战后画面确认。
+  □ 确认开启「The Queen's Chamber」之前必须完成的区域、能力、首领或其他任务。区分必要条件与推荐准备。
+    源数据：content/games/an-jing-wei-guang/quests.json
+

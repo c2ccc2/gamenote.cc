@@ -14,7 +14,7 @@
   'phantom-blade-zero':['Phantom Blade Zero','An illustrated guide to the main walkthrough, side quests, boss strategies, weapons, key collectibles and the true ending route.'],
   'dragon-quest-builders-2':['Dragon Quest Builders 2','Follow the story islands and learn how rooms, blueprints and residents work.'],
   'salt-and-sanctuary':['Salt and Sanctuary','Early routes, bosses and sanctuary systems.'],
-  'astlibra-revision':['ASTLIBRA Revision','English story walkthrough, beginner tips and a Postscript overview.']
+  'astlibra-revision':['ASTLIBRA Revision','Complete main story and Postscript walkthroughs, beginner tips and Libra builds.']
  };
  games['hollow-knight-silksong']=['Hollow Knight: Silksong','Follow all three Acts, look up early Wishes and bosses, and find equipment, maps and Shakra.'];
  c.games=c.games.map(g=>games[g.id]?({...g,...(['ender-lilies'].includes(g.id)?{guideUrl:g.guideUrl+'?lang=en'}:{}),titleZh:games[g.id][0],description:games[g.id][1],...(['islets','an-jing-wei-guang','the-first-berserker-khazan','phantom-blade-zero','salt-and-sanctuary','dragon-quest-builders-2','astlibra-revision','hollow-knight-silksong'].includes(g.id)?{guideUrl:'/en/games/'+g.slug+'/'}:{})}):g);

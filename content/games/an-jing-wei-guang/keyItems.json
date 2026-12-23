@@ -24,22 +24,24 @@
     "images": [],
     "fields": {
       "function": {
-        "value": null,
-        "confidence": "C",
-        "verificationStatus": "unverified",
+        "value": "用于通过王国中的金色大门。",
+        "confidence": "A",
+        "verificationStatus": "ingame-confirmed",
         "publishStatus": "research",
         "sources": [
           {
-            "name": "用户提供的 V1 编辑资料清单",
+            "name": "Well Dweller 本地游戏文本 translations.ini（英文），1127=Allows you to pass golden gates.",
             "url": null,
-            "type": "guide",
-            "accessedAt": "2026-09-27"
+            "type": "ingame",
+            "accessedAt": "2026-12-15"
           }
         ],
-        "notes": [],
-        "updatedAt": "2026-09-27",
+        "notes": [
+          "根据游戏英文文本表述具体作用。"
+        ],
+        "updatedAt": "2026-12-15",
         "videoSources": [],
-        "publish": false
+        "publish": true
       },
       "nameEn": {
         "value": "Golden Gate Key",
@@ -77,8 +79,8 @@
       }
     },
     "directoryVisible": true,
-    "publish": false,
-    "contentStatus": "empty"
+    "publish": true,
+    "contentStatus": "partial"
   },
   {
     "id": "elevator-parts",
@@ -105,22 +107,24 @@
     "images": [],
     "fields": {
       "function": {
-        "value": null,
-        "confidence": "C",
-        "verificationStatus": "unverified",
+        "value": "集齐三个升降机零件后，可回升降机井修复升降机。",
+        "confidence": "A",
+        "verificationStatus": "ingame-confirmed",
         "publishStatus": "research",
         "sources": [
           {
-            "name": "用户提供的 V1 编辑资料清单",
+            "name": "Well Dweller 本地游戏文本 translations.ini（英文），1144=You have found all three elevator parts! Return to the elevator shaft to repair the elevator.",
             "url": null,
-            "type": "guide",
-            "accessedAt": "2026-09-27"
+            "type": "ingame",
+            "accessedAt": "2026-12-15"
           }
         ],
-        "notes": [],
-        "updatedAt": "2026-09-27",
+        "notes": [
+          "根据游戏英文文本表述具体作用。"
+        ],
+        "updatedAt": "2026-12-15",
         "videoSources": [],
-        "publish": false
+        "publish": true
       },
       "nameEn": {
         "value": "Elevator Parts",
@@ -158,8 +162,8 @@
       }
     },
     "directoryVisible": true,
-    "publish": false,
-    "contentStatus": "empty"
+    "publish": true,
+    "contentStatus": "partial"
   },
   {
     "id": "looter-parts",
@@ -186,22 +190,24 @@
     "images": [],
     "fields": {
       "function": {
-        "value": null,
-        "confidence": "C",
-        "verificationStatus": "unverified",
+        "value": "集齐四件拾荒者零件后，返回码头低语者的房子，把拾荒者重新组装起来。",
+        "confidence": "A",
+        "verificationStatus": "ingame-confirmed",
         "publishStatus": "research",
         "sources": [
           {
-            "name": "用户提供的 V1 编辑资料清单",
+            "name": "Well Dweller 本地游戏文本 translations.ini（英文），1148=You have found all of Looter's parts. Return to Whisper's house to put him back together again.",
             "url": null,
-            "type": "guide",
-            "accessedAt": "2026-09-27"
+            "type": "ingame",
+            "accessedAt": "2026-12-23"
           }
         ],
-        "notes": [],
-        "updatedAt": "2026-09-27",
+        "notes": [
+          "依据游戏英文提示说明作用；具体交互路线仍待实机核对。"
+        ],
+        "updatedAt": "2026-12-23",
         "videoSources": [],
-        "publish": false
+        "publish": true
       },
       "nameEn": {
         "value": "Looter Parts",
@@ -239,8 +245,8 @@
       }
     },
     "directoryVisible": true,
-    "publish": false,
-    "contentStatus": "empty"
+    "publish": true,
+    "contentStatus": "partial"
   },
   {
     "id": "golden-feathers",
@@ -267,22 +273,24 @@
     "images": [],
     "fields": {
       "function": {
-        "value": null,
-        "confidence": "C",
-        "verificationStatus": "unverified",
+        "value": "集齐七根后可返回女王城堡底部，获得通行许可。",
+        "confidence": "A",
+        "verificationStatus": "ingame-confirmed",
         "publishStatus": "research",
         "sources": [
           {
-            "name": "用户提供的 V1 编辑资料清单",
+            "name": "Well Dweller 本地游戏文本 translations.ini（英文），1151=You have found all seven Golden Feathers and can now return to the base of the Queen's Castle.",
             "url": null,
-            "type": "guide",
-            "accessedAt": "2026-09-27"
+            "type": "ingame",
+            "accessedAt": "2026-12-15"
           }
         ],
-        "notes": [],
-        "updatedAt": "2026-09-27",
+        "notes": [
+          "根据游戏英文文本表述具体作用。"
+        ],
+        "updatedAt": "2026-12-15",
         "videoSources": [],
-        "publish": false
+        "publish": true
       },
       "nameEn": {
         "value": "Golden Feathers",
@@ -320,8 +328,8 @@
       }
     },
     "directoryVisible": true,
-    "publish": false,
-    "contentStatus": "empty"
+    "publish": true,
+    "contentStatus": "partial"
   },
   {
     "id": "ildas-siblings",
@@ -348,22 +356,24 @@
     "images": [],
     "fields": {
       "function": {
-        "value": null,
-        "confidence": "C",
-        "verificationStatus": "unverified",
+        "value": "找到伊尔达的所有兄弟姐妹后，返回找伊尔达，即可进入女王寝宫。",
+        "confidence": "A",
+        "verificationStatus": "ingame-confirmed",
         "publishStatus": "research",
         "sources": [
           {
-            "name": "用户提供的 V1 编辑资料清单",
+            "name": "Well Dweller 本地游戏文本 translations.ini（英文），1136=You have found all of Ilda's siblings! Meet back with Ilda to enter the Queen's Chamber.",
             "url": null,
-            "type": "guide",
-            "accessedAt": "2026-09-27"
+            "type": "ingame",
+            "accessedAt": "2026-12-23"
           }
         ],
-        "notes": [],
-        "updatedAt": "2026-09-27",
+        "notes": [
+          "依据游戏英文提示说明作用；具体交互路线仍待实机核对。"
+        ],
+        "updatedAt": "2026-12-23",
         "videoSources": [],
-        "publish": false
+        "publish": true
       },
       "nameEn": {
         "value": "Ilda's Siblings",
@@ -401,8 +411,8 @@
       }
     },
     "directoryVisible": true,
-    "publish": false,
-    "contentStatus": "empty"
+    "publish": true,
+    "contentStatus": "partial"
   },
   {
     "id": "spirit-fragments",
@@ -441,8 +451,10 @@
             "accessedAt": "2026-09-27"
           }
         ],
-        "notes": [],
-        "updatedAt": "2026-09-27",
+        "notes": [
+          "游戏文本确认五枚碎片的收集计数，实际交付用途仍待实机核对。"
+        ],
+        "updatedAt": "2026-12-23",
         "videoSources": [],
         "publish": false
       },
@@ -510,22 +522,24 @@
     "images": [],
     "fields": {
       "function": {
-        "value": null,
-        "confidence": "C",
-        "verificationStatus": "unverified",
+        "value": "使存档帐篷内的购物价格显著降低。",
+        "confidence": "A",
+        "verificationStatus": "ingame-confirmed",
         "publishStatus": "research",
         "sources": [
           {
-            "name": "用户提供的 V1 编辑资料清单",
+            "name": "Well Dweller 本地游戏文本 translations.ini（英文），1930=All purchases made within your save tent are now at a significant discount.",
             "url": null,
-            "type": "guide",
-            "accessedAt": "2026-09-27"
+            "type": "ingame",
+            "accessedAt": "2026-12-15"
           }
         ],
-        "notes": [],
-        "updatedAt": "2026-09-27",
+        "notes": [
+          "根据游戏英文文本表述具体作用。"
+        ],
+        "updatedAt": "2026-12-15",
         "videoSources": [],
-        "publish": false
+        "publish": true
       },
       "nameEn": {
         "value": "The Queen's Coin",
@@ -563,8 +577,8 @@
       }
     },
     "directoryVisible": true,
-    "publish": false,
-    "contentStatus": "empty"
+    "publish": true,
+    "contentStatus": "partial"
   },
   {
     "id": "mysterious-markings",
@@ -591,22 +605,24 @@
     "images": [],
     "fields": {
       "function": {
-        "value": null,
-        "confidence": "C",
-        "verificationStatus": "unverified",
+        "value": "在地图上标出五个位置；通往这些区域的入口不会显示在地图上。",
+        "confidence": "A",
+        "verificationStatus": "ingame-confirmed",
         "publishStatus": "research",
         "sources": [
           {
-            "name": "用户提供的 V1 编辑资料清单",
+            "name": "Well Dweller 本地游戏文本 translations.ini（英文），3001=Five locations have been marked on your map. The entrances leading to these areas are hidden from your map.",
             "url": null,
-            "type": "guide",
-            "accessedAt": "2026-09-27"
+            "type": "ingame",
+            "accessedAt": "2026-12-23"
           }
         ],
-        "notes": [],
-        "updatedAt": "2026-09-27",
+        "notes": [
+          "仅确认游戏内文本明示的地图标记或收集计数作用；入口和交付步骤仍待实机核对。"
+        ],
+        "updatedAt": "2026-12-23",
         "videoSources": [],
-        "publish": false
+        "publish": true
       },
       "nameEn": {
         "value": "Mysterious Markings",
@@ -644,8 +660,8 @@
       }
     },
     "directoryVisible": true,
-    "publish": false,
-    "contentStatus": "empty"
+    "publish": true,
+    "contentStatus": "partial"
   },
   {
     "id": "festival-hat",

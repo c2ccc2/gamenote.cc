@@ -7,7 +7,7 @@ archives|大块魔法余烬|Large Magic Ember|rickert-of-vinheim|魔法 +5 → +
 garden|魔力余烬|Enchanted Ember|rickert-of-vinheim|魔法 +5 → 魔力|Magic +5 → Enchanted|穿过亚尔特留斯徽章门，经过白猫桥，在林地水池引开两只大蘑菇人，开池中宝箱。|Pass the crest door and Alvina’s bridge. Lure the two mushroom parents away from the forest pool and open the chest in the water.
 archives|结晶余烬|Crystal Ember|giant-blacksmith|普通 +10 → 结晶|Standard +10 → Crystal|从公爵书库阳台篝火附近打开活动书柜捷径，到通往庭院的梯子旁，在堆有宝箱的房间内开箱。|Open the bookcase shortcut near the Archives balcony bonfire. Search the chest room beside the ladder to the garden.
 demons|大块火焰余烬|Large Flame Ember|vamos|火焰 +5 → +6|Fire +5 → +6|从恶魔遗迹走向恶魔火焰司祭，雾门前走左侧岔路，穿过钻地虫埋伏处到尽头开箱。|Take the left branch before the Demon Firesage fog, pass the burrowing worms and open the chest at the end.
-demons|混沌火焰余烬|Chaos Flame Ember|vamos|火焰 +5 → 混沌|Fire +5 → Chaos|击败持续溃烂的生物后下到退去的岩浆湖，穿过牛头恶魔群，戴焦黑橘色戒指到残留岩浆里搜尸。|After Ceaseless Discharge descend into the drained lake. Pass the Taurus Demons and wear the Orange Charred Ring to loot the body in the remaining lava.`
+demons|混沌火焰余烬|Chaos Flame Ember|vamos|火焰 +5 → 混沌|Fire +5 → Chaos|击败持续溃烂的生物后下到退去的岩浆湖，穿过牛头恶魔群，戴焦黑橘黄戒指到残留岩浆里搜尸。|After Ceaseless Discharge descend into the drained lake. Pass the Taurus Demons and wear the Orange Charred Ring to loot the body in the remaining lava.`
 const stones=`parish|楔形石碎片|Titanite Shard|教区篝火下方安德烈每块 800 魂，买齐需 7200 魂。|Andre below the Parish bonfire charges 800 each, or 7,200 for nine.|andre-of-astora
 blight_s|楔形石大碎片|Large Titanite Shard|病村沼泽往大树方向刷巨型水蛭，或向巨人铁匠每块 3800 魂购买。|Farm giant leeches near the swamp tree or pay the Giant Blacksmith 3,800 each.|giant-blacksmith
 blight_s|绿色楔形石大碎片|Green Titanite Shard|巨型水蛭一次可掉 5 块，巨人铁匠单价 4800 魂。|Giant leeches can drop five at once. The Giant Blacksmith charges 4,800 each.|giant-blacksmith

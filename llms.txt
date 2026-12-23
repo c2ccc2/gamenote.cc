@@ -11,7 +11,9 @@ Follow the language links on each page to read the matching translation.
 
 - [GAME NOTE](https://gamenote.cc/): Chinese homepage with the game archive, recent guide updates and original editorial notes.
 - [English Homepage](https://gamenote.cc/en.html): English entry point with corresponding guide, update and editorial-note links.
-- [Game Archive](https://gamenote.cc/games.html): Directory of Islets, ENDER LILIES and the ongoing Well Dweller guide project.
+- [Game Archive](https://gamenote.cc/games.html): Browse published guides, including ASTLIBRA Revision, TUNIC and the Dark Souls games. GTA 6 and Well Dweller are in progress.
+- [神之天平攻略](https://gamenote.cc/games/astlibra-revision.html): 主线与新章攻略已完成，可按章节查流程、地图宝箱、装备和嘉隆技能。
+- [ASTLIBRA Revision Guide](https://gamenote.cc/en/games/astlibra-revision.html): English story and Postscript walkthroughs with chapter-specific Libra builds.
 - [Islets Guide](https://gamenote.cc/games/islets.html): Bilingual Islets guide, covering exploration, abilities, bosses and collectible reference material.
 - [ENDER LILIES Guide](https://gamenote.cc/games/ender-lilies.html): Bilingual ENDER LILIES walkthrough, maps, spirits, relics and endings.
 

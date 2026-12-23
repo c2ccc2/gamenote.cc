@@ -19,7 +19,7 @@ function render(items,t,url){
    const {name,href,routes,back}=items.get(id)
    return '<section class="gear-entry" id="'+id+'"><h2>'+name+'</h2><div class="soul-card"><ul>'+routes.map(r=>'<li>'+r+'</li>').join('')+'</ul><a href="'+href+'">'+t('查看装备属性','Equipment stats')+'</a>'+back+'</div></section>'
   }).join('')
-  return '<section id="group-'+group+'"><h2>'+t(z,e)+' · '+ids.length+'</h2>'+rows+'</section>'
+  return '<section id="group-'+group+'"><h2>'+t(z,e)+' · '+ids.length+'</h2>'+(group==='drops'?'<p><a href="'+url('farming')+'">'+t('查看掉率与刷取路线','Drop rates and farming routes')+'</a></p>':'')+rows+'</section>'
  }).join('')
  const extras=[['weapons','gargoyle-tail-axe','石像鬼尾斧','Gargoyle Tail Axe'],['casting-tools','demons-catalyst','恶魔杖','Demon’s Catalyst'],['casting-tools','izalith-catalyst','伊扎里斯杖','Izalith Catalyst']]
  return '<p>'+t('建议用同一角色保留全部装备。按单人自收集规划，三周目到王城即可完成，无需打完第三次结局。','Keep all items on one character. Solo collectors can finish in Anor Londo on the third cycle without reaching a third ending.')+'</p><ol>'+route.map(r=>'<li>'+r+'</li>').join('')+'</ol><div class="sgrid">'+nav+'</div>'+

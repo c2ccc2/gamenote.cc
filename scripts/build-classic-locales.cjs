@@ -29,6 +29,16 @@ for(const clips of Object.values(require('./lib/classic-recording-chapters.cjs')
 const siteContext={window:{GAMENOTE_ROUTES:require('../assets/routes.js')}};
 vm.runInNewContext(fs.readFileSync(path.join(root,'assets/content.js'),'utf8'),siteContext);
 dictionary.set('攻略更新','Guide updates');
+for(const [zh,en] of [
+ ['用于通过王国中的金色大门。','Allows passage through golden gates throughout the kingdom.'],
+ ['集齐三个升降机零件后，可回升降机井修复升降机。','After collecting all three elevator parts, return to the elevator shaft to repair the elevator.'],
+ ['集齐七根后可返回女王城堡底部，获得通行许可。','After collecting all seven Golden Feathers, return to the base of the Queen’s Castle to gain passage.'],
+ ['使存档帐篷内的购物价格显著降低。','Significantly reduces prices for purchases made inside save tents.']
+ ,['集齐四件拾荒者零件后，返回码头低语者的房子，把拾荒者重新组装起来。','After collecting all four Looter parts, return to Whisper’s house in the Docks to put Looter back together.']
+ ,['找到伊尔达的所有兄弟姐妹后，返回找伊尔达，即可进入女王寝宫。','After finding all of Ilda’s siblings, return to Ilda to enter the Queen’s Chamber.']
+ ,['在地图上标出五个位置；通往这些区域的入口不会显示在地图上。','Marks five locations on the map; entrances to these areas are hidden from the map.']
+ ,['收集森林女巫的五个灵魂碎片；游戏文本会显示剩余数量，并在集齐五个时提示。具体交付方式待确认。','Collect five fragments of the forest witch’s spirit. The game shows how many remain and displays a message when all five are found. The hand-in method remains unconfirmed.']
+])dictionary.set(zh,en);
 for(const update of siteContext.window.GAMENOTE_CONTENT.updates.filter(u=>u.game==='an-jing-wei-guang'&&u.en)){
  dictionary.set(update.title,update.en.title);
  dictionary.set(update.description,update.en.description);

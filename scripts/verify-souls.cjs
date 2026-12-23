@@ -79,9 +79,35 @@ for (const game of [1, 3]) {
         assert.equal($('.gear-entry a[href*="boss-souls.html#"]').length,15,file)
         assert.equal($('.gear-entry li:first-child').length,47,file)
       }
+      if(game===1&&file.endsWith('/discovery.html')){
+        assert.equal($('.armor-parts tbody tr').length,11,file)
+        assert.equal($('.armor-parts tbody td').last().text(),'410',file)
+      }
+      if(game===1&&file.endsWith('/farming.html')){
+        assert.equal($('.gear-entry:has(a[target="_blank"][href*="/map-"]) .soul-card p').length,15,file)
+        assert.equal($('[data-goals]').attr('data-goals'),'ds1-farming',file)
+      }
+      if(game===1&&/\/(route-7|route-6|route-5|route-4|route-3|start|builds|hidden-areas|hidden-bonfires|keys)\.html$/.test(file)){
+        const key=file.split('/').pop().slice(0,-5)
+        const count={'route-7':17,'route-6':16,'route-5':17,'route-4':12,'route-3':13,start:7,builds:6,'hidden-areas':7,'hidden-bonfires':6,keys:15}[key]
+        assert.equal($('[data-goals]').attr('data-goals'),'ds1-'+key,file)
+        assert.equal($('article .sgrid').first().find('a').length,count,file)
+        assert.equal($('.gear-entry:has(a[target="_blank"][href*="/map-"]) .soul-card p').length,count,file)
+      }
+      if(game===1&&/\/(snuggly|estus)\.html$/.test(file)){
+        const estus=file.endsWith('/estus.html')
+        assert.equal($('.gear-entry .soul-card p').length,estus?7:20,file)
+        assert.equal($('article .sgrid a').length,estus?7:20,file)
+        if(estus)assert.equal($('.armor-parts tbody tr').length,8,file)
+      }
+      if(game===1&&file.endsWith('/achievement-route.html')){
+        assert.equal($('.gear-entry').length,12,file)
+        assert.equal($('.gear-entry:has(a)').length,12,file)
+        assert.equal($('[data-goals]').attr('data-goals'),'ds1-roadmap',file)
+      }
       if(game===1&&file.includes('/npc-')){
         const quest=file.split('/npc-')[1].slice(0,-5)
-        const expectedSteps={lautrec:6,pyromancers:5,reah:4,solaire:6,siegmeyer:7,logan:6}[quest]
+        const expectedSteps={ingward:5,ciaran:3,gough:4,chester:3,griggs:5,patches:4,dusk:5,shiva:3,lautrec:6,pyromancers:5,reah:4,solaire:6,siegmeyer:7,logan:6}[quest]
         assert.equal($('.gear-entry').length,expectedSteps,file)
         assert.equal($('.gear-entry .soul-card p').length,expectedSteps,file)
         assert.equal($('.gear-entry:has(a[target="_blank"][href*="/map-"])').length,expectedSteps,file)
@@ -94,7 +120,7 @@ for (const game of [1, 3]) {
         assert.equal($('article input[type="checkbox"], [data-goals], script[src$="souls-goals.js"]').length,0,file)
         assert.equal($('#weapon-limits li').length,11,file)
         assert.equal($('#weapon-limits a[href^="#goal-"]').length,10,file)
-        assert.equal($('#group3 a').length,7,file)
+        assert.equal($('.classic-nav-group:has(a[href$="/upgrades.html"]) .classic-nav-group-items a').length,7,file)
         assert.equal($('[data-goal-list] .gear-entry').length,10,file)
         assert.equal($('[data-goal-list] a[href*="achievements.html#goal-"]').length,10,file)
         assert.equal($('[data-goal-list] a[href*="slabs.html#pickup-"]').length,9,file)
@@ -117,6 +143,20 @@ for (const game of [1, 3]) {
         assert.equal($('.gear-entry').length,9,file)
         assert.equal($('.gear-entry li').length,27,file)
       }
+      if(game===1&&file.includes('/boss-')&&!file.endsWith('/boss-souls.html'))assert.equal($('.gear-entry p').length,4,file)
+      if(game===1&&file.endsWith('/covenants.html'))assert.equal($('.gear-entry').length,9,file)
+      if(game===3&&file.endsWith('/materials.html')){
+        assert.equal($('.armor-parts tbody tr').length,17,file)
+        assert.equal($('#slab-uses').length,1,file)
+        assert.equal($('article h2').last().text(),prefix?'Farming materials':'刷强化石',file)
+      }
+      if(game===3&&file.endsWith('/slabs.html'))assert.equal($('.gear-entry li').length,45,file)
+      if(game===3&&file.endsWith('/gems.html')){
+        assert.equal($('.gear-entry').length,16,file)
+        assert.equal($('.gear-entry a[href*="embers.html#coal-"]').length,15,file)
+        assert.equal($('.gear-entry a[href*="map-"]').length,16,file)
+      }
+      if(game===3&&file.endsWith('/embers.html'))assert.equal($('[id^="coal-"]').length,5,file)
       if(game===1&&file.endsWith('/materials.html')){
         const costs=['11223','11223','11223','11223','11223','11223',...Array(9).fill('1123'),'11224','11224','11224']
         assert.equal($('.stone-costs').length,costs.length,file)

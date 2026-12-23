@@ -422,7 +422,7 @@ for(const en of [false,true]){
  const base='/assets/blasphemous/';
  const head=`<!doctype html><html data-theme="classic" lang="${t('zh-CN','en')}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${title} | ${game} | GAME NOTE</title><meta name="description" content="${title} · ${rows?t(rows[0][2],rows[0][3]):info}"><link rel="canonical" href="${origin+url}"><link rel="alternate" hreflang="zh-CN" href="${origin+route(key)}"><link rel="alternate" hreflang="en" href="${origin+'/en'+route(key)}"><script type="application/ld+json">${schema(crumbs)}</script><link rel="stylesheet" href="/assets/classic-language.css">`;
  const home=`<section class="hero"><div><h1>${game}</h1><p>${info}</p><a href="${href('route-brotherhood')}">${t('从兄弟会出发','Start at the Brotherhood')} →</a> · <a href="${href('completion')}">${t('100% 存档查漏','100% Save Checklist')}</a></div><img src="/assets/catalog/blasphemous.jpg" alt="${game}"></section>
- <p>${t('编写中','In progress')} · 2026-12-21 · ${t('新增六类强化收集攻略与圣杯试炼','Six upgrade guides and the chalice trial')} · <a href="#changes">${t('更新详情','Update details')}</a></p>
+ <p>${t('已完成','Complete')} · 2026-12-21 · ${t('新增六类强化收集攻略与圣杯试炼','Six upgrade guides and the chalice trial')} · <a href="#changes">${t('更新详情','Update details')}</a></p>
  <h2>${t('游戏资料','Game details')}</h2><p>The Game Kitchen · ${t('类银河恶魔城','Metroidvania')} · PC / PS4 / Xbox One / Switch · 2019-09-10</p>
  <a href="${prefix}/catalog/blasphemous.html">${t('游戏图鉴','Game profile')}</a> · <a href="https://store.steampowered.com/app/774361/">Steam</a> · <a href="https://www.blasphemousthegame.com/">${t('官网','Official site')}</a>
  ${groups.map(([z,e,list])=>'<h2>'+t(z,e)+'</h2><ol>'+list.map(p=>'<li>'+link(p)+'</li>').join('')+'</ol>').join('')}
@@ -501,7 +501,7 @@ for(const en of [false,true]){
   for (const file of [prefix.slice(1)+(en?'/':'')+'index.html',prefix.slice(1)+(en?'/':'')+'games/index.html']) {
     const html = fs.readFileSync(file,'utf8');
     const href = prefix+route('');
-    const card = '<article class="game-card"><a class="game-cover-link" href="'+href+'"><img src="/assets/catalog/blasphemous.jpg" alt="'+game+'" loading="lazy"></a><div class="game-copy"><div class="card-topline"><span class="status status--ongoing">'+t('编写中','In progress')+'</span></div><h3><a href="'+href+'">'+game+'</a></h3><p>'+info+'</p><a class="text-link" href="'+href+'">'+t('打开攻略档案','Open guide')+' →</a></div></article>';
+    const card = '<article class="game-card"><a class="game-cover-link" href="'+href+'"><img src="/assets/catalog/blasphemous.jpg" alt="'+game+'" loading="lazy"></a><div class="game-copy"><div class="card-topline"><span class="status status--complete">'+t('已完成','Complete')+'</span></div><h3><a href="'+href+'">'+game+'</a></h3><p>'+info+'</p><a class="text-link" href="'+href+'">'+t('打开攻略档案','Open guide')+' →</a></div></article>';
     if(!html.includes(href)) write(file,html.replace('<article class="game-card">',card+'<article class="game-card">'));
   }
 }

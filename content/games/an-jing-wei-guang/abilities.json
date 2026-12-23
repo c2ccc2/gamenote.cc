@@ -24,42 +24,44 @@
     "images": [],
     "fields": {
       "type": {
-        "value": null,
-        "confidence": "C",
-        "verificationStatus": "unverified",
+        "value": "movement",
+        "confidence": "B",
+        "verificationStatus": "ingame-confirmed",
         "publishStatus": "draft",
         "sources": [
           {
-            "name": "用户提供的 V1 编辑资料清单",
+            "name": "Well Dweller 本地游戏文本 translations.ini（英文），1111=Allows you to launch your matchstick and use it to gain additional height",
             "url": null,
-            "type": "guide",
-            "accessedAt": "2026-09-27"
+            "type": "ingame",
+            "accessedAt": "2026-12-23"
           }
         ],
         "notes": [
-          "类型为编辑分类，未核验的保持空值。"
+          "类别为本站依据游戏操作说明所作的编辑分类；不是游戏内正式类别名称。"
         ],
-        "updatedAt": "2026-09-27",
+        "updatedAt": "2026-12-23",
         "videoSources": [],
-        "publish": false
+        "publish": true
       },
       "acquisition": {
-        "value": null,
-        "confidence": "C",
-        "verificationStatus": "unverified",
+        "value": "从猎人小屋中央帐篷往右进邮箱房，借移动铁笼下降。到底后往右，避开吊笼下的落下陷阱，从右侧缺口下去。跳过下一段铁笼，再从下方出口落到更低一层。沿路找到鸟巢，拾取悬浮的能力蛋并完成弹弓教学。",
+        "confidence": "B",
+        "verificationStatus": "source-confirmed",
         "publishStatus": "research",
         "sources": [
           {
-            "name": "用户提供的 V1 编辑资料清单",
-            "url": null,
+            "name": "Into Indie Games — Gathering Food for Mother Bird",
+            "url": "https://intoindiegames.com/walkthroughs/well-dweller-walkthrough-part-1-gathering-food-for-mother-bird/",
             "type": "guide",
-            "accessedAt": "2026-09-27"
+            "accessedAt": "2026-11-16"
           }
         ],
-        "notes": [],
-        "updatedAt": "2026-09-27",
+        "notes": [
+          "现有能力参考资料中的获取路线已发布；具体房间与交互细节仍以实机核对为准。"
+        ],
+        "updatedAt": "2026-12-23",
         "videoSources": [],
-        "publish": false
+        "publish": true
       },
       "nameEn": {
         "value": "Slingshot",
@@ -97,8 +99,8 @@
       }
     },
     "directoryVisible": true,
-    "publish": false,
-    "contentStatus": "empty"
+    "publish": true,
+    "contentStatus": "partial"
   },
   {
     "id": "climb",
@@ -126,41 +128,43 @@
     "fields": {
       "type": {
         "value": "movement",
-        "confidence": "C",
-        "verificationStatus": "unverified",
+        "confidence": "B",
+        "verificationStatus": "ingame-confirmed",
         "publishStatus": "draft",
         "sources": [
           {
-            "name": "用户提供的 V1 编辑资料清单",
+            "name": "Well Dweller 本地游戏文本 translations.ini（英文），1113=Hold JUMP while pressing against a wall to climb",
             "url": null,
-            "type": "guide",
-            "accessedAt": "2026-09-27"
+            "type": "ingame",
+            "accessedAt": "2026-12-23"
           }
         ],
         "notes": [
-          "类型为编辑分类，未核验的保持空值。"
+          "类别为本站依据游戏操作说明所作的编辑分类；不是游戏内正式类别名称。"
         ],
-        "updatedAt": "2026-09-27",
+        "updatedAt": "2026-12-23",
         "videoSources": [],
-        "publish": false
+        "publish": true
       },
       "acquisition": {
-        "value": null,
-        "confidence": "C",
-        "verificationStatus": "unverified",
+        "value": "击败沼泽虫群后，从战场右侧出去并下落，在下层鸟巢取能力蛋。完成攀爬教学后，继续往右，用刚学到的能力攀上右墙进入下一间。沿这条路可继续前往夜之庭园东侧拿帐篷传送。",
+        "confidence": "B",
+        "verificationStatus": "source-confirmed",
         "publishStatus": "research",
         "sources": [
           {
-            "name": "用户提供的 V1 编辑资料清单",
-            "url": null,
+            "name": "Into Indie Games — Exploring the Bog",
+            "url": "https://intoindiegames.com/walkthroughs/well-dweller-walkthrough-part-2-exploring-the-bog/",
             "type": "guide",
-            "accessedAt": "2026-09-27"
+            "accessedAt": "2026-11-16"
           }
         ],
-        "notes": [],
-        "updatedAt": "2026-09-27",
+        "notes": [
+          "现有能力参考资料中的获取路线已发布；具体房间与交互细节仍以实机核对为准。"
+        ],
+        "updatedAt": "2026-12-23",
         "videoSources": [],
-        "publish": false
+        "publish": true
       },
       "nameEn": {
         "value": "Climb",
@@ -198,8 +202,8 @@
       }
     },
     "directoryVisible": true,
-    "publish": false,
-    "contentStatus": "empty"
+    "publish": true,
+    "contentStatus": "partial"
   },
   {
     "id": "tent-travel",
@@ -227,41 +231,43 @@
     "fields": {
       "type": {
         "value": "travel",
-        "confidence": "C",
-        "verificationStatus": "unverified",
+        "confidence": "B",
+        "verificationStatus": "ingame-confirmed",
         "publishStatus": "draft",
         "sources": [
           {
-            "name": "用户提供的 V1 编辑资料清单",
+            "name": "Well Dweller 本地游戏文本 translations.ini（英文），1125=You can now fast travel to any previous save tent from your map screen",
             "url": null,
-            "type": "guide",
-            "accessedAt": "2026-09-27"
+            "type": "ingame",
+            "accessedAt": "2026-12-23"
           }
         ],
         "notes": [
-          "类型为编辑分类，未核验的保持空值。"
+          "类别为本站依据游戏操作说明所作的编辑分类；不是游戏内正式类别名称。"
         ],
-        "updatedAt": "2026-09-27",
+        "updatedAt": "2026-12-23",
         "videoSources": [],
-        "publish": false
+        "publish": true
       },
       "acquisition": {
-        "value": null,
-        "confidence": "C",
-        "verificationStatus": "unverified",
+        "value": "击败虫群后向右下落，完成攀爬教学。继续往右爬墙，清掉下一间的敌人，再走右上出口进入夜之庭园东侧。攀上右墙即可拿到帐篷传送。",
+        "confidence": "B",
+        "verificationStatus": "source-confirmed",
         "publishStatus": "research",
         "sources": [
           {
-            "name": "用户提供的 V1 编辑资料清单",
-            "url": null,
+            "name": "Into Indie Games — Exploring the Bog",
+            "url": "https://intoindiegames.com/walkthroughs/well-dweller-walkthrough-part-2-exploring-the-bog/",
             "type": "guide",
-            "accessedAt": "2026-09-27"
+            "accessedAt": "2026-11-16"
           }
         ],
-        "notes": [],
-        "updatedAt": "2026-09-27",
+        "notes": [
+          "现有能力参考资料中的获取路线已发布；具体房间与交互细节仍以实机核对为准。"
+        ],
+        "updatedAt": "2026-12-23",
         "videoSources": [],
-        "publish": false
+        "publish": true
       },
       "nameEn": {
         "value": "Tent Travel",
@@ -299,8 +305,8 @@
       }
     },
     "directoryVisible": true,
-    "publish": false,
-    "contentStatus": "empty"
+    "publish": true,
+    "contentStatus": "partial"
   },
   {
     "id": "wind-ride",
@@ -328,41 +334,43 @@
     "fields": {
       "type": {
         "value": "movement",
-        "confidence": "C",
-        "verificationStatus": "unverified",
+        "confidence": "B",
+        "verificationStatus": "ingame-confirmed",
         "publishStatus": "draft",
         "sources": [
           {
-            "name": "用户提供的 V1 编辑资料清单",
+            "name": "Well Dweller 本地游戏文本 translations.ini（英文），1115=Hold JUMP while standing in a wind draft to fly",
             "url": null,
-            "type": "guide",
-            "accessedAt": "2026-09-27"
+            "type": "ingame",
+            "accessedAt": "2026-12-23"
           }
         ],
         "notes": [
-          "类型为编辑分类，未核验的保持空值。"
+          "类别为本站依据游戏操作说明所作的编辑分类；不是游戏内正式类别名称。"
         ],
-        "updatedAt": "2026-09-27",
+        "updatedAt": "2026-12-23",
         "videoSources": [],
-        "publish": false
+        "publish": true
       },
       "acquisition": {
-        "value": null,
-        "confidence": "C",
-        "verificationStatus": "unverified",
+        "value": "从排水道中央帐篷向右穿过气流和尖刺，在右侧出口前沿平台下落。避开尖刺下到底层，右转清掉战斗房里的四个敌人。向右进入下一间，再次下落并往右找到能力蛋，完成教学。",
+        "confidence": "B",
+        "verificationStatus": "source-confirmed",
         "publishStatus": "research",
         "sources": [
           {
-            "name": "用户提供的 V1 编辑资料清单",
-            "url": null,
+            "name": "Gamer Social Club — Wind Ride route",
+            "url": "https://gamersocialclub.ca/2026/09/21/well-dweller-unlock-the-taking-a-break-achievement-trophy/",
             "type": "guide",
-            "accessedAt": "2026-09-27"
+            "accessedAt": "2026-11-16"
           }
         ],
-        "notes": [],
-        "updatedAt": "2026-09-27",
+        "notes": [
+          "现有能力参考资料中的获取路线已发布；具体房间与交互细节仍以实机核对为准。"
+        ],
+        "updatedAt": "2026-12-23",
         "videoSources": [],
-        "publish": false
+        "publish": true
       },
       "nameEn": {
         "value": "Wind Ride",
@@ -400,8 +408,8 @@
       }
     },
     "directoryVisible": true,
-    "publish": false,
-    "contentStatus": "empty"
+    "publish": true,
+    "contentStatus": "partial"
   },
   {
     "id": "hover",
@@ -429,41 +437,43 @@
     "fields": {
       "type": {
         "value": "movement",
-        "confidence": "C",
-        "verificationStatus": "unverified",
+        "confidence": "B",
+        "verificationStatus": "ingame-confirmed",
         "publishStatus": "draft",
         "sources": [
           {
-            "name": "用户提供的 V1 编辑资料清单",
+            "name": "Well Dweller 本地游戏文本 translations.ini（英文），1117=Hold JUMP while midair to temporarily hover",
             "url": null,
-            "type": "guide",
-            "accessedAt": "2026-09-27"
+            "type": "ingame",
+            "accessedAt": "2026-12-23"
           }
         ],
         "notes": [
-          "类型为编辑分类，未核验的保持空值。"
+          "类别为本站依据游戏操作说明所作的编辑分类；不是游戏内正式类别名称。"
         ],
-        "updatedAt": "2026-09-27",
+        "updatedAt": "2026-12-23",
         "videoSources": [],
-        "publish": false
+        "publish": true
       },
       "acquisition": {
-        "value": null,
-        "confidence": "C",
-        "verificationStatus": "unverified",
+        "value": "拾荒者被带走后往右走，到尽头下落。沿下层走到底，攀上平台再往左找鸟巢。拾取能力蛋并完成悬停教学。",
+        "confidence": "B",
+        "verificationStatus": "source-confirmed",
         "publishStatus": "research",
         "sources": [
           {
-            "name": "用户提供的 V1 编辑资料清单",
-            "url": null,
+            "name": "QuestDuo — Desiccated Castle",
+            "url": "https://questduo.com/well-dweller/desiccated-castle-walkthrough/",
             "type": "guide",
-            "accessedAt": "2026-09-27"
+            "accessedAt": "2026-11-16"
           }
         ],
-        "notes": [],
-        "updatedAt": "2026-09-27",
+        "notes": [
+          "现有能力参考资料中的获取路线已发布；具体房间与交互细节仍以实机核对为准。"
+        ],
+        "updatedAt": "2026-12-23",
         "videoSources": [],
-        "publish": false
+        "publish": true
       },
       "nameEn": {
         "value": "Hover",
@@ -501,8 +511,8 @@
       }
     },
     "directoryVisible": true,
-    "publish": false,
-    "contentStatus": "empty"
+    "publish": true,
+    "contentStatus": "partial"
   },
   {
     "id": "water-vessel",
@@ -536,41 +546,43 @@
     "fields": {
       "type": {
         "value": "vehicle",
-        "confidence": "C",
-        "verificationStatus": "unverified",
+        "confidence": "B",
+        "verificationStatus": "ingame-confirmed",
         "publishStatus": "draft",
         "sources": [
           {
-            "name": "用户提供的 V1 编辑资料清单",
+            "name": "Well Dweller 本地游戏文本 translations.ini（英文），1124=You can now access any water vessel parked along the docks",
             "url": null,
-            "type": "guide",
-            "accessedAt": "2026-09-27"
+            "type": "ingame",
+            "accessedAt": "2026-12-23"
           }
         ],
         "notes": [
-          "类型为编辑分类，未核验的保持空值。"
+          "类别为本站依据游戏操作说明所作的编辑分类；不是游戏内正式类别名称。"
         ],
-        "updatedAt": "2026-09-27",
+        "updatedAt": "2026-12-23",
         "videoSources": [],
-        "publish": false
+        "publish": true
       },
       "acquisition": {
-        "value": null,
-        "confidence": "C",
-        "verificationStatus": "unverified",
+        "value": "收齐码头三块门石，开门击败深海生物并救出船员。继续前往篝火，听完船员和 Barge 的对话后可驾驶载具。",
+        "confidence": "B",
+        "verificationStatus": "source-confirmed",
         "publishStatus": "research",
         "sources": [
           {
-            "name": "用户提供的 V1 编辑资料清单",
-            "url": null,
+            "name": "Into Indie Games — The Docks & The Deep",
+            "url": "https://intoindiegames.com/walkthroughs/well-dweller-walkthrough-part-6-the-docks-the-deep/",
             "type": "guide",
-            "accessedAt": "2026-09-27"
+            "accessedAt": "2026-11-16"
           }
         ],
-        "notes": [],
-        "updatedAt": "2026-09-27",
+        "notes": [
+          "现有能力参考资料中的获取路线已发布；具体房间与交互细节仍以实机核对为准。"
+        ],
+        "updatedAt": "2026-12-23",
         "videoSources": [],
-        "publish": false
+        "publish": true
       },
       "nameEn": {
         "value": "Water Vessel",
@@ -648,42 +660,44 @@
     "images": [],
     "fields": {
       "type": {
-        "value": null,
-        "confidence": "C",
-        "verificationStatus": "unverified",
+        "value": "combat",
+        "confidence": "B",
+        "verificationStatus": "ingame-confirmed",
         "publishStatus": "draft",
         "sources": [
           {
-            "name": "用户提供的 V1 编辑资料清单",
+            "name": "Well Dweller 本地游戏文本 translations.ini（英文），1129=You can now shoot torpedos while in your water vessel",
             "url": null,
-            "type": "guide",
-            "accessedAt": "2026-09-27"
+            "type": "ingame",
+            "accessedAt": "2026-12-23"
           }
         ],
         "notes": [
-          "类型为编辑分类，未核验的保持空值。"
+          "类别为本站依据游戏操作说明所作的编辑分类；不是游戏内正式类别名称。"
         ],
-        "updatedAt": "2026-09-27",
+        "updatedAt": "2026-12-23",
         "videoSources": [],
-        "publish": false
+        "publish": true
       },
       "acquisition": {
-        "value": null,
-        "confidence": "C",
-        "verificationStatus": "unverified",
+        "value": "从码头帐篷向右下到底层登上载具。沿右侧下潜，向右到底后折向左继续下潜，沿通道取得鱼雷。",
+        "confidence": "B",
+        "verificationStatus": "source-confirmed",
         "publishStatus": "research",
         "sources": [
           {
-            "name": "用户提供的 V1 编辑资料清单",
-            "url": null,
+            "name": "QuestDuo — The Deep walkthrough",
+            "url": "https://questduo.com/well-dweller/the-deep-the-dollmakers-house-walkthrough/",
             "type": "guide",
-            "accessedAt": "2026-09-27"
+            "accessedAt": "2026-11-15"
           }
         ],
-        "notes": [],
-        "updatedAt": "2026-09-27",
+        "notes": [
+          "现有能力参考资料中的获取路线已发布；具体房间与交互细节仍以实机核对为准。"
+        ],
+        "updatedAt": "2026-12-23",
         "videoSources": [],
-        "publish": false
+        "publish": true
       },
       "nameEn": {
         "value": "Torpedo",
@@ -721,8 +735,8 @@
       }
     },
     "directoryVisible": true,
-    "publish": false,
-    "contentStatus": "empty"
+    "publish": true,
+    "contentStatus": "partial"
   },
   {
     "id": "endless-climb",
@@ -750,41 +764,43 @@
     "fields": {
       "type": {
         "value": "movement",
-        "confidence": "C",
-        "verificationStatus": "unverified",
+        "confidence": "B",
+        "verificationStatus": "ingame-confirmed",
         "publishStatus": "draft",
         "sources": [
           {
-            "name": "用户提供的 V1 编辑资料清单",
+            "name": "Well Dweller 本地游戏文本 translations.ini（英文），1121=You now have unlimited stamina when climbing up walls",
             "url": null,
-            "type": "guide",
-            "accessedAt": "2026-09-27"
+            "type": "ingame",
+            "accessedAt": "2026-12-23"
           }
         ],
         "notes": [
-          "类型为编辑分类，未核验的保持空值。"
+          "类别为本站依据游戏操作说明所作的编辑分类；不是游戏内正式类别名称。"
         ],
-        "updatedAt": "2026-09-27",
+        "updatedAt": "2026-12-23",
         "videoSources": [],
-        "publish": false
+        "publish": true
       },
       "acquisition": {
-        "value": null,
-        "confidence": "C",
-        "verificationStatus": "unverified",
+        "value": "从深海巨型骷髅入口到帐篷，再往右挑战 The Colony。救出针儿和刺儿并看完团聚剧情后，回码头船坞找 Barge 领取。",
+        "confidence": "B",
+        "verificationStatus": "source-confirmed",
         "publishStatus": "research",
         "sources": [
           {
-            "name": "用户提供的 V1 编辑资料清单",
-            "url": null,
+            "name": "QuestDuo — The Deep walkthrough",
+            "url": "https://questduo.com/well-dweller/the-deep-the-dollmakers-house-walkthrough/",
             "type": "guide",
-            "accessedAt": "2026-09-27"
+            "accessedAt": "2026-11-15"
           }
         ],
-        "notes": [],
-        "updatedAt": "2026-09-27",
+        "notes": [
+          "现有能力参考资料中的获取路线已发布；具体房间与交互细节仍以实机核对为准。"
+        ],
+        "updatedAt": "2026-12-23",
         "videoSources": [],
-        "publish": false
+        "publish": true
       },
       "nameEn": {
         "value": "Endless Climb",
@@ -822,8 +838,8 @@
       }
     },
     "directoryVisible": true,
-    "publish": false,
-    "contentStatus": "empty"
+    "publish": true,
+    "contentStatus": "partial"
   },
   {
     "id": "wall-sling",
@@ -850,42 +866,44 @@
     "images": [],
     "fields": {
       "type": {
-        "value": null,
-        "confidence": "C",
-        "verificationStatus": "unverified",
+        "value": "movement",
+        "confidence": "B",
+        "verificationStatus": "ingame-confirmed",
         "publishStatus": "draft",
         "sources": [
           {
-            "name": "用户提供的 V1 编辑资料清单",
+            "name": "Well Dweller 本地游戏文本 translations.ini（英文），1119=Press $ while climbing to stick your matchstick into a wall",
             "url": null,
-            "type": "guide",
-            "accessedAt": "2026-09-27"
+            "type": "ingame",
+            "accessedAt": "2026-12-23"
           }
         ],
         "notes": [
-          "类型为编辑分类，未核验的保持空值。"
+          "类别为本站依据游戏操作说明所作的编辑分类；不是游戏内正式类别名称。"
         ],
-        "updatedAt": "2026-09-27",
+        "updatedAt": "2026-12-23",
         "videoSources": [],
-        "publish": false
+        "publish": true
       },
       "acquisition": {
-        "value": null,
-        "confidence": "C",
-        "verificationStatus": "unverified",
+        "value": "击败玩偶师之镜后，往西救出玛格达。继续到附近的能力巢穴，拾取蛋并完成教学，就能在攀墙时把火柴插进墙里作落脚点。",
+        "confidence": "B",
+        "verificationStatus": "source-confirmed",
         "publishStatus": "research",
         "sources": [
           {
-            "name": "用户提供的 V1 编辑资料清单",
-            "url": null,
+            "name": "QuestDuo — The Deep walkthrough",
+            "url": "https://questduo.com/well-dweller/the-deep-the-dollmakers-house-walkthrough/",
             "type": "guide",
-            "accessedAt": "2026-09-27"
+            "accessedAt": "2026-11-15"
           }
         ],
-        "notes": [],
-        "updatedAt": "2026-09-27",
+        "notes": [
+          "现有能力参考资料中的获取路线已发布；具体房间与交互细节仍以实机核对为准。"
+        ],
+        "updatedAt": "2026-12-23",
         "videoSources": [],
-        "publish": false
+        "publish": true
       },
       "nameEn": {
         "value": "Wall Sling",
@@ -923,8 +941,8 @@
       }
     },
     "directoryVisible": true,
-    "publish": false,
-    "contentStatus": "empty"
+    "publish": true,
+    "contentStatus": "partial"
   },
   {
     "id": "soar",
@@ -958,41 +976,49 @@
     "fields": {
       "type": {
         "value": "movement",
-        "confidence": "C",
-        "verificationStatus": "unverified",
+        "confidence": "B",
+        "verificationStatus": "ingame-confirmed",
         "publishStatus": "draft",
         "sources": [
           {
-            "name": "用户提供的 V1 编辑资料清单",
+            "name": "Well Dweller 本地游戏文本 translations.ini（英文），1932=Slam the ground and then immediately hold JUMP to soar",
             "url": null,
-            "type": "guide",
-            "accessedAt": "2026-09-27"
+            "type": "ingame",
+            "accessedAt": "2026-12-23"
           }
         ],
         "notes": [
-          "类型为编辑分类，未核验的保持空值。"
+          "类别为本站依据游戏操作说明所作的编辑分类；不是游戏内正式类别名称。"
         ],
-        "updatedAt": "2026-09-27",
+        "updatedAt": "2026-12-23",
         "videoSources": [],
-        "publish": false
+        "publish": true
       },
       "acquisition": {
-        "value": null,
-        "confidence": "C",
-        "verificationStatus": "unverified",
+        "value": "击败女王并完成庆祝剧情后，回战场上方与拾荒者交谈，敲天花板拉杆进入寝室。集齐 32 件饰物后打开寝室西门，拾取鸟巢里的能力蛋并完成教学。学会后在能力蛋鸟巢处腾空，到上方房间拾取神秘标记，在地图上显示五处灵魂碎片入口。",
+        "confidence": "B",
+        "verificationStatus": "source-confirmed",
         "publishStatus": "research",
         "sources": [
           {
-            "name": "用户提供的 V1 编辑资料清单",
-            "url": null,
+            "name": "Gamer Guides · Abilities Locations",
+            "url": "https://www.gamerguides.com/well-dweller/checklists/abilities-locations",
             "type": "guide",
             "accessedAt": "2026-09-27"
+          },
+          {
+            "name": "Gamer Guides · Post Game Route",
+            "url": "https://www.gamerguides.com/well-dweller/routes/post-game-guide-and-how-to-unlock-the-true-ending",
+            "type": "guide",
+            "accessedAt": "2026-11-15"
           }
         ],
-        "notes": [],
-        "updatedAt": "2026-09-27",
+        "notes": [
+          "现有能力参考资料中的获取路线已发布；具体房间与交互细节仍以实机核对为准。"
+        ],
+        "updatedAt": "2026-12-23",
         "videoSources": [],
-        "publish": false
+        "publish": true
       },
       "nameEn": {
         "value": "Soar",
