@@ -111,6 +111,22 @@ if (!process.argv.includes('--souls') && !process.argv.includes('--islets') && !
 const sitemap = path.join(root, 'sitemap.xml');
 const xml = cheerio.load(fs.readFileSync(sitemap, 'utf8'), {xmlMode: true});
 const indexed = new Set();
+// Bing uses lastmod to decide what to recrawl. Track the last real content change
+// with a hash of each published page, so a rebuild alone does not mark the whole
+// site as new. The cache lives next to the sitemap and is updated here.
+const cacheFile = path.join(root, 'scripts/lib/sitemap-lastmod.json');
+let lastmodCache = {};
+try { lastmodCache = JSON.parse(fs.readFileSync(cacheFile, 'utf8')); } catch { /* first run */ }
+const today = new Date().toISOString().slice(0, 10);
+const nextCache = {};
+const hash = content => require('node:crypto').createHash('sha1').update(content).digest('hex').slice(0, 16);
+const lastmodFor = (url, target) => {
+  const digest = hash(fs.readFileSync(target));
+  nextCache[url] = digest;
+  const known = lastmodCache[url];
+  if (known && known.digest === digest) return known.date;
+  return today;
+};
 xml('url').each((_, node) => {
   const loc = xml(node).children('loc');
   const url = rewrite(loc.text(), '/');
@@ -123,7 +139,14 @@ xml('url').each((_, node) => {
   assert.equal(page('link[rel=canonical]').attr('href'), url);
   page('script,style,noscript,nav,.classic-sidebar,.site-breadcrumb,.classic-crumb').remove();
   assert.ok(page('main,article').text().trim(), `Missing readable sitemap content: ${url}`);
+  // Bing uses lastmod to decide what to recrawl, so mirror the published file date.
+  const target = path.join(root, pathname === '/' ? 'index.html' : pathname.slice(1));
+  const lastmod = xml(node).children('lastmod');
+  const stamp = lastmodFor(url, target);
+  if (lastmod.length) lastmod.text(stamp);
+  else xml(node).append(`<lastmod>${stamp}</lastmod>`);
 });
+fs.writeFileSync(cacheFile, JSON.stringify(nextCache));
 writeFile(sitemap, xml.xml().replace(/[ \t]+$/gm, ''));
 const llms = path.join(root, 'llms.txt');
 writeFile(llms, fs.readFileSync(llms, 'utf8').replace(/https:\/\/gamenote\.cc\/[^\s)]+/g, url => rewrite(url, '/')));
